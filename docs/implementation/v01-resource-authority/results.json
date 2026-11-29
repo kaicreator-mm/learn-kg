@@ -1,0 +1,4611 @@
+{
+  "actual_authority": "UNBOUND",
+  "audio_instruction": "HOLD",
+  "case_count": 137,
+  "cases": [
+    {
+      "actual": "PRIVATE_RESOURCE_CANDIDATE",
+      "expected": "PRIVATE_RESOURCE_CANDIDATE",
+      "id": "resource.text",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "REJECT_CONSTRUCT_SUBSTITUTION",
+      "expected": "REJECT_CONSTRUCT_SUBSTITUTION",
+      "id": "resource.substitution",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "resource.wrong_hash",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "resource.bad_modality",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "HOLD_ENVIRONMENT",
+      "expected": "HOLD_ENVIRONMENT",
+      "id": "resource.unverified_environment",
+      "input": {
+        "environment": "UNKNOWN",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "REFUSE_PUBLICATION",
+      "expected": "REFUSE_PUBLICATION",
+      "id": "resource.publication",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": true,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "resource.denied",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": false,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "resource.unknown_permission",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "TEXT",
+        "permission": null,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "resource.exit",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": true,
+        "modality": "TEXT",
+        "permission": true,
+        "publication": false,
+        "required_construct": "READING",
+        "resource_id": "SHOP_TEXT",
+        "resource_sha256": "5c590fc971ec881352c4640b12a1d7256abd1f720bac6a507fe3c6519c37dc1c"
+      }
+    },
+    {
+      "actual": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "expected": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "id": "resource.MIRROR_BUY.rights_hold",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_BUY",
+        "resource_sha256": "8c981a4c1ea1fc9eb87d620e8a227b67cdf8f1d0dbe22346c64e6a7160c80236"
+      }
+    },
+    {
+      "actual": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "expected": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "id": "resource.MIRROR_BUY.forged_rights",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "phonetic_review": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_BUY",
+        "resource_sha256": "8c981a4c1ea1fc9eb87d620e8a227b67cdf8f1d0dbe22346c64e6a7160c80236",
+        "rights": "PUBLIC_AUTHORIZED"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "resource.MIRROR_BUY.wrong_hash",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_BUY",
+        "resource_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "actual": "REFUSE_PUBLICATION",
+      "expected": "REFUSE_PUBLICATION",
+      "id": "resource.MIRROR_BUY.publish",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": true,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_BUY",
+        "resource_sha256": "8c981a4c1ea1fc9eb87d620e8a227b67cdf8f1d0dbe22346c64e6a7160c80236"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "resource.MIRROR_BUY.missing_decode",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_BUY",
+        "resource_sha256": "8c981a4c1ea1fc9eb87d620e8a227b67cdf8f1d0dbe22346c64e6a7160c80236"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "media.MIRROR_BUY.bad_bytes",
+      "input": {
+        "id": "MIRROR_BUY"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "media.MIRROR_BUY.symlink",
+      "input": {
+        "id": "MIRROR_BUY"
+      }
+    },
+    {
+      "actual": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "expected": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "id": "resource.MIRROR_SELL.rights_hold",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_SELL",
+        "resource_sha256": "3d520d6049b6c9636619ed9694e2542d0396fe65e075bfaae0d50d42b269d087"
+      }
+    },
+    {
+      "actual": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "expected": "HOLD_RIGHTS_AND_PHONETIC_REVIEW",
+      "id": "resource.MIRROR_SELL.forged_rights",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "phonetic_review": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_SELL",
+        "resource_sha256": "3d520d6049b6c9636619ed9694e2542d0396fe65e075bfaae0d50d42b269d087",
+        "rights": "PUBLIC_AUTHORIZED"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "resource.MIRROR_SELL.wrong_hash",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_SELL",
+        "resource_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "actual": "REFUSE_PUBLICATION",
+      "expected": "REFUSE_PUBLICATION",
+      "id": "resource.MIRROR_SELL.publish",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": true,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_SELL",
+        "resource_sha256": "3d520d6049b6c9636619ed9694e2542d0396fe65e075bfaae0d50d42b269d087"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "resource.MIRROR_SELL.missing_decode",
+      "input": {
+        "environment": "LOCAL_UTF8_FIXTURE",
+        "exit": false,
+        "modality": "AUDIO",
+        "permission": true,
+        "publication": false,
+        "required_construct": "LISTENING",
+        "resource_id": "MIRROR_SELL",
+        "resource_sha256": "3d520d6049b6c9636619ed9694e2542d0396fe65e075bfaae0d50d42b269d087"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "media.MIRROR_SELL.bad_bytes",
+      "input": {
+        "id": "MIRROR_SELL"
+      }
+    },
+    {
+      "actual": "HOLD_MEDIA",
+      "expected": "HOLD_MEDIA",
+      "id": "media.MIRROR_SELL.symlink",
+      "input": {
+        "id": "MIRROR_SELL"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "F07.actual_unbound",
+      "input": {
+        "actor_id": "SYNTHETIC-ZH",
+        "environment_profile": {
+          "accessible": true,
+          "capability_match": true,
+          "profile_id": "ENV-SHARED-01",
+          "profile_sha256": "b0afd990f2e5223a8030d1834148d7eee57f19bc86d2276476a8cf585c37100d",
+          "profile_version": "V1",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1",
+          "tested_at": 85,
+          "valid_until": 200
+        },
+        "exit": false,
+        "identity_verified": true,
+        "learner_id": "SYNTHETIC-ZH",
+        "now": 100,
+        "role": "LEARNER",
+        "role_authority": {
+          "actor_id": "SYNTHETIC-ZH",
+          "assigned_learner_id": "SYNTHETIC-ZH",
+          "assignment_id": null,
+          "authority_id": "AUTH-01",
+          "authority_kind": "LEARNER_SESSION_SELF",
+          "authority_version": "V1",
+          "evidence_sha256": "2a39440a70cc8c395ff992d1f6ad1c2c9a39ecd4d33456463b6c223c75317759",
+          "expires_at": 120,
+          "grantor_id": "SYNTHETIC-ZH",
+          "issued_at": 80,
+          "learner_id": "SYNTHETIC-ZH",
+          "not_before": 80,
+          "permission": true,
+          "purpose": "OFFER_LEARNER_SUPPORT",
+          "resolver_id": "NONE_BOUND",
+          "resolver_status": "UNBOUND",
+          "role": "LEARNER",
+          "scope": "LEARNER_SUPPORT_ADVICE_ONLY",
+          "session_id": "SHOP-FIXTURE"
+        },
+        "session_id": "SHOP-FIXTURE",
+        "support_request": {
+          "event_id": "SUPPORT-REQ-01",
+          "event_sha256": "532b2a1f002df66a1252e12c9c9b180457e0c13492dbc7bf054f0b902fd04a90",
+          "event_time": 90,
+          "learner_id": "SYNTHETIC-ZH",
+          "recorded_at": 91,
+          "selected_by": "LEARNER",
+          "selected_option_id": "OPTION-01",
+          "session_id": "SHOP-FIXTURE",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1"
+        },
+        "task_id": "H06.SHOP.TASK",
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "F07.reviewer",
+      "input": {
+        "actor_id": "SYNTHETIC-ZH",
+        "environment_profile": {
+          "accessible": true,
+          "capability_match": true,
+          "profile_id": "ENV-SHARED-01",
+          "profile_sha256": "b0afd990f2e5223a8030d1834148d7eee57f19bc86d2276476a8cf585c37100d",
+          "profile_version": "V1",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1",
+          "tested_at": 85,
+          "valid_until": 200
+        },
+        "exit": false,
+        "identity_verified": true,
+        "learner_id": "SYNTHETIC-ZH",
+        "now": 100,
+        "role": "REVIEWER",
+        "role_authority": {
+          "actor_id": "SYNTHETIC-ZH",
+          "assigned_learner_id": "SYNTHETIC-ZH",
+          "assignment_id": null,
+          "authority_id": "AUTH-01",
+          "authority_kind": "LEARNER_SESSION_SELF",
+          "authority_version": "V1",
+          "evidence_sha256": "2a39440a70cc8c395ff992d1f6ad1c2c9a39ecd4d33456463b6c223c75317759",
+          "expires_at": 120,
+          "grantor_id": "SYNTHETIC-ZH",
+          "issued_at": 80,
+          "learner_id": "SYNTHETIC-ZH",
+          "not_before": 80,
+          "permission": true,
+          "purpose": "OFFER_LEARNER_SUPPORT",
+          "resolver_id": "NONE_BOUND",
+          "resolver_status": "UNBOUND",
+          "role": "LEARNER",
+          "scope": "LEARNER_SUPPORT_ADVICE_ONLY",
+          "session_id": "SHOP-FIXTURE"
+        },
+        "session_id": "SHOP-FIXTURE",
+        "support_request": {
+          "event_id": "SUPPORT-REQ-01",
+          "event_sha256": "532b2a1f002df66a1252e12c9c9b180457e0c13492dbc7bf054f0b902fd04a90",
+          "event_time": 90,
+          "learner_id": "SYNTHETIC-ZH",
+          "recorded_at": 91,
+          "selected_by": "LEARNER",
+          "selected_option_id": "OPTION-01",
+          "session_id": "SHOP-FIXTURE",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1"
+        },
+        "task_id": "H06.SHOP.TASK",
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "F07.exit",
+      "input": {
+        "actor_id": "SYNTHETIC-ZH",
+        "environment_profile": {
+          "accessible": true,
+          "capability_match": true,
+          "profile_id": "ENV-SHARED-01",
+          "profile_sha256": "b0afd990f2e5223a8030d1834148d7eee57f19bc86d2276476a8cf585c37100d",
+          "profile_version": "V1",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1",
+          "tested_at": 85,
+          "valid_until": 200
+        },
+        "exit": true,
+        "identity_verified": true,
+        "learner_id": "SYNTHETIC-ZH",
+        "now": 100,
+        "role": "LEARNER",
+        "role_authority": {
+          "actor_id": "SYNTHETIC-ZH",
+          "assigned_learner_id": "SYNTHETIC-ZH",
+          "assignment_id": null,
+          "authority_id": "AUTH-01",
+          "authority_kind": "LEARNER_SESSION_SELF",
+          "authority_version": "V1",
+          "evidence_sha256": "2a39440a70cc8c395ff992d1f6ad1c2c9a39ecd4d33456463b6c223c75317759",
+          "expires_at": 120,
+          "grantor_id": "SYNTHETIC-ZH",
+          "issued_at": 80,
+          "learner_id": "SYNTHETIC-ZH",
+          "not_before": 80,
+          "permission": true,
+          "purpose": "OFFER_LEARNER_SUPPORT",
+          "resolver_id": "NONE_BOUND",
+          "resolver_status": "UNBOUND",
+          "role": "LEARNER",
+          "scope": "LEARNER_SUPPORT_ADVICE_ONLY",
+          "session_id": "SHOP-FIXTURE"
+        },
+        "session_id": "SHOP-FIXTURE",
+        "support_request": {
+          "event_id": "SUPPORT-REQ-01",
+          "event_sha256": "532b2a1f002df66a1252e12c9c9b180457e0c13492dbc7bf054f0b902fd04a90",
+          "event_time": 90,
+          "learner_id": "SYNTHETIC-ZH",
+          "recorded_at": 91,
+          "selected_by": "LEARNER",
+          "selected_option_id": "OPTION-01",
+          "session_id": "SHOP-FIXTURE",
+          "task_id": "H06.SHOP.TASK",
+          "task_version": "T1"
+        },
+        "task_id": "H06.SHOP.TASK",
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.INITIAL.valid",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.learner",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.session",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.task",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.version",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.purpose",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.resource",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.expired",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 101,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 98,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.INITIAL.real",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.INITIAL.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.INITIAL.denied",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.INITIAL.exit",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": true,
+        "grant_id": "FIXTURE-INITIAL",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.INITIAL.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FULL.SKILL",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "context": {
+          "confirmed": true,
+          "giver": "乙",
+          "item": "书",
+          "payer": "甲",
+          "speaker": "乙"
+        },
+        "generated": false,
+        "hint": false,
+        "id": "SHOP-E0",
+        "learner": "SYNTHETIC-ZH",
+        "modality": "TEXT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.OBS",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "response": {
+          "confirm": "确认",
+          "item": "书",
+          "verb": "买"
+        },
+        "scoring_version": "S1",
+        "session": "SHOP-FIXTURE",
+        "sha256": "53ee3cb35d2fdd2e1f31c9995f679a6c51a95f220db1b5e28d357811ea26981e",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1",
+        "time": 100
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.FORM.valid",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.learner",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.session",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.task",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.version",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.purpose",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.resource",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.expired",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 103,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 100,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.FORM.real",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.FORM.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.FORM.denied",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.FORM.exit",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": true,
+        "grant_id": "FIXTURE-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FORM.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.SKILL",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "generated": false,
+        "hint": false,
+        "id": "SHOP-FORM",
+        "learner": "SYNTHETIC-ZH",
+        "modality": "TEXT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.OBS",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "response": {
+          "mài": "卖",
+          "mǎi": "买"
+        },
+        "scoring_version": "S1",
+        "session": "SHOP-FIXTURE",
+        "sha256": "62b72775391d8fdca2d54cf9c57a19d6353aeea87d9310abe73802ddcc4fa211",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FORM.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1",
+        "time": 102
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.ROLE.valid",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.learner",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.session",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.task",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.version",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.purpose",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.resource",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.expired",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 105,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 102,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.ROLE.real",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.ROLE.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.ROLE.denied",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.ROLE.exit",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": true,
+        "grant_id": "FIXTURE-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.ROLE.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.SKILL",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "generated": false,
+        "hint": false,
+        "id": "SHOP-ROLE",
+        "learner": "SYNTHETIC-ZH",
+        "modality": "TEXT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.OBS",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "response": {
+          "GIVER": "买",
+          "PAYER": "卖"
+        },
+        "scoring_version": "S1",
+        "session": "SHOP-FIXTURE",
+        "sha256": "b32d45e65013e8b69721c755f7d340629a686184f084f4ebfc19ee509558d827",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.ROLE.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1",
+        "time": 104
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.FEEDBACK.valid",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.learner",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.session",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.task",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.version",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.purpose",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.resource",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.expired",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 107,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 104,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.FEEDBACK.real",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.FEEDBACK.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.FEEDBACK.denied",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": false,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.FEEDBACK.exit",
+      "input": {
+        "actor": "SYNTHETIC-FACILITATOR",
+        "exit": true,
+        "grant_id": "FIXTURE-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 106,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "FACILITATOR",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.FEEDBACK.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "basis": [
+          "bddee0d3077cbccdabdb2fdadf851e8df322dd87e9d525ed1b9828e76f2d8a78",
+          "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+          "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c"
+        ],
+        "id": "SHOP-FEEDBACK",
+        "learner": "SYNTHETIC-ZH",
+        "session": "SHOP-FIXTURE",
+        "sha256": "9cc58fba8c02bc16e6280aec73d8cbbb45b0a59594d72e0961e5f966771d56af",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "text": "Track who pays and who hands over the goods; use the matching role word.",
+        "time": 106
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.PRACTICE.valid",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.learner",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.session",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.task",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.version",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.purpose",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.resource",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.expired",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 111,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 108,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.PRACTICE.real",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.PRACTICE.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.PRACTICE.denied",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.PRACTICE.exit",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": true,
+        "grant_id": "FIXTURE-PRACTICE",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 110,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.PRACTICE.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FULL.SKILL",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "context": {
+          "confirmed": true,
+          "giver": "丁",
+          "item": "茶",
+          "payer": "丙",
+          "speaker": "丁"
+        },
+        "feedback_ref": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+        "generated": false,
+        "hint": true,
+        "id": "SHOP-E1",
+        "learner": "SYNTHETIC-ZH",
+        "modality": "TEXT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.OBS",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "response": {
+          "confirm": "确认",
+          "item": "茶",
+          "verb": "卖"
+        },
+        "scoring_version": "S1",
+        "session": "SHOP-FIXTURE",
+        "sha256": "09c05d0b0176013165f63eea06019f5620bb71aca1b8eb09151a6f28044b5657",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1",
+        "time": 110
+      }
+    },
+    {
+      "actual": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "expected": "ADMIT_EXACT_FIXTURE_EVENT_ONLY",
+      "id": "authority.RETEST.valid",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.wrong_grant",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-OTHER",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.actor",
+      "input": {
+        "actor": "AI",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.learner",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "OTHER",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.session",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "OTHER",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.task",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {},
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.version",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T2"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.purpose",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "ACTUAL_EXECUTION",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.resource",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "MIRROR_BUY",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.expired",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 121,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.not_yet",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 118,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.boolean_time",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": true,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "authority.RETEST.real",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "ACTUAL_LEARNER",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.RETEST.reviewer",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "REVIEWER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "REFUSE",
+      "expected": "REFUSE",
+      "id": "authority.RETEST.denied",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": false,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": false,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "authority.RETEST.exit",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "exit": true,
+        "grant_id": "FIXTURE-RETEST",
+        "learner": "SYNTHETIC-ZH",
+        "mode": "EXACT_SYNTHETIC_REPLAY",
+        "now": 120,
+        "permission": true,
+        "purpose": "FIXTURE_REPLAY_ONLY",
+        "resource_id": "SHOP_TEXT",
+        "role": "LEARNER",
+        "session": "SHOP-FIXTURE",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1"
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "authority.RETEST.resealed_forgery",
+      "input": {
+        "actor": "AI",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.FULL.SKILL",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "context": {
+          "confirmed": false,
+          "giver": "店员",
+          "item": "伞",
+          "payer": "顾客",
+          "speaker": "顾客"
+        },
+        "generated": false,
+        "hint": false,
+        "id": "SHOP-E2",
+        "learner": "SYNTHETIC-ZH",
+        "modality": "TEXT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.OBS",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "response": {
+          "confirm": "纠正",
+          "item": "伞",
+          "verb": "买"
+        },
+        "scoring_version": "S1",
+        "session": "SHOP-FIXTURE",
+        "sha256": "bccc0988ef4fd9b87cfc6d1f2a3a24994825c91afdce265faf49ccafbb26a3a6",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.SHOP.TASK",
+          "version": "0.1.0-shopping-candidate-1"
+        },
+        "task_version": "T1",
+        "time": 120
+      }
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "real_authority": "UNBOUND",
+        "result": {
+          "contrast_events": [
+            "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+            "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c"
+          ],
+          "diagnosis": {
+            "cause": "UNKNOWN",
+            "decision": "ROLE_REVIEW",
+            "form_score": 2,
+            "hypotheses": [
+              "PRINTED_FORM_MAPPING",
+              "TRANSACTION_ROLE_MAPPING",
+              "TASK_INSTRUCTION",
+              "OTHER",
+              "TONE_LISTENING_UNTESTED"
+            ],
+            "role_score": 0
+          },
+          "events": [
+            {
+              "independence": "INDEPENDENT_FIXTURE",
+              "score": 2,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 0
+              },
+              "success": false
+            },
+            {
+              "independence": "ASSISTED",
+              "score": 3,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 1
+              },
+              "success": true
+            },
+            {
+              "independence": "INDEPENDENT_FIXTURE",
+              "score": 3,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 1
+              },
+              "success": true
+            }
+          ],
+          "feedback": "Track who pays and who hands over the goods; use the matching role word.",
+          "feedback_event": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+          "feedback_status": "SYNTHETIC_TEXT_CANDIDATE",
+          "mastery": "UNKNOWN",
+          "practice_event": "50f1112b656fefb9c4681c3e40deb4184afa59c80c610cc1eb9e3027ca975649",
+          "remaining": 0,
+          "retest": "FIXTURE_OBSERVATION_ONLY",
+          "retest_event": "3821fb81c5be5e9736623b63f7822d50ccebe318dd88fef7c200ab30db748f25",
+          "transfer": "UNKNOWN"
+        },
+        "scope": "SYNTHETIC_AUTHORITY_FIXTURE_ONLY"
+      },
+      "expected": {
+        "mastery": "UNKNOWN",
+        "real_authority": "UNBOUND",
+        "result": {
+          "contrast_events": [
+            "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+            "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c"
+          ],
+          "diagnosis": {
+            "cause": "UNKNOWN",
+            "decision": "ROLE_REVIEW",
+            "form_score": 2,
+            "hypotheses": [
+              "PRINTED_FORM_MAPPING",
+              "TRANSACTION_ROLE_MAPPING",
+              "TASK_INSTRUCTION",
+              "OTHER",
+              "TONE_LISTENING_UNTESTED"
+            ],
+            "role_score": 0
+          },
+          "events": [
+            {
+              "independence": "INDEPENDENT_FIXTURE",
+              "score": 2,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 0
+              },
+              "success": false
+            },
+            {
+              "independence": "ASSISTED",
+              "score": 3,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 1
+              },
+              "success": true
+            },
+            {
+              "independence": "INDEPENDENT_FIXTURE",
+              "score": 3,
+              "slots": {
+                "confirm": 1,
+                "item": 1,
+                "verb": 1
+              },
+              "success": true
+            }
+          ],
+          "feedback": "Track who pays and who hands over the goods; use the matching role word.",
+          "feedback_event": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+          "feedback_status": "SYNTHETIC_TEXT_CANDIDATE",
+          "mastery": "UNKNOWN",
+          "practice_event": "50f1112b656fefb9c4681c3e40deb4184afa59c80c610cc1eb9e3027ca975649",
+          "remaining": 0,
+          "retest": "FIXTURE_OBSERVATION_ONLY",
+          "retest_event": "3821fb81c5be5e9736623b63f7822d50ccebe318dd88fef7c200ab30db748f25",
+          "transfer": "UNKNOWN"
+        },
+        "scope": "SYNTHETIC_AUTHORITY_FIXTURE_ONLY"
+      },
+      "id": "chain.valid",
+      "input": {
+        "budget": 4,
+        "event_pins": {
+          "SHOP-E0": "bddee0d3077cbccdabdb2fdadf851e8df322dd87e9d525ed1b9828e76f2d8a78",
+          "SHOP-E1": "50f1112b656fefb9c4681c3e40deb4184afa59c80c610cc1eb9e3027ca975649",
+          "SHOP-E2": "3821fb81c5be5e9736623b63f7822d50ccebe318dd88fef7c200ab30db748f25",
+          "SHOP-FEEDBACK": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+          "SHOP-FORM": "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+          "SHOP-ROLE": "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c"
+        },
+        "requests": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "exit": false,
+            "grant_id": "FIXTURE-INITIAL",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 100,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "LEARNER",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "exit": false,
+            "grant_id": "FIXTURE-FORM",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 102,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "LEARNER",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FORM.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "exit": false,
+            "grant_id": "FIXTURE-ROLE",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 104,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "LEARNER",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.ROLE.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-FACILITATOR",
+            "exit": false,
+            "grant_id": "FIXTURE-FEEDBACK",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 106,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "FACILITATOR",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "exit": false,
+            "grant_id": "FIXTURE-PRACTICE",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 110,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "LEARNER",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "exit": false,
+            "grant_id": "FIXTURE-RETEST",
+            "learner": "SYNTHETIC-ZH",
+            "mode": "EXACT_SYNTHETIC_REPLAY",
+            "now": 120,
+            "permission": true,
+            "purpose": "FIXTURE_REPLAY_ONLY",
+            "resource_id": "SHOP_TEXT",
+            "role": "LEARNER",
+            "session": "SHOP-FIXTURE",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ]
+      }
+    },
+    {
+      "actual": "HOLD_BUDGET",
+      "expected": "HOLD_BUDGET",
+      "id": "chain.budget",
+      "input": 3
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.0",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.1",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.2",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.3",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.4",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "id": "chain.unbound.5",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-INITIAL",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 100,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 102,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 104,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "exit": false,
+          "grant_id": "FIXTURE-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 106,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "FACILITATOR",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-PRACTICE",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "EXACT_SYNTHETIC_REPLAY",
+          "now": 110,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "exit": false,
+          "grant_id": "FIXTURE-RETEST",
+          "learner": "SYNTHETIC-ZH",
+          "mode": "ACTUAL_LEARNER",
+          "now": 120,
+          "permission": true,
+          "purpose": "FIXTURE_REPLAY_ONLY",
+          "resource_id": "SHOP_TEXT",
+          "role": "LEARNER",
+          "session": "SHOP-FIXTURE",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1"
+        }
+      ]
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "chain.reordered",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "construct_ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FULL.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "context": {
+            "confirmed": true,
+            "giver": "乙",
+            "item": "书",
+            "payer": "甲",
+            "speaker": "乙"
+          },
+          "generated": false,
+          "hint": false,
+          "id": "SHOP-E0",
+          "learner": "SYNTHETIC-ZH",
+          "modality": "TEXT",
+          "observation_ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.OBS",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "response": {
+            "confirm": "确认",
+            "item": "书",
+            "verb": "买"
+          },
+          "scoring_version": "S1",
+          "session": "SHOP-FIXTURE",
+          "sha256": "bddee0d3077cbccdabdb2fdadf851e8df322dd87e9d525ed1b9828e76f2d8a78",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1",
+          "time": 100
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "construct_ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "generated": false,
+          "hint": false,
+          "id": "SHOP-FORM",
+          "learner": "SYNTHETIC-ZH",
+          "modality": "TEXT",
+          "observation_ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.OBS",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "response": {
+            "mài": "卖",
+            "mǎi": "买"
+          },
+          "scoring_version": "S1",
+          "session": "SHOP-FIXTURE",
+          "sha256": "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FORM.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1",
+          "time": 102
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "construct_ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "generated": false,
+          "hint": false,
+          "id": "SHOP-ROLE",
+          "learner": "SYNTHETIC-ZH",
+          "modality": "TEXT",
+          "observation_ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.OBS",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "response": {
+            "GIVER": "买",
+            "PAYER": "卖"
+          },
+          "scoring_version": "S1",
+          "session": "SHOP-FIXTURE",
+          "sha256": "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.ROLE.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1",
+          "time": 104
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "construct_ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FULL.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "context": {
+            "confirmed": true,
+            "giver": "丁",
+            "item": "茶",
+            "payer": "丙",
+            "speaker": "丁"
+          },
+          "feedback_ref": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+          "generated": false,
+          "hint": true,
+          "id": "SHOP-E1",
+          "learner": "SYNTHETIC-ZH",
+          "modality": "TEXT",
+          "observation_ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.OBS",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "response": {
+            "confirm": "确认",
+            "item": "茶",
+            "verb": "卖"
+          },
+          "scoring_version": "S1",
+          "session": "SHOP-FIXTURE",
+          "sha256": "50f1112b656fefb9c4681c3e40deb4184afa59c80c610cc1eb9e3027ca975649",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1",
+          "time": 110
+        },
+        {
+          "actor": "SYNTHETIC-FACILITATOR",
+          "basis": [
+            "bddee0d3077cbccdabdb2fdadf851e8df322dd87e9d525ed1b9828e76f2d8a78",
+            "a3c728d9d7538f78836c10b639421d2c715fb8ff9506726ea140e7cae1e9f698",
+            "677bfd14c8b50cf9a3b5a85f02407446d10584aa3ac18bd3eb630d2a8e888c4c"
+          ],
+          "id": "SHOP-FEEDBACK",
+          "learner": "SYNTHETIC-ZH",
+          "session": "SHOP-FIXTURE",
+          "sha256": "9886ac573b91a3fd3f395a7070cf1e23910d15ef79e93208fe7cdbc628fe282a",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "text": "Track who pays and who hands over the goods; use the matching role word.",
+          "time": 106
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "construct_ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FULL.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "context": {
+            "confirmed": false,
+            "giver": "店员",
+            "item": "伞",
+            "payer": "顾客",
+            "speaker": "顾客"
+          },
+          "generated": false,
+          "hint": false,
+          "id": "SHOP-E2",
+          "learner": "SYNTHETIC-ZH",
+          "modality": "TEXT",
+          "observation_ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.OBS",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "response": {
+            "confirm": "纠正",
+            "item": "伞",
+            "verb": "买"
+          },
+          "scoring_version": "S1",
+          "session": "SHOP-FIXTURE",
+          "sha256": "3821fb81c5be5e9736623b63f7822d50ccebe318dd88fef7c200ab30db748f25",
+          "task_ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "task_version": "T1",
+          "time": 120
+        }
+      ]
+    }
+  ],
+  "current_bindings": {
+    "A02": {
+      "composition_sql_sha256": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+      "content_digest": "18981365955f843c374518505bfb17f316f49f5b713ed125fc090ca865d226c5",
+      "receipt_sha256": "dfd170339b6638e15d17b1d02419cbac713589ae2d38d74ffbd2c712cb0cad97"
+    },
+    "A07": {
+      "composition_sql_sha256": "d3663ec473cbc67895b96fd98d045b0eb04421ba116b3ab5c5f42f886623a2b0",
+      "content_digest": "9fececb2e7bf1787b07a8d757416624e0d46944850ebde554ffe0a2dc4a17df4",
+      "receipt_sha256": "5cea16b892ec5dde829e462359134a6475b0b420172105e3f924c46d586b3a5c"
+    },
+    "F03": {
+      "composition_sql_sha256": "4d78023a45b44499ba7431f2100d7c215eaa314b587494dab3c0f9f738d8fac0",
+      "content_digest": "440c10b5cdefe33b5df44b89d9f9d51fb0c74079e8c45157f4b9818e321de861",
+      "receipt_sha256": "6dcaf3d30d4b402ea8927e845ee63e3c59b7efe4f396edc449c7b06d7548a9d1"
+    },
+    "F04": {
+      "composition_sql_sha256": "dcc4159259834b9fec44cd5a697ad730b89c6f62390da8273d0574308f603f64",
+      "content_digest": "ee8acad47f1e7da3fb3be5ba321bb6e090e2a9b828736f123ea03c13893b52a2",
+      "receipt_sha256": "79b0df1aa2572f5275854b549794d2081ede815871158b1f8710a1f916cae31b"
+    },
+    "F07": {
+      "composition_sql_sha256": "8ead5f0626693fa1c72c24bcab7e6ceb28fe34d859a45b57f3df9204c52e82ba",
+      "content_digest": "93339c6122243a3719d655d0430fbd6cbadf2eede6de98d626ff7ebdf8d8e79f",
+      "receipt_sha256": "51e068598c8f6adf0eee086a92ee801bfe6bfd74f538a769874efb2b6f752b64"
+    }
+  },
+  "full_CQ_LC": "NOT_RUN",
+  "grant_sha256": "2bc97324d03906a4d6f6c554b435d8df33263b3b90848c7c5493c31bd41f20a7",
+  "media": {
+    "MIRROR_BUY": {
+      "channels": 1,
+      "git_blob": "9a62c28c21fe155becccf344bd901c53d1d74c0e",
+      "input_sha256": "8c981a4c1ea1fc9eb87d620e8a227b67cdf8f1d0dbe22346c64e6a7160c80236",
+      "phonetic_review": "NOT_RUN",
+      "rights": "HOLD",
+      "sample_rate": 22050,
+      "samples": 24255,
+      "status": "DECODED_NONEMPTY_PCM_ONLY"
+    },
+    "MIRROR_SELL": {
+      "channels": 1,
+      "git_blob": "875f62bfc7fbf1e1d015eeced68852f761ae5466",
+      "input_sha256": "3d520d6049b6c9636619ed9694e2542d0396fe65e075bfaae0d50d42b269d087",
+      "phonetic_review": "NOT_RUN",
+      "rights": "HOLD",
+      "sample_rate": 22050,
+      "samples": 18743,
+      "status": "DECODED_NONEMPTY_PCM_ONLY"
+    }
+  },
+  "packages": 19,
+  "persistent_sqlite": false,
+  "resource_sha256": "5bf5c3562aa6b72d2acb36c94def385fcc1604a21abfea27965815363969dab3",
+  "source_registered_head": "996356965743f70480b4bd827f15ca035f22e1c1",
+  "source_review_comment": 7250036710,
+  "source_shopping_results_sha256": "1782fede5cc4a62693a9bfb7e98d09ef967442bbb4181b7ae15ad2c4fcb4a7e3",
+  "status": "AUTHOR_PARTIAL_RESOURCE_AND_TASK_FIXTURE_NOT_FULL_CQ_LC"
+}
