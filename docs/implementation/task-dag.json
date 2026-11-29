@@ -3060,7 +3060,7 @@
       "deliverable": "逐模块资格收据与完整消费闭包、D3/D4和CQ覆盖账本、跨域一致性裁决及L1内容manifest",
       "acceptance": "全部计划专业模块的局部资格与确切内容hash匹配；依赖消耗tuple逐层核验、STALE拒绝；F/A/E组合独立审查；所有P0/P1关闭、P2处置；形成不可变获准内容清单；V01/DB03当前收据、逐CQ夹具及oracle身份齐全，缺失或STALE不得接受",
       "kind": "review",
-      "status": "PLANNED",
+      "status": "READY",
       "requirements": [
         {
           "task_id": "KR01",
@@ -3221,7 +3221,7 @@
       "deliverable": "完整候选文本夹具LC01–12/CQ01–26、A01–08绑定、独立oracle与实际运行记录",
       "acceptance": "候选文本tuple固定，HSK与最小第二学科；逐项预期/实际/负例/未运行理由，内存SQLite导入可用，影响变更重验；不替代V02",
       "kind": "implementation",
-      "status": "READY",
+      "status": "CANDIDATE_READY",
       "requirements": [
         {
           "task_id": "DB03",
@@ -3308,7 +3308,9 @@
           "receipt": "CANDIDATE_READY"
         }
       ],
-      "output_receipt": "CANDIDATE_READY"
+      "output_receipt": "CANDIDATE_READY",
+      "current_receipt": "evidence/tasks/V01/V01-FORMAL-01.json",
+      "qualification_scope": "INDEPENDENTLY_ACCEPTED_RESTRICTED_TEXT_VALIDATION_CANDIDATE"
     },
     {
       "id": "G04",
@@ -3702,5 +3704,5 @@
     "validation": "static schema and semantic validation first; later importer tests use in-memory SQLite by default; physical SQLite tests only in separately authorized scope, report untested obligations explicitly",
     "release": "approved readable source package + schemas + importer + validation reports and manifest; no .sqlite/.db binary files"
   },
-  "current_task_state_note": "All 27 process owner candidate receipts, ten restricted P qualifications and PR01/PR02/DB03 current rebind registered per #40. V01 READY; full CQ/LC, depth, private rights and release remain open."
+  "current_task_state_note": "V01 restricted text validation candidate registered per #50; 94 cases/146 sealed assertions, full CQ/LC NOT_GRANTED. G03 READY for supplemental engineering and independent exact scope review, no freeze or publication."
 }
