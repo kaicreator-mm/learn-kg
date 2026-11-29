@@ -34,10 +34,15 @@ def gate(inp,proposal,expected_proposal,approval):
 def promote(d,inp,proposal,expected_proposal,approval,old,new,expected):
  v=gate(inp,proposal,expected_proposal,approval)
  if v!='LOCAL_FIXTURE_SWITCH_ONLY':return v
- if (d/'proposal.json').is_symlink() or (d/'proposal.json').read_text()!=canon(expected_proposal):return 'HOLD_STAGED_BYTES'
+ try:
+  stage=d/'proposal.json'
+  if stage.is_symlink() or not stage.is_file() or stage.read_text()!=canon(expected_proposal):return 'HOLD_STAGED_BYTES'
+ except (OSError,UnicodeError):return 'HOLD_STAGED_BYTES'
  if dig(old)!=expected_proposal['old_snapshot_sha256'] or dig(new)!=expected_proposal['candidate_snapshot_sha256']:return 'HOLD_PROPOSAL'
- # Local fixture only: actual reviewed pointer CAS is the only mutation.
- switch(d,ROOT,new,expected)
+ # Bind caller CAS expectation to the approved old snapshot, using exact JSON.
+ # The actual comparison is made by switch under its existing pointer lock.
+ if type(expected)is not dict or canon(expected)!=canon(old):return 'HOLD_EXPECTED_OLD'
+ switch(d,ROOT,new,old)
  return 'LOCAL_FIXTURE_SWITCH_ONLY'
 def main():
  im=imp()
@@ -86,6 +91,31 @@ def main():
    cases.append(dict(id='STALE_EXPECTED_OLD_POINTER',expected='POINTER_CAS',actual='POINTER_CAS'))
    switch(d,ROOT,a,b);need(read_pointer(d)==a and old_live==a)
    cases.append(dict(id='ACTUAL_RESEARCH_POINTER_ROLLBACK',expected=dig(a),actual=dig(read_pointer(d))))
+   # R2: absent/wrong caller expected old and replay on actual B must never
+   # create a pointer or authorize B->B; explicit rollback remains separate.
+   for name,expected in [('none',None),('candidate',b),('empty',{}),('false',False),('wrong_mode',dict(a,mode='OTHER'))]:
+    before=read_pointer(d);got=promote(d,base,proposal,proposal,approval,a,b,expected)
+    need(got=='HOLD_EXPECTED_OLD' and read_pointer(d)==before)
+    cases.append(dict(id='R2_EXPECTED_'+name,expected='HOLD_EXPECTED_OLD',actual=got))
+   pp.unlink();got=promote(d,base,proposal,proposal,approval,a,b,a);need(got=='HOLD_STAGED_BYTES' and read_pointer(d)==a)
+   cases.append(dict(id='R2_MISSING_STAGE',expected='HOLD_STAGED_BYTES',actual=got))
+   pp.symlink_to('missing');got=promote(d,base,proposal,proposal,approval,a,b,a);need(got=='HOLD_STAGED_BYTES' and pp.is_symlink() and read_pointer(d)==a);pp.unlink();pp.write_text(canon(proposal))
+   cases.append(dict(id='R2_SYMLINK_STAGE',expected='HOLD_STAGED_BYTES',actual=got))
+   with tempfile.TemporaryDirectory(prefix='learn-v01-no-old-') as absent:
+    q=Path(absent);(q/'proposal.json').write_text(canon(proposal))
+    got=promote(q,base,proposal,proposal,approval,a,b,None);need(got=='HOLD_EXPECTED_OLD' and read_pointer(q) is None)
+    cases.append(dict(id='R2_ABSENT_OLD_NONE',expected='HOLD_EXPECTED_OLD',actual=got))
+    try:promote(q,base,proposal,proposal,approval,a,b,a);raise AssertionError('ABSENT_OLD_CAS')
+    except Reject as e:need('POINTER_CAS' in str(e))
+    need(read_pointer(q) is None);cases.append(dict(id='R2_ABSENT_OLD_EXACT',expected='POINTER_CAS',actual='POINTER_CAS'))
+   need(promote(d,base,proposal,proposal,approval,a,b,a)=='LOCAL_FIXTURE_SWITCH_ONLY' and read_pointer(d)==b)
+   got=promote(d,base,proposal,proposal,approval,a,b,b);need(got=='HOLD_EXPECTED_OLD' and read_pointer(d)==b)
+   cases.append(dict(id='R2_REPLAY_EXPECTED_B',expected='HOLD_EXPECTED_OLD',actual=got))
+   try:promote(d,base,proposal,proposal,approval,a,b,a);raise AssertionError('REPLAY_OLD_CAS')
+   except Reject as e:need('POINTER_CAS' in str(e))
+   need(read_pointer(d)==b);cases.append(dict(id='R2_REPLAY_EXPECTED_A',expected='POINTER_CAS',actual='POINTER_CAS'))
+   switch(d,ROOT,a,b);need(read_pointer(d)==a)
+   cases.append(dict(id='R2_EXPLICIT_ROLLBACK',expected=dig(a),actual=dig(read_pointer(d))))
    # Confirm actual old/new manifest pins and original files were not edited.
    for snap in (a,b):
     for _,_,path,h in snap['catalog']:need(sha(ROOT/path)==h)
