@@ -62,29 +62,38 @@ check('compare.matched',compare(a,b),dict(status='DESCRIPTIVE_FIXTURE_ONLY',scor
 for field,value in [('goal','OTHER'),('construct','OTHER'),('score_version','S2'),('delay_seconds',0),('support','ASSISTED'),('cost_unit','BUDGET_UNIT'),('max_score',5),('response_status','MISSING'),('score',None),('cost',0),('score',True),('cost',True)]:
  check('compare.reject.'+field+'.'+repr(value),compare(a,dict(b,**{field:value})),'HOLD_NOT_COMPARABLE')
 # Finite actual fraction arithmetic; no caller-supplied answer key.
+# Immutable finite fixture source, not a real authenticated observation.
+source=load(HERE/'observation-fixtures.json')
+assert source['status']=='FIXED_SYNTHETIC_OBSERVATIONS_ONLY'
+def validid(v):return type(v)is str and 1<=len(v)<=64 and all(c.isascii() and (c.isalnum() or c in '._-') for c in v)
+def problem_ok(v):return type(v)is list and len(v)==4 and all(type(n)is int and 0<=n<=100 for n in v) and v[1]>0 and v[3]>0
+def score_key(v):
+ a,b,c,d=v;left,right=Fraction(a,b),Fraction(c,d)
+ return 'LT' if left<right else 'GT' if left>right else 'EQ'
 def observe(x):
- if x['actor']!='SYNTHETIC_LEARNER' or x['generated'] is not False:return 'REFUSE_NONLEARNER'
+ if type(x)is not dict:return 'HOLD_INVALID_OBSERVATION'
+ if x.get('actor')!='SYNTHETIC_LEARNER' or x.get('generated') is not False:return 'REFUSE_NONLEARNER'
+ if type(x.get('hint'))is not bool or type(x.get('answer_exposed'))is not bool:return 'HOLD_UNKNOWN_ASSISTANCE'
+ if not all(validid(x.get(k)) for k in ('instance','example_instance','source_id','score_version','task_id','session')):return 'HOLD_INVALID_IDENTITY'
+ if not problem_ok(x.get('problem')) or not problem_ok(x.get('example_problem')):return 'HOLD_INVALID_PROBLEM'
+ if x['instance']==x['example_instance'] or x['problem']==x['example_problem']:return 'HOLD_REUSED_EXAMPLE'
+ if x.get('response') is not None and x['response'] not in ('LT','EQ','GT'):return 'HOLD_INVALID_RESPONSE'
+ if x['answer_exposed']:return 'HOLD_ANSWER_EXPOSURE'
+ if x['task_id']!='M01.TASK.COMPARE' or x['score_version']!='S1' or x['session']!='R03-SYNTHETIC':return 'HOLD_TASK_SCOPE'
+ if x.get('problem_sha256')!=dig(x['problem']) or x.get('example_sha256')!=dig(x['example_problem']):return 'HOLD_PROBLEM_PIN'
+ g=source['observations'].get(x['source_id'])
+ if not g or g['sha256']!=dig(g['observation']) or canon(g['observation'])!=canon(x):return 'HOLD_UNBOUND_OBSERVATION'
  if x['response'] is None:return dict(score=None,category='MISSING_UNKNOWN')
- if x['instance']==x['example_instance']:return 'HOLD_REUSED_EXAMPLE'
- if x['response'] not in ('LT','EQ','GT'):return 'HOLD_INVALID_RESPONSE'
- a,b,c,d=x['problem']
- if any(type(n)is not int for n in (a,b,c,d)) or min(a,c)<0 or min(b,d)<=0:return 'HOLD_INVALID_PROBLEM'
- left,right=Fraction(a,b),Fraction(c,d)
- key='LT' if left<right else 'GT' if left>right else 'EQ'
- return dict(score=int(x['response']==key),category='ASSISTED_ONLY' if x['hint'] is True else 'INDEPENDENT_TASK_ONLY',key=key,mastery='UNKNOWN')
-x=dict(actor='SYNTHETIC_LEARNER',generated=False,response='GT',instance='M2',example_instance='M1',problem=[3,4,2,3],hint=False)
-check('example.new',observe(x),dict(score=1,category='INDEPENDENT_TASK_ONLY',key='GT',mastery='UNKNOWN'))
-check('example.wrong',observe(dict(x,response='LT')),dict(score=0,category='INDEPENDENT_TASK_ONLY',key='GT',mastery='UNKNOWN'))
-check('example.assisted',observe(dict(x,hint=True)),dict(score=1,category='ASSISTED_ONLY',key='GT',mastery='UNKNOWN'))
-check('example.missing',observe(dict(x,response=None)),dict(score=None,category='MISSING_UNKNOWN'))
-for field,value,expected in [('actor','AI','REFUSE_NONLEARNER'),('generated',True,'REFUSE_NONLEARNER'),('instance','M1','HOLD_REUSED_EXAMPLE'),('problem',[3,0,2,3],'HOLD_INVALID_PROBLEM'),('response','OTHER','HOLD_INVALID_RESPONSE')]:
- check('example.reject.'+field,observe(dict(x,**{field:value})),expected)
+ key=score_key(x['problem'])
+ return dict(score=int(x['response']==key),category='ASSISTED_ONLY' if x['hint'] else 'INDEPENDENT_TASK_ONLY',key=key,mastery='UNKNOWN')
+for c in source['cases']:
+ check(c['id'],observe(c['input']),c['author_expected'])
 packet=D/'g03-scope-adjudication/adjudication-input.json';assert sha(packet)=='5e4652650fa98ee7d56f5376c04e5c3e9238bb3df77c6beb2b00865f541c10ba'
 orig={t['requirement_id']:t for t in load(packet)['topic_rows']}
 claims=load(HERE/'claims.json');assert len(claims)==9 and len({c['rq'] for c in claims})==9
 for c in claims:
  t=orig[c['rq']];assert t['owner']==c['id'].split('.')[0] and c['remaining'] and len(c['views'])==4
  c['requirement_pin']=t['requirement_sha256']
-out=dict(status='AUTHOR_CHECKED_SOURCE_DELTA_PENDING_INDEPENDENT_REVIEW',sources=sources,anchors=anchors,reported_group_means=means,claims=claims,cases=cases,full_RQ_pass=0,qualification='NOT_GRANTED',rights='NO_PUBLICATION_GRANT_INFERRED',access_failures=['PMC4094137 fullTextXML unavailable in author environment','EEF worked-example HTML unavailable in author environment'],scope='Primary reported experiment and official recommendation page only; synthetic fixtures are not actual efficacy or generic policy.')
+out=dict(status='AUTHOR_CHECKED_SOURCE_DELTA_PENDING_INDEPENDENT_REVIEW',sources=sources,anchors=anchors,reported_group_means=means,claims=claims,cases=cases,full_RQ_pass=0,qualification='NOT_GRANTED',rights='NO_PUBLICATION_GRANT_INFERRED',access_failures=['PMC4094137 fullTextXML unavailable in author environment','EEF worked-example HTML unavailable in author environment'],observation_fixture_sha256=sha(HERE/'observation-fixtures.json'),scope='Primary reported experiment and official recommendation page only; exact fixed synthetic observation registry, no real efficacy or generic policy.')
 (HERE/'results.json').write_text(json.dumps(out,sort_keys=True,ensure_ascii=False,indent=2)+'\n')
 print('CLAIMS',len(claims),'SOURCE_ANCHORS',len(anchors),'AUTHOR_CHECKS',len(cases))

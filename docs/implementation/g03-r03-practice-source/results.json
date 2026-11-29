@@ -307,33 +307,179 @@
       "passed": true
     },
     {
-      "actual": "REFUSE_NONLEARNER",
-      "author_expected": "REFUSE_NONLEARNER",
-      "id": "example.reject.actor",
+      "actual": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "key": "EQ",
+        "mastery": "UNKNOWN",
+        "score": 1
+      },
+      "author_expected": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "key": "EQ",
+        "mastery": "UNKNOWN",
+        "score": 1
+      },
+      "id": "example.equal",
+      "passed": true
+    },
+    {
+      "actual": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "key": "LT",
+        "mastery": "UNKNOWN",
+        "score": 1
+      },
+      "author_expected": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "key": "LT",
+        "mastery": "UNKNOWN",
+        "score": 1
+      },
+      "id": "example.lt",
       "passed": true
     },
     {
       "actual": "REFUSE_NONLEARNER",
       "author_expected": "REFUSE_NONLEARNER",
-      "id": "example.reject.generated",
+      "id": "reject.actor.'AI'",
+      "passed": true
+    },
+    {
+      "actual": "REFUSE_NONLEARNER",
+      "author_expected": "REFUSE_NONLEARNER",
+      "id": "reject.generated.True",
       "passed": true
     },
     {
       "actual": "HOLD_REUSED_EXAMPLE",
       "author_expected": "HOLD_REUSED_EXAMPLE",
-      "id": "example.reject.instance",
+      "id": "reject.instance.'M1'",
       "passed": true
     },
     {
       "actual": "HOLD_INVALID_PROBLEM",
       "author_expected": "HOLD_INVALID_PROBLEM",
-      "id": "example.reject.problem",
+      "id": "reject.problem.[3, 0, 2, 3]",
       "passed": true
     },
     {
       "actual": "HOLD_INVALID_RESPONSE",
       "author_expected": "HOLD_INVALID_RESPONSE",
-      "id": "example.reject.response",
+      "id": "reject.response.'OTHER'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNKNOWN_ASSISTANCE",
+      "author_expected": "HOLD_UNKNOWN_ASSISTANCE",
+      "id": "reject.hint.None",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNKNOWN_ASSISTANCE",
+      "author_expected": "HOLD_UNKNOWN_ASSISTANCE",
+      "id": "reject.hint.1",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_INVALID_IDENTITY",
+      "author_expected": "HOLD_INVALID_IDENTITY",
+      "id": "reject.instance.None",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_INVALID_IDENTITY",
+      "author_expected": "HOLD_INVALID_IDENTITY",
+      "id": "reject.example_instance.None",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNKNOWN_ASSISTANCE",
+      "author_expected": "HOLD_UNKNOWN_ASSISTANCE",
+      "id": "reject.answer_exposed.None",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_ANSWER_EXPOSURE",
+      "author_expected": "HOLD_ANSWER_EXPOSURE",
+      "id": "reject.answer_exposed.True",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNBOUND_OBSERVATION",
+      "author_expected": "HOLD_UNBOUND_OBSERVATION",
+      "id": "reject.instance.'M3'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_TASK_SCOPE",
+      "author_expected": "HOLD_TASK_SCOPE",
+      "id": "reject.score_version.'S2'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_TASK_SCOPE",
+      "author_expected": "HOLD_TASK_SCOPE",
+      "id": "reject.task_id.'OTHER'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNBOUND_OBSERVATION",
+      "author_expected": "HOLD_UNBOUND_OBSERVATION",
+      "id": "reject.source_id.'UNKNOWN'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_PROBLEM_PIN",
+      "author_expected": "HOLD_PROBLEM_PIN",
+      "id": "reject.problem_sha256.'0000000000000000000000000000000000000000000000000000000000000000'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_PROBLEM_PIN",
+      "author_expected": "HOLD_PROBLEM_PIN",
+      "id": "reject.example_sha256.'0000000000000000000000000000000000000000000000000000000000000000'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNBOUND_OBSERVATION",
+      "author_expected": "HOLD_UNBOUND_OBSERVATION",
+      "id": "reject.response.'LT'",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_REUSED_EXAMPLE",
+      "author_expected": "HOLD_REUSED_EXAMPLE",
+      "id": "reject.relabelled_example",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNKNOWN_ASSISTANCE",
+      "author_expected": "HOLD_UNKNOWN_ASSISTANCE",
+      "id": "reject.missing.hint",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_INVALID_IDENTITY",
+      "author_expected": "HOLD_INVALID_IDENTITY",
+      "id": "reject.missing.instance",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_INVALID_IDENTITY",
+      "author_expected": "HOLD_INVALID_IDENTITY",
+      "id": "reject.missing.example_instance",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_UNKNOWN_ASSISTANCE",
+      "author_expected": "HOLD_UNKNOWN_ASSISTANCE",
+      "id": "reject.missing.answer_exposed",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_INVALID_IDENTITY",
+      "author_expected": "HOLD_INVALID_IDENTITY",
+      "id": "reject.missing.source_id",
       "passed": true
     }
   ],
@@ -511,6 +657,7 @@
     }
   ],
   "full_RQ_pass": 0,
+  "observation_fixture_sha256": "85ce3353aa009e01084ba03f581300fafc0087cd693c9c14191d0ab0b90eb313",
   "qualification": "NOT_GRANTED",
   "reported_group_means": {
     "practice": [
@@ -531,7 +678,7 @@
     ]
   },
   "rights": "NO_PUBLICATION_GRANT_INFERRED",
-  "scope": "Primary reported experiment and official recommendation page only; synthetic fixtures are not actual efficacy or generic policy.",
+  "scope": "Primary reported experiment and official recommendation page only; exact fixed synthetic observation registry, no real efficacy or generic policy.",
   "sources": [
     {
       "file": "effort.xml",
