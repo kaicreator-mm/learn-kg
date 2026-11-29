@@ -15,10 +15,21 @@ def require(x):
 def ident(x):return type(x)is str and bool(x) and x==x.strip() and not any(ord(c)<32 for c in x)
 def graph(im,rows):
  try:
-  # Bind graph to actual SQL endpoints and canonical source kinds.
+  # Exact canonical relation identities and complete SQL payload, not just endpoint shape.
+  require(isinstance(rows,list))
+  canonical={}
+  for row in im.packages[KEY][3].values():
+   if row['kind']!='Relation':continue
+   rid=row['stable_id'];sql=load_record(im,ref(row['owner'],'Relation',rid.split('.SHOP.')[1]))
+   for k in ('automatic_inverse','automatic_transitive'):
+    if isinstance(sql[k],str):sql[k]=json.loads(sql[k])
+   require(all(canon(v)==canon(row[k]) for k,v in sql.items()))
+   canonical[rid]=dict(sql,stable_id=rid)
+  require(len(canonical)==6 and len(rows)==6)
   byid={};edges=set();result={'necessary':[],'recommended':[],'components':[],'converse':[]}
   for r in rows:
-   rid=r['stable_id'];require(rid not in byid);byid[rid]=r
+   require(isinstance(r,dict))
+   rid=r['stable_id'];require(rid in canonical and rid not in byid and canon(r)==canon(canonical[rid]));byid[rid]=r
    t=r['relation_type'];a=r['from_ref'];b=r['to_ref']
    require(r['direction']=='DIRECTED' and r['automatic_inverse'] is False and r['automatic_transitive'] is False)
    for z in (a,b):
@@ -60,8 +71,9 @@ def event(im,e,pins):
   require(type(e['time'])is int and e['time']>=0 and type(e['hint'])is bool and type(e['generated'])is bool)
   if e['generated'] is True or e['actor']!='SYNTHETIC-ZH':return 'NOT_LEARNER_EVIDENCE'
   require(e['modality']=='TEXT')
+  k=key(im,e['context'])
   if e['response'] is None:return dict(score=None,independence='UNKNOWN',slots=None)
-  k=key(im,e['context']);r=e['response'];require(isinstance(r,dict) and set(r)==set(k) and all(ident(z) for z in r.values()))
+  r=e['response'];require(isinstance(r,dict) and set(r)==set(k) and all(ident(z) for z in r.values()))
   slots={s:int(r[s]==k[s]) for s in k}
   return dict(score=sum(slots.values()),slots=slots,independence='ASSISTED' if e['hint'] else 'INDEPENDENT_FIXTURE',success=all(slots.values()))
  except (ValueError,KeyError,TypeError):return 'HOLD'
@@ -103,23 +115,31 @@ def contrast_event(im,e,pins,kind):
   require(e['task_ref']==ref('H06','TaskSpec',kind+'.TASK') and e['observation_ref'] in task['observation_refs'] and e['construct_ref']==task['construct_ref'])
   require(e['session']=='SHOP-FIXTURE' and e['learner']==e['actor']=='SYNTHETIC-ZH' and e['task_version']=='T1' and e['scoring_version']=='S1')
   require(type(e['time'])is int and e['time']>=0 and e['hint'] is False and e['generated'] is False and e['modality']=='TEXT')
+  if e['response'] is None:return None
   require(isinstance(e['response'],dict) and set(e['response'])==({'mǎi','mài'} if kind=='FORM' else {'PAYER','GIVER'}))
+  require(all(type(v)is str and v in ('买','卖') for v in e['response'].values()))
   return e['response']
  except (ValueError,KeyError,TypeError):return 'HOLD'
 def bound_chain(im,events,pins,budget,exit=False):
  try:
   if exit is True:return 'STOP'
-  require(exit is False and type(budget)is int and budget>=0 and isinstance(events,list) and len(events)==6 and isinstance(pins,dict))
+  require(exit is False and type(budget)is int and budget>=0 and isinstance(events,list) and len(events) in (3,6) and isinstance(pins,dict))
   require(all(isinstance(e,dict) and ident(e.get('id')) and type(e.get('time'))is int for e in events))
-  require(len({e['id'] for e in events})==6 and set(pins)=={e['id'] for e in events})
+  require(len({e['id'] for e in events})==len(events) and set(pins)=={e['id'] for e in events})
   require(all(a['time']<b['time'] for a,b in zip(events,events[1:])))
-  if budget<4:return 'HOLD_BUDGET'
-  initial,form,role,feedback,practice,retest=events
+  if budget<(2 if len(events)==3 else 4):return 'HOLD_BUDGET'
+  initial,form,role=events[:3]
   f=contrast_event(im,form,pins,'FORM');r=contrast_event(im,role,pins,'ROLE')
-  require(isinstance(f,dict) and isinstance(r,dict))
-  d=diagnose(im,event(im,initial,pins),f,r)
-  require(isinstance(d,dict))
-  if d['decision'] not in ('ROLE_REVIEW','PRINTED_FORM_REVIEW'):return d
+  require((f is None or isinstance(f,dict)) and (r is None or isinstance(r,dict)))
+  first=event(im,initial,pins);require(isinstance(first,dict) and isinstance(first.get('slots'),dict))
+  d=diagnose(im,first,f,r);require(isinstance(d,dict))
+  # A separate exact 3-event prefix admits only the diagnosis; no tail accepted.
+  if len(events)==3:
+   return dict(status='CONTRAST_ONLY_NO_TAIL_ACCEPTED',diagnosis=d,contrast_events=[form['sha256'],role['sha256']],remaining=budget-2,mastery='UNKNOWN',transfer='UNKNOWN')
+  # A six-event chain is admissible only with a local review target and fully
+  # bound feedback/practice/retest. Unresolved/missing contrasts cannot admit a tail.
+  require(d['decision'] in ('ROLE_REVIEW','PRINTED_FORM_REVIEW'))
+  feedback,practice,retest=events[3:]
   out=chain(im,[initial,practice,retest],{z['id']:pins[z['id']] for z in (initial,practice,retest)},f,r,budget)
   require(isinstance(out,dict) and 'feedback' in out)
   require(feedback['sha256']==pins[feedback['id']]==dig({k:v for k,v in feedback.items() if k!='sha256'}))
@@ -191,6 +211,29 @@ def main():
    check('CQ20.bound.'+n,es,'HOLD',bound_chain(im,es,ps,4))
   check('CQ20.bound.budget',3,'HOLD_BUDGET',bound_chain(im,six,sp,3))
   check('CQ20.bound.exit',True,'STOP',bound_chain(im,six,sp,4,True))
+  # R2 exact directed identity and payload (all six relation records).
+  for i,row in enumerate(relations):
+   for suffix,patch in [('forged_id',{'stable_id':'FORGED_RELATION_ID'}),('reversed',{'from_ref':row['to_ref'],'to_ref':row['from_ref']}),('extra',{'unbound':True}),('boolean',{'automatic_inverse':0}),('claims',{'claim_refs':[]})]:
+    z=copy.deepcopy(relations);z[i].update(patch);check('R2.graph.'+str(i)+'.'+suffix,z,'HOLD',graph(im,z))
+  for n,patch in [('empty_context',{'context':{}}),('wrong_speaker',{'context':dict(ev[0]['context'],speaker='其他')}),('bad_confirmation',{'context':dict(ev[0]['context'],confirmed=1)}),('same_role',{'context':dict(ev[0]['context'],giver=ev[0]['context']['payer'])}),('null_context',{'context':None})]:
+   z=seal(dict(ev[0],response=None,**patch));check('R2.event.'+n,z,'HOLD',event(im,z,{z['id']:z['sha256']}))
+  z=copy.deepcopy(ev[0]);z.pop('context');z['response']=None;seal(z);check('R2.event.absent_context',z,'HOLD',event(im,z,{z['id']:z['sha256']}))
+  # New explicit partial prefix, never accepts unbound feedback/practice/retest.
+  correct_role={'PAYER':'买','GIVER':'卖'};wrong_form={'mǎi':'卖','mài':'买'};mixed_form={'mǎi':'买','mài':'买'};mixed_role={'PAYER':'买','GIVER':'买'}
+  for name,ff,rr,w in [('both_correct',form,correct_role,dict(dr,role_score=2,decision='REQUEST_MORE_EVIDENCE')),('both_wrong',wrong_form,role,dict(dr,form_score=0,decision='REQUEST_MORE_EVIDENCE')),('ambiguous',mixed_form,mixed_role,dict(dr,form_score=1,role_score=1,decision='REQUEST_MORE_EVIDENCE')),('missing_form',None,role,dict(hypotheses=hs,decision='REQUEST_CONTRAST',cause='UNKNOWN')),('missing_role',form,None,dict(hypotheses=hs,decision='REQUEST_CONTRAST',cause='UNKNOWN')),('target_role',form,role,dr)]:
+   es=copy.deepcopy(six);es[1]=seal(dict(es[1],response=ff));es[2]=seal(dict(es[2],response=rr));ps={e['id']:e['sha256'] for e in es}
+   prefix=es[:3];pp={e['id']:e['sha256'] for e in prefix};expect=dict(status='CONTRAST_ONLY_NO_TAIL_ACCEPTED',diagnosis=w,contrast_events=[es[1]['sha256'],es[2]['sha256']],remaining=0,mastery='UNKNOWN',transfer='UNKNOWN')
+   check('R2.partial.'+name,dict(events=prefix,pins=pp,budget=2),expect,bound_chain(im,prefix,pp,2))
+   if name!='target_role':
+    check('R2.full_unresolved.'+name,es,'HOLD',bound_chain(im,es,ps,4))
+    es[3]['sha256']='0'*64;es[4]['actor']='AI';es[5]['task_ref']={};ps={e['id']:e['sha256'] for e in es}
+    check('R2.full_tampered.'+name,es,'HOLD',bound_chain(im,es,ps,4))
+  prefix=copy.deepcopy(six[:3]);pp={e['id']:e['sha256'] for e in prefix}
+  check('R2.partial.budget',prefix,'HOLD_BUDGET',bound_chain(im,prefix,pp,1))
+  for name,i,patch in [('bad_response',1,{'response':{'mǎi':'错','mài':'卖'}}),('malformed',2,{'response':[]}),('wrong_actor',2,{'actor':'AI'}),('reordered',2,{'time':101}),('missing_initial',0,{'response':None})]:
+   es=copy.deepcopy(prefix);es[i]=seal(dict(es[i],**patch));ps={e['id']:e['sha256'] for e in es};check('R2.partial.'+name,es,'HOLD',bound_chain(im,es,ps,2))
+  es=copy.deepcopy(prefix);es[1]['response']=wrong_form;check('R2.partial.tampered',es,'HOLD',bound_chain(im,es,pp,2))
+
   # No text substitute for audio, no score attributed to a real learner.
   assert all(c.execute('PRAGMA query_only').fetchone()==(1,) and not c.execute('PRAGMA foreign_key_check').fetchall() and all(not r[2] for r in c.execute('PRAGMA database_list')) for c in im.connections.values())
   out=dict(status='RESEARCH_ONLY_PENDING_INDEPENDENT_REVIEW',manifest_sha256=sha(mp),design_sha256=sha(HERE/'design.json'),record_count=len(rs),case_count=len(cases),import_report=report,cases=cases,full_CQ_LC='NOT_RUN',private_sources_used=False,actual_audio='NOT_AVAILABLE',real_authority='UNBOUND',persistent_sqlite=False)
