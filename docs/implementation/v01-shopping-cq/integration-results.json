@@ -1,0 +1,410 @@
+{
+  "actual_authority": "UNBOUND",
+  "audio": "NOT_AVAILABLE",
+  "bindings": {
+    "F05": {
+      "content_digest": "5669636425a4ae735475bcc8edba66322aec93f264aa410b34e67b52b29be381",
+      "projected_owner_record_set_sha256": "8f2b46f78469291bebcfbec5f3e61fbd1cd2c83bd5e38aef46e8cac533152659",
+      "projected_shard_sha256": "a1b348ac77fcfc5cf76763535e453a9920682afde939f262d704916229df8d31",
+      "qualification_path": null,
+      "qualification_sha256": null,
+      "receipt_path": "evidence/tasks/F05/F05-FORMAL-02.json",
+      "receipt_sha256": "05322e79a904f44da6b370cd006f2fdc1b71344c6cc03d21f6dba5f857e4f9f2",
+      "source_owner_record_set_sha256": "fe056942dd1262a7488f77ad2964ea244bb71e1a08b420afd9fb6bf2f0fd0eb6",
+      "source_shard_sha256": "1d53a170fab9ade60c967ab0df91b70e641dce5a85dd9d81d8a9d2ee00cf50c9"
+    },
+    "P06": {
+      "content_digest": "fa9d0d53d106864b17fccb55b89216540fc5dd1599efdc4ba314a9b02b12b11e",
+      "projected_owner_record_set_sha256": "336b78593e539797d98a9e3d4f51e8e53246e98e3ce9433fcfbefb757def6eeb",
+      "projected_shard_sha256": "9f3da36a96e570ee51971a041943ceb90e187473453c3e661d8a688ef0c2e332",
+      "qualification_path": "evidence/tasks/P06/P06-QUALIFICATION-02.json",
+      "qualification_sha256": "3ff30427dfc9567eefea85aa2effa4f053bf88bda2cbacfeeed79a3ade55b0dd",
+      "receipt_path": "evidence/tasks/P06/P06-FORMAL-03.json",
+      "receipt_sha256": "0993dfb440fc9c753ee5919908d53e08a4c7b285d8726b82791184bc4f05dc5e",
+      "source_owner_record_set_sha256": "06eff235fa98403447f246f5acb37814c5b379269d6acaebff2f4b78f08afb0b",
+      "source_shard_sha256": "3a96bef07579303e25d1e20c9f7f47d231a6559d5c31fad910cd8855c7e1ce70"
+    },
+    "P08": {
+      "content_digest": "776737428a1bbdca8bccf5c09c208eee70c1cedebb33962ea06002d0880bb5d7",
+      "projected_owner_record_set_sha256": "8f0a05270f498ec3662edfcb0c87be9f30e2e7e2ae3a773c6b0d6f955bb02e86",
+      "projected_shard_sha256": "76290dddec780cc6c003af0c6eec4037a3f6e3d9d5d54f2c03318d2a32443141",
+      "qualification_path": "evidence/tasks/P08/P08-QUALIFICATION-02.json",
+      "qualification_sha256": "0cc63e69c2f1f05ef64aa5c324ef16e0dcc64dc6fd643fdda51e03e424fa5171",
+      "receipt_path": "evidence/tasks/P08/P08-FORMAL-03.json",
+      "receipt_sha256": "8d11f93fe222ec51aedc510092c1d8c208f12007083dbea10e07f08b81fe362b",
+      "source_owner_record_set_sha256": "688326623b871d212bd9934c9e3d6da7ccfcdc36c2d7ef6d3ca89a816fae83fd",
+      "source_shard_sha256": "17c686f7a9edcbce32b9e127a55ef54f750ff7583ea742c89d51aa30d67fcef9"
+    }
+  },
+  "choices": [
+    {
+      "actual": {
+        "id": "ROLE_REVIEW",
+        "status": "CANDIDATE_SELECTED_NOT_EXECUTED"
+      },
+      "expected": {
+        "id": "ROLE_REVIEW",
+        "status": "CANDIDATE_SELECTED_NOT_EXECUTED"
+      },
+      "id": "candidate",
+      "input": {
+        "authorized": true,
+        "budget": 4,
+        "estimate_status": "BOUNDED",
+        "exit": false,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "ROLE_REVIEW",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "actual": "DEFER_NO_FEASIBLE_ACTION",
+      "expected": "DEFER_NO_FEASIBLE_ACTION",
+      "id": "budget",
+      "input": {
+        "authorized": true,
+        "budget": 3,
+        "estimate_status": "BOUNDED",
+        "exit": false,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "ROLE_REVIEW",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "exit",
+      "input": {
+        "authorized": true,
+        "budget": 4,
+        "estimate_status": "BOUNDED",
+        "exit": true,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "ROLE_REVIEW",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "no_authority",
+      "input": {
+        "authorized": false,
+        "budget": 4,
+        "estimate_status": "BOUNDED",
+        "exit": false,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "ROLE_REVIEW",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "actual": "REQUEST_OBSERVATION",
+      "expected": "REQUEST_OBSERVATION",
+      "id": "unknown_state",
+      "input": {
+        "authorized": true,
+        "budget": 4,
+        "estimate_status": "UNKNOWN",
+        "exit": false,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "ROLE_REVIEW",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "actual": {
+        "eligible": [
+          "ROLE_REVIEW"
+        ],
+        "status": "OFFER_FEASIBLE_CHOICES",
+        "unknown": []
+      },
+      "expected": {
+        "eligible": [
+          "ROLE_REVIEW"
+        ],
+        "status": "OFFER_FEASIBLE_CHOICES",
+        "unknown": []
+      },
+      "id": "audio_choice",
+      "input": {
+        "authorized": true,
+        "budget": 4,
+        "estimate_status": "BOUNDED",
+        "exit": false,
+        "goal": "SHOP_TEXT_ROLE",
+        "learner_selection": "TONE_AUDIO",
+        "options": [
+          {
+            "accessible": true,
+            "authorized": true,
+            "construct_preserved": true,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "ROLE_REVIEW"
+          },
+          {
+            "accessible": null,
+            "authorized": null,
+            "construct_preserved": false,
+            "cost": 4,
+            "goal": "SHOP_TEXT_ROLE",
+            "id": "TONE_AUDIO"
+          }
+        ]
+      }
+    }
+  ],
+  "joined": [
+    {
+      "event_sha256": "bddee0d3077cbccdabdb2fdadf851e8df322dd87e9d525ed1b9828e76f2d8a78",
+      "f05": {
+        "channels": {
+          "estimate": {
+            "status": "NOT_ESTIMATED"
+          },
+          "response": {
+            "status": "OBSERVED",
+            "task_version": "T1",
+            "value": "{\"confirm\": \"确认\", \"item\": \"书\", \"verb\": \"买\"}"
+          },
+          "score": {
+            "denominator": 3,
+            "scoring_version": "S1",
+            "status": "SCORED",
+            "value": 2
+          },
+          "self_report": {
+            "reason": "MISSING",
+            "status": "UNKNOWN"
+          }
+        },
+        "combined_mastery": "NOT_INFERRED"
+      },
+      "three_slot_score": 2,
+      "verb_score": {
+        "category": "ERROR",
+        "score": 0,
+        "update": "REQUEST_DISCRIMINATING_OBSERVATION"
+      }
+    },
+    {
+      "event_sha256": "50f1112b656fefb9c4681c3e40deb4184afa59c80c610cc1eb9e3027ca975649",
+      "f05": {
+        "channels": {
+          "estimate": {
+            "status": "NOT_ESTIMATED"
+          },
+          "response": {
+            "status": "OBSERVED",
+            "task_version": "T1",
+            "value": "{\"confirm\": \"确认\", \"item\": \"茶\", \"verb\": \"卖\"}"
+          },
+          "score": {
+            "denominator": 3,
+            "scoring_version": "S1",
+            "status": "SCORED",
+            "value": 3
+          },
+          "self_report": {
+            "reason": "MISSING",
+            "status": "UNKNOWN"
+          }
+        },
+        "combined_mastery": "NOT_INFERRED"
+      },
+      "three_slot_score": 3,
+      "verb_score": {
+        "category": "ASSISTED",
+        "score": 1,
+        "update": "REQUEST_INDEPENDENT_RETEST"
+      }
+    },
+    {
+      "event_sha256": "3821fb81c5be5e9736623b63f7822d50ccebe318dd88fef7c200ab30db748f25",
+      "f05": {
+        "channels": {
+          "estimate": {
+            "status": "NOT_ESTIMATED"
+          },
+          "response": {
+            "status": "OBSERVED",
+            "task_version": "T1",
+            "value": "{\"confirm\": \"纠正\", \"item\": \"伞\", \"verb\": \"买\"}"
+          },
+          "score": {
+            "denominator": 3,
+            "scoring_version": "S1",
+            "status": "SCORED",
+            "value": 3
+          },
+          "self_report": {
+            "reason": "MISSING",
+            "status": "UNKNOWN"
+          }
+        },
+        "combined_mastery": "NOT_INFERRED"
+      },
+      "three_slot_score": 3,
+      "verb_score": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "score": 1,
+        "update": "NONE"
+      }
+    }
+  ],
+  "old_public_ids_nonoverlap": true,
+  "opened_packages": [
+    [
+      "evidence",
+      "0.1.0-foundation-candidate-3"
+    ],
+    [
+      "learning-core",
+      "0.1.0-foundation-candidate-3"
+    ],
+    [
+      "evidence",
+      "0.1.0-measurement-candidate-4"
+    ],
+    [
+      "learning-core",
+      "0.1.0-measurement-candidate-4"
+    ],
+    [
+      "evidence",
+      "0.1.0-practice-teaching-candidate-10"
+    ],
+    [
+      "learning-core",
+      "0.1.0-practice-teaching-candidate-10"
+    ],
+    [
+      "evidence",
+      "0.1.0-social-research-candidate-2"
+    ],
+    [
+      "learning-core",
+      "0.1.0-social-research-candidate-2"
+    ],
+    [
+      "evidence",
+      "0.1.0-technology-inclusion-governance-candidate-1"
+    ],
+    [
+      "learning-core",
+      "0.1.0-technology-inclusion-governance-candidate-1"
+    ],
+    [
+      "evidence",
+      "0.1.0-trace-adaptation-resources-candidate-1"
+    ],
+    [
+      "learning-core",
+      "0.1.0-trace-adaptation-resources-candidate-1"
+    ],
+    [
+      "learning-process",
+      "0.1.0-v01-shared-projection-1"
+    ],
+    [
+      "chinese",
+      "0.1.0-shopping-candidate-1"
+    ]
+  ],
+  "projection_manifest_sha256": "fc87d452aaa853d02ec7323012151341a440b7ce21b91fefa36d9e4dcfb6ce1b",
+  "records": 9137,
+  "registered_head": "996356965743f70480b4bd827f15ca035f22e1c1",
+  "scope": "P06 verb-slot, F05 three-slot separate; P08 synthetic candidate only; no evidence of causal remediation, general task engine, actual independent learner or full CQ/LC",
+  "shopping_manifest_sha256": "a52ef83b2a98065883c0833137e2413719f6a813e044e0326943a361be1b63de",
+  "shopping_results_sha256": "6ce864645babcd6ede7f8755dda1dbafb09b8256268edf642768d1be10f2240a",
+  "status": "FINITE_SYNTHETIC_COMPOSITION_PENDING_REVIEW",
+  "typed_refs": 21545
+}
