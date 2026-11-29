@@ -1,0 +1,2431 @@
+{
+  "crosswalk_sha256": "ae9a266e950ca50c5558771704dc65748cec6e5ffd6cfe9438458d8a7491cda7",
+  "rows": [
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.01.01.RQ01",
+      "original": "事件ID、时序、任务版本、动作和观测原值",
+      "original_negative": "日志存在不等于知识状态改变",
+      "prior_evidence": [
+        {
+          "boundary": "日志存在不等于知识状态改变",
+          "evidence": [
+            {
+              "id": "K10.01.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 2,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "321ae2e9df603796d6f88ae4c44a2b2eaac477b4d3e32ae3b2f3a9cf20713764",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 4,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "0591f36fb3d68e4708e3293810ce9f1f054aa4a8edcca934b83154b0b90b1e43",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 3,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "86e7f79c8a2bb5be513f5b4f0c5b6bf5b29a43dedebe457705c7bc70bf01ce79",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 1,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "a84cd954d6c84ed3530186398d54abb2e06dbfbe33459ccb062d5dde9c83b38a",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.01.D4.02",
+          "sha256": "97fd2b27c209e71a20fa081f0f4c61586355fddf4f77d909b89d9963c44360d3",
+          "source_status": "PROJECT_POLICY",
+          "statement": "原事件ID去重或冲突隔离；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不能由重复日志增加独立证据。",
+          "evidence": [
+            {
+              "id": "K10.01.01.R2.22:inline:case",
+              "kind": "Case",
+              "line": 6,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "7414c2b32eff19518807da82206f66b2102990464d1e77acf5c40ccdd44d31f2",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.01.D4.01",
+              "kind": "Claim",
+              "line": 14,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "c9785682ed24981f69b5275995728da5fc4503ff47b0000dd23cbf52d1f1c4c9",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.01.R2.22",
+          "sha256": "27610a0a9d270fcdf4b24405bbd123997ed7bf779457db4321193c9bfd1fca37",
+          "source_status": "PROJECT_POLICY",
+          "statement": "项目事件记录包含稳定事件ID、任务版本、时序及原始观测；重复事件按身份去重，冲突隔离。"
+        },
+        {
+          "boundary": "日志存在不等于知识状态改变",
+          "evidence": [
+            {
+              "id": "K10.01.01.TR.01:case",
+              "kind": "Case",
+              "line": 7,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "abdb9190f6d7a3db84f7044f657d391d3dbfcd658f61896e14337cfa7cdc8fdd",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.01.01.TR.01",
+          "sha256": "d431c36f42408f07f9e030089ecf20a6fa0df100c66d8a320fa3371722b88e70",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "按预测截止时间重建事件序列，保留题目、组件、响应、提示和模型版本；重复事件不增加训练机会。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "动作类型和原始观测字段的全量实际记录协议、跨会话冲突恢复仍待闭合",
+      "restricted_scope_reusable": "事件身份、任务版本、时序、原观测、重复冲突隔离及预测截止"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.01.02.RQ01",
+      "original": "提示类型、次数、时机、独立性及使用证据",
+      "original_negative": "不能将提示正确合并为无提示正确",
+      "prior_evidence": [
+        {
+          "boundary": "不能将提示正确合并为无提示正确",
+          "evidence": [
+            {
+              "id": "K10.01.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 9,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d752f09113bf92d3a6b96935513e47735ea5ec6247e5fb4f0139e97123c5145f",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 11,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "70e98e222c3251f13b8ba0b892274ad19e26bcc10eb0edf32728e84714aedd33",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 10,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "cd1a3598c6641f164e5484cca464aff1e132aa32d7955c6ae6fc1730187ec966",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 8,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "781348b40be98da5225ec0ebab4d6164e7087816f715ed2a3e0663980c44a638",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.02.D4.02",
+          "sha256": "76a6a68f6ba6d20e419498cb512424b4283263096b48682064dacbaa9e6321eb",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不当无提示正确更新；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不能将提示正确合并为无提示正确",
+          "evidence": [
+            {
+              "id": "K10.01.02.TR.01:case",
+              "kind": "Case",
+              "line": 12,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "591f30e3f846fb5160005bba5c8836483c643cec2a81dd8b78502248e0d6d9e5",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.01.02.TR.01",
+          "sha256": "c68038d61e8fad247a5e0cfc65385c80e103645121236af313b875e2a67a3de9",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "提示前预测、提示后表现和无提示复测分别存储。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "提示类型、次数、具体时机及各类使用证据的完整绑定",
+      "restricted_scope_reusable": "提示前预测、提示后表现和无提示复测分开；拒绝当作无提示正确"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.01.03.RQ01",
+      "original": "开始结束、暂停、离线、超时及测量单位",
+      "original_negative": "耗时长不能唯一推断困难",
+      "prior_evidence": [
+        {
+          "boundary": "耗时长不能唯一推断困难",
+          "evidence": [
+            {
+              "id": "K10.01.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 14,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "6a575e991c8215ec93a44bec7c97c313a05db0c138b1ad12bf31eae58c6112d9",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 16,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "550900ca0fe47a6e452463542dbc2ba4147afa01e08cfd3225dfca4258f23235",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 15,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "8a00725d26d6bf058bcaadb5085f675c5b623b2321b983273afe8a76876f27c7",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 13,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "ed23b4ce0e7e3f8889ad14ac3e5d9df92b7565ab86b7a1abd4656496deb1b053",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.03.D4.02",
+          "sha256": "593ebbb9b9dfc72abeb9dfc6fb8e04e8212cad8ee86b0e84d32c1e21aeb8309f",
+          "source_status": "PROJECT_POLICY",
+          "statement": "记录活跃/墙钟时间与未知；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "耗时长不能唯一推断困难",
+          "evidence": [
+            {
+              "id": "K10.01.03.TR.01:case",
+              "kind": "Case",
+              "line": 17,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "4a9c8952f323574fe2bfd0b0d3b253e855961ee49c92e43b034b2c5fa3485331",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.01.03.TR.01",
+          "sha256": "9e2645d7f3e42027172470296597de7e6bad216d69010c01a6bdd37ce9e979d6",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "计算前次同项目练习至观察时点的时距，单位一致；作答时长另字段。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "暂停、离线、超时及开始结束事件的精确单位与实际边界",
+      "restricted_scope_reusable": "活动/墙钟时长与前次练习时距分开，未知保留"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.01.04.RQ01",
+      "original": "模型定义、观测映射及后验不确定性",
+      "original_negative": "估计值不等于直接观测",
+      "prior_evidence": [
+        {
+          "boundary": "估计值不等于直接观测",
+          "evidence": [
+            {
+              "id": "K10.01.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 19,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d1ba0676f5789e3ed988ead852f8ca514104ecdbc9d0e913935be869e03fc7fe",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 21,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "3dac85a0a88eb515860495faf26386507950116bce5419fcc3f47cf746fbd978",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 20,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "2e959e60eb7f392abf6a911b3cdbf63576ceedda82c3ad933663a93b80a6eed6",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 18,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "b0d57348260755a87d9f8a6f49feed3eb34510f0c56527b95ab52866fa92d1f4",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.04.D4.02",
+          "sha256": "8e7054e0c4255c9829e848fdf7bb75f1784f0737dc3daf8ba31dd6b11ec6187d",
+          "source_status": "PROJECT_POLICY",
+          "statement": "保留后验及观测来源；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "估计值不等于直接观测",
+          "evidence": [
+            {
+              "id": "K10.01.04.TR.01:case",
+              "kind": "Case",
+              "line": 22,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "005e64166fd2e9b22c6d792c044706bb9d7de8b5056032f400f92febef42a4a5",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.01.04.TR.01",
+          "sha256": "46958023e1e2987c43573614e4705d5dcfe669cf6334bd7e78325fbc4a72c97c",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "将模型潜在状态分布与响应事实隔离，输出概率附模型与观测条件。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "独立观察映射完整性以及后验不确定性的模型适用域",
+      "restricted_scope_reusable": "模型状态分布与观测事实隔离，概率附条件和来源"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.01.05.RQ01",
+      "original": "缺失机制、未知、未作答、丢包及处理规则",
+      "original_negative": "缺失不默认错误或零能力",
+      "prior_evidence": [
+        {
+          "boundary": "缺失不默认错误或零能力",
+          "evidence": [
+            {
+              "id": "K10.01.05.CASE.01:forward",
+              "kind": "Case",
+              "line": 24,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "ea5ac71e787e4cae932953678e8385ba5f3b8d98670a2413a93e8ee85230d63a",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.05.CASE.01:reverse",
+              "kind": "Case",
+              "line": 26,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "775b8b358a28dd920fbfbc7b0c5dd36685df03f43edef16e99b8ae82c2a7fd3c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.05.CASE.01:intervention",
+              "kind": "Case",
+              "line": 25,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "abe6bab3d49250bdbb897c9c004c43bfd19a32e8545b7ac2f0f5157c8234dc8f",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.01.05.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 23,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "535b51d82262e79741bcacb5391eb1f67f333eb29f79f415868e3d7a6b4772ae",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.01.05.D4.02",
+          "sha256": "33d87596a132dc9a5d40505d88b7387481a7c3873d4b979c78421709119455ae",
+          "source_status": "PROJECT_POLICY",
+          "statement": "标记缺失，拒绝自动更新；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "缺失不默认错误或零能力",
+          "evidence": [
+            {
+              "id": "K10.01.05.TR.01:case",
+              "kind": "Case",
+              "line": 27,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "52af00b17e0c69bc1e38ceaa4d5ac1cbce5cacb55d9b7767cd47c1a1c895aa06",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.01.05.TR.01",
+          "sha256": "3f2405f6247e2938f1fda67d56dd31fd71cd3217efde16c86c582f888d7fffc1",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "对缺答、无效、未施测、错误采用互斥事件编码；无经核证的缺失观测模型时不更新。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "丢包及缺失机制的实际分类、边界案例和处理协议",
+      "restricted_scope_reusable": "缺答、无效、未施测、错误互斥；无缺失模型不更新"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.02.01.RQ01",
+      "original": "初始掌握、观测更新、学习转移、独立计算例",
+      "original_negative": "后验概率不等于已验证掌握",
+      "prior_evidence": [
+        {
+          "boundary": "后验概率不等于已验证掌握",
+          "evidence": [
+            {
+              "id": "K10.02.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 29,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "c6824115ea16330c1fca88541bb7396c88a4e44c3035b0ead1aa881019fac826",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 31,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "0f49841c1aabafb9b4509a41f96ca7b95d45d2e0b7f283de78c97ba5efb60f98",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 30,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "6a527813fef81f4426bf3a202b68379a755edb3a12abe4f0b94b9c03f9db9136",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 28,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "2066114d2121f46e68a1fa44e2477bf26ec8e295835c64331f12224dc6a2a6a0",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.02.01.D4.02",
+          "sha256": "19cf4b7b2e48d7c179483b9b35abca40e410256b465b7e736f963430258098f5",
+          "source_status": "PROJECT_POLICY",
+          "statement": "正确q=.75，next=.775；不当作掌握；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "后验概率不等于已验证掌握",
+          "evidence": [
+            {
+              "id": "K10.02.01.TR.01:case",
+              "kind": "Case",
+              "line": 39,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "bfc0ca20a70b5e00a806f0c32d05c415937110aa3c5b63516c353745c56d294e",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F0",
+              "kind": "Case",
+              "line": 32,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d9aef22d072f328c389268ad9b6d52739e35f56f492433850118682904955509",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F1",
+              "kind": "Case",
+              "line": 33,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "bfb240c8b94348946a86447085cd3db4d19fb4bd13004c7bdfd39c26718a0f56",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F2",
+              "kind": "Case",
+              "line": 34,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "32a0d7ddb3f50055040761faba551c748ab3154d68aee36615cab52590df33da",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F3",
+              "kind": "Case",
+              "line": 35,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "b0a3e25a6b2f5e900bb4c07663720c2405d449010dd9b26fa345149e57397365",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F4",
+              "kind": "Case",
+              "line": 36,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "49d4c968ec89ffe440b6fdc16f67a1a10900403920dc7d0a51190b26e82b4669",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F5",
+              "kind": "Case",
+              "line": 37,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "6a3b61580c138eb33ae506c26a8e3a8d97ef4b5c6e8c08c0a8b728c689e1dae4",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F6",
+              "kind": "Case",
+              "line": 38,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d6491067bf48b442ef9d1fff3475fe52d184e605b3db8286803721ba7358481e",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F0:validation",
+              "kind": "Validation",
+              "line": 66,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "6498f57da7890619ec5e3dbe5d5506bfc199805dae5cfddb92bb1ffae18b991f",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F1:validation",
+              "kind": "Validation",
+              "line": 67,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "ee7b06c1cfac360bc183c33e849dadd1b9b7cd3d91d62098fc41c1e49466c957",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F2:validation",
+              "kind": "Validation",
+              "line": 68,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "6db1ed1107d4739c841ddda0af4f5be0f93efdd584d6a47380cb3fc11e4a4c7d",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F3:validation",
+              "kind": "Validation",
+              "line": 69,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "8ae509d1b578f78cf1f28e5ed965df24e3b19b9ec6f35d714140c697e796a261",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F4:validation",
+              "kind": "Validation",
+              "line": 70,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "eeebdde989d7cad03215425e1710df50abc0cac4e0c97a47b2f91d10e522fd63",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F5:validation",
+              "kind": "Validation",
+              "line": 71,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "aaea6fb500b4fc22a157ee96ba0b82e9c17f852e458aae9fba58a5678a1d918d",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.01.TR.01.F6:validation",
+              "kind": "Validation",
+              "line": 72,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "36d49acca6d6b57e13adabcd8ddda4efc61460ff8eaebb0a8f60aff890353d8d",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.02.01.TR.01",
+          "sha256": "5f019c67f9a341309c1b15045f9e4ba396b502a1c0930caab5495fa68a535c1a",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "在给定二状态、无遗忘、独立发射模型中先Bayes后学习转移。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "核查原已审数值案例的实际输入与正反方向；仅有限模型，不推出真实掌握",
+      "restricted_scope_reusable": "二状态无遗忘独立发射条件下Bayes后学习转移，q=.75与next=.775的有限数值例"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.02.02.RQ01",
+      "original": "条件概率、可识别性、校准和反例",
+      "original_negative": "猜测参数不等于真实意图",
+      "prior_evidence": [
+        {
+          "boundary": "猜测参数不等于真实意图",
+          "evidence": [
+            {
+              "id": "K10.02.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 41,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "b2536451b37671bd2df383f75f9ea318f66acc8f1234f463626f90693210f6a0",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 43,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "23ae33d32bbfef8a162645665bfe83cdf62b0c92da01a3b65bfc70dcc60c5082",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 42,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "e511faf8c4de93f4a4af60117b9268a7419ebf58f22418dd756858cb71007e5c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 40,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "987622572956b375f3049e00718347463cd6b6f549330152a8d9e3262965124c",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.02.02.D4.02",
+          "sha256": "dd3a72301cd38779699a5d94f7dd6cc55a9ad1c1ddb1e543d04cee90fc911939",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不确定是滑移还是其他原因；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "猜测参数不等于真实意图",
+          "evidence": [
+            {
+              "id": "K10.02.02.TR.01:case",
+              "kind": "Case",
+              "line": 45,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d317b4d074f713d6c73737c86b566b4c67b4b68bed34b2c0f766e01fb68b26ad",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.02.TR.01.F7",
+              "kind": "Case",
+              "line": 44,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "2d6ff52b10efd057b6fba9e27c026da78ddf1d80d0371aeae7cb7888c064ce06",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.02.02.TR.01.F7:validation",
+              "kind": "Validation",
+              "line": 73,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "1ed2af374dd6f175e0d0c87ab1fd9f92811bb5126e104d0a9f869beb81a1ceb1",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.02.02.TR.01",
+          "sha256": "2d6158a63d2fcd0d766c62b2d05382b18b536beee72753cb4dec02667d7006f6",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "检查发射概率对状态是否有区分力，G+S=1时观测不改变先验。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "条件概率完整边界、参数可识别性及校准反例",
+      "restricted_scope_reusable": "G+S=1时观测无区分力，不从错误推出滑移或真实意图"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.02.03.RQ01",
+      "original": "观测与转移时序、学习与遗忘扩展",
+      "original_negative": "不能把模型转移率视为因果教学效果",
+      "prior_evidence": [
+        {
+          "boundary": "不能把模型转移率视为因果教学效果",
+          "evidence": [
+            {
+              "id": "K10.02.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 47,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "a17f76aa1b7ed969bc34bc6cac5c5722873e343dbf27f2b68fd3ffebf64f09d7",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 49,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "3b43d7664f324bcf3edbb6719a4d1950e50709e7f8c897751d7a23b55a4dda67",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 48,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "f5c0dd91d38361367738ec76431934baff86dffac05ef7a4ec71f574c0bfe192",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 46,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d02adb9c37206e19c582fe176295f09ef2cf5bd8e5a2e78edcc6e2527e103df7",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.02.03.D4.02",
+          "sha256": "02c97bae1636e572035b8aa94b419353274e11b786dcae59f5866989c6ba2799",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不将T解释为因果效果；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不能把模型转移率视为因果教学效果",
+          "evidence": [
+            {
+              "id": "K10.02.03.TR.01:case",
+              "kind": "Case",
+              "line": 50,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "b9d4aaa2111a83ee167e05fe0396e5c33156a0dc0cdca88804c3a4ebd298e2a2",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.02.03.TR.01",
+          "sha256": "83d003993d4528f5929b32c9dfeb9d0965a7d437c0c5f8351ad9dd00ce1325f6",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "学习转移与遗忘扩展分别标记版本和顺序。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "遗忘扩展的具体状态公式、时序条件及正反例",
+      "restricted_scope_reusable": "学习转移和遗忘扩展版本及顺序分开，T非因果效果"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.02.04.RQ01",
+      "original": "题目、技能、组件及多组件更新条件",
+      "original_negative": "未证映射不强制更新所有组件",
+      "prior_evidence": [
+        {
+          "boundary": "未证映射不强制更新所有组件",
+          "evidence": [
+            {
+              "id": "K10.02.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 52,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "6efd810342866fda023b28353957e788466019dbc1b11313ab40d36213fe45f6",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 54,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "5b84b6577b297441c8105899c07e64e0541146a367bfeee9f79c8e64f5fceb1f",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 53,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "ca27710af19bbd463a036ae7e92c16dd46753e1bbdf34726e12a580e822cba29",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.02.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 51,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "bf7c0ee1666eccd09a5180112e26bb0b0e4787e7267a4a9a1050c1584737c8e3",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.02.04.D4.02",
+          "sha256": "3a60603ff5dc1cc17158522b1afd56f09ca0ca11ceafa672fcc314a1f60a2408",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不默认两者都掌握；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "未证映射不强制更新所有组件",
+          "evidence": [
+            {
+              "id": "K10.02.04.TR.01:case",
+              "kind": "Case",
+              "line": 55,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "9aaf761ae6d202dc277daa5f8faa75a5660482d5eddd25928e46af737424dc15",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.02.04.TR.01",
+          "sha256": "2473c05d23fc03adcf21fdf9bdde8e48f08681f4a37a33d0caf4f8581029fa68",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "给定多组件加性logit与先验参数，计数只取预测前有效记录。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "题目到技能映射证据及不同模型多组件更新条件",
+      "restricted_scope_reusable": "给定多组件加性logit仅使用预测前有效记录，不默认所有组件掌握"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.03.01.RQ01",
+      "original": "指定时距、任务及提示条件下预测",
+      "original_negative": "回忆概率不等于迁移能力",
+      "prior_evidence": [
+        {
+          "boundary": "回忆概率不等于迁移能力",
+          "evidence": [
+            {
+              "id": "K10.03.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 57,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "21cb3ce377b05a4e9dc1104e7afa923c26d298e11c4e31e9899b174aeda0885c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 59,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d199a605c66cbcbcbfbfedcec29449f9add86604737669f47fd81e9e1fa1929e",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 58,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "ef616e03a519b6d19cd75ff0141cce4a06d4be8b4afc5d7c3e08ab335394248a",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 56,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "23ddf7cfc29f07bb7ad8c907d7a07c1cb428077ab7761e434bd084695b500b36",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.03.01.D4.02",
+          "sha256": "cb3c2c3c3624080bcb8d3d8c60d5f581d136a43e330023899998598768a01123",
+          "source_status": "PROJECT_POLICY",
+          "statement": "p=.25仅回忆预测；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "回忆概率不等于迁移能力",
+          "evidence": [
+            {
+              "id": "K10.03.01.TR.01:case",
+              "kind": "Case",
+              "line": 65,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "241d855441fadab5edf2816fb6acb6f7736616afe5814b1c021684f10c698aa3",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F8",
+              "kind": "Case",
+              "line": 63,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "710d3125068cc8b52cbe1bdbc7b16f9741f1b36ed7c8d8591c2f301d2bb90591",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F9",
+              "kind": "Case",
+              "line": 64,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "6f1dd664b9a671191075db47390146f5952910684a1f03d38ff9e9169b0836f5",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F10",
+              "kind": "Case",
+              "line": 60,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "d334e239750979952424fcd7743f01a2e87e5cdf06dc8540e704b0f5f3bbe4c5",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F11",
+              "kind": "Case",
+              "line": 61,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "c5cf4679506a5285c9d51b99600a7e7275f5c8a9856a702ec77cedfcddc626f6",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F12",
+              "kind": "Case",
+              "line": 62,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "b896242540b2bb7f8a5d66ba674287e4ba10324f3736d99b38a6034c538913bb",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F8:validation",
+              "kind": "Validation",
+              "line": 77,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "01bc1a784fc83d09f91a70fe2bc9179182a97e524afde0b2db29de7aaa888353",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F9:validation",
+              "kind": "Validation",
+              "line": 78,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "cc49737c95f54f27832dcc0fedfca6e07cfc52ed76bb17083649d97fbe837ca4",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F10:validation",
+              "kind": "Validation",
+              "line": 74,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "c65da5b0f49bf12e15f4febcfbb791f4e38e358e10b881db7759b8a92685cab1",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F11:validation",
+              "kind": "Validation",
+              "line": 75,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "6feda2f5267bb653cb0ef2c4cc67d7962087f1f3b9e37a030b4fa7b5ebfa225f",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.03.01.TR.01.F12:validation",
+              "kind": "Validation",
+              "line": 76,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "886fcda3dd345205362d2bc63e5796c316f76c8022a89e8293e2160313fa88fa",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.03.01.TR.01",
+          "sha256": "066320677ee2fefcb75e35b8a9d22eb28a48c2c45ed50a228866f3204465a35f",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "在固定h、同单位且Δ≥0的指数候选模型中计算项目回忆概率。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "任务身份、提示条件与实际预测观测映射的完整核验",
+      "restricted_scope_reusable": "固定h同单位非负时距的指数回忆概率，p=.25不是迁移"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.03.02.RQ01",
+      "original": "时间单位、衰减函数、参数及独立算例",
+      "original_negative": "同一半衰期不适用所有材料",
+      "prior_evidence": [
+        {
+          "boundary": "同一半衰期不适用所有材料",
+          "evidence": [
+            {
+              "id": "K10.03.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 68,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "460dcb34d3dd71c10d7b2d21bfb560321571eaabd293a25f8d3fea07524f0004",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 70,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "1bb3111201f56278165602e0b1d1791fbf23de99e81515ddb5c96c00da72165d",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 69,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "c0891cad776f98f62269e1d71f4f36e8648b2d63ce8b67c2f4f62faba275dc39",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 67,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "f65746e666b0e6e6356bdf1bc9dddf0556f60347466789b8ddaf1f1c23f3fea5",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.03.02.D4.02",
+          "sha256": "60c114c5bf6beea1c65ae288344e2e2177b1a0f9925f014bb4b3430d74c757f0",
+          "source_status": "PROJECT_POLICY",
+          "statement": "h=4天，不是推荐默认值；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "同一半衰期不适用所有材料",
+          "evidence": [
+            {
+              "id": "K10.03.02.TR.01:case",
+              "kind": "Case",
+              "line": 71,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "1c3aebc2978b33f5e47f9cd939ad19a84afdd96f6806b6772cb76599245a088f",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.03.02.TR.01",
+          "sha256": "760e49e41d9e405ee0837edf5b8973705e7a635ee0fa919240e89b82bb70ca6c",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "在Δ>0、0<p<1条件下逆解半衰期，估计权重另行校准。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "核查原已审具体公式、单位及独立算例；禁止外推材料",
+      "restricted_scope_reusable": "正时距及0<p<1下逆解半衰期，h=4天非推荐默认值"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.03.03.RQ01",
+      "original": "模型专属定义、状态更新、版本与参数",
+      "original_negative": "不同复习模型的稳定性不可直接互换",
+      "prior_evidence": [
+        {
+          "boundary": "不同复习模型的稳定性不可直接互换",
+          "evidence": [
+            {
+              "id": "K10.03.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 74,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "0f84ff0ca4d63c4fb62e80392c47634209a620c733134a5d0c2c1c621349fbc1",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 76,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "ff424964d67a5d71ca72ffbb112259532d2b8e59f58bf195f788c5e3de4e5a98",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 75,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "cfab15421ab11953cac6ca6e9e897291347e7826681a279493ec9697b380fb05",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 73,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "74c6bb9d939e5805bb5fbdc6647973396645ed7351a1ea90536ac955e176d9e2",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.03.03.D4.02",
+          "sha256": "da4103fabcaf5353089cbe51725bc760a04650b0e66b365fc496af1d66700034",
+          "source_status": "PROJECT_POLICY",
+          "statement": "保留版本及参数语义；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不同复习模型的稳定性不可直接互换",
+          "evidence": [
+            {
+              "id": "K10.03.03.TR.01:case",
+              "kind": "Case",
+              "line": 77,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "0153e636d957cce6a4c98131285ffbeb91bbcbb97e12aaca150bf3f4b1646f85",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.03.03.TR.01",
+          "sha256": "5b76d1a2b9b179cd55da06320e51bb1560e721b2f9201132533b70940715aad0",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "状态字段同时绑定模型身份、尺度及单位，转换必须有明确定义。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "至少两具体模型的状态更新、参数意义和转换适用条件",
+      "restricted_scope_reusable": "模型身份、尺度、单位和版本绑定；不直接互换稳定性"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.03.04.RQ01",
+      "original": "指数等候选模型、拟合、预测与适用域",
+      "original_negative": "不假设所有遗忘呈单一曲线",
+      "prior_evidence": [
+        {
+          "boundary": "不假设所有遗忘呈单一曲线",
+          "evidence": [
+            {
+              "id": "K10.03.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 79,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "9a19e95fee76e24e5bfd7c16c81f6dc7d5ff490f7fce055e3f24d9d881aea538",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 81,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "e029d145b936d82a85c2881279028094aca81c40879ebaae8d909032c9a61d13",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 80,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "810f3047d122888e44d3ed808ae44c9a595cb5e2559db30a6198a5980b4e83ca",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 78,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+              "sha256": "92a34d666a88b845b9ac7abf2011327f0701bd8adbd918ab9d8dbb40e92da33c",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.03.04.D4.02",
+          "sha256": "6a1b1f43de6c0f765f7720385d5bd4db334a55b0e95083e07289426375827512",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不强制共享h；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不假设所有遗忘呈单一曲线",
+          "evidence": [
+            {
+              "id": "K10.03.04.TR.01:case",
+              "kind": "Case",
+              "line": 1,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "8c671f4a5c821869f74cc3a6c1f826e4f00f21d1911a009038e0e9a28054d24a",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.03.04.TR.01",
+          "sha256": "6b75cf452a1871ac26d52bcddc505962d18403901e30637e30fd19c8cd9c0480",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "比较遗忘曲线应固定数据切分、观察口径与时距分层。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "实际候选曲线比较、拟合与预测结果及适用域",
+      "restricted_scope_reusable": "比较曲线时固定数据切分、口径及时距层，不强制共享h"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.03.05.RQ01",
+      "original": "目标函数、可识别性、分割、区间与冷启动",
+      "original_negative": "训练拟合不证明个体校准",
+      "prior_evidence": [
+        {
+          "boundary": "训练拟合不证明个体校准",
+          "evidence": [
+            {
+              "id": "K10.03.05.CASE.01:forward",
+              "kind": "Case",
+              "line": 3,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "feaf56abc745324b4a0893073c1b14619a47132cac6c6621b52f8933c55db7db",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.05.CASE.01:reverse",
+              "kind": "Case",
+              "line": 5,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "4b24a2ef002d403c855cecd67a22bcfec21aac54c166a11cf5339b73af8a8370",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.05.CASE.01:intervention",
+              "kind": "Case",
+              "line": 4,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7e75190ea17f96589ccc9feabc0c0d41fed761c9f383d4331d54cf227cae3977",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.03.05.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 2,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "6bff82e582749dbc5a360b1ad1213648ac86a031185408a9f9e3af553f178982",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.03.05.D4.02",
+          "sha256": "e87886d175a3a4ae1771788cb83916716700c4743fa50e9bc18e5a1a115d2042",
+          "source_status": "PROJECT_POLICY",
+          "statement": "按未来及未见学习者任务验证；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "训练拟合不证明个体校准",
+          "evidence": [
+            {
+              "id": "K10.03.05.TR.01:case",
+              "kind": "Case",
+              "line": 6,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "63bfc10fa59e8d7b5109fc35740e377fb3ddec88961cb22ba9d52063b2942be5",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.03.05.TR.01",
+          "sha256": "503b57977506901620033d1a486817ca6d077add044f215de81bd9b081d5f70f",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "训练优化与预测校准分别记录；训练损失不代表独立效度。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "目标函数、可识别性、区间及冷启动的具体条件/案例",
+      "restricted_scope_reusable": "训练优化与预测校准分离，未来及未见学习者验证"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.04.01.RQ01",
+      "original": "成功失败计数、组件参数、logit约定及算例",
+      "original_negative": "累计次数不直接证明因果",
+      "prior_evidence": [
+        {
+          "boundary": "累计次数不直接证明因果",
+          "evidence": [
+            {
+              "id": "K10.04.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 9,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7a406076d44c5906f0293fb5a205d2c93fa2071a1300739ada5f77c018b51307",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 11,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "46d4eca53b4b16f411b19d161ef285249cc02161b785ab239de5728f93be0516",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 10,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "6146a0f7909d2f40341e63d3772131234deb216358afc3c65a1f6f33655e08eb",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 8,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "d9564de330da272e7ffcb896c068088365e6e5dae5e7961690b3f500cf241286",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.04.01.D4.02",
+          "sha256": "d9b1581e8281c725c7d12bdd8523d8ec9acb75180fdc859f9ed9c4f597a91b93",
+          "source_status": "PROJECT_POLICY",
+          "statement": "logit0，p=.5；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "累计次数不直接证明因果",
+          "evidence": [
+            {
+              "id": "K10.04.01.TR.01:case",
+              "kind": "Case",
+              "line": 12,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0589e24adcbf6b30e4b1c06a1b9c12534692325d397160aa393babeabded361d",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.04.01.TR.01",
+          "sha256": "df1aefd1a6a536341bb16eb3d3b107eb6b5f5649b790f60c1d5c46177d88dd6e",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "加性模型使用截止点前的成功失败计数，明确多组件计数规则。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "组件参数、logit符号与实际输入算例完整绑定",
+      "restricted_scope_reusable": "截止前成功失败计数与多组件规则，logit0的p=.5算例"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.04.02.RQ01",
+      "original": "序列输入、预测目标、训练评估和可解释性",
+      "original_negative": "隐藏向量不能直接作为知识实体",
+      "prior_evidence": [
+        {
+          "boundary": "隐藏向量不能直接作为知识实体",
+          "evidence": [
+            {
+              "id": "K10.04.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 14,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1aa1a993d0085ffecd3bcf01a3988a07c74f48203bb505410aed72baea1ce597",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 16,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "09d09b3701d3b373af5debe685847d69afc683800cc836b897987ce0240ac088",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 15,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0bcd68d4bc51f53cd29b0dd5b593f9fa0b688e32fea18d6d8a06db27775d186d",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 13,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "8b9ec963f899773bad5cdfaa76789bd3c0f49e89dd4e2b629adcd4fc310cc003",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.04.02.D4.02",
+          "sha256": "c3566f8a41e8f616058cfd145bfa0b5b4243725c1c0e1ef706e3040eff8f38d6",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不创建未经语义验证的知识点；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "隐藏向量不能直接作为知识实体",
+          "evidence": [
+            {
+              "id": "K10.04.02.TR.01:case",
+              "kind": "Case",
+              "line": 17,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "b64883e6815cf45d6c8a5c3f37e19be205fed799ba3d887d284501aa6f8d7d0d",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.04.02.TR.01",
+          "sha256": "c5d6cf3bf247e4ca0018ba49b6630d9c00954682593bced606a31143b82a7d4c",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "序列模型输出下一任务条件概率，隐藏向量不赋实体语义。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "具体序列输入、预测目标、训练评估及解释条件",
+      "restricted_scope_reusable": "下一任务条件概率与隐藏向量语义分离"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.04.03.RQ01",
+      "original": "时序注意力架构、掩码、输入输出及评估",
+      "original_negative": "注意力权重不是因果解释",
+      "prior_evidence": [
+        {
+          "boundary": "注意力权重不是因果解释",
+          "evidence": [
+            {
+              "id": "K10.04.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 19,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "efe7c4164ea05b93d76fd563d19902d8013b36d67d5cf4f9b798d80929212bcf",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 21,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "2b9104b5ca6c104d5af853abd89b3fc204dbc26829be7ba88bb8d6deb12bc4a5",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 20,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "9810d2e4356dccb5e9967a6c3645e0cee465bd4a393b119362d01c9cbd4f8942",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 18,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a4d7d0b430867d3429adf7aff79b55f001d41eac9c400e35c80ec830db8f852b",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.04.03.D4.02",
+          "sha256": "31c918327b45e693043142109e5af02535616cfcbf138065fbcfc6cea4cebaa0",
+          "source_status": "PROJECT_POLICY",
+          "statement": "拒绝未来信息；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "注意力权重不是因果解释",
+          "evidence": [
+            {
+              "id": "K10.04.03.TR.01:case",
+              "kind": "Case",
+              "line": 22,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "2edb73ec3c71b85bf85e4f850d317c01fd6da2dd7b333e50f8a78adc24c5694c",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.04.03.TR.01",
+          "sha256": "958895099e6fb18454a6e712995ed7b3dd5b691be151f3dff1057709b81cdf51",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "注意力权重是模型内部关联，先修须另有任务证据。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "实际架构、掩码和输入输出/评估的有限可执行例",
+      "restricted_scope_reusable": "拒绝未来信息，注意力关联不能推断先修因果"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.04.04.RQ01",
+      "original": "时距、提示、情境、可用时间点和泄漏边界",
+      "original_negative": "未来事件不得进入过去预测",
+      "prior_evidence": [
+        {
+          "boundary": "未来事件不得进入过去预测",
+          "evidence": [
+            {
+              "id": "K10.04.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 24,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "152e138492ad6fa07dbadd6ab911e811b1a73b7b1dd48da6a4497bcf46b42843",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 26,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "3eff87bcc11a706e765df70e649b20f23a94b02c09123cb5c5f7f4fcd54d15ee",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 25,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "aea9ac80d4ef2d77499d3414a7959ca16f339e60d781f0d59713034d0a16990c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.04.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 23,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "f450061f7ad2ae0fcd5ffbbe21d454a34f471a986ac3e5c29a6fa3b8f02109c2",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.04.04.D4.02",
+          "sha256": "bf0850d9310008ee72b2e52cc8a3606d38eb09f699def33c696be6f4c200c74e",
+          "source_status": "PROJECT_POLICY",
+          "statement": "泄漏拒绝；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "未来事件不得进入过去预测",
+          "evidence": [
+            {
+              "id": "K10.04.04.TR.01:case",
+              "kind": "Case",
+              "line": 27,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "e2d237774eb638fcd517b3dc3d9c4c0d2a3c7dfe76afe0691b601eb1fb35dfc7",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.04.04.TR.01",
+          "sha256": "8df57eda20541ed9de4ced136d26f64ea954ef58f999f1047b32b976c172b93b",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "每个特征具备available_at及事件时间；预测时不得访问未来标签。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "时距提示情境字段真实可用性及截止边界的实际证据",
+      "restricted_scope_reusable": "事件时间和available_at绑定，拒绝未来标签"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.05.01.RQ01",
+      "original": "技能构念、观测、状态及组合",
+      "original_negative": "单任务成功不等于普遍技能",
+      "prior_evidence": [
+        {
+          "boundary": "单任务成功不等于普遍技能",
+          "evidence": [
+            {
+              "id": "K10.05.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 29,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "12349c549165e856ee86d52a5b726fa6b97e1f6912a797d72aac749cd49bd1e8",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 31,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "8ebdf77b42dd786d04ea01d35550d46e2693ca818cf107c85226f5b26098cc84",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 30,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "c16eaada7ad659292b868153bb737261283fc7dd7820baa0d8f1db3f82b59444",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 28,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "9506ea93abecc156ba34b457b4150406c663c81955eb8c96f48a9a3450685271",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.01.D4.02",
+          "sha256": "34f69bb3493fd4349464ac00bb0aea90f30e4d4a40e23d25cca492b654360075",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不推断通用技能；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "单任务成功不等于普遍技能",
+          "evidence": [
+            {
+              "id": "K10.05.01.TR.01:case",
+              "kind": "Case",
+              "line": 32,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "162090056cf8db711d09b32d2ab3d6339b51f683548be17855fe79347e25a9fd",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.05.01.TR.01",
+          "sha256": "ad1fd67583a04cc4dd65bccf7114269502bfaab2d0dc9e8f8f82f4663af1ba8b",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "技能状态绑定目标能力、任务条件、响应及解释，组合目标不得用单项代替。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "组合目标的具体观察量及合成判断条件",
+      "restricted_scope_reusable": "技能状态绑定目标、任务条件、响应和解释；单项不能代组合"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.05.02.RQ01",
+      "original": "知识组件证据、置信与状态变化",
+      "original_negative": "答对不直接等于理解",
+      "prior_evidence": [
+        {
+          "boundary": "答对不直接等于理解",
+          "evidence": [
+            {
+              "id": "K10.05.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 34,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7dc0028a73cadb6b2876e30bd8ea7f75158dd3b1aec47a19fd8c25fec585cf6c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 36,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "5dac1aa64505cd1261cdfc64b05489ee864494168e7d7b5e3c45b266bc9d1ca7",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 35,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a8c2ff0018e0346d4afe6d8682c2fda6f61e81e09b5289320fea6bd6b49d241a",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 33,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "6483a5b4252085c437cd9f91873817c3f32fd56ebf6f9040a00bbc39346edaac",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.02.D4.02",
+          "sha256": "8f6eeedf826be69b59aefec813a948d2cb86679f87c203c37aa65fa360028edd",
+          "source_status": "PROJECT_POLICY",
+          "statement": "另测独立解释；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "答对不直接等于理解",
+          "evidence": [
+            {
+              "id": "K10.05.02.TR.01:case",
+              "kind": "Case",
+              "line": 37,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "474104c8f5565c65fd77d4ea005cb72b259c9e927651579891282a0fe6bfc35b",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.05.02.TR.01",
+          "sha256": "f7597831163467aa48007eb7ead2006f2b3668486a6c8941bfcf7a4f6c6a53fe",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "组件标签需与实际任务要求及证据可辨性绑定。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "置信值及状态变更条件、相反观测与更新规则",
+      "restricted_scope_reusable": "组件标签与任务要求、证据可辨性绑定，另测独立解释"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.05.03.RQ01",
+      "original": "学习者目标、自主选择、变更和版本",
+      "original_negative": "目标不由模型估计擅自替代",
+      "prior_evidence": [
+        {
+          "boundary": "目标不由模型估计擅自替代",
+          "evidence": [
+            {
+              "id": "K10.05.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 39,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a944c51864e5ae7127694fe23653fff8d42d85ddc5dedfc34365bd00ff9b26e3",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 41,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7e236376bfbb2a7b735bbc4f7ab06bdb21680269e92648a29aaeda8cb4c668dc",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 40,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1209158c01a804e720bbff6dccc879407ec50ffd4f44eabcb5f1e9b6e0741948",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 38,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "dd40eb402fcb3de0f1ea65e1085a8578ddc095595e9edcd372bac88fa4c639dd",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.03.D4.01",
+          "sha256": "d792819399eee1a6f72a9b9f9a5b6271bf2d8994888723e742044691b1dc445f",
+          "source_status": "PROJECT_POLICY",
+          "statement": "目标由学习者或授权主体确定，模型概率不能覆盖本人目标；变更需版本"
+        },
+        {
+          "boundary": "目标不由模型估计擅自替代",
+          "evidence": [
+            {
+              "id": "K10.05.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 39,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a944c51864e5ae7127694fe23653fff8d42d85ddc5dedfc34365bd00ff9b26e3",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 41,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7e236376bfbb2a7b735bbc4f7ab06bdb21680269e92648a29aaeda8cb4c668dc",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 40,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1209158c01a804e720bbff6dccc879407ec50ffd4f44eabcb5f1e9b6e0741948",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 38,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "dd40eb402fcb3de0f1ea65e1085a8578ddc095595e9edcd372bac88fa4c639dd",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.03.D4.02",
+          "sha256": "6290f794b8b453a110160aed657312918d2d274f6252d0e365f891a61ab648f1",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不擅改汉语学习目标；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "目标不由模型估计擅自替代",
+          "evidence": [
+            {
+              "id": "K10.05.03.TR.01:case",
+              "kind": "Case",
+              "line": 42,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1650a9b0316a93732ce14a760c88389cc6838677dd3917eaefbcc436921cf132",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.05.03.TR.01",
+          "sha256": "d1ceabdda7153b5fa6d429d8b2939730478178ed319494e9fda57f3e48f2350f",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "学习目标由本人或授权主体确认，模型建议不得更改目标。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "实际自选、变更权限与版本竞争/撤销完整证据；真实权威仍未绑定",
+      "restricted_scope_reusable": "本人或授权主体确认目标、变更版本；模型不得改目标"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.05.04.RQ01",
+      "original": "显式选择、可撤回及情境性",
+      "original_negative": "偏好不等于固定学习风格",
+      "prior_evidence": [
+        {
+          "boundary": "偏好不等于固定学习风格",
+          "evidence": [
+            {
+              "id": "K10.05.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 44,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1b1cad5a4e3847861d7b67d8284b6977aac8b68d06403f254e658db35873b923",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 46,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "52aeb83e4080420ad84778b909e1b1eb66ad6df099ef1600c53d200b4a9f60f6",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 45,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a1c09827a35deacae67007e8ba870079317c35c7ef3faa6e2bd7d5d700d1cc48",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 43,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "843729c7be5cb81e2c583b4f66a0f05013b6a200b50906cb484bf1b91d469890",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.04.D4.01",
+          "sha256": "bd2aae1340023aa128144863300525d3b5a24407b41862da4b611d7b360881b7",
+          "source_status": "PROJECT_POLICY",
+          "statement": "偏好记录显式选择、情境与可撤回性；不从日志推断固定学习风格"
+        },
+        {
+          "boundary": "偏好不等于固定学习风格",
+          "evidence": [
+            {
+              "id": "K10.05.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 44,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "1b1cad5a4e3847861d7b67d8284b6977aac8b68d06403f254e658db35873b923",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 46,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "52aeb83e4080420ad84778b909e1b1eb66ad6df099ef1600c53d200b4a9f60f6",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 45,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a1c09827a35deacae67007e8ba870079317c35c7ef3faa6e2bd7d5d700d1cc48",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 43,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "843729c7be5cb81e2c583b4f66a0f05013b6a200b50906cb484bf1b91d469890",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.04.D4.02",
+          "sha256": "1fc3889d73e4d3c6b62812c654370e24fde5669fcadfbaa52e1fb5f300d02294",
+          "source_status": "PROJECT_POLICY",
+          "statement": "不能永久归类视觉型；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "偏好不等于固定学习风格",
+          "evidence": [
+            {
+              "id": "K10.05.04.TR.01:case",
+              "kind": "Case",
+              "line": 47,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "2e47dbb3ea55039c00e9bf54b1f451a28d08be1b5c7b3d1ba376f1746242fc37",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.05.04.TR.01",
+          "sha256": "1218a8a78d34c5b27e388fc8d9f8c3883f9f6ac6c933f46c6aca9bc2303a62a3",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "偏好依据本人选择、版本及可撤回条件；行为频次仅为观测。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "真实情境化选择与撤回行为的执行证明",
+      "restricted_scope_reusable": "本人显式选择、版本和撤回条件；频次仅观测"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.05.05.RQ01",
+      "original": "多个状态间假设、观测条件和竞争解释",
+      "original_negative": "相关状态不自动建立因果边",
+      "prior_evidence": [
+        {
+          "boundary": "相关状态不自动建立因果边",
+          "evidence": [
+            {
+              "id": "K10.05.05.CASE.01:forward",
+              "kind": "Case",
+              "line": 49,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "7cb24510404545c33c89d771a3b78f4e05547941bf3ac271d6475e3d729c1cfe",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.05.CASE.01:reverse",
+              "kind": "Case",
+              "line": 51,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a0a6c2b6d40573be0c88479b2a68c39770ef35fce3d9e6ce8c572b9138c289e7",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.05.CASE.01:intervention",
+              "kind": "Case",
+              "line": 50,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "882ddd0fafedb565219fb559e41e147843914a0443e456d733f4def0d7066c71",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.05.05.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 48,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0af9c77175528bb419be846601ffdbbfe1a59510d8b6cf203a419098a15c2bde",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.05.05.D4.02",
+          "sha256": "81aedb8cc4fd3ed3047e129ee75db653ce3e244f28f95abf1817900846d60004",
+          "source_status": "PROJECT_POLICY",
+          "statement": "保留竞争解释，不建因果边；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "相关状态不自动建立因果边",
+          "evidence": [
+            {
+              "id": "K10.05.05.TR.01:case",
+              "kind": "Case",
+              "line": 54,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "74cb5a7a3ea1d5dc127c5ad569a30d72509a8d326ad112d1d6604f240b49c7aa",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.05.05.TR.01",
+          "sha256": "42827b195af1bf8ed24ebcf8ce3b5ed739ed1083e7422296dc6637d849d17ee8",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "组合状态需显式条件与相互影响模型；无法识别时保留多解释。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "具体多状态观测、竞争模型和可识别边界",
+      "restricted_scope_reusable": "组合状态需显式条件与影响模型；竞争解释不确认为因果"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.01.RQ01",
+      "original": "预测概率与实际频率、可靠性图及Brier分数",
+      "original_negative": "准确率高不证明概率校准",
+      "prior_evidence": [
+        {
+          "boundary": "准确率高不证明概率校准",
+          "evidence": [
+            {
+              "id": "K10.06.01.CASE.01:forward",
+              "kind": "Case",
+              "line": 56,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "4da556de57ef6fb7e05d1aec5b9cfa6191741505c06a123dd2d31bf4c8a84d24",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.01.CASE.01:reverse",
+              "kind": "Case",
+              "line": 58,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0355035ea6a99c8cbafef2f6d785b9a94afb40e23da11e9709997dad508b4996",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.01.CASE.01:intervention",
+              "kind": "Case",
+              "line": 57,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "f4003cd945e6e852ad4c0ccbf0b03f5d6e1bc97724a041bfeb9a37d2c4cf657a",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.01.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 55,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "25682d0a4f4b151e13172994e65c11484a92e44cb38e00ceb2fac7dc78ab75ae",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.01.D4.02",
+          "sha256": "6ff57a306790ae88acaa2c5e46d5cb50dc3e3e2bb792f88641cb95fb1f1457a5",
+          "source_status": "PROJECT_POLICY",
+          "statement": "Brier=.01，不声称完美校准；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "准确率高不证明概率校准",
+          "evidence": [
+            {
+              "id": "K10.06.01.TR.01:case",
+              "kind": "Case",
+              "line": 63,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "3e53d101937c6c5f2b6f13d168f1c1a22cef5225ff83427b2482eff2474c801d",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F13",
+              "kind": "Case",
+              "line": 60,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "683ff8c507b6f4f799468ec1d4d78a375616f57071b828af9f7c2bfb4fcbf0f2",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F14",
+              "kind": "Case",
+              "line": 61,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "c00bf312bc34f158bbb3c3112ac011b0643e747c6b8ac2079776fe3fbe65637a",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F15",
+              "kind": "Case",
+              "line": 62,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "a78fabf2c465729d86851cf12f8c29dcbb8554ead21444a0acb14eb3f11db9c9",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F13:validation",
+              "kind": "Validation",
+              "line": 79,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "b556ecea8c75adad6e9e7f07284ea5dcb006e7aa8acbb991ec4c34f9fbbba4a9",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F14:validation",
+              "kind": "Validation",
+              "line": 80,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "9f481b552a7bb9bb893c6762b95e79ea1cc5d0373f24d057a72e279ac9b82212",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.01.TR.01.F15:validation",
+              "kind": "Validation",
+              "line": 81,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "5b01bf013908ba9935ab6ea6833c17f2d49fe6f9398c6dcf5cdaed8265c927cd",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.01.TR.01",
+          "sha256": "6ddc6b2cc8fdc5963f24c18c1666e7dad24bb36f2dc6a6c07ecbff66dd6a61e3",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "Brier按同一二元目标及可用样本计算，校准分箱另报告样本数。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "可靠性图频率和分箱计数的完整实际样本/校准比较",
+      "restricted_scope_reusable": "同一二元目标的Brier及校准分箱样本数，.01不证明完美校准"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.02.RQ01",
+      "original": "预测排序指标、样本和类别分布",
+      "original_negative": "AUC高不证明个体可靠性",
+      "prior_evidence": [
+        {
+          "boundary": "AUC高不证明个体可靠性",
+          "evidence": [
+            {
+              "id": "K10.06.02.CASE.01:forward",
+              "kind": "Case",
+              "line": 65,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "47043fcbba193bb8fed35ddd75b73fad6884351290530763721e93b850bebaca",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.02.CASE.01:reverse",
+              "kind": "Case",
+              "line": 67,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "e2dd0d497acf38e8838bc9c219e659baace1e514e16825695a1591f4141e4a8e",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.02.CASE.01:intervention",
+              "kind": "Case",
+              "line": 66,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0eb8e5533f91f3a839679312cffd96289738e794d099214cd6c86158fa613a62",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.02.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 64,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "8bb74c91fdd1b7270868409993b274c67ca74c2d0adb6e5e454e5c886fac12d7",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.02.D4.02",
+          "sha256": "0da94182f69c5ca9bfa11563caff4a320f61822697b461b478d432659c1529e4",
+          "source_status": "PROJECT_POLICY",
+          "statement": "AUC不变仍可能失校准；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "AUC高不证明个体可靠性",
+          "evidence": [
+            {
+              "id": "K10.06.02.TR.01:case",
+              "kind": "Case",
+              "line": 72,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "9aba4515e513d05117d8b968023c051cb3ba2cacf7be0c8ef502d32d8a100e50",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.02.TR.01.F16",
+              "kind": "Case",
+              "line": 70,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "53f21475b93cab4fecdea48983a0ed5ffcde36fb9bc260f9b57991271a26e3c9",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.02.TR.01.F17",
+              "kind": "Case",
+              "line": 71,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "73d4573eadadf7569aef32f8f5d9fbf12b7d6188dfa71698fe2e2c98d95b8de7",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.02.TR.01.F16:validation",
+              "kind": "Validation",
+              "line": 82,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "04175c41cc0918711d9717a700a35ac19f91a7ed0e830ebc433640e6fa39650c",
+              "status": "CANDIDATE"
+            },
+            {
+              "id": "K10.06.02.TR.01.F17:validation",
+              "kind": "Validation",
+              "line": 83,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-05.jsonl",
+              "sha256": "c4a61de5c9ee8801f676cc8112694dcf4a57bfd07cfe90083501979cfe906317",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.02.TR.01",
+          "sha256": "923e6365e73456aad82badb4bcf055d534bd184c9f292f00aed097380380f15a",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "AUC以正负对排序，平分计半；需同时存在正负样本。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "具体样本类别分布、排序反例和实际独立计算的对应",
+      "restricted_scope_reusable": "正负对排序，平分计半，缺任一类别不可算；AUC不等于校准"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.03.RQ01",
+      "original": "先验、有限证据、缺失和保守策略",
+      "original_negative": "无历史不能默认为零掌握",
+      "prior_evidence": [
+        {
+          "boundary": "无历史不能默认为零掌握",
+          "evidence": [
+            {
+              "id": "K10.06.03.CASE.01:forward",
+              "kind": "Case",
+              "line": 74,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "c512944cb6b25baefd98583ebe70ed47589644e0faeb3b7a1e9a430d744de72e",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.03.CASE.01:reverse",
+              "kind": "Case",
+              "line": 76,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "17eee3efd78ca14289aa7ac1c1e9d60862a4add365d6107e07599bfa58b359d4",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.03.CASE.01:intervention",
+              "kind": "Case",
+              "line": 75,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "771d3c9ef32f102115f34c7ad386bc9b5775987581a7ee5f309d6fde888630a7",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.03.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 73,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "2164245e619dbbc48b743b8d5a8aeb0f9b41ce03cee4eaa613a3dca0efe0aa80",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.03.D4.02",
+          "sha256": "3ed9b396e6e2871b04b9e3afb250cfe7fb857608cfdc7930eb2363468afbafd1",
+          "source_status": "PROJECT_POLICY",
+          "statement": "保留先验/未知及不确定性；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "无历史不能默认为零掌握",
+          "evidence": [
+            {
+              "id": "K10.06.03.TR.01:case",
+              "kind": "Case",
+              "line": 77,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "184fc7470a8d6cf32a3c5e950d2ce61ef489f1c27c959cf9edec1a0bc105d755",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.03.TR.01",
+          "sha256": "6d6b0555b49541f35b50d063b1c1a23dcf05dd5919a48ed0b6fe819b33437db8",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "无历史时使用明确总体先验和适用范围，未声明则HOLD。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "有限证据/缺失及保守策略的具体不确定性规则",
+      "restricted_scope_reusable": "无历史用明确适用总体先验，否则HOLD；不默认零掌握"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.04.RQ01",
+      "original": "时间/任务变化、分布变化检测及再验证",
+      "original_negative": "分布漂移不自动更新正式知识",
+      "prior_evidence": [
+        {
+          "boundary": "分布漂移不自动更新正式知识",
+          "evidence": [
+            {
+              "id": "K10.06.04.CASE.01:forward",
+              "kind": "Case",
+              "line": 79,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "27ec1f1f0d65b5521d7f4c5f74431069cb31d5aba76b9437a62f1ad17e9b63f6",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.04.CASE.01:reverse",
+              "kind": "Case",
+              "line": 81,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "0567c9bfe78798701e5fc28e34fe2e903a0ea9d74fbad94f3dacf7b4bd852672",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.04.CASE.01:intervention",
+              "kind": "Case",
+              "line": 80,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "4049110e2c3ef2702b02813536547b5ac8ab5dff5fde8b5c1d45957564ed2761",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.04.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 78,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-01.jsonl",
+              "sha256": "2d7e9e9fac19550ba9b3fd0acd68f0f9416f07f9a6f4398163c961dc376cfa68",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.04.D4.02",
+          "sha256": "0f7aaeaa082e5c11e07c14be63d691d71ebc79cd56a3a300b92a8b881d005604",
+          "source_status": "PROJECT_POLICY",
+          "statement": "隔离版本并重新评估；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "分布漂移不自动更新正式知识",
+          "evidence": [
+            {
+              "id": "K10.06.04.TR.01:case",
+              "kind": "Case",
+              "line": 1,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "0964424994fb101ef7b48d3f68af46b364d64a677eac1f6873c1d3d2280979aa",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.04.TR.01",
+          "sha256": "d584e6d3be63f7a6d93e34b7f5d06ec56179353a258fb56bbc590b7e8c01dab7",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "漂移比较固定窗口、字段和目标，报警后定位输入、标签、条件变化。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "实际分布变化检测算法、阈值与独立再验证",
+      "restricted_scope_reusable": "固定窗口、字段和目标做漂移比较，报警定位后隔离版本"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.05.RQ01",
+      "original": "用户、时间、题目族隔离及特征时间",
+      "original_negative": "随机拆分不一定避免泄漏",
+      "prior_evidence": [
+        {
+          "boundary": "随机拆分不一定避免泄漏",
+          "evidence": [
+            {
+              "id": "K10.06.05.CASE.01:forward",
+              "kind": "Case",
+              "line": 3,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "2b85ff7b7381c4c04aeeda3793b7c07bffdfaf52c0e2997bb1f6b0d4ca40e531",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.05.CASE.01:reverse",
+              "kind": "Case",
+              "line": 5,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "9017f444f1f6c8fde14ebd72f0ac5b655f9e3a9098715f5214d2e19ee3aa43fa",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.05.CASE.01:intervention",
+              "kind": "Case",
+              "line": 4,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "f24a5d43c93fae8f5bd15d68e25ce8a1179aa50adced02c41f21eebea5b58b1d",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.05.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 2,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "e0ae2607859edad284b1f182436854577927b9693d39238aa51a95e8c04b62fc",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.05.D4.02",
+          "sha256": "da26b1c60913a10f667705ac5c03d65b27bfeab44a12b61ffa4dce38f7396864",
+          "source_status": "PROJECT_POLICY",
+          "statement": "按题族或时间边界重新划分；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "随机拆分不一定避免泄漏",
+          "evidence": [
+            {
+              "id": "K10.06.05.TR.01:case",
+              "kind": "Case",
+              "line": 8,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "e7e557cefbdbb2b27d7000a82ecdc91f0c2e3b521eb20d3dca4bc61be14a2536",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.05.TR.01",
+          "sha256": "1b26dcfa5f0384cf98eb14b54bf03a0dd1b0ee1e77559f2df41f5d08397a4055",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "训练、验证、测试切分匹配部署目标，题族与时间泄漏分别检查。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "用户、题族、时间三种实际切分与可用时间点联合验证",
+      "restricted_scope_reusable": "切分与部署目标匹配，题族及时间泄漏分检"
+    },
+    {
+      "disposition": "REUSE_RESTRICTED_SCOPE_RESIDUAL_REQUIRED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K10.06.06.RQ01",
+      "original": "参数、观测和模型误差、区间或未知",
+      "original_negative": "不以点估计掩盖证据不足",
+      "prior_evidence": [
+        {
+          "boundary": "不以点估计掩盖证据不足",
+          "evidence": [
+            {
+              "id": "K10.06.06.CASE.01:forward",
+              "kind": "Case",
+              "line": 10,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "9e6953867879bd69d0e2d34767635452b5b9bad99b1bb11585bac8121142f3a2",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.06.CASE.01:reverse",
+              "kind": "Case",
+              "line": 12,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "90084a19b61f2b6f1056c125ac86dc080f32ec5994d6d76f293baf29d6ae2ccf",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.06.CASE.01:intervention",
+              "kind": "Case",
+              "line": 11,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "ff7690ebf7fec083d8e4b9517b494129b2420f7d510c6672d113aed0a2163d8c",
+              "status": "HISTORICAL"
+            },
+            {
+              "id": "K10.06.06.CASE.01:counterexample",
+              "kind": "Case",
+              "line": 9,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "d54f05072058fd42645aa09f004ccbe1ac09327cdbdecaf182f17dafa1671479",
+              "status": "HISTORICAL"
+            }
+          ],
+          "id": "K10.06.06.D4.02",
+          "sha256": "13d86d6ecf1c65fe64fc93520b3460c2503fba6f5e37e671e883de385072a3b9",
+          "source_status": "PROJECT_POLICY",
+          "statement": "保存样本范围和不确定性；证据不足保留UNKNOWN。"
+        },
+        {
+          "boundary": "不以点估计掩盖证据不足",
+          "evidence": [
+            {
+              "id": "K10.06.06.TR.01:case",
+              "kind": "Case",
+              "line": 13,
+              "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-02.jsonl",
+              "sha256": "8aad37e3963a2c4494379987cc4c2b61383fc7cb0f1685648c343b2273f5ab69",
+              "status": "CANDIDATE"
+            }
+          ],
+          "id": "K10.06.06.TR.01",
+          "sha256": "207a805406d735f73acff7aa3fd118c5fe108c9f6edf4453c7ae16194f81f34a",
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "statement": "区分点估计、参数误差、模型误设及真实能力不确定性。"
+        }
+      ],
+      "release": "HOLD",
+      "remaining_predicates": "区间计算或明确UNKNOWN的条件及具体校验",
+      "restricted_scope_reusable": "区分点估计、参数误差、模型误设和真实能力不确定性"
+    }
+  ],
+  "status": "AUTHOR_SEMANTIC_RECONCILIATION_PENDING_INDEPENDENT_REVIEW"
+}
