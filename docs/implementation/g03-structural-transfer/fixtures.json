@@ -1,0 +1,4984 @@
+{
+  "cases": [
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.positive",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43"
+        }
+      },
+      "input_sha256": "e9b5ee8207894c86dec4f12e7bf479c029ae5c9139d59e53791dbde235f44c00"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.wrong_response",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "e17c861ad167368472fc74eda35840f13d041d4df3e7d0976f893e9cbc83fdc7",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "e17c861ad167368472fc74eda35840f13d041d4df3e7d0976f893e9cbc83fdc7"
+        }
+      },
+      "input_sha256": "8ee705de52452bb6a884f61dba04dc2cb4456d40678222cae37654ed53cee486"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.same_family",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "d22db16d39711c38a035842d103011b90e64b82e9a7ed25b290660c27baacd2a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "d22db16d39711c38a035842d103011b90e64b82e9a7ed25b290660c27baacd2a"
+        }
+      },
+      "input_sha256": "39d92a6f97e41790d6cd8901aa7f02a9c816f1b17e2ac247c0fb9b189422ca32"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.assisted",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": true,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "1a5919179df50575f65a113dc145d8ce3300cc15105bbf02f6d837ee615d78d1",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "1a5919179df50575f65a113dc145d8ce3300cc15105bbf02f6d837ee615d78d1"
+        }
+      },
+      "input_sha256": "b3b5c38f06195dc1b0a420a213b2d3e1fa8da9c1eff39ce114425e2c4e310765"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.generated",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "AI",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": true,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "b2b36cdbad1d4d134d1f376d65254df8d476c162fd129b88b3068d69302e5c0f",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "b2b36cdbad1d4d134d1f376d65254df8d476c162fd129b88b3068d69302e5c0f"
+        }
+      },
+      "input_sha256": "aa21ab8fbc6629f8018e694298f52405d89aac35d58121fbd709ac33f5749251"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.different_subject",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "OTHER",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "20f01f334b0500d2ad15401cd34838501ecc67eb58b490471e843778b2d6f0eb",
+            "stage": "TRANSFER",
+            "subject": "OTHER",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "20f01f334b0500d2ad15401cd34838501ecc67eb58b490471e843778b2d6f0eb"
+        }
+      },
+      "input_sha256": "7584238a685866d11ad4bc265431a9b5660f19fd147ce5c53f0b83018cf24abb"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.short_delay",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000001,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700000002,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "36389cdd80551c1611c5f22ad6ec595315c418f5bef689328f2b93d317716db9",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "36389cdd80551c1611c5f22ad6ec595315c418f5bef689328f2b93d317716db9",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43"
+        }
+      },
+      "input_sha256": "0455b5c4ea4894a61b58526f7dbb745b0712783fc73bc9611844f86af3ab61b8"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.wrong_construct",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {},
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "1867908dba0ea20309c60a08184df7a8b334a759b3cf1314c3f4d0c00f12c3c6",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "1867908dba0ea20309c60a08184df7a8b334a759b3cf1314c3f4d0c00f12c3c6"
+        }
+      },
+      "input_sha256": "1dd72e419840ce4478bc12e6c937f83ed9564749dc39033fc25607d8270a80b5"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.repeat_id",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "adfdf110da339defd74da2be910380f3767fa0777cd9c483828e36c3aa1c644a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "adfdf110da339defd74da2be910380f3767fa0777cd9c483828e36c3aa1c644a",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a"
+        }
+      },
+      "input_sha256": "6fddc2ea20d0268bee95da512470e784dd87060c02e340ef0242b127a7dd0b38"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.duplicate_source",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "c2ec0e41bef44cdbc8f28b1d798462e4359e353f0795f1f4b3517f65f4107d3a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "c2ec0e41bef44cdbc8f28b1d798462e4359e353f0795f1f4b3517f65f4107d3a"
+        }
+      },
+      "input_sha256": "7d8ed9079d1e1458a3cd6606d0fb8760855ef25084dbddc872b754ea550f880b"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.unresolved_target",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "MISSING"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "c6d414411962cbd84cc916b5abfed88260f26160bfd63157efd8d4450bc6b904",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "c6d414411962cbd84cc916b5abfed88260f26160bfd63157efd8d4450bc6b904"
+        }
+      },
+      "input_sha256": "1352ac4a28a4b1dff03430d0b0b18409c18d1699b80ada18604c827c2fc8d9b7"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.wrong_clock",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "OTHER",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "37cd78c6bebe403b2742440785cc1485f5f0cd865a2f3029a9199735c67f19de",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "37cd78c6bebe403b2742440785cc1485f5f0cd865a2f3029a9199735c67f19de"
+        }
+      },
+      "input_sha256": "c6598a9c1f96374d17263d7267c4164763b0169cce2b0ca9a2ee20d9efecfb98"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.tampered",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "handover": [
+                {
+                  "from_": "摊主",
+                  "id": "T2",
+                  "item": "笔记本",
+                  "to": "学生"
+                },
+                {
+                  "from_": "店员",
+                  "id": "T1",
+                  "item": "水",
+                  "to": "游客"
+                }
+              ],
+              "kind": "TRANSACTION_RECORDS",
+              "payment": [
+                {
+                  "amount": 10,
+                  "from_": "游客",
+                  "id": "T1",
+                  "to": "店员"
+                },
+                {
+                  "amount": 5,
+                  "from_": "学生",
+                  "id": "T2",
+                  "to": "摊主"
+                }
+              ],
+              "proposal": {
+                "id": "T2",
+                "item": "笔记本",
+                "speaker": "摊主",
+                "verb": "买"
+              },
+              "speaker": "摊主",
+              "target": "T2"
+            },
+            "recorded_at": 1700086501,
+            "response": "TAMPER",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+          "SHOP-TRANSFER": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43"
+        }
+      },
+      "input_sha256": "40d4bd47ee1960a78415baab78d7d0fa2978d4143dd1e0d5e49d99b14c9a61fe"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "SHOP.missing_transfer",
+      "input": {
+        "domain": "SHOP",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "confirmed": true,
+              "giver": "店员",
+              "item": "伞",
+              "kind": "DIRECT_ROLE",
+              "payer": "顾客",
+              "speaker": "顾客"
+            },
+            "recorded_at": 1700000001,
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.FULL.SKILL",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "domain": "SHOP",
+            "generated": false,
+            "hint": false,
+            "id": "SHOP-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.OBS",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "confirmed": false,
+              "giver": "售货员",
+              "item": "地图",
+              "kind": "DIRECT_ROLE",
+              "payer": "旅客",
+              "speaker": "售货员"
+            },
+            "recorded_at": 1700086401,
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-SHOP",
+            "sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.SHOP.TASK",
+              "version": "0.1.0-shopping-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "SHOP-DELAYED": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+          "SHOP-IMMEDIATE": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a"
+        }
+      },
+      "input_sha256": "0bd318aab1497a426ad2bb949e3e32b151f83133b6edf839d1180ebfecc203d5"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.positive",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a"
+        }
+      },
+      "input_sha256": "17b5ce2d9fd5c90154049d1d124614d9569d0438fee1c460c0010e6da8501000"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.wrong_response",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "d43ea7ff029b2db4b33218843d80511c92c61ffaa8de9c9368bbd3b458ace536",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "d43ea7ff029b2db4b33218843d80511c92c61ffaa8de9c9368bbd3b458ace536"
+        }
+      },
+      "input_sha256": "713c0ef5c9a4e46cf05724146bde8b27783344d51b0cffad2260f5b3b08a0b8b"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.same_family",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "de2f03e6419a47f72e394bab7aefa04f5429cf8af6ebd7f02b7249a891e2f467",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "de2f03e6419a47f72e394bab7aefa04f5429cf8af6ebd7f02b7249a891e2f467"
+        }
+      },
+      "input_sha256": "d8af9936e89a19deb0bc89015d55b34e233dc363ef594cb1bfe938e30317ecef"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.assisted",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": true,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "6ad5f317dcee1eeefe31e22f065e7d180fef7aacf7ba07d2abec78da7ad9341f",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "6ad5f317dcee1eeefe31e22f065e7d180fef7aacf7ba07d2abec78da7ad9341f"
+        }
+      },
+      "input_sha256": "9e93247c6c511c79dc6f620c4c8caf05a8b3bb90492e3e0ffc7e131092daf009"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.generated",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "AI",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": true,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "3db1fc9958de4018099aa56d026f9ad995ecf2dfa84322977b78bfa6349ff0e0",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "3db1fc9958de4018099aa56d026f9ad995ecf2dfa84322977b78bfa6349ff0e0"
+        }
+      },
+      "input_sha256": "770c5782e22c7b921e6af7d1ec0630eadafbd5a234debabc6e3b735301379c99"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.different_subject",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "OTHER",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "4bf5129361651ef0c62b6983990d0fbd9cad7e232d68bdf80bb410e201d3b273",
+            "stage": "TRANSFER",
+            "subject": "OTHER",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "4bf5129361651ef0c62b6983990d0fbd9cad7e232d68bdf80bb410e201d3b273"
+        }
+      },
+      "input_sha256": "d7a3b45100071784cc7f2971c167f382ede3a87aae6f18d8c8cb45b39c483de6"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.short_delay",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000001,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700000002,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "e406ac2fb10d620a0398d5fb0d27deedcc4cd141cda874ae21d4ef19cc2ce83d",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "e406ac2fb10d620a0398d5fb0d27deedcc4cd141cda874ae21d4ef19cc2ce83d",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a"
+        }
+      },
+      "input_sha256": "66c04f91593df6ac2ff99bfaa03346c4955cb0f35261ed796b42a91279e64b18"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.wrong_construct",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {},
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "20e3b686d0b146e8dd86ec4b385d14fbb60960ca72375188953d885c84f6e2ca",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "20e3b686d0b146e8dd86ec4b385d14fbb60960ca72375188953d885c84f6e2ca"
+        }
+      },
+      "input_sha256": "8fd32c4564d4fd8628a4106497b37e7ecf5eabc944747b8218033bf74c6224e5"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.repeat_id",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "987f90cf5295e596716dcd579a5d02bcdae2e7ec3eae39224c6729fd615e0770",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "987f90cf5295e596716dcd579a5d02bcdae2e7ec3eae39224c6729fd615e0770",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a"
+        }
+      },
+      "input_sha256": "d1fad399f42ee1aa1e4b30ef5d75962bbcaf647b93b469426fdaf463464c3107"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.duplicate_source",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "b13a54daa3e8cba84a21b77968da811455979d2c89a4ed09a0a6f0bb9c09f90f",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "b13a54daa3e8cba84a21b77968da811455979d2c89a4ed09a0a6f0bb9c09f90f"
+        }
+      },
+      "input_sha256": "d7686e105416b178d404db598cfc6964f25d255cb6d7b9844a3debdc9192e5a3"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.unresolved_target",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "MISSING"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "599641983df3ac5a46467f52168ab754355e8f8165f3a8130b9e815067505fac",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "599641983df3ac5a46467f52168ab754355e8f8165f3a8130b9e815067505fac"
+        }
+      },
+      "input_sha256": "205100f8107021ffb4b22a7d1bd21a9a32b75ba6f7535c83d9532f140a54be00"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.wrong_clock",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "OTHER",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "0cffd421c67b20ff3f911bafbd673a59c741a6ae2df2867e7b0c80840fea5731",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "0cffd421c67b20ff3f911bafbd673a59c741a6ae2df2867e7b0c80840fea5731"
+        }
+      },
+      "input_sha256": "699abd7e400893b3fc0f0a11f749712e8989adae0680a0fe77d84de1ed8005b0"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.tampered",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-TRANSFER",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086500,
+            "presentation": {
+              "kind": "SCHEDULE_RECORDS",
+              "request": {
+                "hour": 11,
+                "id": "A2"
+              },
+              "schedule": [
+                {
+                  "hour": 9,
+                  "id": "A1"
+                },
+                {
+                  "hour": 11,
+                  "id": "A2"
+                }
+              ],
+              "target": "A2"
+            },
+            "recorded_at": 1700086501,
+            "response": "TAMPER",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a",
+            "stage": "TRANSFER",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+          "CONFIRM-TRANSFER": "a71513ea7285436a24a7dccbb6c52acbe2277e7a46e4ad285ca163bce6c2b02a"
+        }
+      },
+      "input_sha256": "a58a07f7eff7477545cf82e7a41190a3a945e49469dca9947b49e0e1c8c42940"
+    },
+    {
+      "cq": [
+        "CQ04",
+        "CQ22"
+      ],
+      "id": "CONFIRM.missing_transfer",
+      "input": {
+        "domain": "CONFIRM",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-IMMEDIATE",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000000,
+            "presentation": {
+              "actual_hour": 8,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 8
+            },
+            "recorded_at": 1700000001,
+            "response": "CONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a",
+            "stage": "IMMEDIATE",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "G03-FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "CONFIRM",
+            "generated": false,
+            "hint": false,
+            "id": "CONFIRM-DELAYED",
+            "modality": "TEXT",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086400,
+            "presentation": {
+              "actual_hour": 10,
+              "kind": "DIRECT_TIME",
+              "requested_hour": 9
+            },
+            "recorded_at": 1700086401,
+            "response": "DISCONFIRM",
+            "scoring_version": "S1",
+            "session": "G03-STRUCTURE-CONFIRM",
+            "sha256": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+            "stage": "DELAYED",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "exit": false,
+        "permission": true,
+        "pins": {
+          "CONFIRM-DELAYED": "a38f6e7c21d6a75a684bd5e9f81123b0a91abda8c8fd1458605a176d9dfce0f1",
+          "CONFIRM-IMMEDIATE": "616eda604494ae0fc1e61ba634761561a771c8a39e01edb52133e057589e1d1a"
+        }
+      },
+      "input_sha256": "5b2597e5c1a2bd5061160773f75ed4c681f79ea25a429fb295495a59268dd01c"
+    }
+  ],
+  "registered_head": "cfe5f7b9aa17be325c46dc273b7fe45fd469f32f",
+  "source_pins": {
+    "docs/implementation/v01-current-projection/lifecycle-results.json": "ed7672046e4b8ee9469d132e1b297acbe7a483a63dcd4de5a6baf56a7627e266",
+    "docs/implementation/v01-shopping-cq/results.json": "1782fede5cc4a62693a9bfb7e98d09ef967442bbb4181b7ae15ad2c4fcb4a7e3",
+    "evidence/tasks/V01/V01-FORMAL-01.json": "472dec0a82d0d4f11a6ffb0059e58cd1df5f4182c9790ee3cf03b11c03573b6c"
+  },
+  "status": "INPUT_ONLY_ORACLE_NOT_SEALED"
+}
