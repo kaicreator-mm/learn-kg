@@ -1,0 +1,493 @@
+{
+  "case_count": 30,
+  "cases": [
+    {
+      "actual": "HOLD_PHASE",
+      "after_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "before_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "command": {
+        "event_id": "ZH-E0",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_PHASE",
+      "id": "C2",
+      "observations": 0,
+      "phase": "NOT_CHOSEN",
+      "remaining": 2
+    },
+    {
+      "actual": "HOLD_UNBOUND_COMMAND",
+      "after_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "before_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "command": {
+        "op": "CHOOSE",
+        "selection": "FORCED_STREAK"
+      },
+      "expected": "HOLD_UNBOUND_COMMAND",
+      "id": "C1",
+      "observations": 0,
+      "phase": "NOT_CHOSEN",
+      "remaining": 2
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "7b96608e5419de924fca6b1fa1422b31bafad7d8873543ed804ac3f6cfead78c",
+      "before_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "command": {
+        "op": "DECLINE"
+      },
+      "expected": "COMMITTED",
+      "id": "C10",
+      "observations": 0,
+      "phase": "DECLINED",
+      "remaining": 2
+    },
+    {
+      "actual": "HOLD_PHASE",
+      "after_sha256": "7b96608e5419de924fca6b1fa1422b31bafad7d8873543ed804ac3f6cfead78c",
+      "before_sha256": "7b96608e5419de924fca6b1fa1422b31bafad7d8873543ed804ac3f6cfead78c",
+      "command": {
+        "event_id": "ZH-E0",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_PHASE",
+      "id": "C2",
+      "observations": 0,
+      "phase": "DECLINED",
+      "remaining": 2
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "5ef3b2af591ef7100a3a8df4008f6b4dc7efd131e37bdbd230ba25642cc32504",
+      "before_sha256": "7b96608e5419de924fca6b1fa1422b31bafad7d8873543ed804ac3f6cfead78c",
+      "command": {
+        "op": "CHOOSE",
+        "selection": "ADJUST_CHALLENGE"
+      },
+      "expected": "COMMITTED",
+      "id": "C1",
+      "observations": 0,
+      "phase": "ACTIVE",
+      "remaining": 2
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "before_sha256": "5ef3b2af591ef7100a3a8df4008f6b4dc7efd131e37bdbd230ba25642cc32504",
+      "command": {
+        "event_id": "ZH-E0",
+        "op": "OBSERVE"
+      },
+      "expected": "COMMITTED",
+      "id": "C2",
+      "observations": 1,
+      "phase": "ACTIVE",
+      "remaining": 1
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "after_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "before_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "command": {
+        "event_id": "ZH-E0",
+        "op": "OBSERVE"
+      },
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "C2",
+      "observations": 1,
+      "phase": "ACTIVE",
+      "remaining": 1
+    },
+    {
+      "actual": "HOLD_UNBOUND_COMMAND",
+      "after_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "before_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "command": {
+        "event_id": "ZH-E1",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_UNBOUND_COMMAND",
+      "id": "C2",
+      "observations": 1,
+      "phase": "ACTIVE",
+      "remaining": 1
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "before_sha256": "53806b13350f620323dbc309ba0754cbe6dd3c494c5cae119e2ac664ff0bf462",
+      "command": {
+        "op": "PAUSE"
+      },
+      "expected": "COMMITTED",
+      "id": "C3",
+      "observations": 1,
+      "phase": "PAUSED",
+      "remaining": 1
+    },
+    {
+      "actual": "HOLD_PHASE",
+      "after_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "before_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "command": {
+        "event_id": "ZH-E1",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_PHASE",
+      "id": "C5",
+      "observations": 1,
+      "phase": "PAUSED",
+      "remaining": 1
+    },
+    {
+      "actual": "HOLD_CAS",
+      "after_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "before_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "command": {
+        "op": "RESUME",
+        "selection": "ADJUST_CHALLENGE"
+      },
+      "expected": "HOLD_CAS",
+      "id": "C4",
+      "observations": 1,
+      "phase": "PAUSED",
+      "remaining": 1
+    },
+    {
+      "actual": "INTERRUPTED_BEFORE",
+      "after_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "before_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "command": {
+        "op": "RESUME",
+        "selection": "ADJUST_CHALLENGE"
+      },
+      "expected": "INTERRUPTED_BEFORE",
+      "id": "C4",
+      "observations": 1,
+      "phase": "PAUSED",
+      "remaining": 1
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "b6db122753004c795f6910389d2679299de405f02c110ba9d966a7a95523214b",
+      "before_sha256": "cf956571f925347fe0e50216ef8114047490214a971aea223566f5f6538c8d26",
+      "command": {
+        "op": "RESUME",
+        "selection": "ADJUST_CHALLENGE"
+      },
+      "expected": "COMMITTED",
+      "id": "C4",
+      "observations": 1,
+      "phase": "ACTIVE",
+      "remaining": 1
+    },
+    {
+      "actual": "INTERRUPTED_AFTER",
+      "after_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "before_sha256": "b6db122753004c795f6910389d2679299de405f02c110ba9d966a7a95523214b",
+      "command": {
+        "event_id": "ZH-E1",
+        "op": "OBSERVE"
+      },
+      "expected": "INTERRUPTED_AFTER",
+      "id": "C5",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "expected": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "id": "ACTUAL_PROCESS_RESTART"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "after_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "before_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "command": {
+        "event_id": "ZH-E1",
+        "op": "OBSERVE"
+      },
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "C5",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "HOLD_BUDGET",
+      "after_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "before_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "command": {
+        "event_id": "ZH-E2",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_BUDGET",
+      "id": "C7",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "before_sha256": "49c1307acd09a1c97f1db5d6f84b8c9ed6586fc00e6b9548d3404e39ff42544f",
+      "command": {
+        "op": "PROGRESS"
+      },
+      "expected": "COMMITTED",
+      "id": "C6",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "after_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "before_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "command": {
+        "op": "PROGRESS"
+      },
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "C6",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "HOLD_STATE",
+      "expected": "HOLD_STATE",
+      "id": "TAMPERED_STATE"
+    },
+    {
+      "actual": "HOLD_STATE",
+      "expected": "HOLD_STATE",
+      "id": "TAMPERED_BOOLEAN_STATE"
+    },
+    {
+      "actual": "HOLD_CAS",
+      "after_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "before_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "command": {
+        "op": "EXIT"
+      },
+      "expected": "HOLD_CAS",
+      "id": "C8",
+      "observations": 2,
+      "phase": "ACTIVE",
+      "remaining": 0
+    },
+    {
+      "actual": "STOP_COMMITTED",
+      "after_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "before_sha256": "32b096225dac3eff481f10e21a3395f4f1947dc7596a8a5c3ac1db46faecb352",
+      "command": {
+        "op": "EXIT"
+      },
+      "expected": "STOP_COMMITTED",
+      "id": "C8",
+      "observations": 2,
+      "phase": "EXITED",
+      "remaining": 0
+    },
+    {
+      "actual": "STOP",
+      "after_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "before_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "command": {
+        "op": "RESUME",
+        "selection": "ADJUST_CHALLENGE"
+      },
+      "expected": "STOP",
+      "id": "C9",
+      "observations": 2,
+      "phase": "EXITED",
+      "remaining": 0
+    },
+    {
+      "actual": "STOP",
+      "after_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "before_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "command": {
+        "event_id": "ZH-E2",
+        "op": "OBSERVE"
+      },
+      "expected": "STOP",
+      "id": "C7",
+      "observations": 2,
+      "phase": "EXITED",
+      "remaining": 0
+    },
+    {
+      "actual": "STOP",
+      "after_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "before_sha256": "8f7b27e5d275901374306590ddee88120ac7328d490499d311a7e800dc5d112d",
+      "command": {
+        "op": "CHOOSE",
+        "selection": "REST"
+      },
+      "expected": "STOP",
+      "id": "C11",
+      "observations": 2,
+      "phase": "EXITED",
+      "remaining": 0
+    },
+    {
+      "actual": "COMMITTED",
+      "after_sha256": "4cdf38fa6586137e74daffd0364adb561e461877617f552fba37c5b0fa83aef1",
+      "before_sha256": "ace8b3f433f233691de271a5b3cac8e63e8aeeaa91ea1505982fb6c7e1b9cdc3",
+      "command": {
+        "op": "CHOOSE",
+        "selection": "REST"
+      },
+      "expected": "COMMITTED",
+      "id": "C11",
+      "observations": 0,
+      "phase": "ACTIVE",
+      "remaining": 2
+    },
+    {
+      "actual": "HOLD_SELECTION",
+      "after_sha256": "4cdf38fa6586137e74daffd0364adb561e461877617f552fba37c5b0fa83aef1",
+      "before_sha256": "4cdf38fa6586137e74daffd0364adb561e461877617f552fba37c5b0fa83aef1",
+      "command": {
+        "event_id": "ZH-E0",
+        "op": "OBSERVE"
+      },
+      "expected": "HOLD_SELECTION",
+      "id": "C2",
+      "observations": 0,
+      "phase": "ACTIVE",
+      "remaining": 2
+    },
+    {
+      "actual": "STOP_COMMITTED",
+      "after_sha256": "22e6f0dbd45830c5cc995e4bacb5844fd6670c72a66b5bb469befbecd5542b9d",
+      "before_sha256": "4cdf38fa6586137e74daffd0364adb561e461877617f552fba37c5b0fa83aef1",
+      "command": {
+        "op": "EXIT"
+      },
+      "expected": "STOP_COMMITTED",
+      "id": "C8",
+      "observations": 0,
+      "phase": "EXITED",
+      "remaining": 2
+    },
+    {
+      "actual": "HOLD_STATE",
+      "expected": "HOLD_STATE",
+      "id": "DANGLING_STATE_SYMLINK"
+    }
+  ],
+  "contract_sha256": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+  "final": {
+    "contract_sha256": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+    "history": [
+      "C10",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C8"
+    ],
+    "mastery": "UNKNOWN",
+    "observations": [
+      {
+        "channels": {
+          "channels": {
+            "estimate": {
+              "status": "NOT_ESTIMATED"
+            },
+            "response": {
+              "status": "OBSERVED",
+              "task_version": "T1",
+              "value": "CONFIRM"
+            },
+            "score": {
+              "denominator": 1,
+              "scoring_version": "S1",
+              "status": "SCORED",
+              "value": 0
+            },
+            "self_report": {
+              "reason": "MISSING",
+              "status": "UNKNOWN"
+            }
+          },
+          "combined_mastery": "NOT_INFERRED"
+        },
+        "event_id": "ZH-E0",
+        "event_sha256": "d29a23b2b1853f7fc2a66d03b40fdfbb011b31b3448c4cd039ae7c302346f635",
+        "goal": "H06.CONFIRM.TASK",
+        "score": 0,
+        "scoring_version": "S1",
+        "support": "NONE",
+        "unit": "POINT"
+      },
+      {
+        "channels": {
+          "channels": {
+            "estimate": {
+              "status": "NOT_ESTIMATED"
+            },
+            "response": {
+              "status": "OBSERVED",
+              "task_version": "T1",
+              "value": "CONFIRM"
+            },
+            "score": {
+              "denominator": 1,
+              "scoring_version": "S1",
+              "status": "SCORED",
+              "value": 1
+            },
+            "self_report": {
+              "reason": "MISSING",
+              "status": "UNKNOWN"
+            }
+          },
+          "combined_mastery": "NOT_INFERRED"
+        },
+        "event_id": "ZH-E1",
+        "event_sha256": "ddee1c2fe3e17f1495d8efbe3d5b67e211545d0365f05bfbb702bfe0b4983356",
+        "goal": "H06.CONFIRM.TASK",
+        "score": 1,
+        "scoring_version": "S1",
+        "support": "NONE",
+        "unit": "POINT"
+      }
+    ],
+    "phase": "EXITED",
+    "process_version": "0.1.0-process-candidate-4",
+    "progress": [
+      {
+        "current_event": "ZH-E1",
+        "current_score": 1,
+        "difference": 1,
+        "mastery": "UNKNOWN",
+        "previous_event": "ZH-E0",
+        "previous_score": 0,
+        "scope": "TWO_MATCHED_SYNTHETIC_TASK_SCORES_ONLY"
+      }
+    ],
+    "remaining": 0,
+    "schema": "SYNTHETIC_SESSION_V1",
+    "seen": {
+      "ZH-E0": "95c95f3e5942c3a601e0e18cb06b671355ce900534b09a17b5ed7d70a0307b8f",
+      "ZH-E1": "314d4b48c21e44c38fb6b4d092875acdf5abe7664fd4777ca8e756b8a7768601"
+    },
+    "selection": "ADJUST_CHALLENGE",
+    "session": "FIXTURE-ZH",
+    "source_manifest_sha256": "7e2c3cfdc29f70d715e009fdb06b987c30e2a7432b418b95efa0a04a861f51b3",
+    "subject": "SYNTHETIC-ZH"
+  },
+  "packages": 18,
+  "persistent_sqlite": false,
+  "scope": "All command identities and events are pinned authored fixtures, not actual authenticated learner consent. No publication, empirical learner effect, anti-rollback guarantee, physical power-loss guarantee or persistent SQLite.",
+  "source_lifecycle_sha256": "ed7672046e4b8ee9469d132e1b297acbe7a483a63dcd4de5a6baf56a7627e266",
+  "source_manifest_sha256": "7e2c3cfdc29f70d715e009fdb06b987c30e2a7432b418b95efa0a04a861f51b3",
+  "source_registered_head": "996356965743f70480b4bd827f15ca035f22e1c1",
+  "status": "AUTHOR_DURABLE_SYNTHETIC_WITNESS_ONLY"
+}
