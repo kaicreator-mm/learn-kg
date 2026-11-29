@@ -53,6 +53,13 @@ class RestrictedAdmission:
   self.claimrows={key(x['ref']):x for x in packet['claim_rows']}
   for k,z in self.claimrows.items():
    if dig(self.records[k])!=z['canonical_sha256'] or dig(load_record(im,ref(k)))!=z['sql_payload_sha256']:raise ValueError('CLAIM_PIN')
+  # Scope is frozen as canonical immutable bytes, independently checked
+  # against the exact raw claim. Never expose the packet's mutable objects.
+  self._scope={}
+  for k,z in self.claimrows.items():
+   scope=dict(conditions=z['conditions'],negative_boundary=z['negative_boundary'])
+   if scope!=dict(conditions=self.records[k]['conditions'],negative_boundary=self.records[k]['negative_boundary']):raise ValueError('SCOPE_PIN')
+   self._scope[k]=canonical(scope)
   self.excluded={k for k,z in self.claimrows.items() if z['proposed_review_route']=='EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION'}
   self.excluded.add(key(g['dependent_claim']))
   self.nonactive={k for k,r in self.records.items() if r['status']!='CANDIDATE'}|self.excluded
@@ -107,11 +114,12 @@ class RestrictedAdmission:
   if k in self.tainted:return {'status':'HOLD_POTENTIAL_EXCLUDED_DEPENDENCY'}
   if request['operation']!='EXACT_COMPOSITION_REFERENCE' or r['kind']!='Claim' or (a,k) not in self.pairs:return {'status':'HOLD_NOT_EXPLICITLY_ADMITTED'}
   z=self.claimrows[k]
-  if request['conditions']!=z['conditions'] or request['negative_boundary']!=z['negative_boundary']:return {'status':'HOLD_SCOPE'}
+  scope=json.loads(self._scope[k])
+  if request['conditions']!=scope['conditions'] or request['negative_boundary']!=scope['negative_boundary']:return {'status':'HOLD_SCOPE'}
   sql=load_record(self.im,ref(k))
   if dig(sql)!=z['sql_payload_sha256']:return {'status':'HOLD_SQL_PIN'}
-  return {'status':'RESTRICTED_RESEARCH_REFERENCE_ONLY','ref':ref(k),'consumer':ref(a),'record_sha256':dig(r),'sql_payload_sha256':dig(sql),'statement':sql['statement'],'conditions':z['conditions'],'negative_boundary':z['negative_boundary'],'active_premise_approval':'NOT_GRANTED','condition_satisfaction':'NOT_ESTABLISHED'}
+  return {'status':'RESTRICTED_RESEARCH_REFERENCE_ONLY','ref':ref(k),'consumer':ref(a),'record_sha256':dig(r),'sql_payload_sha256':dig(sql),'statement':sql['statement'],'conditions':scope['conditions'],'negative_boundary':scope['negative_boundary'],'active_premise_approval':'NOT_GRANTED','condition_satisfaction':'NOT_ESTABLISHED'}
  def lineage(self,rr):
   k=key(rr)
   if k not in self.records:return {'status':'HOLD_IDENTITY'}
-  return {'status':'PROVENANCE_ONLY_NOT_PREMISE','ref':rr,'links':[{'target':ref(t),'role':role,'target_status':self.records[t]['status']} for a,p,t,role in self.edges if a==k and role in ('LINEAGE_ONLY','SOURCE_METADATA_ONLY')],'active_premise_approval':'NOT_GRANTED'}
+  return {'status':'PROVENANCE_ONLY_NOT_PREMISE','ref':ref(k),'links':[{'target':ref(t),'role':role,'target_status':self.records[t]['status']} for a,p,t,role in self.edges if a==k and role in ('LINEAGE_ONLY','SOURCE_METADATA_ONLY')],'active_premise_approval':'NOT_GRANTED'}
