@@ -1,0 +1,677 @@
+{
+  "cases": [
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:0"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:1"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:2"
+    },
+    {
+      "actual": "HOLD_EXACT_BINDING",
+      "expected": "HOLD_EXACT_BINDING",
+      "id": "command:stage0:3"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:4"
+    },
+    {
+      "actual": {
+        "execution": "NOT_STARTED",
+        "history": [
+          "choose",
+          "supervise",
+          "clock0"
+        ],
+        "p10": {
+          "remaining": 2,
+          "seen": {},
+          "session": "FIXTURE-ZH",
+          "version": "0.1.0-process-candidate-4"
+        },
+        "pins": {
+          "fixture": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+          "grants": "3fd6bba648551a15d5972c12f4664148a27ca1d3fd94053d622c3dcf1d0f46f8",
+          "p10_contract": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+          "prior_result": "377e3cade57085f821a6b3b67abd3567285f941ae57463303ae65f75396a395e",
+          "single_session": "8cfa5254e7778ae8acd0d1494179ce1c1a8ee5ba3d4c92cb26a5a4469a18f439"
+        },
+        "real_authority": "UNBOUND",
+        "schema": "G03_FIXED_DURABLE_TEXT_RESERVATIONS_V1",
+        "session": {
+          "actual_delivery": "NOT_PERFORMED",
+          "now": 1700000000,
+          "phase": "ACTIVE",
+          "real_authority": "UNBOUND",
+          "revoked": [],
+          "stage_count": 0,
+          "supervision": true,
+          "used": []
+        }
+      },
+      "expected": {
+        "execution": "NOT_STARTED",
+        "history": [
+          "choose",
+          "supervise",
+          "clock0"
+        ],
+        "p10": {
+          "remaining": 2,
+          "seen": {},
+          "session": "FIXTURE-ZH",
+          "version": "0.1.0-process-candidate-4"
+        },
+        "pins": {
+          "fixture": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+          "grants": "3fd6bba648551a15d5972c12f4664148a27ca1d3fd94053d622c3dcf1d0f46f8",
+          "p10_contract": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+          "prior_result": "377e3cade57085f821a6b3b67abd3567285f941ae57463303ae65f75396a395e",
+          "single_session": "8cfa5254e7778ae8acd0d1494179ce1c1a8ee5ba3d4c92cb26a5a4469a18f439"
+        },
+        "real_authority": "UNBOUND",
+        "schema": "G03_FIXED_DURABLE_TEXT_RESERVATIONS_V1",
+        "session": {
+          "actual_delivery": "NOT_PERFORMED",
+          "now": 1700000000,
+          "phase": "ACTIVE",
+          "real_authority": "UNBOUND",
+          "revoked": [],
+          "stage_count": 0,
+          "supervision": true,
+          "used": []
+        }
+      },
+      "id": "before_rename"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "id": "after_rename_budget"
+    },
+    {
+      "actual": {
+        "execution": "NOT_STARTED",
+        "history": [
+          "choose",
+          "supervise",
+          "clock0",
+          "stage0"
+        ],
+        "p10": {
+          "remaining": 1,
+          "seen": {
+            "G03.TEXT.INITIAL": "be7ccb4b5da74a74d0bbe51208900cc73d1f7580beec2494d98d4ef5d810c50e"
+          },
+          "session": "FIXTURE-ZH",
+          "version": "0.1.0-process-candidate-4"
+        },
+        "pins": {
+          "fixture": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+          "grants": "3fd6bba648551a15d5972c12f4664148a27ca1d3fd94053d622c3dcf1d0f46f8",
+          "p10_contract": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+          "prior_result": "377e3cade57085f821a6b3b67abd3567285f941ae57463303ae65f75396a395e",
+          "single_session": "8cfa5254e7778ae8acd0d1494179ce1c1a8ee5ba3d4c92cb26a5a4469a18f439"
+        },
+        "real_authority": "UNBOUND",
+        "schema": "G03_FIXED_DURABLE_TEXT_RESERVATIONS_V1",
+        "session": {
+          "actual_delivery": "NOT_PERFORMED",
+          "now": 1700000000,
+          "phase": "ACTIVE",
+          "real_authority": "UNBOUND",
+          "revoked": [],
+          "stage_count": 1,
+          "supervision": true,
+          "used": [
+            "G03.TEXT.INITIAL"
+          ]
+        }
+      },
+      "expected": {
+        "execution": "NOT_STARTED",
+        "history": [
+          "choose",
+          "supervise",
+          "clock0",
+          "stage0"
+        ],
+        "p10": {
+          "remaining": 1,
+          "seen": {
+            "G03.TEXT.INITIAL": "be7ccb4b5da74a74d0bbe51208900cc73d1f7580beec2494d98d4ef5d810c50e"
+          },
+          "session": "FIXTURE-ZH",
+          "version": "0.1.0-process-candidate-4"
+        },
+        "pins": {
+          "fixture": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+          "grants": "3fd6bba648551a15d5972c12f4664148a27ca1d3fd94053d622c3dcf1d0f46f8",
+          "p10_contract": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+          "prior_result": "377e3cade57085f821a6b3b67abd3567285f941ae57463303ae65f75396a395e",
+          "single_session": "8cfa5254e7778ae8acd0d1494179ce1c1a8ee5ba3d4c92cb26a5a4469a18f439"
+        },
+        "real_authority": "UNBOUND",
+        "schema": "G03_FIXED_DURABLE_TEXT_RESERVATIONS_V1",
+        "session": {
+          "actual_delivery": "NOT_PERFORMED",
+          "now": 1700000000,
+          "phase": "ACTIVE",
+          "real_authority": "UNBOUND",
+          "revoked": [],
+          "stage_count": 1,
+          "supervision": true,
+          "used": [
+            "G03.TEXT.INITIAL"
+          ]
+        }
+      },
+      "id": "fresh_process_restore"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "fresh_process_duplicate"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:pause:9"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:10"
+    },
+    {
+      "actual": "HOLD_SESSION",
+      "expected": "HOLD_SESSION",
+      "id": "command:stage1:11"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:resume:12"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:13"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "id": "feedback_budget"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:15"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:16"
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "id": "all_reserved_budget"
+    },
+    {
+      "actual": "HOLD_CAS",
+      "expected": "HOLD_CAS",
+      "id": "command:finish:18"
+    },
+    {
+      "actual": "PROJECTION_COMMITTED",
+      "expected": "PROJECTION_COMMITTED",
+      "id": "fresh_finish"
+    },
+    {
+      "actual": "a04ade4fae266e89636484a6683f44de7bae286c2d84a403283bf3618c6cf55c",
+      "expected": "a04ade4fae266e89636484a6683f44de7bae286c2d84a403283bf3618c6cf55c",
+      "id": "actual_projection_score"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "fresh_finish_replay"
+    },
+    {
+      "actual": "HOLD_EXISTING",
+      "expected": "HOLD_EXISTING",
+      "id": "no_reinitialize"
+    },
+    {
+      "actual": "HOLD_OUTCOME_PIN",
+      "expected": "HOLD_OUTCOME_PIN",
+      "id": "resealed_outcome"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:24"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:25"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:26"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:27"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:28"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:29"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:30"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:31"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:32"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "revoke_fresh"
+    },
+    {
+      "actual": [
+        "G03.TEXT.INITIAL"
+      ],
+      "expected": [
+        "G03.TEXT.INITIAL"
+      ],
+      "id": "revoke_restore"
+    },
+    {
+      "actual": "HOLD_REVOKED_OR_UNSUPERVISED",
+      "expected": "HOLD_REVOKED_OR_UNSUPERVISED",
+      "id": "revoked_finish"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:36"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:37"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:38"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:39"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:40"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:41"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:42"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:43"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:44"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "expiry_fresh"
+    },
+    {
+      "actual": "HOLD_EXPIRED",
+      "expected": "HOLD_EXPIRED",
+      "id": "expired_finish"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:47"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:48"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:49"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:50"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:51"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:52"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:53"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:54"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:55"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "exit_fresh"
+    },
+    {
+      "actual": "STOP",
+      "expected": "STOP",
+      "id": "exit_finish"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:58"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:59"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:60"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:61"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:62"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:63"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:64"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:65"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:66"
+    },
+    {
+      "actual": "CONSUMED_PENDING_PROJECTION",
+      "expected": "CONSUMED_PENDING_PROJECTION",
+      "id": "before_projection:terminal"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "before_projection:no_retry"
+    },
+    {
+      "actual": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "expected": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "id": "before_projection:no_outcome"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:70"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:71"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:72"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:73"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:74"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:75"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:76"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:77"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:78"
+    },
+    {
+      "actual": "CONSUMED_PENDING_PROJECTION",
+      "expected": "CONSUMED_PENDING_PROJECTION",
+      "id": "after_projection:terminal"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "after_projection:no_retry"
+    },
+    {
+      "actual": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "expected": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "id": "after_projection:no_outcome"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:82"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:83"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:84"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:85"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage0:86"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock1:87"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage1:88"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock2:89"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:stage2:90"
+    },
+    {
+      "actual": "CONSUMED_PENDING_PROJECTION",
+      "expected": "CONSUMED_PENDING_PROJECTION",
+      "id": "after_terminal_rename:terminal"
+    },
+    {
+      "actual": "DUPLICATE_NO_CHANGE",
+      "expected": "DUPLICATE_NO_CHANGE",
+      "id": "after_terminal_rename:no_retry"
+    },
+    {
+      "actual": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "expected": "HOLD_CONSUMED_OUTCOME_UNAVAILABLE",
+      "id": "after_terminal_rename:no_outcome"
+    },
+    {
+      "actual": "INITIALIZED",
+      "expected": "INITIALIZED",
+      "id": "init:94"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:choose:95"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:supervise:96"
+    },
+    {
+      "actual": "COMMITTED",
+      "expected": "COMMITTED",
+      "id": "command:clock0:97"
+    },
+    {
+      "actual": [
+        "COMMITTED",
+        "HOLD_CAS"
+      ],
+      "expected": [
+        "COMMITTED",
+        "HOLD_CAS"
+      ],
+      "id": "concurrent_cas"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "id": "concurrent_budget"
+    },
+    {
+      "actual": "HOLD_STATE",
+      "expected": "HOLD_STATE",
+      "id": "tampered_state"
+    },
+    {
+      "actual": "HOLD_STATE",
+      "expected": "HOLD_STATE",
+      "id": "missing_state"
+    },
+    {
+      "actual": "HOLD_EXISTING",
+      "expected": "HOLD_EXISTING",
+      "id": "no_reset_after_loss"
+    }
+  ],
+  "pins": {
+    "fixture": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+    "grants": "3fd6bba648551a15d5972c12f4664148a27ca1d3fd94053d622c3dcf1d0f46f8",
+    "p10_contract": "890f5cfdba9823f715a5e07b1d445231f7783a62d863d1fda02ea0b37d5ef9fd",
+    "prior_result": "377e3cade57085f821a6b3b67abd3567285f941ae57463303ae65f75396a395e",
+    "single_session": "8cfa5254e7778ae8acd0d1494179ce1c1a8ee5ba3d4c92cb26a5a4469a18f439"
+  },
+  "scope": "Trusted private local storage; actual P10 accounting and exact prior text projection. No authentic authority, actual delivery, persistent SQLite, rollback resistance against deletion of entire directory, physical power-loss, global multi-session admission or retry of consumed projection.",
+  "status": "AUTHOR_DURABLE_FIXED_SYNTHETIC_RESERVATIONS",
+  "total": 103
+}
