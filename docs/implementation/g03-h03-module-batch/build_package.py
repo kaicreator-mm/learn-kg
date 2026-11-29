@@ -47,7 +47,7 @@ def main():
   neg=c['negative'];pr=[prov(p,ptr,'EXACT_PRIOR_SCOPED_REVIEW' if prior else 'AUTHOR_CANDIDATE_PENDING_REVIEW')]
   if not prior:
    sp=H/'source-results.json'
-   zz=load(p)[int(ptr[1:])]
+   zz=load(p)['record'] if ptr=='/record' else load(p)[int(ptr[1:])]
    pr += [prov(sp,'/facts/'+w,'EXACT_SOURCE_LOOKUP_AUTHOR_ANALYSIS_NOT_FULL_SOURCE_SUPPORT') for w in zz['words']]
    if 'UD-ZH-GSDSIMP-R2.16' in source_ids:pr.append(prov(sp,'/corpus','ACTUAL_PINNED_CORPUS_METADATA'))
   if q not in rps:
@@ -89,6 +89,9 @@ def main():
  p=H/'design.json';data=load(p);sr=load(H/'source-results.json')
  ix={r['id']:(i,r) for i,r in enumerate(sr['cases'])}
  for i,z in enumerate(data):
+  active_p,active_ptr=p,'/'+str(i)
+  if z['topic']=='H03.05.03':
+   active_p=H/'idiom-correction.json';active_ptr='/record';z=load(active_p)['record']
   q=z['topic']+'.RQ01';c=dict(id=z['topic']+'.R4.C01',rq=q,statement=z['knowledge']+' 操作规则：'+z['rule'],condition=z['conditions'],negative=z['contrast'],remaining=z['gap'] or 'No further finite requirement predicate proposed; independent review required; no population/rights claim.')
   actual={v:ix[z['topic']+'.'+v] for v in ('FORWARD','REVERSE','INTERVENTION','COUNTEREXAMPLE')} if not z['gap'] else None
   views=dict(forward=z['positive'],reverse='从所给证据回查候选和适用条件：'+z['rule'],intervention='应用规则：'+z['rule'],counterexample=z['contrast'])
@@ -96,7 +99,7 @@ def main():
   if actual:
    views=dict(forward='固定研究词形计数与总词项，计算频率。',reverse='从计数反查所有具有同计数的选定词形。',intervention='换计划词形，仍用固定分母计算。',counterexample='换成句数分母时拒绝。') if z['topic'].endswith('06.01') else dict(forward='精确固定元数据的语料描述。',reverse='按固定语体、选择范围、标注约束反查已核验元数据身份，排除不合条件候选。',intervention='请求发布原文，权利 HOLD。',counterexample='用书面语料推出口语可接受性，拒绝。')
   ids=['UD-ZH-GSDSIMP-R2.16'] if actual else ['CEDICT-20261129']+(['UD-ZH-GSDSIMP-R2.16'] if z['topic'] in ('H03.05.01','H03.06.03','H03.06.04') else [])
-  emit(c,p,'/'+str(i),False,ids,'Source-results.json facts for '+canon(z['words'])+'; author analysis distinct from source fields; exact metadata and locators.',views,actual)
+  emit(c,active_p,active_ptr or '/',False,ids,'Source-results.json facts for '+canon(z['words'])+'; author analysis distinct from source fields; exact metadata and locators.',views,actual)
  assert len(coverage)==52 and sum(z['prior_scoped'] for z in coverage)==30
  assert len({z['requirement'] for z in coverage if z['id'].startswith('H03')})==22
  # Actual local sense pair for the reviewed contextual trade converse, no new relation type.
