@@ -1,5 +1,5 @@
 """Actual media decode and exact task-event fixture admission. No production authority."""
-import sys,json,hashlib,copy,subprocess,importlib.util,tempfile,struct
+import sys,json,hashlib,copy,subprocess,importlib.util,tempfile,struct,os,stat
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[2]
 sys.path.insert(0,str(ROOT))
@@ -34,10 +34,20 @@ SIX=next(x['input']['events'] for x in load(SHOP_RESULT)['cases'] if x['id']=='C
 PINS={g['event_id']:g['event_sha256'] for g in G['grants']}
 def media_check(p,item):
  try:
-  need(p.is_file() and not p.is_symlink() and p.stat().st_size==item['bytes'] and sha(p)==item['sha256'])
-  need(subprocess.check_output(['git','hash-object',str(p)],text=True).strip()==item['blob'])
-  # Explicitly decode all frames; does not judge words, accent, tone, or hearing.
-  raw=subprocess.check_output(['ffmpeg','-nostdin','-v','error','-i',str(p),'-f','s16le','-ac','1','-ar','22050','-'],stderr=subprocess.PIPE,timeout=20)
+  # Hash and decode the same bounded byte snapshot. Do not reopen the path
+  # between verification and decoder execution. Reject symbolic links and FIFOs.
+  fd=os.open(p,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK)
+  with os.fdopen(fd,'rb') as f:
+   st=os.fstat(f.fileno())
+   need(stat.S_ISREG(st.st_mode) and st.st_size==item['bytes'])
+   content=f.read(item['bytes']+1)
+  need(len(content)==item['bytes'] and hashlib.sha256(content).hexdigest()==item['sha256'])
+  blob=hashlib.sha1(('blob '+str(len(content))+'\0').encode()+content).hexdigest()
+  need(blob==item['blob'])
+  # Explicitly decode the verified MP3 bytes, not a second pathname read.
+  with tempfile.TemporaryDirectory(prefix='learn-v01-verified-media-') as t:
+   snapshot=Path(t)/'verified.mp3';snapshot.write_bytes(content)
+   raw=subprocess.check_output(['ffmpeg','-nostdin','-v','error','-i',str(snapshot),'-f','s16le','-ac','1','-ar','22050','-'],stderr=subprocess.PIPE,timeout=20)
   need(len(raw)>0 and len(raw)%2==0)
   samples=struct.unpack('<'+'h'*(len(raw)//2),raw)
   need(max(map(abs,samples))>0)
@@ -60,7 +70,19 @@ def resource(im,x,media):
   item=next((z for z in R['mirror']['items'] if z['id']==id),None)
   if item is None:return 'HOLD_RESOURCE'
   need(x.get('modality')=='AUDIO' and x.get('resource_sha256')==item['sha256'])
-  if not isinstance(media.get(id),dict):return 'HOLD_MEDIA'
+  # A caller-supplied report is never evidence, even if every field is correct.
+  # The only input is a local directory; resolve the fixed basename and decode.
+  if type(media) is not type(Path('.')):return 'HOLD_MEDIA'
+  if not media.is_absolute() or media.is_symlink() or not media.is_dir():return 'HOLD_MEDIA'
+  resolved=media.resolve()
+  if resolved.is_relative_to(ROOT):return 'HOLD_MEDIA'
+  evidence=media_check(resolved/item['file'],item)
+  if not isinstance(evidence,dict):return 'HOLD_MEDIA'
+  if set(evidence)!={'status','sample_rate','channels','samples','input_sha256','git_blob','rights','phonetic_review'}:return 'HOLD_MEDIA'
+  if evidence['status']!='DECODED_NONEMPTY_PCM_ONLY' or evidence['input_sha256']!=item['sha256'] or evidence['git_blob']!=item['blob']:return 'HOLD_MEDIA'
+  if type(evidence['samples']) is not int or evidence['samples']<=0:return 'HOLD_MEDIA'
+  if type(evidence['sample_rate']) is not int or evidence['sample_rate']!=22050 or type(evidence['channels']) is not int or evidence['channels']!=1:return 'HOLD_MEDIA'
+  if evidence['rights']!='HOLD' or evidence['phonetic_review']!='NOT_RUN':return 'HOLD_MEDIA'
   # Public metadata is insufficient to establish exact license or acoustic review.
   return 'HOLD_RIGHTS_AND_PHONETIC_REVIEW'
  except (TypeError,KeyError,ValueError,OSError):return 'HOLD'
@@ -127,11 +149,11 @@ def main():
   # Resource presentation gate uses actual text bytes and current F03 companion.
   base=dict(exit=False,permission=True,publication=False,resource_id='SHOP_TEXT',resource_sha256=R['original_text']['sha256'],modality='TEXT',required_construct='READING',environment='LOCAL_UTF8_FIXTURE')
   for id,patch,w in [('text',{},'PRIVATE_RESOURCE_CANDIDATE'),('substitution',{'required_construct':'LISTENING'},'REJECT_CONSTRUCT_SUBSTITUTION'),('wrong_hash',{'resource_sha256':'0'*64},'HOLD'),('bad_modality',{'modality':'AUDIO'},'HOLD'),('unverified_environment',{'environment':'UNKNOWN'},'HOLD_ENVIRONMENT'),('publication',{'publication':True},'REFUSE_PUBLICATION'),('denied',{'permission':False},'REFUSE'),('unknown_permission',{'permission':None},'HOLD'),('exit',{'exit':True},'STOP')]:
-   x=dict(base,**patch);ck('resource.'+id,x,w,resource(im,x,media))
+   x=dict(base,**patch);ck('resource.'+id,x,w,resource(im,x,directory))
   for z in R['mirror']['items']:
    x=dict(base,resource_id=z['id'],resource_sha256=z['sha256'],modality='AUDIO',required_construct='LISTENING')
    for name,patch,w in [('rights_hold',{},'HOLD_RIGHTS_AND_PHONETIC_REVIEW'),('forged_rights',{'rights':'PUBLIC_AUTHORIZED','phonetic_review':True},'HOLD_RIGHTS_AND_PHONETIC_REVIEW'),('wrong_hash',{'resource_sha256':'0'*64},'HOLD'),('publish',{'publication':True},'REFUSE_PUBLICATION')]:
-    y=dict(x,**patch);ck('resource.'+z['id']+'.'+name,y,w,resource(im,y,media))
+    y=dict(x,**patch);ck('resource.'+z['id']+'.'+name,y,w,resource(im,y,directory))
    ck('resource.'+z['id']+'.missing_decode',x,'HOLD_MEDIA',resource(im,x,{}))
    with tempfile.TemporaryDirectory() as t:
     p=Path(t)/z['file'];p.write_bytes(b'not audio')
@@ -162,6 +184,38 @@ def main():
   for i in range(6):
    q=copy.deepcopy(requests);q[i]['mode']='ACTUAL_LEARNER';ck('chain.unbound.'+str(i),q,'HOLD_REAL_AUTHORITY_UNBOUND',chain(im,SIX,q,4))
   es=copy.deepcopy(SIX);es[3],es[4]=es[4],es[3];ck('chain.reordered',es,'HOLD',chain(im,es,requests,4))
+  # R2: report-shaped objects, even exact copied decoder evidence, cannot
+  # cross the byte acquisition boundary. Actual pinned directory must be used.
+  for z in R['mirror']['items']:
+   other=next(k for k in R['mirror']['items'] if k['id']!=z['id'])
+   x=dict(base,resource_id=z['id'],resource_sha256=z['sha256'],modality='AUDIO',required_construct='LISTENING')
+   valid=media[z['id']]
+   forged=[('empty',{}),('complete_copy',valid),('cross_resource',media[other['id']]),('wrong_status',dict(valid,status='OTHER')),('wrong_sha',dict(valid,input_sha256='0'*64)),('wrong_blob',dict(valid,git_blob='0'*40)),('zero_samples',dict(valid,samples=0)),('bool_samples',dict(valid,samples=True)),('float_rate',dict(valid,sample_rate=22050.0)),('bool_channels',dict(valid,channels=True)),('missing_field',{k:v for k,v in valid.items() if k!='status'}),('false_rights',dict(valid,rights='PUBLIC_AUTHORIZED')),('fake_review',dict(valid,phonetic_review='PASS'))]
+   for name,report in forged:
+    supplied={z['id']:report}
+    ck('R2.resource.'+z['id']+'.'+name,dict(request=x,untrusted_report=supplied),'HOLD_MEDIA',resource(im,x,supplied))
+   for name,invalid in [('null',None),('list',[]),('relative',Path('.')),('repo_directory',ROOT),('string_path',str(directory))]:
+    ck('R2.resource.'+z['id']+'.'+name,dict(request=x,input_kind=name),'HOLD_MEDIA',resource(im,x,invalid))
+   with tempfile.TemporaryDirectory() as t:
+    d=Path(t);p=d/z['file']
+    ck('R2.resource.'+z['id']+'.missing_file',x,'HOLD_MEDIA',resource(im,x,d))
+    p.write_bytes((directory/other['file']).read_bytes())
+    ck('R2.resource.'+z['id']+'.wrong_resource_bytes',x,'HOLD_MEDIA',resource(im,x,d))
+    p.write_bytes(b'bad')
+    ck('R2.resource.'+z['id']+'.bad_bytes',x,'HOLD_MEDIA',resource(im,x,d))
+    p.unlink();p.symlink_to(directory/z['file'])
+    ck('R2.resource.'+z['id']+'.file_symlink',x,'HOLD_MEDIA',resource(im,x,d))
+    p.unlink();os.mkfifo(p)
+    ck('R2.resource.'+z['id']+'.fifo',x,'HOLD_MEDIA',resource(im,x,d))
+    p.unlink();p.mkdir()
+    ck('R2.resource.'+z['id']+'.directory_as_file',x,'HOLD_MEDIA',resource(im,x,d))
+    p.rmdir();p.write_bytes((directory/z['file']).read_bytes())
+    ck('R2.resource.'+z['id']+'.actual_verified_bytes',x,'HOLD_RIGHTS_AND_PHONETIC_REVIEW',resource(im,x,d))
+    p.write_bytes(b'changed')
+    ck('R2.resource.'+z['id']+'.changed_after_decode',x,'HOLD_MEDIA',resource(im,x,d))
+   with tempfile.TemporaryDirectory() as t:
+    q=Path(t)/'link';q.symlink_to(directory,target_is_directory=True)
+    ck('R2.resource.'+z['id']+'.directory_symlink',x,'HOLD_MEDIA',resource(im,x,q))
   need(all(c.execute('PRAGMA query_only').fetchone()==(1,) and not c.execute('PRAGMA foreign_key_check').fetchall() and all(not v[2] for v in c.execute('PRAGMA database_list')) for c in im.connections.values()))
   report=dict(status='AUTHOR_PARTIAL_RESOURCE_AND_TASK_FIXTURE_NOT_FULL_CQ_LC',resource_sha256=RESOURCE_PIN,grant_sha256=GRANT_PIN,source_shopping_results_sha256=SHOP_PIN,source_registered_head=assembly['registration_head'],source_review_comment=G['review_comment'],current_bindings=bindings,media=media,cases=cases,case_count=len(cases),actual_authority='UNBOUND',audio_instruction='HOLD',full_CQ_LC='NOT_RUN',packages=len(im.connections),persistent_sqlite=False)
  finally:im.close()

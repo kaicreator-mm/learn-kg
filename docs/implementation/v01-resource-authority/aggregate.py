@@ -36,7 +36,7 @@ def main():
  a=load(parent/'v01-shopping-cq/coverage.json');b=load(parent/'v01-durable-cq/coverage.json')
  x=load(parent/'v01-cq-model-evidence/coverage.json');req=load(ROOT/'docs/drafts/s01/cq-lifecycle-fixture-requirements.json')['items']
  rr=load(HERE/'results.json');dr=load(HERE/'draft-results.json')
- assert rr['case_count']==137 and dr['case_count']==52 and dr['draft_count']==16
+ assert rr['case_count']==191 and dr['case_count']==52 and dr['draft_count']==16
  assert all(c['actual']==c['expected'] for q in (rr,dr) for c in q['cases'])
  assert all(len(d['entries'])==26 and sum(e['lc_id'] is not None for e in d['entries'])==12 for d in (a,b,x))
  assert all(e['full_disposition']=='NOT_RUN_FULL_CQ_LC' for d in (a,b,x) for e in d['entries'])
@@ -67,7 +67,7 @@ def main():
  'CQ24':'Guarded local research pointer proposal and rollback accepted; actual approval/review and effect evaluation unbound.',
  'CQ25':'Two exact subject routes with audited no unrelated subject open accepted; full cross-subject CQ oracle pending.',
  'CQ26':'Exact current public closure, source pins and rollback accepted; full publication/rights and final verification gate pending.'}
- new={'CQ08':('draft-results.json',[c['id'] for c in dr['cases']]),'CQ17':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('resource.','media.'))]),'CQ18':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('authority.','chain.'))]),'CQ21':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('authority.','F07.'))]),'CQ13':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith('F07.')])}
+ new={'CQ08':('draft-results.json',[c['id'] for c in dr['cases']]),'CQ17':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('resource.','media.','R2.resource.'))]),'CQ18':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('authority.','chain.'))]),'CQ21':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith(('authority.','F07.'))]),'CQ13':('results.json',[c['id'] for c in rr['cases'] if c['id'].startswith('F07.')])}
  entries=[]
  for r,m,s,t in zip(req,x['entries'],a['entries'],b['entries']):
   assert r['id']==m['id']==s['id']==t['id'] and r['lc_id']==m['lc_id']==s['lc_id']==t['lc_id']
