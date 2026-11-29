@@ -1,0 +1,1664 @@
+{
+  "G03": "NOT_GRANTED",
+  "cases": [
+    {
+      "actual": {
+        "A05": {
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FULL.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "general_transfer": "UNKNOWN",
+          "goal": "SHOPPING_WRITTEN_TRANSACTION",
+          "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+          "mastery": "UNKNOWN",
+          "observations": {
+            "DELAYED": "CORRECT",
+            "IMMEDIATE": "CORRECT",
+            "NOVEL": "CORRECT"
+          },
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          }
+        },
+        "F08": {
+          "general_transfer": "UNKNOWN",
+          "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+          "mastery": "UNKNOWN",
+          "observations": {
+            "DELAYED": "CORRECT",
+            "IMMEDIATE": "CORRECT",
+            "NOVEL": "CORRECT"
+          }
+        },
+        "P09": {
+          "clock_source_id": "G03-FIXTURE-UTC",
+          "computed_delay_seconds": 86400,
+          "computed_recording_order_valid": true,
+          "computed_same_learner_identity": true,
+          "computed_timestamp_order_valid": true,
+          "criteria": {
+            "DELAYED": true,
+            "IMMEDIATE": true,
+            "TRANSFER": true
+          },
+          "delayed_subject_id": "SYNTHETIC-ZH",
+          "immediate_subject_id": "SYNTHETIC-ZH",
+          "learner_identity_binding": {
+            "identity_version": "V1",
+            "kind": "LEARNER_SUBJECT",
+            "subject_id": "SYNTHETIC-ZH"
+          },
+          "minimum_delay_seconds": 86400,
+          "recording_clock_source_id": "G03-FIXTURE-UTC",
+          "recording_time_basis": "UTC_EPOCH_SECONDS",
+          "recording_time_unit": "SECOND",
+          "status": "THREE_TASK_OBSERVATIONS_ONLY",
+          "time_basis": "UTC_EPOCH_SECONDS",
+          "time_unit": "SECOND",
+          "transfer_subject_id": "SYNTHETIC-ZH"
+        },
+        "actual_transfer": "UNKNOWN",
+        "current_compositions": {
+          "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+          "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+        },
+        "mastery": "UNKNOWN",
+        "prerequisite": {
+          "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+          "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+          "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+          "target": "T2"
+        },
+        "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+        "scores": [
+          {
+            "criterion_met": true,
+            "derived_record_join": null,
+            "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "family": "DIRECT_ROLE",
+            "key": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "score": 3,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 1
+            },
+            "stage": "IMMEDIATE"
+          },
+          {
+            "criterion_met": true,
+            "derived_record_join": null,
+            "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "family": "DIRECT_ROLE",
+            "key": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "score": 3,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 1
+            },
+            "stage": "DELAYED"
+          },
+          {
+            "criterion_met": true,
+            "derived_record_join": {
+              "giver": "摊主",
+              "item": "笔记本",
+              "payer": "学生",
+              "proposal_matches": false,
+              "target": "T2"
+            },
+            "event_sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+            "family": "TRANSACTION_RECORDS",
+            "key": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "score": 3,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 1
+            },
+            "stage": "TRANSFER"
+          }
+        ],
+        "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+      },
+      "checks": [
+        {
+          "actual": {
+            "A05": {
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.FULL.SKILL",
+                "version": "0.1.0-shopping-candidate-1"
+              },
+              "general_transfer": "UNKNOWN",
+              "goal": "SHOPPING_WRITTEN_TRANSACTION",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "CORRECT"
+              },
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.TASK",
+                "version": "0.1.0-shopping-candidate-1"
+              }
+            },
+            "F08": {
+              "general_transfer": "UNKNOWN",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "CORRECT"
+              }
+            },
+            "P09": {
+              "clock_source_id": "G03-FIXTURE-UTC",
+              "computed_delay_seconds": 86400,
+              "computed_recording_order_valid": true,
+              "computed_same_learner_identity": true,
+              "computed_timestamp_order_valid": true,
+              "criteria": {
+                "DELAYED": true,
+                "IMMEDIATE": true,
+                "TRANSFER": true
+              },
+              "delayed_subject_id": "SYNTHETIC-ZH",
+              "immediate_subject_id": "SYNTHETIC-ZH",
+              "learner_identity_binding": {
+                "identity_version": "V1",
+                "kind": "LEARNER_SUBJECT",
+                "subject_id": "SYNTHETIC-ZH"
+              },
+              "minimum_delay_seconds": 86400,
+              "recording_clock_source_id": "G03-FIXTURE-UTC",
+              "recording_time_basis": "UTC_EPOCH_SECONDS",
+              "recording_time_unit": "SECOND",
+              "status": "THREE_TASK_OBSERVATIONS_ONLY",
+              "time_basis": "UTC_EPOCH_SECONDS",
+              "time_unit": "SECOND",
+              "transfer_subject_id": "SYNTHETIC-ZH"
+            },
+            "actual_transfer": "UNKNOWN",
+            "current_compositions": {
+              "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+              "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+            },
+            "mastery": "UNKNOWN",
+            "prerequisite": {
+              "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+              "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+              "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+              "target": "T2"
+            },
+            "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+            "scores": [
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "response": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "IMMEDIATE"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "DELAYED"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": {
+                  "giver": "摊主",
+                  "item": "笔记本",
+                  "payer": "学生",
+                  "proposal_matches": false,
+                  "target": "T2"
+                },
+                "event_sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+                "family": "TRANSACTION_RECORDS",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "TRANSFER"
+              }
+            ],
+            "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+          },
+          "expected": {
+            "A05": {
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.FULL.SKILL",
+                "version": "0.1.0-shopping-candidate-1"
+              },
+              "general_transfer": "UNKNOWN",
+              "goal": "SHOPPING_WRITTEN_TRANSACTION",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "CORRECT"
+              },
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.TASK",
+                "version": "0.1.0-shopping-candidate-1"
+              }
+            },
+            "F08": {
+              "general_transfer": "UNKNOWN",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "CORRECT"
+              }
+            },
+            "P09": {
+              "clock_source_id": "G03-FIXTURE-UTC",
+              "computed_delay_seconds": 86400,
+              "computed_recording_order_valid": true,
+              "computed_same_learner_identity": true,
+              "computed_timestamp_order_valid": true,
+              "criteria": {
+                "DELAYED": true,
+                "IMMEDIATE": true,
+                "TRANSFER": true
+              },
+              "delayed_subject_id": "SYNTHETIC-ZH",
+              "immediate_subject_id": "SYNTHETIC-ZH",
+              "learner_identity_binding": {
+                "identity_version": "V1",
+                "kind": "LEARNER_SUBJECT",
+                "subject_id": "SYNTHETIC-ZH"
+              },
+              "minimum_delay_seconds": 86400,
+              "recording_clock_source_id": "G03-FIXTURE-UTC",
+              "recording_time_basis": "UTC_EPOCH_SECONDS",
+              "recording_time_unit": "SECOND",
+              "status": "THREE_TASK_OBSERVATIONS_ONLY",
+              "time_basis": "UTC_EPOCH_SECONDS",
+              "time_unit": "SECOND",
+              "transfer_subject_id": "SYNTHETIC-ZH"
+            },
+            "actual_transfer": "UNKNOWN",
+            "current_compositions": {
+              "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+              "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+            },
+            "mastery": "UNKNOWN",
+            "prerequisite": {
+              "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+              "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+              "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+              "target": "T2"
+            },
+            "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+            "scores": [
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "response": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "IMMEDIATE"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "DELAYED"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": {
+                  "giver": "摊主",
+                  "item": "笔记本",
+                  "payer": "学生",
+                  "proposal_matches": false,
+                  "target": "T2"
+                },
+                "event_sha256": "bb53e974b288229f37350c9e282a20e7dc2e92aab80c777e262635636cbf6f43",
+                "family": "TRANSACTION_RECORDS",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "TRANSFER"
+              }
+            ],
+            "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+          },
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.positive",
+      "input_sha256": "a57b49567b5a378ca099e8440acb58e7c22fdf03c4531cd31c749dc4f58b7288",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A05": {
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.FULL.SKILL",
+            "version": "0.1.0-shopping-candidate-1"
+          },
+          "general_transfer": "UNKNOWN",
+          "goal": "SHOPPING_WRITTEN_TRANSACTION",
+          "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+          "mastery": "UNKNOWN",
+          "observations": {
+            "DELAYED": "CORRECT",
+            "IMMEDIATE": "CORRECT",
+            "NOVEL": "INCORRECT"
+          },
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.SHOP.TASK",
+            "version": "0.1.0-shopping-candidate-1"
+          }
+        },
+        "F08": {
+          "general_transfer": "UNKNOWN",
+          "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+          "mastery": "UNKNOWN",
+          "observations": {
+            "DELAYED": "CORRECT",
+            "IMMEDIATE": "CORRECT",
+            "NOVEL": "INCORRECT"
+          }
+        },
+        "P09": {
+          "clock_source_id": "G03-FIXTURE-UTC",
+          "computed_delay_seconds": 86400,
+          "computed_recording_order_valid": true,
+          "computed_same_learner_identity": true,
+          "computed_timestamp_order_valid": true,
+          "criteria": {
+            "DELAYED": true,
+            "IMMEDIATE": true,
+            "TRANSFER": false
+          },
+          "delayed_subject_id": "SYNTHETIC-ZH",
+          "immediate_subject_id": "SYNTHETIC-ZH",
+          "learner_identity_binding": {
+            "identity_version": "V1",
+            "kind": "LEARNER_SUBJECT",
+            "subject_id": "SYNTHETIC-ZH"
+          },
+          "minimum_delay_seconds": 86400,
+          "recording_clock_source_id": "G03-FIXTURE-UTC",
+          "recording_time_basis": "UTC_EPOCH_SECONDS",
+          "recording_time_unit": "SECOND",
+          "status": "THREE_TASK_OBSERVATIONS_ONLY",
+          "time_basis": "UTC_EPOCH_SECONDS",
+          "time_unit": "SECOND",
+          "transfer_subject_id": "SYNTHETIC-ZH"
+        },
+        "actual_transfer": "UNKNOWN",
+        "current_compositions": {
+          "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+          "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+        },
+        "mastery": "UNKNOWN",
+        "prerequisite": {
+          "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+          "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+          "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+          "target": "T2"
+        },
+        "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+        "scores": [
+          {
+            "criterion_met": true,
+            "derived_record_join": null,
+            "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+            "family": "DIRECT_ROLE",
+            "key": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "response": {
+              "confirm": "确认",
+              "item": "伞",
+              "verb": "买"
+            },
+            "score": 3,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 1
+            },
+            "stage": "IMMEDIATE"
+          },
+          {
+            "criterion_met": true,
+            "derived_record_join": null,
+            "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+            "family": "DIRECT_ROLE",
+            "key": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "response": {
+              "confirm": "纠正",
+              "item": "地图",
+              "verb": "卖"
+            },
+            "score": 3,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 1
+            },
+            "stage": "DELAYED"
+          },
+          {
+            "criterion_met": false,
+            "derived_record_join": {
+              "giver": "摊主",
+              "item": "笔记本",
+              "payer": "学生",
+              "proposal_matches": false,
+              "target": "T2"
+            },
+            "event_sha256": "e17c861ad167368472fc74eda35840f13d041d4df3e7d0976f893e9cbc83fdc7",
+            "family": "TRANSACTION_RECORDS",
+            "key": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "卖"
+            },
+            "response": {
+              "confirm": "纠正",
+              "item": "笔记本",
+              "verb": "买"
+            },
+            "score": 2,
+            "slots": {
+              "confirm": 1,
+              "item": 1,
+              "verb": 0
+            },
+            "stage": "TRANSFER"
+          }
+        ],
+        "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+      },
+      "checks": [
+        {
+          "actual": {
+            "A05": {
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.FULL.SKILL",
+                "version": "0.1.0-shopping-candidate-1"
+              },
+              "general_transfer": "UNKNOWN",
+              "goal": "SHOPPING_WRITTEN_TRANSACTION",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "INCORRECT"
+              },
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.TASK",
+                "version": "0.1.0-shopping-candidate-1"
+              }
+            },
+            "F08": {
+              "general_transfer": "UNKNOWN",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "INCORRECT"
+              }
+            },
+            "P09": {
+              "clock_source_id": "G03-FIXTURE-UTC",
+              "computed_delay_seconds": 86400,
+              "computed_recording_order_valid": true,
+              "computed_same_learner_identity": true,
+              "computed_timestamp_order_valid": true,
+              "criteria": {
+                "DELAYED": true,
+                "IMMEDIATE": true,
+                "TRANSFER": false
+              },
+              "delayed_subject_id": "SYNTHETIC-ZH",
+              "immediate_subject_id": "SYNTHETIC-ZH",
+              "learner_identity_binding": {
+                "identity_version": "V1",
+                "kind": "LEARNER_SUBJECT",
+                "subject_id": "SYNTHETIC-ZH"
+              },
+              "minimum_delay_seconds": 86400,
+              "recording_clock_source_id": "G03-FIXTURE-UTC",
+              "recording_time_basis": "UTC_EPOCH_SECONDS",
+              "recording_time_unit": "SECOND",
+              "status": "THREE_TASK_OBSERVATIONS_ONLY",
+              "time_basis": "UTC_EPOCH_SECONDS",
+              "time_unit": "SECOND",
+              "transfer_subject_id": "SYNTHETIC-ZH"
+            },
+            "actual_transfer": "UNKNOWN",
+            "current_compositions": {
+              "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+              "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+            },
+            "mastery": "UNKNOWN",
+            "prerequisite": {
+              "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+              "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+              "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+              "target": "T2"
+            },
+            "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+            "scores": [
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "response": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "IMMEDIATE"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "DELAYED"
+              },
+              {
+                "criterion_met": false,
+                "derived_record_join": {
+                  "giver": "摊主",
+                  "item": "笔记本",
+                  "payer": "学生",
+                  "proposal_matches": false,
+                  "target": "T2"
+                },
+                "event_sha256": "e17c861ad167368472fc74eda35840f13d041d4df3e7d0976f893e9cbc83fdc7",
+                "family": "TRANSACTION_RECORDS",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "买"
+                },
+                "score": 2,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 0
+                },
+                "stage": "TRANSFER"
+              }
+            ],
+            "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+          },
+          "expected": {
+            "A05": {
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.FULL.SKILL",
+                "version": "0.1.0-shopping-candidate-1"
+              },
+              "general_transfer": "UNKNOWN",
+              "goal": "SHOPPING_WRITTEN_TRANSACTION",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "INCORRECT"
+              },
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.SHOP.TASK",
+                "version": "0.1.0-shopping-candidate-1"
+              }
+            },
+            "F08": {
+              "general_transfer": "UNKNOWN",
+              "implementation": "SUPPLEMENTARY_FIXED_SHOPPING_F08",
+              "mastery": "UNKNOWN",
+              "observations": {
+                "DELAYED": "CORRECT",
+                "IMMEDIATE": "CORRECT",
+                "NOVEL": "INCORRECT"
+              }
+            },
+            "P09": {
+              "clock_source_id": "G03-FIXTURE-UTC",
+              "computed_delay_seconds": 86400,
+              "computed_recording_order_valid": true,
+              "computed_same_learner_identity": true,
+              "computed_timestamp_order_valid": true,
+              "criteria": {
+                "DELAYED": true,
+                "IMMEDIATE": true,
+                "TRANSFER": false
+              },
+              "delayed_subject_id": "SYNTHETIC-ZH",
+              "immediate_subject_id": "SYNTHETIC-ZH",
+              "learner_identity_binding": {
+                "identity_version": "V1",
+                "kind": "LEARNER_SUBJECT",
+                "subject_id": "SYNTHETIC-ZH"
+              },
+              "minimum_delay_seconds": 86400,
+              "recording_clock_source_id": "G03-FIXTURE-UTC",
+              "recording_time_basis": "UTC_EPOCH_SECONDS",
+              "recording_time_unit": "SECOND",
+              "status": "THREE_TASK_OBSERVATIONS_ONLY",
+              "time_basis": "UTC_EPOCH_SECONDS",
+              "time_unit": "SECOND",
+              "transfer_subject_id": "SYNTHETIC-ZH"
+            },
+            "actual_transfer": "UNKNOWN",
+            "current_compositions": {
+              "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+              "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+            },
+            "mastery": "UNKNOWN",
+            "prerequisite": {
+              "event_sha256": "0de9c0c9b19fa760645d5d1c79ee2cc367205fd4ef317f651e0e75b354560f03",
+              "source_sha256": "3e714a8ab1fff4d6548fba429b65610383bb76d587d30daa1f7ef520936abebc",
+              "status": "SYNTHETIC_RECORD_JOIN_CHECK_MATCHED",
+              "target": "T2"
+            },
+            "scope": "FIXED_COMPOSITE_WRITTEN_TASK_NOT_PSYCHOMETRIC_EQUIVALENCE",
+            "scores": [
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "073290767a3fe3865b2068dc38b6027ed346f2a9ef8a32ee1387cea78a33446a",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "response": {
+                  "confirm": "确认",
+                  "item": "伞",
+                  "verb": "买"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "IMMEDIATE"
+              },
+              {
+                "criterion_met": true,
+                "derived_record_join": null,
+                "event_sha256": "078f75fe6388b7b5729741ddb080b6841d434eb7c16c9f1b150b33d9c11faa82",
+                "family": "DIRECT_ROLE",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "地图",
+                  "verb": "卖"
+                },
+                "score": 3,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 1
+                },
+                "stage": "DELAYED"
+              },
+              {
+                "criterion_met": false,
+                "derived_record_join": {
+                  "giver": "摊主",
+                  "item": "笔记本",
+                  "payer": "学生",
+                  "proposal_matches": false,
+                  "target": "T2"
+                },
+                "event_sha256": "e17c861ad167368472fc74eda35840f13d041d4df3e7d0976f893e9cbc83fdc7",
+                "family": "TRANSACTION_RECORDS",
+                "key": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "卖"
+                },
+                "response": {
+                  "confirm": "纠正",
+                  "item": "笔记本",
+                  "verb": "买"
+                },
+                "score": 2,
+                "slots": {
+                  "confirm": 1,
+                  "item": 1,
+                  "verb": 0
+                },
+                "stage": "TRANSFER"
+              }
+            ],
+            "status": "THREE_OBSERVATIONS_TWO_STRUCTURAL_FAMILIES"
+          },
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.wrong_response",
+      "input_sha256": "4acc8e6ec19415bc9cf51f6e3840fd391b26c9b3ec45c14e0d349282a1298f92",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_target",
+      "input_sha256": "6768ac28a5f0447405ca63b414dbca9cc853bdb6c9f761306ee8d74a6bb7c4b0",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_payment_from",
+      "input_sha256": "3900ee87c88f4ddc0f192a2ede0fc271e11c3255ac2b4a5274e385e9e6c11933",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_item",
+      "input_sha256": "50442394c561159aa33d522922a182ad433c7d8502933134f2ba716ed36fbedb",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_source_sha256",
+      "input_sha256": "36a24014eae8098e8fe9085bcc2d4fb7f0d795b548f476209732e0762befc802",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_hint",
+      "input_sha256": "5384bb095e75ccd82fff8b726893d26e3b41a4f80405d536b2a23d82fed3f8aa",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_generated",
+      "input_sha256": "7f3395be933dfc7ef8a3ae9a681be41480a6b455f09d550d21135581d7d0b9c5",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_subject",
+      "input_sha256": "b23e8148d9f42aefe16d4aeb37a54ec52420c47b42016b6bb4684781fbf6b999",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_clock",
+      "input_sha256": "9e121b6f0eb9043962e233b35e8438860aa8d0906c8d6e7069e77caa1173c959",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_observed_at",
+      "input_sha256": "dee9bb8c4f5d43b420a30932d5bc2cd36de7d474dc5ba716b9b674fbc4a210d0",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.prerequisite_missing",
+      "input_sha256": "fbfe610a5cd1ebc156890d21e8559c2fdc773c0609bb9e786a80c65bbe2ccb2c",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.wrong_goal",
+      "input_sha256": "136b8899faeabb728b23535b3fa88a84842a248941f5976e4c3ad723894d31aa",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.bad_pin",
+      "input_sha256": "97ec506b62309e3e5ff6ea910e8f15b41dbf9f0c37a9c18574be2090dbd44392",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "SHOP.assisted",
+      "input_sha256": "cc668d5738b755425d29e77b5cea75432662bf0becb2feecffdd1c921d94d819",
+      "passed": true
+    },
+    {
+      "actual": {
+        "A06": "PRIVATE_DRAFT_REVIEW_ONLY",
+        "P07": "SUGGEST_ADJUST_CHALLENGE",
+        "actual_delivery": "NOT_PERFORMED",
+        "current_compositions": {
+          "A02": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+          "A06": "ae8cb7c49f28455432097cc617f7be031cdacd618911ca5ba42b00dd152f8370",
+          "A07": "d3663ec473cbc67895b96fd98d045b0eb04421ba116b3ab5c5f42f886623a2b0",
+          "F03": "4d78023a45b44499ba7431f2100d7c215eaa314b587494dab3c0f9f738d8fac0",
+          "F04": "dcc4159259834b9fec44cd5a697ad730b89c6f62390da8273d0574308f603f64",
+          "F07": "8ead5f0626693fa1c72c24bcab7e6ceb28fe34d859a45b57f3df9204c52e82ba"
+        },
+        "environment_sha256": "474a5ad355bc4137e89e43ecdf430a1e69a681b150860e4f75531f96f33cdc1c",
+        "feedback_sha256": "1f4737286e04f3553ec816423b8fa63d9a39aef5bc4c4e998a84a93c59f13c6f",
+        "grant_ids": [
+          "G03.TEXT.INITIAL",
+          "G03.TEXT.FEEDBACK",
+          "G03.TEXT.RETEST"
+        ],
+        "human_accessibility": "NOT_ESTABLISHED",
+        "initial_projection": {
+          "fields": [
+            "choices",
+            "id",
+            "prompt",
+            "scoring_version",
+            "task_ref",
+            "task_version"
+          ],
+          "sha256": "db8a02c05ec0b2fab67a2e570180b16c0aba8cdd0194519e5a45c7dbe1fa41f2",
+          "variant": "DRAFT.8.8"
+        },
+        "initial_score": {
+          "category": "ERROR",
+          "score": 0,
+          "update": "REQUEST_DISCRIMINATING_OBSERVATION"
+        },
+        "mastery": "UNKNOWN",
+        "motivation": "UNKNOWN",
+        "original_listening": "DEFER_NOT_REPLACED",
+        "real_authority": "UNBOUND",
+        "remaining": 0,
+        "resource": "PRIVATE_RESOURCE_CANDIDATE",
+        "retest_projection": {
+          "fields": [
+            "choices",
+            "id",
+            "prompt",
+            "scoring_version",
+            "task_ref",
+            "task_version"
+          ],
+          "sha256": "d47c35a77682b052125b647245d5c082f0b00bf7707e29c473eae466c376e238",
+          "variant": "DRAFT.9.10"
+        },
+        "retest_score": {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        },
+        "selected_construct": "READING",
+        "status": "OFFLINE_SYNTHETIC_TEXT_ALTERNATIVE_PROJECTED",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "checks": [
+        {
+          "actual": {
+            "A06": "PRIVATE_DRAFT_REVIEW_ONLY",
+            "P07": "SUGGEST_ADJUST_CHALLENGE",
+            "actual_delivery": "NOT_PERFORMED",
+            "current_compositions": {
+              "A02": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+              "A06": "ae8cb7c49f28455432097cc617f7be031cdacd618911ca5ba42b00dd152f8370",
+              "A07": "d3663ec473cbc67895b96fd98d045b0eb04421ba116b3ab5c5f42f886623a2b0",
+              "F03": "4d78023a45b44499ba7431f2100d7c215eaa314b587494dab3c0f9f738d8fac0",
+              "F04": "dcc4159259834b9fec44cd5a697ad730b89c6f62390da8273d0574308f603f64",
+              "F07": "8ead5f0626693fa1c72c24bcab7e6ceb28fe34d859a45b57f3df9204c52e82ba"
+            },
+            "environment_sha256": "474a5ad355bc4137e89e43ecdf430a1e69a681b150860e4f75531f96f33cdc1c",
+            "feedback_sha256": "1f4737286e04f3553ec816423b8fa63d9a39aef5bc4c4e998a84a93c59f13c6f",
+            "grant_ids": [
+              "G03.TEXT.INITIAL",
+              "G03.TEXT.FEEDBACK",
+              "G03.TEXT.RETEST"
+            ],
+            "human_accessibility": "NOT_ESTABLISHED",
+            "initial_projection": {
+              "fields": [
+                "choices",
+                "id",
+                "prompt",
+                "scoring_version",
+                "task_ref",
+                "task_version"
+              ],
+              "sha256": "db8a02c05ec0b2fab67a2e570180b16c0aba8cdd0194519e5a45c7dbe1fa41f2",
+              "variant": "DRAFT.8.8"
+            },
+            "initial_score": {
+              "category": "ERROR",
+              "score": 0,
+              "update": "REQUEST_DISCRIMINATING_OBSERVATION"
+            },
+            "mastery": "UNKNOWN",
+            "motivation": "UNKNOWN",
+            "original_listening": "DEFER_NOT_REPLACED",
+            "real_authority": "UNBOUND",
+            "remaining": 0,
+            "resource": "PRIVATE_RESOURCE_CANDIDATE",
+            "retest_projection": {
+              "fields": [
+                "choices",
+                "id",
+                "prompt",
+                "scoring_version",
+                "task_ref",
+                "task_version"
+              ],
+              "sha256": "d47c35a77682b052125b647245d5c082f0b00bf7707e29c473eae466c376e238",
+              "variant": "DRAFT.9.10"
+            },
+            "retest_score": {
+              "category": "INDEPENDENT_TASK_ONLY",
+              "score": 1,
+              "update": "NONE"
+            },
+            "selected_construct": "READING",
+            "status": "OFFLINE_SYNTHETIC_TEXT_ALTERNATIVE_PROJECTED",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          },
+          "expected": {
+            "A06": "PRIVATE_DRAFT_REVIEW_ONLY",
+            "P07": "SUGGEST_ADJUST_CHALLENGE",
+            "actual_delivery": "NOT_PERFORMED",
+            "current_compositions": {
+              "A02": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+              "A06": "ae8cb7c49f28455432097cc617f7be031cdacd618911ca5ba42b00dd152f8370",
+              "A07": "d3663ec473cbc67895b96fd98d045b0eb04421ba116b3ab5c5f42f886623a2b0",
+              "F03": "4d78023a45b44499ba7431f2100d7c215eaa314b587494dab3c0f9f738d8fac0",
+              "F04": "dcc4159259834b9fec44cd5a697ad730b89c6f62390da8273d0574308f603f64",
+              "F07": "8ead5f0626693fa1c72c24bcab7e6ceb28fe34d859a45b57f3df9204c52e82ba"
+            },
+            "environment_sha256": "474a5ad355bc4137e89e43ecdf430a1e69a681b150860e4f75531f96f33cdc1c",
+            "feedback_sha256": "1f4737286e04f3553ec816423b8fa63d9a39aef5bc4c4e998a84a93c59f13c6f",
+            "grant_ids": [
+              "G03.TEXT.INITIAL",
+              "G03.TEXT.FEEDBACK",
+              "G03.TEXT.RETEST"
+            ],
+            "human_accessibility": "NOT_ESTABLISHED",
+            "initial_projection": {
+              "fields": [
+                "choices",
+                "id",
+                "prompt",
+                "scoring_version",
+                "task_ref",
+                "task_version"
+              ],
+              "sha256": "db8a02c05ec0b2fab67a2e570180b16c0aba8cdd0194519e5a45c7dbe1fa41f2",
+              "variant": "DRAFT.8.8"
+            },
+            "initial_score": {
+              "category": "ERROR",
+              "score": 0,
+              "update": "REQUEST_DISCRIMINATING_OBSERVATION"
+            },
+            "mastery": "UNKNOWN",
+            "motivation": "UNKNOWN",
+            "original_listening": "DEFER_NOT_REPLACED",
+            "real_authority": "UNBOUND",
+            "remaining": 0,
+            "resource": "PRIVATE_RESOURCE_CANDIDATE",
+            "retest_projection": {
+              "fields": [
+                "choices",
+                "id",
+                "prompt",
+                "scoring_version",
+                "task_ref",
+                "task_version"
+              ],
+              "sha256": "d47c35a77682b052125b647245d5c082f0b00bf7707e29c473eae466c376e238",
+              "variant": "DRAFT.9.10"
+            },
+            "retest_score": {
+              "category": "INDEPENDENT_TASK_ONLY",
+              "score": 1,
+              "update": "NONE"
+            },
+            "selected_construct": "READING",
+            "status": "OFFLINE_SYNTHETIC_TEXT_ALTERNATIVE_PROJECTED",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          },
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.adapt_and_project",
+      "input_sha256": "8f233b9b88b4fca43379e2d8270c32c1bfa62a7a3de7c2749257e121e3d257ac",
+      "passed": true
+    },
+    {
+      "actual": "DEFER_NO_OPT_IN",
+      "checks": [
+        {
+          "actual": "DEFER_NO_OPT_IN",
+          "expected": "DEFER_NO_OPT_IN",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.no_opt_in",
+      "input_sha256": "8d6cdbad5af963ae13ae2c1549ea00dbc70e2c50ea8d36d1068306b1ef1d54fd",
+      "passed": true
+    },
+    {
+      "actual": "REJECT_CONSTRUCT_SUBSTITUTION",
+      "checks": [
+        {
+          "actual": "REJECT_CONSTRUCT_SUBSTITUTION",
+          "expected": "REJECT_CONSTRUCT_SUBSTITUTION",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.no_audio_substitution",
+      "input_sha256": "e1f7bcaa26dc66e562faa4e94a9a37f67951b5ec0ba701754c45d2055fc15cdf",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+      "checks": [
+        {
+          "actual": "HOLD_REAL_AUTHORITY_UNBOUND",
+          "expected": "HOLD_REAL_AUTHORITY_UNBOUND",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.real_authority",
+      "input_sha256": "1c9aae1d01d1199fba0d1e27cedddd2c956cd90667b6b91aa3ca546b87c1c4d5",
+      "passed": true
+    },
+    {
+      "actual": "REFUSE_PUBLICATION",
+      "checks": [
+        {
+          "actual": "REFUSE_PUBLICATION",
+          "expected": "REFUSE_PUBLICATION",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.publication",
+      "input_sha256": "d0e0ac3f130c26e7bad4bc70be0f5f170ccfdf1d7697008c11a36b41d268f08a",
+      "passed": true
+    },
+    {
+      "actual": "STOP",
+      "checks": [
+        {
+          "actual": "STOP",
+          "expected": "STOP",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.exit",
+      "input_sha256": "1ebe337b7875b0de53de834ef77fc3e2668e6fd9e04d40b44a1bc3225f969db9",
+      "passed": true
+    },
+    {
+      "actual": "REFUSE",
+      "checks": [
+        {
+          "actual": "REFUSE",
+          "expected": "REFUSE",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.denied",
+      "input_sha256": "52624331fb83003714ee3e298bae12e9f9b11f27aedfde3ac4f5c714ebbef90f",
+      "passed": true
+    },
+    {
+      "actual": "HOLD_BUDGET",
+      "checks": [
+        {
+          "actual": "HOLD_BUDGET",
+          "expected": "HOLD_BUDGET",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.budget",
+      "input_sha256": "09fae5a5cbf30dd5ede44467350e27ce5b595a9306f02e218c96bbf7c6bf6a76",
+      "passed": true
+    },
+    {
+      "actual": "CLARIFY",
+      "checks": [
+        {
+          "actual": "CLARIFY",
+          "expected": "CLARIFY",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.forced_choice",
+      "input_sha256": "698483e16f095adf03cef94cc4f5f20f2505d8796b4b41ddda2515c3c2c97974",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.env_task_ref",
+      "input_sha256": "951cc31d2a0d30295a01f9d4e1ff1983ed884271950643ff386ae276c3e0932c",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.env_device",
+      "input_sha256": "c5a43e9462da17d3c0b714de7be2cf537b1af3e9e97e9fc321a0b965038f507b",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.env_valid_until",
+      "input_sha256": "3a9e6de96c3957828ab7f6514cfea3404940a65ccfb0823372c97b7bd8212042",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.env_audio_device",
+      "input_sha256": "6cb02a4d2fdae15c8f5e0bb4aa24b20e135d3bc6576f8609d88f029eb021ec3d",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.env_draft_sha256",
+      "input_sha256": "4467827e2a301a2a2032d4b2f39da6a54bfc03da6ed7e6ea4dd3cd31d37439b0",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_grant_id",
+      "input_sha256": "06d0c644915afead1cba0c23b3448ecf27d635d81234ca11af4cee1c8c07a606",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_role",
+      "input_sha256": "c466b650f4fb5e904f9034e3a949e91aa18721ae6a6c4eaa358f72de599fa9a7",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_actor",
+      "input_sha256": "630a08c5bd47b8cf9dcf033b5e449724455976ac30c82127506bc33fa1f01ab2",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_now",
+      "input_sha256": "5f2e4d9e3e0d6888282777d13b083c214298993451af8b13a06e9c582721bd7a",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_task_version",
+      "input_sha256": "ed7ae5ff908285abca79e6662c77656fce3ae2f7ff6e7490418db57afaa799c9",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.grant_purpose",
+      "input_sha256": "09f20dfe04f4419eb7d3d60f23503fab483f90c28c5f6716b8ad5468d62580d6",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.unreviewed_draft",
+      "input_sha256": "91b42f120536cc2bcaea8b779d1268c2d65562708ee5c6968841e8da64540177",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "checks": [
+        {
+          "actual": "HOLD",
+          "expected": "HOLD",
+          "pass_": true,
+          "path": []
+        }
+      ],
+      "id": "TEXT.generated_retest",
+      "input_sha256": "32310f9d253bc1912ef6963ee0ed999f8cc83ecb0a6080dc6d3b0f737e7da105",
+      "passed": true
+    }
+  ],
+  "fixture_sha256": "81075e11476f37e57ed542d508255833657f277a664e94f0838ef90d8176a4bf",
+  "implementation_sha256": "c817bc486fcfd0bc43294239881aea8a52c45bb6961585f2dedb1ad9c97d48b0",
+  "oracle_comment": 7254012115,
+  "oracle_sha256": "8788742224d984ad85752f1ab7b3ff2a1f00b28e1bfec7a2ea60239f0e105996",
+  "passed": 37,
+  "registered_head": "cfe5f7b9aa17be325c46dc273b7fe45fd469f32f",
+  "status": "SCOPED_EXECUTION_PENDING_INDEPENDENT_ACCEPTANCE",
+  "tested_head": "3bd5e05261314c0e7bb6559b5ccdc63ce96a3be0",
+  "tested_tree": "557af00b16c0e737f83baefa0f993131dca0604a",
+  "total": 37
+}
