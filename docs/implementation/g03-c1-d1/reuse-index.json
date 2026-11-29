@@ -1,0 +1,540 @@
+{
+  "approval": false,
+  "base": {
+    "path": "docs/implementation/g03-delivery-replan/gap-ledger.json",
+    "sha256": "0a32e0f53a5c777a9cd6a8b1d263fa1a6241783bb5e69554e04d23e9ac4bdf8e"
+  },
+  "corrections": [
+    {
+      "artifact": {
+        "path": "docs/implementation/g03-h02-unihan/README.md",
+        "sha256": "bda53e89b7b74157125861efd82cdc12a5630a66a5260e56b5ba3eb78ff53033"
+      },
+      "decision": {
+        "body_sha256": "050c40eb9a7dd9f399251353e1ff7bbb3022593c9608bb3fcfa536bebb10fd01",
+        "comment_id": 7261283865,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/65",
+        "line": 37,
+        "line_sha256": "d26f49e0c311d3369087dcc1e4b71bc1f6d024f9d9057f01194d81c168938d50"
+      },
+      "id": "P3-64-01"
+    },
+    {
+      "artifact": {
+        "path": "docs/implementation/g03-h01-phonetics/h02-erratum.json",
+        "sha256": "966400956ea30dd0f18515cf095a387dc6d49f834b16951ebcc6e21f8a8b5404"
+      },
+      "decision": {
+        "body_sha256": "b96abcaf0157364c630ac7398f526a0e50849af9cf5b59184d56efbe0b27e385",
+        "comment_id": 7262122992,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/67",
+        "line": 42,
+        "line_sha256": "bda43447f8a0990fb4003501c6e886596941d1b0014345b91f657832b16795b9"
+      },
+      "id": "P3-66-01"
+    },
+    {
+      "artifact": {
+        "path": "docs/implementation/g03-h07-gf-p3/erratum.json",
+        "sha256": "eef332dbe326610dbcdee4d59fb9cf53e2fe59c9ed61e8743294f7ed33bcc356"
+      },
+      "decision": {
+        "body_sha256": "61f9d35e851c977e4a90df442696b43d7ef43f2ccb1495eed55b9c338a5d9ccc",
+        "comment_id": 7260894703,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/63",
+        "line": 3,
+        "line_sha256": "e7cadb115bb54beba3eb71ce5c7f782389b802ea6707872d288a4ee2ead8fe30"
+      },
+      "id": "H07-P3-02"
+    }
+  ],
+  "counts": {
+    "FULL_FINITE": 22,
+    "NO_ACCEPTED_SUPPLEMENT": 105,
+    "PARTIAL": 81
+  },
+  "definition": {
+    "NO_ACCEPTED_SUPPLEMENT": "NO_REQUIREMENT_LEVEL_ACCEPTED_SUPPLEMENT; may have accepted source/method/role evidence"
+  },
+  "priority": "C1/D1 reachable obligations first; reuse H07 three source predicates before new source work",
+  "process_reuse": [
+    {
+      "artifacts": [
+        {
+          "path": "tools/knowledge_import/restricted_admission.py",
+          "sha256": "ffce69dd83cb94fe0198bc1ca358efb18272601880e1969dd7d83f0ecac6cfb5"
+        },
+        {
+          "path": "docs/implementation/g03-r05-admission/admission-manifest.json",
+          "sha256": "199edc5340bf9874cd6ae4d1c4d5463590b06702e97cabd3be9bab0bde2c2713"
+        },
+        {
+          "path": "docs/implementation/g03-r05-admission/impact.json",
+          "sha256": "83a2e1525c86de96c0ff3712c5cd3a991e06da0792362ab476aee56c22954942"
+        },
+        {
+          "path": "docs/implementation/g03-r05-admission/results.json",
+          "sha256": "1a17d170d3f1f8a89e151290a90d737d817d6ba568a9defb47e440b4b29e75ea"
+        }
+      ],
+      "decision": {
+        "body_sha256": "c3109abe752f516453f448e8b80e70f7363850e744dfffddf3848f8ab4f9b681",
+        "comment_id": 7258333362,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/59",
+        "line": 18,
+        "line_sha256": "dc49c8e7dc37c4bceef130cf144914646e6e94a1ce4089f3b45050aab35884c4"
+      },
+      "id": "R05_GATE",
+      "residual": "restricted reference only, not active approval"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-r05-r2/results.json",
+          "sha256": "b1d2ae2b6fb72e1973952009e67d65418711ad29d8b7e6741a03ba79ed2de934"
+        },
+        {
+          "path": "docs/implementation/g03-r05-r2/source-role-policy.json",
+          "sha256": "1e9de2e5608a5cf09c8514615a36e132837ac50fa65e4d1c66cbae6f5b187e8d"
+        },
+        {
+          "path": "docs/implementation/g03-r05-r2/source-role-results.json",
+          "sha256": "6838e56ec3828102ea38d348f3f4e98bb75914d5114325227b1801e544358d39"
+        }
+      ],
+      "decision": {
+        "body_sha256": "53554cdf0ba6c22ff2c3622ce3772997727208f475f69bf53d75313ca70f05fc",
+        "comment_id": 7258696716,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/60",
+        "line": 17,
+        "line_sha256": "b5bf3968b602df7970b0ef7557fa345aab728d7815088ba67d64f41f02441d4f"
+      },
+      "id": "R05_ROLE",
+      "residual": "four exact routes only; integrated interface pending"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-r07-durable/prior-index.json",
+          "sha256": "3b04dfa9140915335d60db7ee70e8b0dc205eddaae44a9f423b42701c6af05e4"
+        },
+        {
+          "path": "docs/implementation/g03-r07-durable/results.json",
+          "sha256": "0105db5da850b6cbff0fd1e29bc0db74213af9ef3ca1fac41286c133d543b1b2"
+        },
+        {
+          "path": "docs/implementation/g03-r07-durable/outcome-results.json",
+          "sha256": "eee1958c86a3042601dafac1c7240f679693796e3dcce7c6ef1c0d22ef24a6cd"
+        },
+        {
+          "path": "docs/implementation/g03-r07-text-session/results.json",
+          "sha256": "a21ea2c99cc361946a7aa3d79a6a7ed2e5925d8a129599a56524b8be3f41e093"
+        }
+      ],
+      "decision": {
+        "body_sha256": "e5f5ea397efc1939a2e33b605fe4093d2792190b7b2d000019722e8160317026",
+        "comment_id": 7260556962,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/61",
+        "line": 14,
+        "line_sha256": "b5bf3968b602df7970b0ef7557fa345aab728d7815088ba67d64f41f02441d4f"
+      },
+      "id": "R07_DURABLE",
+      "residual": "fixed synthetic text session, modality/authority/real delivery not granted"
+    }
+  ],
+  "requirements": [
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-h07-gf-body/source-receipt.json",
+          "pointer": "/source_predicates/0",
+          "sha256": "cfce2018a93e6cb82b86777ebfc3492b667758c908c8346d18679761b37186a9",
+          "value_sha256": "e70742b24518a5c7122dca7c22193e7f245e7d8e47baa656bfd508e8536a6253"
+        },
+        {
+          "path": "docs/implementation/g03-h07-gf-p3/erratum.json",
+          "sha256": "eef332dbe326610dbcdee4d59fb9cf53e2fe59c9ed61e8743294f7ed33bcc356"
+        }
+      ],
+      "correction": {
+        "body_sha256": "61f9d35e851c977e4a90df442696b43d7ef43f2ccb1495eed55b9c338a5d9ccc",
+        "comment_id": 7260894703,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/63",
+        "line": 3,
+        "line_sha256": "e7cadb115bb54beba3eb71ce5c7f782389b802ea6707872d288a4ee2ead8fe30"
+      },
+      "decision": {
+        "body_sha256": "e5f5ea397efc1939a2e33b605fe4093d2792190b7b2d000019722e8160317026",
+        "comment_id": 7260556962,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/61",
+        "line": 55,
+        "line_sha256": "83e4c4b8bc85ac3559e98e6f4f453979a152a8cef370768ee7551d6508621bfd"
+      },
+      "id": "H07.05.02.RQ01",
+      "level": "SOURCE_PREDICATE_ONLY",
+      "requirement_level_change": "NONE",
+      "residual": "本次仅核验规范自身及适用范围；没有建立任意考试版本的等级换算或完整映射。 仍须原完整需求、适用性、权利及独立准入裁决。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-h07-gf-body/source-receipt.json",
+          "pointer": "/source_predicates/1",
+          "sha256": "cfce2018a93e6cb82b86777ebfc3492b667758c908c8346d18679761b37186a9",
+          "value_sha256": "93a8850926af2ae8b44b4151cb6dda37b1d07adea25e61487ce84f1dada1870a"
+        },
+        {
+          "path": "docs/implementation/g03-h07-gf-p3/erratum.json",
+          "sha256": "eef332dbe326610dbcdee4d59fb9cf53e2fe59c9ed61e8743294f7ed33bcc356"
+        }
+      ],
+      "correction": {
+        "body_sha256": "61f9d35e851c977e4a90df442696b43d7ef43f2ccb1495eed55b9c338a5d9ccc",
+        "comment_id": 7260894703,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/63",
+        "line": 3,
+        "line_sha256": "e7cadb115bb54beba3eb71ce5c7f782389b802ea6707872d288a4ee2ead8fe30"
+      },
+      "decision": {
+        "body_sha256": "e5f5ea397efc1939a2e33b605fe4093d2792190b7b2d000019722e8160317026",
+        "comment_id": 7260556962,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/61",
+        "line": 55,
+        "line_sha256": "83e4c4b8bc85ac3559e98e6f4f453979a152a8cef370768ee7551d6508621bfd"
+      },
+      "id": "H07.02.03.RQ01",
+      "level": "SOURCE_PREDICATE_ONLY",
+      "requirement_level_change": "NONE",
+      "residual": "不以话题或数量指标推出学习者能力、实际评分或跨场景泛化。 仍须原完整需求、适用性、权利及独立准入裁决。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-h07-gf-body/source-receipt.json",
+          "pointer": "/source_predicates/2",
+          "sha256": "cfce2018a93e6cb82b86777ebfc3492b667758c908c8346d18679761b37186a9",
+          "value_sha256": "a1a3b329d91114e03cf410921ca4a2c18c68acfc6b7a06d558bfabd9cd7e109b"
+        },
+        {
+          "path": "docs/implementation/g03-h07-gf-p3/erratum.json",
+          "sha256": "eef332dbe326610dbcdee4d59fb9cf53e2fe59c9ed61e8743294f7ed33bcc356"
+        }
+      ],
+      "correction": {
+        "body_sha256": "61f9d35e851c977e4a90df442696b43d7ef43f2ccb1495eed55b9c338a5d9ccc",
+        "comment_id": 7260894703,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/63",
+        "line": 3,
+        "line_sha256": "e7cadb115bb54beba3eb71ce5c7f782389b802ea6707872d288a4ee2ead8fe30"
+      },
+      "decision": {
+        "body_sha256": "e5f5ea397efc1939a2e33b605fe4093d2792190b7b2d000019722e8160317026",
+        "comment_id": 7260556962,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/61",
+        "line": 55,
+        "line_sha256": "83e4c4b8bc85ac3559e98e6f4f453979a152a8cef370768ee7551d6508621bfd"
+      },
+      "id": "H07.01.03.RQ01",
+      "level": "SOURCE_PREDICATE_ONLY",
+      "requirement_level_change": "NONE",
+      "residual": "三等九级不等于任意HSK版本或CEFR的同号等级；未核验其他版本正文。 仍须原完整需求、适用性、权利及独立准入裁决。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/0",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "2290078b1af4ca1f53d614310f406c63a0e19c2b93d0911468ee6d21026971c3"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/1",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "96dc838547d1aabc0c47b2a0203e395765520edb4426c0c17ee9bfda97385847"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/2",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "ef32ee76aa229ab8880dfd9bdd91ecd121b9a88c1ff1b77816fb0957f5051696"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/3",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "49264c971507dece111970721f0ca17f95473cda50e8eb47d96243e9bcdd0466"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/4",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "5ea032494f30f5dfa65715ce14df89809fc6f611e074f2b0a3dfd7d62607ad00"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/5",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "c859dc9f52962f20358aebcbd54eaf23fb765d76f44db2dff621a5716c9d78b8"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/6",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "fc6a6bcf3005c9fde804aeff50a9875497d0111d83c57961be0d023970f5acd7"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/7",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "89f9f0cdf4036112dc77d073811df52decd715afc604c73033069cfc1d191a7a"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/8",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "4f859e2af8adf1872641310df015d53ead60eb3759528bceb93164359be39d94"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/9",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "bc0018fdf549aec434451dcc57edb6a826990e9d4f5930023efdec11e56b6811"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/10",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "a48d04a84daacc18db3c1ce79cb7740d0b14bb891d6011f3955035ab81bbfa08"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/11",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "9f3058f15f2b1e5ce696230d33c2640ea61b6c6bb80ffe26a67d1528375eef89"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/12",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "d9f1fba4197f29db3c436a898e099fab87159ee70ef386b614ed0c7bbda04e7b"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/13",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "60cd27ed1f3337ff353762e510fa8acd8f3a0480aa2cd6f6c48d27d1852ee8b6"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/14",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "ab72de65866f28517ef0c305044beca7215939978b28c1c93201b6ca69041029"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/15",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "ea4d1ca9af3acf32d49bc2ab2155e2945ce98f95b57d643123ec5d2ddb63e866"
+        }
+      ],
+      "decision": {
+        "body_sha256": "112f511f8dad96a9df5044fffb58ca8ea099de6fee4d253834215f1bf2241910",
+        "comment_id": 7260575873,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/62",
+        "line": 51,
+        "line_sha256": "9a1a1626be37ad91538c01625b2d18f997afb7121978796dc9c286bec62d386d"
+      },
+      "id": "K08.01.02.RQ01",
+      "level": "ENRICHED_PARTIAL",
+      "requirement_level_change": "NONE",
+      "residual": "原部分资格保留；不推断真实动机、能力、纵向效果或全部原需求闭合。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/16",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "3e1b3ecb2786726a869c66ea39723d08b5fd0e960508e6b41be12676dea621de"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/17",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "bfa9c5334195ea70cc7f3619eb8dc7c6a35cb7310e1257824259d40e54d4f85f"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/18",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "79ae250f250f954e985e7ed3ff2156e5c6e845d5d28fe4b8f79ab94e3d03f9d0"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/19",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "e6570161c2a2f95689d1b216ca2db83c0ca9764132410c2244cf6700e492db80"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/20",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "0979f62ac03ed6f263e0dfe74ec8327653c05b0605faf69baa5a896f3bfad679"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/21",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "a76239b3f116212329f81bf8f10842accc7370321fff8ce28ee8c404faace58d"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/22",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "654a4211e1c251f11c72080734a15282a6f3299a0b491dd834ff3ca7e0b56882"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/23",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "a6e13f4aa658fe820c4dd3c1cb18146429eb8f24f737a4184582efc0d2e8d264"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/24",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "bbae558d7a082f2f843bdf4790a4b7114af7e0b27628077474b334137918c07d"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/25",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "4f0ed8f37b6697a2166bf1cfabb7f869a297532ef6884ca248b0e953aecc9583"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/26",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "3946a9ecbd1bdc2954063bb78ebc1fbf4d8e2d30e8afa2db6ea30f017edad705"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/27",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "451f8e185033efce1349bd60b0ecc14ae291f060cfd8ea075dfd260005ef2c6d"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/28",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "365d24491fdf15b65167290ed807cf62e90b36ba3ae4eb076e75ff8eada2bd6b"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/29",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "ee7f18eed2c48330ea38c13c1f71fb8aae136c0aa5f74b8cedde0fab88647fa2"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/30",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "7e36d5c8aed54f7855545cd12d79e7aea10e92f2cbf64ed37b447587f7b9f304"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/31",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "cffac1c49b0a5ea2f5187eead8039e7e9ad7d5a4229f8ce47e5f7d804aae625b"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/32",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "a00c20d4e7d845eb825ae175f9b1448b28cbbcece97960b8b28d81180de579fd"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/33",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "5b805fec77e69d3d0d4e9fbe59289a09aec4f44b711b22e322b4a1f9f53e4856"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/34",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "ffc7480378c0f5028af97bed72ed48790e9c7da827d2a612bf9155380eae88ce"
+        },
+        {
+          "path": "docs/implementation/g03-k08-special/results.json",
+          "pointer": "/cases/35",
+          "sha256": "4d728ca2927b2d8570b5475dc9630ba84eaed094908facfab7d7317072acbb6e",
+          "value_sha256": "37aff4ae3ead3a3401340a139ce320034340ca79de5bcae14012e7326c241a01"
+        }
+      ],
+      "decision": {
+        "body_sha256": "112f511f8dad96a9df5044fffb58ca8ea099de6fee4d253834215f1bf2241910",
+        "comment_id": 7260575873,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/62",
+        "line": 51,
+        "line_sha256": "9a1a1626be37ad91538c01625b2d18f997afb7121978796dc9c286bec62d386d"
+      },
+      "id": "K08.01.03.RQ01",
+      "level": "ENRICHED_PARTIAL",
+      "requirement_level_change": "NONE",
+      "residual": "原部分资格保留；不推断真实动机、能力、纵向效果或全部原需求闭合。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-h02-r2/results.json",
+          "pointer": "/fixes/0",
+          "sha256": "46efdcc2285e300833a49c84708a1c60b31d947cd1eb775888082dd424206a4a",
+          "value_sha256": "c0d59334b0e1bd7ead7f69a80f99db59dff4777be4fd27a8afb0d5b9a55bca5f"
+        },
+        {
+          "path": "docs/implementation/g03-h02-r2/package-results.json",
+          "sha256": "baf6bcca1f53ef013e58a4f11a9508c45149d3c1af03fe7cdfbbed1b347da85a"
+        }
+      ],
+      "decision": {
+        "body_sha256": "050c40eb9a7dd9f399251353e1ff7bbb3022593c9608bb3fcfa536bebb10fd01",
+        "comment_id": 7261283865,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/65",
+        "line": 43,
+        "line_sha256": "9b0679ecc9c9e367b297887c5ebd2d8eadada34debc6fa8d9d31eb43317ee795"
+      },
+      "id": "H02.04.03.RQ01",
+      "level": "REPAIRED_VIEW_ROLE",
+      "requirement_level_change": "NONE",
+      "residual": "复用新角色及既有六项范围；原专业部分资格不变。"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "docs/implementation/g03-h02-r2/results.json",
+          "pointer": "/fixes/1",
+          "sha256": "46efdcc2285e300833a49c84708a1c60b31d947cd1eb775888082dd424206a4a",
+          "value_sha256": "e21a7e63b4badeb5af99df0df8f1e6036bbb4d394c79dc18a97d3341196d8d01"
+        },
+        {
+          "path": "docs/implementation/g03-h02-r2/package-results.json",
+          "sha256": "baf6bcca1f53ef013e58a4f11a9508c45149d3c1af03fe7cdfbbed1b347da85a"
+        }
+      ],
+      "decision": {
+        "body_sha256": "050c40eb9a7dd9f399251353e1ff7bbb3022593c9608bb3fcfa536bebb10fd01",
+        "comment_id": 7261283865,
+        "issue_url": "https://api.github.com/repos/kaicreator-mm/learn-kg/issues/65",
+        "line": 45,
+        "line_sha256": "25dd8c58f0addc5871935bc90ff98eb25e8aa4dbab0791a71fdf1f8543aa2ded"
+      },
+      "id": "H02.03.03.RQ01",
+      "level": "REPAIRED_VIEW_ROLE",
+      "requirement_level_change": "NONE",
+      "residual": "复用新角色及既有六项范围；原专业部分资格不变。"
+    }
+  ],
+  "status": "SUCCESSOR_OVERLAY_NO_QUALIFICATION_CHANGE"
+}
