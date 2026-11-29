@@ -1,0 +1,2131 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "context": "TIMED",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "status": "SELF_REPORTED",
+          "value": "WORRIED"
+        },
+        "score": {
+          "denominator": 1,
+          "scoring_version": "S1",
+          "status": "SCORED",
+          "value": 1
+        },
+        "support": "INDEPENDENT_TASK_ONLY"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "context": "TIMED",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "status": "SELF_REPORTED",
+          "value": "WORRIED"
+        },
+        "score": {
+          "denominator": 1,
+          "scoring_version": "S1",
+          "status": "SCORED",
+          "value": 1
+        },
+        "support": "INDEPENDENT_TASK_ONLY"
+      },
+      "input": {
+        "context": "TIMED",
+        "observation": {
+          "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+          "tag": "CORRECT"
+        },
+        "report": {
+          "actor": "SYNTHETIC-ZH",
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "value": "WORRIED"
+        }
+      },
+      "input_sha256": "81204be80d3c79399738c88367e3c6619e436a3726fbc09c34ec04424a4ed7d3",
+      "passed": true,
+      "rq": "K08.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "context": "TIMED",
+            "observation": {
+              "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+              "tag": "CORRECT"
+            },
+            "report": {
+              "actor": "SYNTHETIC-ZH",
+              "event_id": "W23.ZH-E1.INDEPENDENT",
+              "value": "WORRIED"
+            }
+          },
+          {
+            "context": "UNTIMED",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "report": null
+          }
+        ]
+      },
+      "input_sha256": "2d1449e8d0edf7730f56e071ca158f3ea4cf5ee6a0b890b9413bd43762f321f1",
+      "passed": true,
+      "rq": "K08.02.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "context": "UNTIMED",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "score": {
+          "denominator": 1,
+          "scoring_version": "S1",
+          "status": "SCORED",
+          "value": 0
+        },
+        "support": "ERROR"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "context": "UNTIMED",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "score": {
+          "denominator": 1,
+          "scoring_version": "S1",
+          "status": "SCORED",
+          "value": 0
+        },
+        "support": "ERROR"
+      },
+      "input": {
+        "context": "UNTIMED",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "report": null
+      },
+      "input_sha256": "8ccfed52650ec8f2f54330bc73e974d568c6a715d45e02c97400615f6f0522cb",
+      "passed": true,
+      "rq": "K08.02.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "context": "TIMED",
+        "observation": {
+          "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+          "tag": "CORRECT"
+        },
+        "report": {
+          "actor": "SYNTHETIC-ZH",
+          "event_id": "W23.ZH-E0.INDEPENDENT",
+          "value": "WORRIED"
+        }
+      },
+      "input_sha256": "1bc81a8ef20be6e0c288f6905ac0016bc605b061c64fadfb9fbfdfbb770cb703",
+      "passed": true,
+      "rq": "K08.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "context": "UNKNOWN",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "score": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "support": "MISSING"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "context": "UNKNOWN",
+        "diagnosis": "NOT_PERFORMED",
+        "report": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "score": {
+          "reason": "MISSING",
+          "status": "UNKNOWN"
+        },
+        "support": "MISSING"
+      },
+      "input": {
+        "context": "UNKNOWN",
+        "observation": {
+          "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+          "tag": "MISSING"
+        },
+        "report": null
+      },
+      "input_sha256": "2235142f7a196e8338da9b03d58c11c40d6303d1b4eac76ad1286ddd97abe7fe",
+      "passed": true,
+      "rq": "K08.02.02.RQ01",
+      "view": "MISSING"
+    },
+    {
+      "actual": {
+        "decision": "SUGGEST_ADJUST_CHALLENGE",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "SUGGEST_ADJUST_CHALLENGE",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "ADJUST_CHALLENGE",
+        "cost": 1,
+        "decline": false,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "FRUSTRATED"
+      },
+      "input_sha256": "139364ec7a8a646778b8b5e2921a15d6d5ebdcaaafd24df2ffe4b81ff254a275",
+      "passed": true,
+      "rq": "K08.02.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "accessible": true,
+            "chosen": "ADJUST_CHALLENGE",
+            "cost": 1,
+            "decline": false,
+            "exit": false,
+            "goal": "CONFIRMATION",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "paused": false,
+            "report": "FRUSTRATED"
+          },
+          {
+            "accessible": true,
+            "chosen": "ADJUST_CHALLENGE",
+            "cost": 1,
+            "decline": true,
+            "exit": false,
+            "goal": "CONFIRMATION",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "paused": false,
+            "report": "FRUSTRATED"
+          }
+        ]
+      },
+      "input_sha256": "39825a23eb9d7f1cb1ceaa8dafb1faf9bc41b2b7b195c1b06aefe5c187baeaaa",
+      "passed": true,
+      "rq": "K08.02.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "decision": "PAUSE",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "PAUSE",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "ADJUST_CHALLENGE",
+        "cost": 1,
+        "decline": false,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": true,
+        "report": "FRUSTRATED"
+      },
+      "input_sha256": "bd7d518e20404197c02afd71e77255412bb9ea89a3df7cc60b96054f3f93e93e",
+      "passed": true,
+      "rq": "K08.02.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "decision": "STOP",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "STOP",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "ADJUST_CHALLENGE",
+        "cost": 1,
+        "decline": false,
+        "exit": true,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "FRUSTRATED"
+      },
+      "input_sha256": "7f8a05db1fb2cae476954345ad32e5ef1994fc62819d592955b144db1d76affc",
+      "passed": true,
+      "rq": "K08.02.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "decision": "DEFER",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "DEFER",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "FRUSTRATED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "ADJUST_CHALLENGE",
+        "cost": 1,
+        "decline": true,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "FRUSTRATED"
+      },
+      "input_sha256": "1073b644156e7f0ecd3fa3564c5077c25e048587db0fdbba2f539346f62bbea8",
+      "passed": true,
+      "rq": "K08.02.03.RQ01",
+      "view": "DECLINE"
+    },
+    {
+      "actual": {
+        "decision": "SUGGEST_REST",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "SUGGEST_REST",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "REST",
+        "cost": 0,
+        "decline": false,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "WORRIED"
+      },
+      "input_sha256": "412b083a60be118555d4082911e0e5b459237ad8fc8d6fbdd32ee25f99fdbc60",
+      "passed": true,
+      "rq": "K08.02.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "accessible": true,
+            "chosen": "REST",
+            "cost": 0,
+            "decline": false,
+            "exit": false,
+            "goal": "CONFIRMATION",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "paused": false,
+            "report": "WORRIED"
+          },
+          {
+            "accessible": true,
+            "chosen": "REST",
+            "cost": 0,
+            "decline": true,
+            "exit": false,
+            "goal": "CONFIRMATION",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "paused": false,
+            "report": "WORRIED"
+          }
+        ]
+      },
+      "input_sha256": "34a437947e6aea881dc34d0e5e8e5e2c4d616fe982dd6591cbc08eceea398ae6",
+      "passed": true,
+      "rq": "K08.02.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "decision": "HOLD",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "HOLD",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": false,
+        "chosen": "ADJUST_CHALLENGE",
+        "cost": 0,
+        "decline": false,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "WORRIED"
+      },
+      "input_sha256": "d0e4cf0161ba07797a7a5458f90b036be21dc149467901507a33923d6a84a517",
+      "passed": true,
+      "rq": "K08.02.05.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "decision": "HOLD",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "author_expected": {
+        "decision": "HOLD",
+        "emotion_change": "UNKNOWN",
+        "execution": "NOT_PERFORMED",
+        "feedback": "REQUEST_DISCRIMINATING_OBSERVATION",
+        "report": "WORRIED",
+        "task_score": 0
+      },
+      "input": {
+        "accessible": true,
+        "chosen": "REST",
+        "cost": 3,
+        "decline": false,
+        "exit": false,
+        "goal": "CONFIRMATION",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "paused": false,
+        "report": "WORRIED"
+      },
+      "input_sha256": "f09fb7ae94963ab7af86fa8efd358119129cc22cb10c3b7cc70f5bdb6eaee0fa",
+      "passed": true,
+      "rq": "K08.02.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [
+          "ENVIRONMENT_OBSTRUCTION_STIPULATED"
+        ],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "author_expected": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [
+          "ENVIRONMENT_OBSTRUCTION_STIPULATED"
+        ],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "input": {
+        "challenge": "UNKNOWN",
+        "environment": "BLOCKED",
+        "observation": {
+          "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+          "tag": "MISSING"
+        },
+        "value": "UNKNOWN"
+      },
+      "input_sha256": "617a8988744d1bb31716971da8a3fcc021976f070feb683f70ed9285722d4d8d",
+      "passed": true,
+      "rq": "K08.02.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "challenge": "UNKNOWN",
+            "environment": "BLOCKED",
+            "observation": {
+              "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+              "tag": "MISSING"
+            },
+            "value": "UNKNOWN"
+          },
+          {
+            "challenge": "EASY_SELF_REPORT",
+            "environment": "AVAILABLE",
+            "observation": {
+              "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+              "tag": "MISSING"
+            },
+            "value": "LOW_SELF_REPORT"
+          }
+        ]
+      },
+      "input_sha256": "a6dbb4b164094c9b7b926117dc5dd53c11e1552819e3aedf71b7c21760561dbd",
+      "passed": true,
+      "rq": "K08.02.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [
+          "LOW_VALUE_SELF_REPORT",
+          "CHALLENGE_MISMATCH_SELF_REPORT"
+        ],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "author_expected": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [
+          "LOW_VALUE_SELF_REPORT",
+          "CHALLENGE_MISMATCH_SELF_REPORT"
+        ],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "input": {
+        "challenge": "EASY_SELF_REPORT",
+        "environment": "AVAILABLE",
+        "observation": {
+          "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+          "tag": "MISSING"
+        },
+        "value": "LOW_SELF_REPORT"
+      },
+      "input_sha256": "5ef629e6d0c37ca27ba3d657f4de8b7b66f6fb15f26c0bf18896d1945109a610",
+      "passed": true,
+      "rq": "K08.02.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "author_expected": {
+        "boredom": "UNKNOWN",
+        "causal_attribution": "UNKNOWN",
+        "evidence": [],
+        "response_status": "MISSING",
+        "unresolved": [
+          "VALUE",
+          "CHALLENGE",
+          "ENVIRONMENT",
+          "OTHER"
+        ]
+      },
+      "input": {
+        "challenge": "UNKNOWN",
+        "environment": "UNKNOWN",
+        "observation": {
+          "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+          "tag": "MISSING"
+        },
+        "value": "UNKNOWN"
+      },
+      "input_sha256": "c160dc277bf0ee6421884ecee75372590c81baf8f0c0677c123e449e8ccbfc39",
+      "passed": true,
+      "rq": "K08.02.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "absolute_error": "3/4",
+        "actual": 1,
+        "event_id": "W23.ZH-E1.INDEPENDENT",
+        "mastery": "UNKNOWN",
+        "prediction": "1/4",
+        "signed_error": "-3/4"
+      },
+      "author_expected": {
+        "absolute_error": "3/4",
+        "actual": 1,
+        "event_id": "W23.ZH-E1.INDEPENDENT",
+        "mastery": "UNKNOWN",
+        "prediction": "1/4",
+        "signed_error": "-3/4"
+      },
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E1.INDEPENDENT",
+        "observation": {
+          "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+          "tag": "CORRECT"
+        },
+        "probability_percent": 25,
+        "reported_at": 1700000299,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "THIS_TASK_CORRECTNESS",
+        "target_at": 1700000300,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "ddadb5380a2c609c70484cd37876f6d40b5ce93ef1e210dd2eeb45a8a854e4ac",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "event_id": "W23.ZH-E1.INDEPENDENT",
+            "observation": {
+              "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+              "tag": "CORRECT"
+            },
+            "probability_percent": 25,
+            "reported_at": 1700000299,
+            "scale": "PROBABILITY_PERCENT",
+            "score_version": "S1",
+            "session": "FIXTURE-ZH",
+            "target": "THIS_TASK_CORRECTNESS",
+            "target_at": 1700000300,
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "event_id": "W23.ZH-E0.INDEPENDENT",
+            "observation": {
+              "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+              "tag": "INCORRECT"
+            },
+            "probability_percent": 75,
+            "reported_at": 1699999999,
+            "scale": "PROBABILITY_PERCENT",
+            "score_version": "S1",
+            "session": "FIXTURE-ZH",
+            "target": "THIS_TASK_CORRECTNESS",
+            "target_at": 1700000000,
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ]
+      },
+      "input_sha256": "0ce74825ec8b3e5837999231cc4960045e9db94babf8d517ea2a7d702ae3edaa",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "absolute_error": "3/4",
+        "actual": 0,
+        "event_id": "W23.ZH-E0.INDEPENDENT",
+        "mastery": "UNKNOWN",
+        "prediction": "3/4",
+        "signed_error": "3/4"
+      },
+      "author_expected": {
+        "absolute_error": "3/4",
+        "actual": 0,
+        "event_id": "W23.ZH-E0.INDEPENDENT",
+        "mastery": "UNKNOWN",
+        "prediction": "3/4",
+        "signed_error": "3/4"
+      },
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E0.INDEPENDENT",
+        "observation": {
+          "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+          "tag": "INCORRECT"
+        },
+        "probability_percent": 75,
+        "reported_at": 1699999999,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "THIS_TASK_CORRECTNESS",
+        "target_at": 1700000000,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "54445bbdc254c2c47dbd17bbb334b664c56f0a4cfa90ef6a08e053de342983a9",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E1.INDEPENDENT",
+        "observation": {
+          "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+          "tag": "CORRECT"
+        },
+        "probability_percent": 25,
+        "reported_at": 1700000300,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "THIS_TASK_CORRECTNESS",
+        "target_at": 1700000300,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "23ec49448b92d4a9f5076fec46dc3512655884e4d698f68f5df0dacbdaf7acb8",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E1.ASSISTED",
+        "observation": {
+          "pin": "837ba29104031b73f3d3cfed1da3eaf5a4d1bac642c675ed905268d6ff1e8592",
+          "tag": "ASSISTED"
+        },
+        "probability_percent": 80,
+        "reported_at": 1700000299,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "THIS_TASK_CORRECTNESS",
+        "target_at": 1700000300,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "8b1ab073b11a8b665abecd9a1c812a07936f771371b089f215260dfe274f0361",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "NEG_ASSISTED"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E1.MISSING",
+        "observation": {
+          "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+          "tag": "MISSING"
+        },
+        "probability_percent": 80,
+        "reported_at": 1700000299,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "THIS_TASK_CORRECTNESS",
+        "target_at": 1700000300,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "1b72de3619e6ff3a8a08700967f760892ae0daa7cfdd4e7165f5df9f7d22c205",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "NEG_MISSING"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "event_id": "W23.ZH-E1.INDEPENDENT",
+        "observation": {
+          "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+          "tag": "CORRECT"
+        },
+        "probability_percent": 25,
+        "reported_at": 1700000299,
+        "scale": "PROBABILITY_PERCENT",
+        "score_version": "S1",
+        "session": "FIXTURE-ZH",
+        "target": "DELAYED_RETENTION",
+        "target_at": 1700000300,
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "input_sha256": "844ebf27843456a98b7a413be8a90140fd72be082e76dac46703ff8f609bb235",
+      "passed": true,
+      "rq": "K08.03.02.RQ01",
+      "view": "NEG_WRONG_TARGET"
+    },
+    {
+      "actual": {
+        "mean_absolute": "3/4",
+        "mean_signed": "0",
+        "n": 2,
+        "trait": "UNKNOWN"
+      },
+      "author_expected": {
+        "mean_absolute": "3/4",
+        "mean_signed": "0",
+        "n": 2,
+        "trait": "UNKNOWN"
+      },
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "observation": {
+            "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+            "tag": "CORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E0.INDEPENDENT",
+          "observation": {
+            "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+            "tag": "INCORRECT"
+          },
+          "probability_percent": 75,
+          "reported_at": 1699999999,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000000,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        }
+      ],
+      "input_sha256": "da9ac2d3da6ec145a1110d2f2467ef2b8f3640674fe48e67948c0695113226f4",
+      "passed": true,
+      "rq": "K08.03.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          [
+            {
+              "actor": "SYNTHETIC-ZH",
+              "clock": "FIXTURE-UTC",
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.SKILL",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "event_id": "W23.ZH-E1.INDEPENDENT",
+              "observation": {
+                "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+                "tag": "CORRECT"
+              },
+              "probability_percent": 25,
+              "reported_at": 1700000299,
+              "scale": "PROBABILITY_PERCENT",
+              "score_version": "S1",
+              "session": "FIXTURE-ZH",
+              "target": "THIS_TASK_CORRECTNESS",
+              "target_at": 1700000300,
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.TASK",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "task_version": "T1"
+            },
+            {
+              "actor": "SYNTHETIC-ZH",
+              "clock": "FIXTURE-UTC",
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.SKILL",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "event_id": "W23.ZH-E0.INDEPENDENT",
+              "observation": {
+                "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+                "tag": "INCORRECT"
+              },
+              "probability_percent": 75,
+              "reported_at": 1699999999,
+              "scale": "PROBABILITY_PERCENT",
+              "score_version": "S1",
+              "session": "FIXTURE-ZH",
+              "target": "THIS_TASK_CORRECTNESS",
+              "target_at": 1700000000,
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.TASK",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "task_version": "T1"
+            }
+          ],
+          [
+            {
+              "actor": "SYNTHETIC-ZH",
+              "clock": "FIXTURE-UTC",
+              "construct": {
+                "kind": "SkillType",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.SKILL",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "event_id": "W23.ZH-E1.INDEPENDENT",
+              "observation": {
+                "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+                "tag": "CORRECT"
+              },
+              "probability_percent": 25,
+              "reported_at": 1700000299,
+              "scale": "PROBABILITY_PERCENT",
+              "score_version": "S1",
+              "session": "FIXTURE-ZH",
+              "target": "THIS_TASK_CORRECTNESS",
+              "target_at": 1700000300,
+              "task": {
+                "kind": "TaskSpec",
+                "owner": "H06",
+                "package_id": "chinese",
+                "stable_id": "H06.CONFIRM.TASK",
+                "version": "0.1.0-chinese-cumulative-candidate-2"
+              },
+              "task_version": "T1"
+            }
+          ]
+        ]
+      },
+      "input_sha256": "be657a8b15e015ea8d029f8f1881c3f4972ca8e4a27c4a5416018d6b765a05f6",
+      "passed": true,
+      "rq": "K08.03.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "mean_absolute": "1/2",
+        "mean_signed": "-1/4",
+        "n": 2,
+        "trait": "UNKNOWN"
+      },
+      "author_expected": {
+        "mean_absolute": "1/2",
+        "mean_signed": "-1/4",
+        "n": 2,
+        "trait": "UNKNOWN"
+      },
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "observation": {
+            "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+            "tag": "CORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E0.INDEPENDENT",
+          "observation": {
+            "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+            "tag": "INCORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1699999999,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000000,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        }
+      ],
+      "input_sha256": "6ff444f3425288ae740646e7814322e0761e7eabba10083f3f175557c77cd82c",
+      "passed": true,
+      "rq": "K08.03.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "observation": {
+            "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+            "tag": "CORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "observation": {
+            "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+            "tag": "CORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        }
+      ],
+      "input_sha256": "a5d60856726aa41c3b1b6dc88fcfdf95ebf8fcf538b4c1e9da316dba244b0342",
+      "passed": true,
+      "rq": "K08.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": [
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.INDEPENDENT",
+          "observation": {
+            "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+            "tag": "CORRECT"
+          },
+          "probability_percent": 25,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        },
+        {
+          "actor": "SYNTHETIC-ZH",
+          "clock": "FIXTURE-UTC",
+          "construct": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "event_id": "W23.ZH-E1.MISSING",
+          "observation": {
+            "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+            "tag": "MISSING"
+          },
+          "probability_percent": 0,
+          "reported_at": 1700000299,
+          "scale": "PROBABILITY_PERCENT",
+          "score_version": "S1",
+          "session": "FIXTURE-ZH",
+          "target": "THIS_TASK_CORRECTNESS",
+          "target_at": 1700000300,
+          "task": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "task_version": "T1"
+        }
+      ],
+      "input_sha256": "1ccbebbab09abf931d38555d9c0bc608077d5900eb4bc5320564cbaf2cc4f491",
+      "passed": true,
+      "rq": "K08.03.04.RQ01",
+      "view": "NEG_MISSING_PAIR"
+    },
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "choice": "UNKNOWN",
+        "cost_seconds": 60,
+        "delay": 30,
+        "environment": "BLOCKED",
+        "procrastination": "UNKNOWN",
+        "support": "NOT_AVAILABLE"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "choice": "UNKNOWN",
+        "cost_seconds": 60,
+        "delay": 30,
+        "environment": "BLOCKED",
+        "procrastination": "UNKNOWN",
+        "support": "NOT_AVAILABLE"
+      },
+      "input": {
+        "choice": "UNKNOWN",
+        "clock": "FIXTURE-UTC",
+        "cost_seconds": 60,
+        "environment": "BLOCKED",
+        "planned": 100,
+        "started": 130,
+        "support": "NOT_AVAILABLE",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "47c945c5d73bf6c5da148bb4f3c2d955a7bb46fdcd2ba3c24e31ab926cadab4b",
+      "passed": true,
+      "rq": "K08.05.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "choice": "UNKNOWN",
+            "clock": "FIXTURE-UTC",
+            "cost_seconds": 60,
+            "environment": "BLOCKED",
+            "planned": 100,
+            "started": 130,
+            "support": "NOT_AVAILABLE",
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          },
+          {
+            "choice": "UNKNOWN",
+            "clock": "FIXTURE-UTC",
+            "cost_seconds": 60,
+            "environment": "BLOCKED",
+            "planned": 100,
+            "started": 90,
+            "support": "NOT_AVAILABLE",
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ]
+      },
+      "input_sha256": "b3ac5b3341bc3231f2ee283fcf04e3ba497ede1721dc63680ad96e07e9731b53",
+      "passed": true,
+      "rq": "K08.05.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "choice": "RESCHEDULED_SELF_REPORT",
+        "cost_seconds": 60,
+        "delay": 30,
+        "environment": "AVAILABLE",
+        "procrastination": "UNKNOWN",
+        "support": "AVAILABLE"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "choice": "RESCHEDULED_SELF_REPORT",
+        "cost_seconds": 60,
+        "delay": 30,
+        "environment": "AVAILABLE",
+        "procrastination": "UNKNOWN",
+        "support": "AVAILABLE"
+      },
+      "input": {
+        "choice": "RESCHEDULED_SELF_REPORT",
+        "clock": "FIXTURE-UTC",
+        "cost_seconds": 60,
+        "environment": "AVAILABLE",
+        "planned": 100,
+        "started": 130,
+        "support": "AVAILABLE",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "b0b5e59e42e6c3e8d4d0fbe97b140b64185ada42b2c36f8ed337e0ab68ae658a",
+      "passed": true,
+      "rq": "K08.05.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "cause": "UNKNOWN",
+        "choice": "UNKNOWN",
+        "cost_seconds": 60,
+        "delay": null,
+        "environment": "BLOCKED",
+        "procrastination": "UNKNOWN",
+        "support": "NOT_AVAILABLE"
+      },
+      "author_expected": {
+        "cause": "UNKNOWN",
+        "choice": "UNKNOWN",
+        "cost_seconds": 60,
+        "delay": null,
+        "environment": "BLOCKED",
+        "procrastination": "UNKNOWN",
+        "support": "NOT_AVAILABLE"
+      },
+      "input": {
+        "choice": "UNKNOWN",
+        "clock": "FIXTURE-UTC",
+        "cost_seconds": 60,
+        "environment": "BLOCKED",
+        "planned": 100,
+        "started": null,
+        "support": "NOT_AVAILABLE",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "29460b1e20c1f5df95924d8e4410e9baadc5bc00155499daaf25ef27687439d1",
+      "passed": true,
+      "rq": "K08.05.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "choice": "UNKNOWN",
+        "clock": "OTHER",
+        "cost_seconds": 60,
+        "environment": "BLOCKED",
+        "planned": 100,
+        "started": 130,
+        "support": "NOT_AVAILABLE",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "74dd8ffd48daf78cc5c1b781f549064ac5e595ecfed7818791bf12273dd0518d",
+      "passed": true,
+      "rq": "K08.05.01.RQ01",
+      "view": "NEG_WRONG_CLOCK"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "distinct_problem": true,
+        "first": {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        "help_type": "HINT",
+        "mastery": "UNKNOWN",
+        "retest": {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "distinct_problem": true,
+        "first": {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        "help_type": "HINT",
+        "mastery": "UNKNOWN",
+        "retest": {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      },
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "choice": "LEARNER_SELECTED",
+        "delivered_at": 1700000290,
+        "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+        "help_type": "HINT",
+        "recipient": "SYNTHETIC_FACILITATOR",
+        "request_at": 1700000280,
+        "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+        "session": "FIXTURE-ZH",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "92c18825b9baba0830fd72159d68fcc103265a0a76199dba412f7f095e4bd4f7",
+      "passed": true,
+      "rq": "K08.05.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": [
+        0
+      ],
+      "author_expected": [
+        0
+      ],
+      "input": {
+        "candidates": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "choice": "LEARNER_SELECTED",
+            "delivered_at": 1700000290,
+            "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+            "help_type": "HINT",
+            "recipient": "SYNTHETIC_FACILITATOR",
+            "request_at": 1700000280,
+            "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+            "session": "FIXTURE-ZH",
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "choice": "FORCED",
+            "delivered_at": 1700000290,
+            "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+            "help_type": "HINT",
+            "recipient": "SYNTHETIC_FACILITATOR",
+            "request_at": 1700000280,
+            "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+            "session": "FIXTURE-ZH",
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ]
+      },
+      "input_sha256": "76818d56a17c43323b6e609e33613b94b740b44769f01e9bc55c15583aedfd64",
+      "passed": true,
+      "rq": "K08.05.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "distinct_problem": true,
+        "first": {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        "help_type": "HINT",
+        "mastery": "UNKNOWN",
+        "retest": {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "distinct_problem": true,
+        "first": {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        "help_type": "HINT",
+        "mastery": "UNKNOWN",
+        "retest": {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      },
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "choice": "LEARNER_SELECTED",
+        "delivered_at": 1700000290,
+        "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+        "help_type": "HINT",
+        "recipient": "SYNTHETIC_FACILITATOR",
+        "request_at": 1700000275,
+        "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+        "session": "FIXTURE-ZH",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "7025dfe2f0a31fe8ae6cc8d0d2fcc6f2382b380a55777ea54c6d8afb0e06d72b",
+      "passed": true,
+      "rq": "K08.05.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": "HOLD_NO_INDEPENDENT_EVIDENCE_FROM_HELP",
+      "author_expected": "HOLD_NO_INDEPENDENT_EVIDENCE_FROM_HELP",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "choice": "LEARNER_SELECTED",
+        "delivered_at": 1700000290,
+        "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+        "help_type": "ANSWER_OR_SUBSTITUTION",
+        "recipient": "SYNTHETIC_FACILITATOR",
+        "request_at": 1700000280,
+        "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+        "session": "FIXTURE-ZH",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "a78fe1e4d10cefe783d878a38bd720f683500341f0aa38e74e8c7adde11cbe5e",
+      "passed": true,
+      "rq": "K08.05.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "input": {
+        "actor": "SYNTHETIC-ZH",
+        "choice": "LEARNER_SELECTED",
+        "delivered_at": 1700000300,
+        "first_pin": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+        "help_type": "HINT",
+        "recipient": "SYNTHETIC_FACILITATOR",
+        "request_at": 1700000280,
+        "retest_pin": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+        "session": "FIXTURE-ZH",
+        "task": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        }
+      },
+      "input_sha256": "f094a8ad7fd140b23b00c077bc0896099742102ee0b3a12474bd5f6613f54333",
+      "passed": true,
+      "rq": "K08.05.03.RQ01",
+      "view": "NEG_LATE"
+    }
+  ],
+  "cross_results_sha256": "c965feb510c9ff6f225e672c4634a2494754d8faf24ea2a8aac5549dcbf83f78",
+  "independent_full": 0,
+  "observations": {
+    "ASSISTED": {
+      "P06": {
+        "category": "ASSISTED",
+        "score": 1,
+        "update": "REQUEST_INDEPENDENT_RETEST"
+      },
+      "case": "W2.CQ05.assisted",
+      "derived_key": "CONFIRM",
+      "event": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "domain": "ZH",
+        "family": "TRAINED_FIXTURE",
+        "generated": false,
+        "hint_used": true,
+        "id": "W23.ZH-E1.ASSISTED",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.OBS",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "observed_at": 1700000300,
+        "phase": "IMMEDIATE",
+        "problem": {
+          "actual_hour": 10,
+          "prior_proposition": true,
+          "request_function_verified": true,
+          "requested_hour": 10
+        },
+        "recorded_at": 1700000302,
+        "response": "CONFIRM",
+        "response_status": "OBSERVED",
+        "scoring_version": "S1",
+        "session": "FIXTURE-ZH",
+        "sha256": "837ba29104031b73f3d3cfed1da3eaf5a4d1bac642c675ed905268d6ff1e8592",
+        "subject": "SYNTHETIC-ZH",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "pin": "837ba29104031b73f3d3cfed1da3eaf5a4d1bac642c675ed905268d6ff1e8592"
+    },
+    "CORRECT": {
+      "P06": {
+        "category": "INDEPENDENT_TASK_ONLY",
+        "score": 1,
+        "update": "NONE"
+      },
+      "case": "W2.CQ06.correct",
+      "derived_key": "CONFIRM",
+      "event": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "domain": "ZH",
+        "family": "TRAINED_FIXTURE",
+        "generated": false,
+        "hint_used": false,
+        "id": "W23.ZH-E1.INDEPENDENT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.OBS",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "observed_at": 1700000300,
+        "phase": "IMMEDIATE",
+        "problem": {
+          "actual_hour": 10,
+          "prior_proposition": true,
+          "request_function_verified": true,
+          "requested_hour": 10
+        },
+        "recorded_at": 1700000302,
+        "response": "CONFIRM",
+        "response_status": "OBSERVED",
+        "scoring_version": "S1",
+        "session": "FIXTURE-ZH",
+        "sha256": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241",
+        "subject": "SYNTHETIC-ZH",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "pin": "94b4619ef01006b48a509ba2e927420bb8271f8548523e5a827e594a0cb45241"
+    },
+    "INCORRECT": {
+      "P06": {
+        "category": "ERROR",
+        "score": 0,
+        "update": "REQUEST_DISCRIMINATING_OBSERVATION"
+      },
+      "case": "W2.CQ06.incorrect",
+      "derived_key": "DISCONFIRM",
+      "event": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "domain": "ZH",
+        "family": "TRAINED_FIXTURE",
+        "generated": false,
+        "hint_used": false,
+        "id": "W23.ZH-E0.INDEPENDENT",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.OBS",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "observed_at": 1700000000,
+        "phase": "INITIAL",
+        "problem": {
+          "actual_hour": 9,
+          "prior_proposition": true,
+          "request_function_verified": true,
+          "requested_hour": 8
+        },
+        "recorded_at": 1700000002,
+        "response": "CONFIRM",
+        "response_status": "OBSERVED",
+        "scoring_version": "S1",
+        "session": "FIXTURE-ZH",
+        "sha256": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000",
+        "subject": "SYNTHETIC-ZH",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "pin": "57c535ed725105e425f8010da87f3276adcb0d8304a7ec59f61f0bfa66f8c000"
+    },
+    "MISSING": {
+      "P06": {
+        "category": "MISSING",
+        "score": null,
+        "update": "NONE"
+      },
+      "case": "W2.CQ05.missing",
+      "derived_key": "CONFIRM",
+      "event": {
+        "actor": "SYNTHETIC-ZH",
+        "clock": "FIXTURE-UTC",
+        "construct_ref": {
+          "kind": "SkillType",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.SKILL",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "domain": "ZH",
+        "family": "TRAINED_FIXTURE",
+        "generated": false,
+        "hint_used": false,
+        "id": "W23.ZH-E1.MISSING",
+        "observation_ref": {
+          "kind": "ObservationSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.OBS",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "observed_at": 1700000300,
+        "phase": "IMMEDIATE",
+        "problem": {
+          "actual_hour": 10,
+          "prior_proposition": true,
+          "request_function_verified": true,
+          "requested_hour": 10
+        },
+        "recorded_at": 1700000302,
+        "response": null,
+        "response_status": "MISSING",
+        "scoring_version": "S1",
+        "session": "FIXTURE-ZH",
+        "sha256": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d",
+        "subject": "SYNTHETIC-ZH",
+        "task_ref": {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        "task_version": "T1"
+      },
+      "pin": "b5d7eb4dd56f591b55deb068007c2630ec2ca6166f74365536e553e342074f9d"
+    }
+  },
+  "prior_fixture_sha256": "b32ad19b8c2d478c97814d13e58604c5106954856ecf08d587e81a70d841fa2f",
+  "prior_results_sha256": "1f932c5d621aca60650545b556e6db4b05d564e2f875dfd4fb3f3a9b497c2e79",
+  "proposed_full": 8,
+  "scope": "Finite synthetic self-report, context, timing and help observations; actual P06/F05/P07 methods, no real psychological diagnosis, effect, authority, or learner.",
+  "sources": [
+    {
+      "anchors": [
+        "b337ca50b816813e10dfe2118dfe9090d70347c0d0d57f90124bd02276d6bc2d",
+        "d7cedbf00a3d1f8622d3d4725ccea83423358e4e48c8dc675b0a61bb384c8a7c",
+        "3a9ff0cebb86dbbe27314dd3c058b27a6c47edc1c349a8da724e28e3222bc4c7",
+        "52a7c30f523e75f8ac3a77591b0b07a3edd11d3eaee74946359534dc7effe9c4",
+        "ea7792a26f405e2ae9c6f49ca93bbe6076ceac0a1fc53d83426c7d7f2d9377e4"
+      ],
+      "body_sha256": "eba6a3f921d9c4b936f087a051853fb3c8456dea46dc272ec8d834460575b0b4",
+      "id": "SRL",
+      "rights": "HOLD",
+      "scope": "Framework/review background only; not validation of exact original measurement and support methods.",
+      "sha256": "bc00efd3d1f382ce2102ee9a1f3a6253bae12fbd8f684278d7e582611530b779",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00422/full"
+    },
+    {
+      "anchors": [
+        "64625d0b70b2ee9315bfc6e075e372e3fe0ec47cfa148fa7037e5be6d75af5db",
+        "658475035c6c9c391690e8c693701204986f905b7198ab47ca870daa0081e17d",
+        "48b8c3dd80c28eb06604b6695912ec56a41bb3b007b26979b90c985ac1cd946f"
+      ],
+      "body_sha256": "67e8de913b65d9316da012ded29c514fcba5270380b1bd9c40e8285fb83c1c60",
+      "id": "SDT",
+      "rights": "HOLD",
+      "scope": "Framework/review background only; not validation of exact original measurement and support methods.",
+      "sha256": "12edc19a02fda82894e6c315a930c4adfc1e9dbf9d2af3e484c8ae4688d1157d",
+      "url": "https://selfdeterminationtheory.org/the-theory/"
+    }
+  ],
+  "status": "AUTHOR_K08_FINITE_METHODS_PENDING_INDEPENDENT_REVIEW"
+}

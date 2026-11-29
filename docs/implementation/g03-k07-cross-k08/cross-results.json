@@ -1,0 +1,2455 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "current_compositions": {
+          "A01": "dbcadbbbb2bd821c438aecb117a3e41bc6c7cfa4c9347e331845a8ab38a09555",
+          "A02": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+          "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+          "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+        },
+        "mastery": "UNKNOWN",
+        "qualified_claims": [
+          {
+            "qualification_sha256": "d29f963ef98258d3e94aac0f190ff9e4996f2ec58bb7a7aef4d54146e4cc2dee",
+            "ref": {
+              "kind": "Claim",
+              "owner": "K04",
+              "package_id": "learning-core",
+              "stable_id": "K04.06.04.D4.01",
+              "version": "0.1.0-foundation-candidate-3"
+            },
+            "sql_sha256": "61971bcc37788c0041f79c29676842120077a81aecf4df552bd19ccb01c81ac4",
+            "statement": "保持与迁移测验需与习得期间的表现区分；程序训练研究也受评估工具与情境差异限制。"
+          },
+          {
+            "qualification_sha256": "3d84ff57b332cbdbab188b64083c7e98837c1e18f9124eddc1a2d1ee2fe6b789",
+            "ref": {
+              "kind": "Claim",
+              "owner": "K14",
+              "package_id": "learning-core",
+              "stable_id": "K14.05.04.DD.01",
+              "version": "0.1.0-domain-development-candidate-2"
+            },
+            "sql_sha256": "0f72d26485bc9aeb8b4daf767154c8a5f4b84f85ffc724530aac0567a3420cff",
+            "statement": "转移检验声明源与目标任务、时间、表面/结构变化和提示。"
+          }
+        ],
+        "routes": [
+          {
+            "answers": [
+              {
+                "derived_key": "CONFIRM",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "ASSISTED",
+                  "score": 1,
+                  "update": "REQUEST_INDEPENDENT_RETEST"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              },
+              {
+                "derived_key": "DISCONFIRM",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "INDEPENDENT_TASK_ONLY",
+                  "score": 1,
+                  "update": "NONE"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "conditions": "CONFIRMATION_EXPLICIT_PRIOR_PROPOSITION_AND_TIME",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "flow_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+            "observation": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "opened_packages": [
+              [
+                "chinese",
+                "0.1.0-chinese-cumulative-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-chinese-cumulative-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "evidence",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "evidence",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "evidence",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "evidence",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "learning-core",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "learning-core",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "learning-core",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "learning-core",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-process",
+                "0.1.0-v01-shared-projection-1"
+              ]
+            ],
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "unrelated_opens": 0
+          },
+          {
+            "answers": [
+              {
+                "derived_key": "EQUAL",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "ASSISTED",
+                  "score": 1,
+                  "update": "REQUEST_INDEPENDENT_RETEST"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              },
+              {
+                "derived_key": "LESS",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "INDEPENDENT_TASK_ONLY",
+                  "score": 1,
+                  "update": "NONE"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "conditions": "NONNEGATIVE_INTEGER_NUMERATORS_POSITIVE_DENOMINATORS_0_TO_100",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "flow_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+            "observation": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "opened_packages": [
+              [
+                "evidence",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "evidence",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "evidence",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "evidence",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "evidence",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "learning-core",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "learning-core",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "learning-core",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "learning-core",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-process",
+                "0.1.0-v01-shared-projection-1"
+              ],
+              [
+                "other-subject",
+                "0.1.0-math-v01-candidate-1"
+              ]
+            ],
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "unrelated_opens": 0
+          }
+        ],
+        "scope": "SUPPLEMENTAL_FINITE_STRATEGY_BINDING_NOT_GENERAL_A05_RUNTIME",
+        "status": "SHARED_STRATEGY_TYPE_SEPARATE_SUBJECT_TASKS",
+        "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE",
+        "structural_transfer": "UNKNOWN"
+      },
+      "author_expected": {
+        "current_compositions": {
+          "A01": "dbcadbbbb2bd821c438aecb117a3e41bc6c7cfa4c9347e331845a8ab38a09555",
+          "A02": "d7853725c88d5556ed872ea28b00e08e18518266b09f3fa105c10199576f605e",
+          "A05": "186eb70bcedbe28e2d8600aeee4d93de8419876f5d144e841bfb3e10f124cd9c",
+          "F08": "00499e3caa0bea8054e5f1a802ab0856fd91d7d80b91a8a1565f5ce7c688eaf6"
+        },
+        "mastery": "UNKNOWN",
+        "qualified_claims": [
+          {
+            "qualification_sha256": "d29f963ef98258d3e94aac0f190ff9e4996f2ec58bb7a7aef4d54146e4cc2dee",
+            "ref": {
+              "kind": "Claim",
+              "owner": "K04",
+              "package_id": "learning-core",
+              "stable_id": "K04.06.04.D4.01",
+              "version": "0.1.0-foundation-candidate-3"
+            },
+            "sql_sha256": "61971bcc37788c0041f79c29676842120077a81aecf4df552bd19ccb01c81ac4",
+            "statement": "保持与迁移测验需与习得期间的表现区分；程序训练研究也受评估工具与情境差异限制。"
+          },
+          {
+            "qualification_sha256": "3d84ff57b332cbdbab188b64083c7e98837c1e18f9124eddc1a2d1ee2fe6b789",
+            "ref": {
+              "kind": "Claim",
+              "owner": "K14",
+              "package_id": "learning-core",
+              "stable_id": "K14.05.04.DD.01",
+              "version": "0.1.0-domain-development-candidate-2"
+            },
+            "sql_sha256": "0f72d26485bc9aeb8b4daf767154c8a5f4b84f85ffc724530aac0567a3420cff",
+            "statement": "转移检验声明源与目标任务、时间、表面/结构变化和提示。"
+          }
+        ],
+        "routes": [
+          {
+            "answers": [
+              {
+                "derived_key": "CONFIRM",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "ASSISTED",
+                  "score": 1,
+                  "update": "REQUEST_INDEPENDENT_RETEST"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              },
+              {
+                "derived_key": "DISCONFIRM",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "INDEPENDENT_TASK_ONLY",
+                  "score": 1,
+                  "update": "NONE"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "conditions": "CONFIRMATION_EXPLICIT_PRIOR_PROPOSITION_AND_TIME",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "flow_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+            "observation": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "opened_packages": [
+              [
+                "chinese",
+                "0.1.0-chinese-cumulative-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-chinese-cumulative-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "evidence",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "evidence",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "evidence",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "evidence",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "learning-core",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "learning-core",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "learning-core",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "learning-core",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-process",
+                "0.1.0-v01-shared-projection-1"
+              ]
+            ],
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "unrelated_opens": 0
+          },
+          {
+            "answers": [
+              {
+                "derived_key": "EQUAL",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "ASSISTED",
+                  "score": 1,
+                  "update": "REQUEST_INDEPENDENT_RETEST"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              },
+              {
+                "derived_key": "LESS",
+                "mastery": "UNKNOWN",
+                "process": {
+                  "kind": "FlowSpec",
+                  "owner": "P06",
+                  "package_id": "learning-process",
+                  "stable_id": "P06.FLOW",
+                  "version": "0.1.0-v01-shared-projection-1"
+                },
+                "result": {
+                  "category": "INDEPENDENT_TASK_ONLY",
+                  "score": 1,
+                  "update": "NONE"
+                },
+                "task": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "conditions": "NONNEGATIVE_INTEGER_NUMERATORS_POSITIVE_DENOMINATORS_0_TO_100",
+            "construct": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "flow_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+            "observation": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "opened_packages": [
+              [
+                "evidence",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "evidence",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "evidence",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "evidence",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "evidence",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "evidence",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-foundation-candidate-3"
+              ],
+              [
+                "learning-core",
+                "0.1.0-measurement-candidate-4"
+              ],
+              [
+                "learning-core",
+                "0.1.0-practice-teaching-candidate-10"
+              ],
+              [
+                "learning-core",
+                "0.1.0-social-research-candidate-2"
+              ],
+              [
+                "learning-core",
+                "0.1.0-technology-inclusion-governance-candidate-1"
+              ],
+              [
+                "learning-core",
+                "0.1.0-trace-adaptation-resources-candidate-1"
+              ],
+              [
+                "learning-process",
+                "0.1.0-v01-shared-projection-1"
+              ],
+              [
+                "other-subject",
+                "0.1.0-math-v01-candidate-1"
+              ]
+            ],
+            "task": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "unrelated_opens": 0
+          }
+        ],
+        "scope": "SUPPLEMENTAL_FINITE_STRATEGY_BINDING_NOT_GENERAL_A05_RUNTIME",
+        "status": "SHARED_STRATEGY_TYPE_SEPARATE_SUBJECT_TASKS",
+        "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE",
+        "structural_transfer": "UNKNOWN"
+      },
+      "id": "FORWARD",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "d7e528fcf7943289b01fe196564124371f2a04fe79a0c713fc5cc800dc85524b",
+      "passed": true
+    },
+    {
+      "actual": [
+        {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        {
+          "kind": "TaskSpec",
+          "owner": "M01",
+          "package_id": "other-subject",
+          "stable_id": "M01.TASK.COMPARE",
+          "version": "0.1.0-math-v01-candidate-1"
+        }
+      ],
+      "author_expected": [
+        {
+          "kind": "TaskSpec",
+          "owner": "H06",
+          "package_id": "chinese",
+          "stable_id": "H06.CONFIRM.TASK",
+          "version": "0.1.0-chinese-cumulative-candidate-2"
+        },
+        {
+          "kind": "TaskSpec",
+          "owner": "M01",
+          "package_id": "other-subject",
+          "stable_id": "M01.TASK.COMPARE",
+          "version": "0.1.0-math-v01-candidate-1"
+        }
+      ],
+      "id": "REVERSE",
+      "input": {
+        "dependency": {
+          "kind": "FlowSpec",
+          "owner": "P06",
+          "package_id": "learning-process",
+          "stable_id": "P06.FLOW",
+          "version": "0.1.0-v01-shared-projection-1"
+        },
+        "manifest_sha256": "fc87d452aaa853d02ec7323012151341a440b7ce21b91fefa36d9e4dcfb6ce1b",
+        "role": "CONSUMES_SHARED_PROCESS_FOR_ASSISTED_TO_INDEPENDENT_RETEST"
+      },
+      "input_sha256": "9c28bf59afeab5ca206604c03b6678bd08c8f9b0228bef793ddc0b756c78b7e5",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "id": "INTERVENTION",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "8d95079d29df17b989a3272b714bf347af8cd656ea53aadb54d2f852536ca5bd",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "8d95079d29df17b989a3272b714bf347af8cd656ea53aadb54d2f852536ca5bd"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "e348f2af9017247e4e9a1237ce6326e98f7faecb9e4ef7daab701bc1e2fa83b0",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "id": "COUNTEREXAMPLE",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "39125d9cef30b4ae3bc31b5b8518a990b76d66f4b56c3df5f76a359f3d6dcd99",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "STALE"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "39125d9cef30b4ae3bc31b5b8518a990b76d66f4b56c3df5f76a359f3d6dcd99"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "0e85d79596b9bf67cd7d67099d4a14f4e4e9c66700efccf659f51efab9edffa3",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "id": "NEG_FOREIGN_CONSTRUCT",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "ed6a1125e39b3f56e383a92fa15650bec2bfd6bb0f5b1cbbef8e9c4988c227e3",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "ed6a1125e39b3f56e383a92fa15650bec2bfd6bb0f5b1cbbef8e9c4988c227e3"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "87f60840ee2034b2d6026facd96031ada7094911d4eff1218aa9b009c7438d56",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "id": "NEG_PIN",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "5344ffeb40b04a4fb2f8371c95afd8ec5f9c974b1f1486076db8c20cd54758c1",
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "id": "NEG_DUPLICATE_FACT",
+      "input": {
+        "routes": [
+          {
+            "domain": "ZH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.ZH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": {
+                  "actual_hour": 10,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 10
+                },
+                "recorded_at": 1700000302,
+                "response": "CONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-ZH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "domain": "ZH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.ZH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.OBS",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": {
+                  "actual_hour": 11,
+                  "prior_proposition": true,
+                  "request_function_verified": true,
+                  "requested_hour": 12
+                },
+                "recorded_at": 1700086702,
+                "response": "DISCONFIRM",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-ZH",
+                "sha256": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d",
+                "subject": "SYNTHETIC-ZH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              },
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.TASK",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "H06",
+                  "package_id": "chinese",
+                  "stable_id": "H06.CONFIRM.SKILL",
+                  "version": "0.1.0-chinese-cumulative-candidate-2"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+              "W145.ZH.RETEST": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          },
+          {
+            "domain": "MATH",
+            "events": [
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": true,
+                "id": "W145.MATH.ASSISTED",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700000300,
+                "phase": "IMMEDIATE",
+                "problem": [
+                  3,
+                  4,
+                  6,
+                  8
+                ],
+                "recorded_at": 1700000302,
+                "response": "EQUAL",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              },
+              {
+                "actor": "SYNTHETIC-MATH",
+                "clock": "FIXTURE-UTC",
+                "construct_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "domain": "MATH",
+                "family": "TRAINED_FIXTURE",
+                "generated": false,
+                "hint_used": false,
+                "id": "W145.MATH.RETEST",
+                "observation_ref": {
+                  "kind": "ObservationSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.OBS.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "observed_at": 1700086700,
+                "phase": "DELAYED",
+                "problem": [
+                  2,
+                  5,
+                  1,
+                  2
+                ],
+                "recorded_at": 1700086702,
+                "response": "LESS",
+                "response_status": "OBSERVED",
+                "scoring_version": "S1",
+                "session": "FIXTURE-MATH",
+                "sha256": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025",
+                "subject": "SYNTHETIC-MATH",
+                "task_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "task_version": "T1"
+              }
+            ],
+            "exit": false,
+            "fact_bindings": [
+              {
+                "from_ref": {
+                  "kind": "TaskSpec",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.TASK.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                },
+                "relation": "TASK_CONSTRUCT",
+                "to_ref": {
+                  "kind": "SkillType",
+                  "owner": "M01",
+                  "package_id": "other-subject",
+                  "stable_id": "M01.SKILL.COMPARE",
+                  "version": "0.1.0-math-v01-candidate-1"
+                }
+              }
+            ],
+            "permission": true,
+            "pins": {
+              "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+              "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+            },
+            "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE"
+          }
+        ]
+      },
+      "input_sha256": "84dab091995ef55c2b33898b00a881065b0983e38ac6b12133314d326505a51c",
+      "passed": true
+    },
+    {
+      "actual": [],
+      "author_expected": [],
+      "id": "NEG_STALE_REVERSE",
+      "input": {
+        "dependency": {
+          "kind": "FlowSpec",
+          "owner": "P06",
+          "package_id": "learning-process",
+          "stable_id": "P06.FLOW",
+          "version": "0.1.0-v01-shared-projection-1"
+        },
+        "manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "role": "CONSUMES_SHARED_PROCESS_FOR_ASSISTED_TO_INDEPENDENT_RETEST"
+      },
+      "input_sha256": "26950c62d577a1687ade6b4f39055ebc2bc5076385717c608689e0901dd864ea",
+      "passed": true
+    }
+  ],
+  "edges": [
+    {
+      "construct": {
+        "kind": "SkillType",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.CONFIRM.SKILL",
+        "version": "0.1.0-chinese-cumulative-candidate-2"
+      },
+      "dependency": {
+        "kind": "FlowSpec",
+        "owner": "P06",
+        "package_id": "learning-process",
+        "stable_id": "P06.FLOW",
+        "version": "0.1.0-v01-shared-projection-1"
+      },
+      "dependency_manifest_sha256": "fc87d452aaa853d02ec7323012151341a440b7ce21b91fefa36d9e4dcfb6ce1b",
+      "dependency_sql_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+      "dependent_task": {
+        "kind": "TaskSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.CONFIRM.TASK",
+        "version": "0.1.0-chinese-cumulative-candidate-2"
+      },
+      "domain": "ZH",
+      "event_pins": {
+        "W145.ZH.ASSISTED": "f69016444401373ec76c2f0e8b07ccf116db66d5af9caedcb0595813c6a5bdfb",
+        "W145.ZH.RETEST": "ea11e530d87b49618c91b15bae33ba366052bb653e33d5bbedbf817e89972d6d"
+      },
+      "observation": {
+        "kind": "ObservationSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.CONFIRM.OBS",
+        "version": "0.1.0-chinese-cumulative-candidate-2"
+      },
+      "observed_outputs": [
+        {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      ],
+      "role": "CONSUMES_SHARED_PROCESS_FOR_ASSISTED_TO_INDEPENDENT_RETEST",
+      "semantic_conditions": {
+        "distinct_problem": true,
+        "domain_condition": "CONFIRMATION_EXPLICIT_PRIOR_PROPOSITION_AND_TIME",
+        "first": "ASSISTED",
+        "later": "INDEPENDENT_TASK_ONLY",
+        "ordered_observations": true,
+        "scoring_version": "S1",
+        "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE",
+        "task_version": "T1"
+      }
+    },
+    {
+      "construct": {
+        "kind": "SkillType",
+        "owner": "M01",
+        "package_id": "other-subject",
+        "stable_id": "M01.SKILL.COMPARE",
+        "version": "0.1.0-math-v01-candidate-1"
+      },
+      "dependency": {
+        "kind": "FlowSpec",
+        "owner": "P06",
+        "package_id": "learning-process",
+        "stable_id": "P06.FLOW",
+        "version": "0.1.0-v01-shared-projection-1"
+      },
+      "dependency_manifest_sha256": "fc87d452aaa853d02ec7323012151341a440b7ce21b91fefa36d9e4dcfb6ce1b",
+      "dependency_sql_sha256": "3efd19570c66836dd2c08ef9926cec61a12066b15d0b7e1028a559228ee644fd",
+      "dependent_task": {
+        "kind": "TaskSpec",
+        "owner": "M01",
+        "package_id": "other-subject",
+        "stable_id": "M01.TASK.COMPARE",
+        "version": "0.1.0-math-v01-candidate-1"
+      },
+      "domain": "MATH",
+      "event_pins": {
+        "W145.MATH.ASSISTED": "7c36b88e3d292d309ee87e33f982b9c0439babf7bb59f429f391b73f8a335572",
+        "W145.MATH.RETEST": "403741a73ab37be5aa00a684b725233289028fe69d5c44f142a1a74db0379025"
+      },
+      "observation": {
+        "kind": "ObservationSpec",
+        "owner": "M01",
+        "package_id": "other-subject",
+        "stable_id": "M01.OBS.COMPARE",
+        "version": "0.1.0-math-v01-candidate-1"
+      },
+      "observed_outputs": [
+        {
+          "category": "ASSISTED",
+          "score": 1,
+          "update": "REQUEST_INDEPENDENT_RETEST"
+        },
+        {
+          "category": "INDEPENDENT_TASK_ONLY",
+          "score": 1,
+          "update": "NONE"
+        }
+      ],
+      "role": "CONSUMES_SHARED_PROCESS_FOR_ASSISTED_TO_INDEPENDENT_RETEST",
+      "semantic_conditions": {
+        "distinct_problem": true,
+        "domain_condition": "NONNEGATIVE_INTEGER_NUMERATORS_POSITIVE_DENOMINATORS_0_TO_100",
+        "first": "ASSISTED",
+        "later": "INDEPENDENT_TASK_ONLY",
+        "ordered_observations": true,
+        "scoring_version": "S1",
+        "strategy": "INDEPENDENT_RETEST_AFTER_ASSISTANCE",
+        "task_version": "T1"
+      }
+    }
+  ],
+  "full_RQ": "PROPOSED_PENDING_INDEPENDENT_REVIEW",
+  "prior_case": "W4.routes.both",
+  "prior_semantic_output_sha256": "63fe35806fc2f9f3bbf652b080d31ed29c520a7e25a94d5bb3351ca660bd8168",
+  "prior_source_fixture_sha256": "b336fa15b77246bcc5b859493e8b51d24ac0c0c6bd1aabda974a170d7fda8227",
+  "prior_source_results_sha256": "1395273df615cdcedce72d28e305aac94892da21ff6ed9f818e997ad3d44722a",
+  "requirement": "K07.03.04.RQ01",
+  "scope": "Two explicit dependent domain tasks consume same typed P06 process under domain-specific conditions; no semantic substitution, human prerequisite, general A05 runtime, mastery or structural transfer.",
+  "status": "ACTUAL_SHARED_PROCESS_DEPENDENCY_AUTHOR_DELTA"
+}
