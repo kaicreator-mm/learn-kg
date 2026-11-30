@@ -45,7 +45,7 @@ def evaluate(x):
   return dict(choice_score=int(x['choice']=='购买'),recall_score=None if x['recall'] is None else int(x['recall'] in ('购买','买进')),delay_seconds=x['delay'],mastery='UNKNOWN')
  if k=='arrangement':
   a,b=x['a'],x['b']
-  if any(type(v)is not list or sorted(v)!=sorted(bank) for v in (a,b)) or x['seconds_a']!=x['seconds_b'] or type(x['seconds_a'])is not int or x['seconds_a']<=0 or x['post_a']!=list(post) or x['post_b']!=list(post) or x['delay_a']!=x['delay_b'] or x['delay_a']<=0 or x['hint_a']!='NONE' or x['hint_b']!='NONE':return 'HOLD_NOT_COMPARABLE'
+  if any(type(v)is not list or sorted(v)!=sorted(bank) for v in (a,b)) or any(type(x.get(k)) is not int or x[k]<=0 for k in ('seconds_a','seconds_b','delay_a','delay_b')) or x['seconds_a']!=x['seconds_b'] or x['post_a']!=list(post) or x['post_b']!=list(post) or x['delay_a']!=x['delay_b'] or x['delay_a']<=0 or x['hint_a']!='NONE' or x['hint_b']!='NONE':return 'HOLD_NOT_COMPARABLE'
   if any(type(v)is not list or len(v)!=len(post) or any(z not in ('LT','GT','EQ') for z in v) for v in (x['responses_a'],x['responses_b'])):return 'HOLD_NOT_COMPARABLE'
   def sw(v):return sum(categories[a]!=categories[b] for a,b in zip(v,v[1:]))
   def score(v):return sum(z==key(p) for z,p in zip(v,post.values()))
