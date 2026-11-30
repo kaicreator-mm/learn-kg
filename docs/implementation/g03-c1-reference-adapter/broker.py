@@ -56,7 +56,7 @@ class Broker:
    t=json.loads(p.stdout)
    if set(t)!={'uid','bytes','sha256'} or type(t['uid'])is not int or not same(t['bytes'],len(b)) or t['sha256']!=sha(b):raise ValueError('TRANSPORT')
    log('PRIVATE_STDIN_TRANSPORT',bytes=t['bytes'],sha256=t['sha256'],uid=t['uid'])
-   return dict(source_id=id,wav_bytes=len(b),wav_sha256=sha(b),pcm_sha256=sha(pcm),samples=s['samples'],transport='EXACT_BYTE_IDENTITY'),copy.deepcopy(trace)
+   return dict(source_id=id,wav_bytes=len(b),wav_sha256=sha(b),pcm_sha256=sha(pcm),samples=s['samples'],transport='PRIVATE_EVALUATOR_ONLY'),copy.deepcopy(trace)
   except (OSError,ValueError,EOFError,wave.Error,subprocess.SubprocessError) as e:
    if not trace:log('WAV_OPEN_ATTEMPT')
    log('IO_FAILURE',category=type(e).__name__);raise ReadFailure(trace) from None

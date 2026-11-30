@@ -19,7 +19,7 @@ class ReferencePort(Protocol):
  def byte_check(self,source_id:str,budget:dict)->tuple:...
 def evaluate(q,installed_sources,port:ReferencePort):
  def done(reason,status='HOLD',result=None,trace=None):
-  return dict(status=status,reason=reason,result=copy.deepcopy(result),trace=copy.deepcopy(trace or []),effects=[],authority='UNBOUND',active_premise='NOT_GRANTED',release='NOT_GRANTED',normative_use='NOT_GRANTED',original_minimal_pair='HOLD',learner_delivery='NOT_PERFORMED',listening_outcome='NOT_ESTABLISHED',oral_response='NOT_OBSERVED',phonetic_judgment='NOT_ESTABLISHED')
+  return dict(status=status,reason=reason,result=copy.deepcopy(result),trace=copy.deepcopy(trace or []),effects=[],authority='UNBOUND',active_premise='NOT_GRANTED',release='NOT_GRANTED',normative_use='NOT_GRANTED',original_minimal_pair='HOLD_UNCHANGED',learner_delivery='NOT_GRANTED',listening_outcome='NOT_OBSERVED',oral_response='NOT_OBSERVED',phonetic_judgment='NOT_ESTABLISHED')
  if type(q)is not dict or type(q.get('operation'))is not str or q['operation'] not in OPS or type(q.get('exit'))is not bool or type(q.get('consent'))is not bool:return done('SHAPE')
  if q['exit']:return done('VOLUNTARY_EXIT','STOP')
  if not q['consent']:return done('NO_CONSENT','REFUSE')
@@ -44,6 +44,6 @@ def evaluate(q,installed_sources,port:ReferencePort):
  if snap['broker_authorized'] is not True:return done('BROKER_UNAUTHORIZED')
  if not same(snap['verified_source'],bind):return done('TRUSTED_PIN_MISMATCH')
  try:
-  if q['operation']=='SOURCE_REFERENCE_LOOKUP':r,t=port.reference(id);return done('PUBLISHED_REFERENCE_IDENTITY','CANDIDATE',r,t)
-  r,t=port.byte_check(id,copy.deepcopy(b));return done('OFFLINE_BYTE_IDENTITY','CANDIDATE',r,t)
+  if q['operation']=='SOURCE_REFERENCE_LOOKUP':r,t=port.reference(id);return done('EXACT_PUBLISHED_REFERENCE_ONLY','RESEARCH_REFERENCE_CANDIDATE',r,t)
+  r,t=port.byte_check(id,copy.deepcopy(b));return done('EXACT_PRIVATE_BYTES_ONLY','OFFLINE_IDENTITY_CANDIDATE',r,t)
  except ReadFailure as e:return done('LATE_IO_FAILURE',trace=e.trace)

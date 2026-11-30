@@ -15,10 +15,10 @@ def ck(name,q,status,read):
  rows.append(dict(id=name,status=status,reason=a['reason'],observed=copy.deepcopy(obs),metadata_calls=len(b.metadata)-m,actual_open_attempts=len(b.attempts)-attempts,output_sha256=hashlib.sha256(canon(a).encode()).hexdigest()))
  return a
 for id in ids:
- a=ck('ref:'+id,request(id),'CANDIDATE',True);assert a['result']['source']['id']==id
+ a=ck('ref:'+id,request(id),'RESEARCH_REFERENCE_CANDIDATE',True);assert a['result']['source']['id']==id
  a['result']['source']['id']='MUTATED'
- fresh=ck('ref-repeat:'+id,request(id),'CANDIDATE',True);assert fresh['result']['source']['id']==id
- z=ck('byte:'+id,request(id,'OFFLINE_REFERENCE_BYTE_CHECK'),'CANDIDATE',True);assert z['result']['wav_sha256']==src[id]['wav_sha256'] and z['result']['pcm_sha256']==src[id]['pcm_sha256']
+ fresh=ck('ref-repeat:'+id,request(id),'RESEARCH_REFERENCE_CANDIDATE',True);assert fresh['result']['source']['id']==id
+ z=ck('byte:'+id,request(id,'OFFLINE_REFERENCE_BYTE_CHECK'),'OFFLINE_IDENTITY_CANDIDATE',True);assert z['result']['wav_sha256']==src[id]['wav_sha256'] and z['result']['pcm_sha256']==src[id]['pcm_sha256']
 id=ids[0]
 for name,override,status in [('exit',{'exit':True},'STOP'),('refuse',{'consent':False},'REFUSE'),('shape',{'unexpected':True},'HOLD'),('bool-budget',{'budget':{'bytes':True,'samples':75000,'ms':15000}},'HOLD'),('real-authority',{'authority':'APPROVED'},'HOLD'),('public',{'mode':'PRODUCTION'},'HOLD'),('listening',{'operation':'LISTENING'},'HOLD'),('oral',{'operation':'ORAL_TASK'},'HOLD'),('discrimination',{'operation':'PHONETIC_DISCRIMINATION'},'HOLD'),('delivery',{'operation':'LEARNER_DELIVERY'},'HOLD'),('clock',{'clock':{'id':b.clock_id,'now_ms':True}},'HOLD'),('foreign-binding',{'source':dict(src[id],id='UNKNOWN')},'HOLD')]:
  q=request(id);q.update(override);ck(name,q,status,False)
@@ -33,7 +33,7 @@ with tempfile.TemporaryDirectory(prefix='learn-c1-smoke-fault-') as tmp:
  a=ck('actual-late-open-failure',request(id,'OFFLINE_REFERENCE_BYTE_CHECK'),'HOLD',True)
  assert a['result'] is None and len(a['trace'])==2 and a['trace'][0]['event']=='WAV_OPEN_ATTEMPT'
 b.paths[id]=p
-ck('recovery-after-fault',request(id,'OFFLINE_REFERENCE_BYTE_CHECK'),'CANDIDATE',True)
+ck('recovery-after-fault',request(id,'OFFLINE_REFERENCE_BYTE_CHECK'),'OFFLINE_IDENTITY_CANDIDATE',True)
 out=dict(status='AUTHOR_ACTUAL_C1_ADAPTER_SMOKE_NOT_INDEPENDENT_ORACLE_EVALUATION',checks=rows,actual_source_count=len(ids),actual_byte_checks=7,actual_late_fault=1,actual_learner=False,actual_playback=False,actual_delivery=False,authority='UNBOUND',full_c1='NOT_GRANTED')
 (H/'smoke-results.json').write_text(json.dumps(out,ensure_ascii=False,sort_keys=True,indent=2)+'\n')
 print('SMOKE',len(rows),'ACTUAL_SOURCE',len(ids),'BYTE_CHECKS',7,'LATE_FAULT',1)

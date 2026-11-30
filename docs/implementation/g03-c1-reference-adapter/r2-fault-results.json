@@ -1,0 +1,38 @@
+{
+  "actual_delivery": false,
+  "rows": [
+    {
+      "attempts": 1,
+      "events": [
+        "WAV_OPEN_ATTEMPT",
+        "IO_FAILURE"
+      ],
+      "id": "real_corrupt_copy",
+      "reason": "LATE_IO_FAILURE",
+      "status": "HOLD"
+    },
+    {
+      "attempts": 1,
+      "events": [
+        "RESOURCE_READ",
+        "PCM_DECODE",
+        "IO_FAILURE"
+      ],
+      "id": "injected_real_subprocess_timeout",
+      "reason": "LATE_IO_FAILURE",
+      "status": "HOLD"
+    },
+    {
+      "attempts": 1,
+      "events": [
+        "RESOURCE_READ",
+        "PCM_DECODE",
+        "PRIVATE_STDIN_TRANSPORT"
+      ],
+      "id": "recovery",
+      "reason": "EXACT_PRIVATE_BYTES_ONLY",
+      "status": "OFFLINE_IDENTITY_CANDIDATE"
+    }
+  ],
+  "status": "AUTHOR_FAULT_SMOKE"
+}

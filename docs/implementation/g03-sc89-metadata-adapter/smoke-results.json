@@ -1,0 +1,856 @@
+{
+  "actual_selects": 38,
+  "cases": [
+    {
+      "id": "F01_GOAL",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        }
+      ],
+      "output_sha256": "380161e8e52882884abeee40255db06cc9ecf8b094b49a2cae3cdfb724dbe3ce",
+      "reason": "METADATA_ONLY",
+      "sql_count": 4,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "F01_GOAL-repeat",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        }
+      ],
+      "output_sha256": "380161e8e52882884abeee40255db06cc9ecf8b094b49a2cae3cdfb724dbe3ce",
+      "reason": "METADATA_ONLY",
+      "sql_count": 4,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "A01_GOAL_OBJECT",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A01_GOAL_OBJECT"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "granularity",
+            "target_refs"
+          ],
+          "ref": {
+            "kind": "LearningObject",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBJECT",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "ea5f81960de867ec3d954fc6d3e575727649e561cc4d9528d1d5f7f6d4315170"
+        }
+      ],
+      "output_sha256": "a4c583598335d701d4bbb0e075459c64666f4cad1b21044be66395b21efab30d",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "A01_GOAL_OBJECT-repeat",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A01_GOAL_OBJECT"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "granularity",
+            "target_refs"
+          ],
+          "ref": {
+            "kind": "LearningObject",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBJECT",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "ea5f81960de867ec3d954fc6d3e575727649e561cc4d9528d1d5f7f6d4315170"
+        }
+      ],
+      "output_sha256": "a4c583598335d701d4bbb0e075459c64666f4cad1b21044be66395b21efab30d",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "A05_RETENTION",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A05_RETENTION"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "method",
+            "independence_requirement",
+            "missing"
+          ],
+          "ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBS",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "46d783dda3c2d18a261f46b515d7c5fcaf47ae5bce29d62b8c38cd5422d10f43"
+        }
+      ],
+      "output_sha256": "d02f533940f26642cdf3de8eb7b2742b768189462fe9df2f729852748056773c",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "A05_RETENTION-repeat",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A05_RETENTION"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "method",
+            "independence_requirement",
+            "missing"
+          ],
+          "ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBS",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "46d783dda3c2d18a261f46b515d7c5fcaf47ae5bce29d62b8c38cd5422d10f43"
+        }
+      ],
+      "output_sha256": "d02f533940f26642cdf3de8eb7b2742b768189462fe9df2f729852748056773c",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "retention-prefix",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A05_RETENTION"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "method",
+            "independence_requirement",
+            "missing"
+          ],
+          "ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBS",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "46d783dda3c2d18a261f46b515d7c5fcaf47ae5bce29d62b8c38cd5422d10f43"
+        }
+      ],
+      "output_sha256": "2f541ed6a072f16f8a700f93908f05c6ff6ad7a4e7ed308975a59382a28d6fc4",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "retention-wrong",
+      "observed": [
+        {
+          "event": "CALL",
+          "operation": "A05_RETENTION"
+        },
+        {
+          "event": "CALL",
+          "operation": "F01_GOAL"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "object_refs",
+            "observation_refs",
+            "prompt",
+            "scoring_spec"
+          ],
+          "ref": {
+            "kind": "TaskSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.TASK",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "7dd64e104b46cf161d86fbe051193788edb609e851d1a5f481e3933ad2171bce"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "label",
+            "performance_boundary"
+          ],
+          "ref": {
+            "kind": "SkillType",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.SKILL",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "059b6909771f1eafc646397564e0fd38f60a1592cc9cd48271c40dc6c97547f2"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status"
+          ],
+          "ref": {
+            "kind": "Standard",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.GF0025.2021",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "b67a28a167bea32aa50e4c0df1cce1daf102507c105d1dd60da70173e5c375a7"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "status",
+            "rights"
+          ],
+          "ref": {
+            "kind": "Source",
+            "owner": "EVIDENCE",
+            "package_id": "evidence",
+            "stable_id": "SRC.H07-R2-MOE",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "IDENTITY_METADATA",
+          "sha256": "833f393e57a43edf33e86d618238f2dab90e7944a904410d56301f3fff3ef8d5"
+        },
+        {
+          "event": "READ",
+          "fields": [
+            "construct_ref",
+            "method",
+            "independence_requirement",
+            "missing"
+          ],
+          "ref": {
+            "kind": "ObservationSpec",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.CONFIRM.OBS",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "role": "SEMANTIC_TASK",
+          "sha256": "46d783dda3c2d18a261f46b515d7c5fcaf47ae5bce29d62b8c38cd5422d10f43"
+        }
+      ],
+      "output_sha256": "d02f533940f26642cdf3de8eb7b2742b768189462fe9df2f729852748056773c",
+      "reason": "METADATA_ONLY",
+      "sql_count": 5,
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "stop",
+      "observed": [],
+      "output_sha256": "218610e74228ac78c59457429b8dd58e2399e3fcf9139bb8944973c6aa83b258",
+      "reason": "VOLUNTARY_EXIT",
+      "sql_count": 0,
+      "status": "STOP"
+    },
+    {
+      "id": "refuse",
+      "observed": [],
+      "output_sha256": "c3116f38826be004722e23cf0fbd11d613a5da9233fc68f8e4365d3fbcaa8fe8",
+      "reason": "NO_CONSENT",
+      "sql_count": 0,
+      "status": "REFUSE"
+    },
+    {
+      "id": "normative",
+      "observed": [],
+      "output_sha256": "6337299a82c04a22b78ed664ed722f41593a2c0ce9e3410fbfc3cb6e0871e331",
+      "reason": "NORMATIVE_SOURCE_HELD",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "wrong-goal",
+      "observed": [],
+      "output_sha256": "b8b63783a4b6cda43cebd17fa695d791a5a8fef100fd61b5dad1029d35e0b26a",
+      "reason": "GOAL",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "wrong-route",
+      "observed": [],
+      "output_sha256": "adf9f220eb8c283a611c8046cc9cda2bd824dd16b74537563394ee7181337953",
+      "reason": "ROUTE",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "wrong-path",
+      "observed": [],
+      "output_sha256": "0bf733cae11efea449cc3122e5254ba14debbbdbdcf5f9a7e1c531a2c59a28df",
+      "reason": "PATH",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "assisted",
+      "observed": [],
+      "output_sha256": "0bf733cae11efea449cc3122e5254ba14debbbdbdcf5f9a7e1c531a2c59a28df",
+      "reason": "PATH",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "duplicate",
+      "observed": [],
+      "output_sha256": "0bf733cae11efea449cc3122e5254ba14debbbdbdcf5f9a7e1c531a2c59a28df",
+      "reason": "PATH",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "time",
+      "observed": [],
+      "output_sha256": "0bf733cae11efea449cc3122e5254ba14debbbdbdcf5f9a7e1c531a2c59a28df",
+      "reason": "PATH",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "missing-binding",
+      "observed": [],
+      "output_sha256": "01d673c1423c552d4b82e61cd663a8b9be3e3be4c735ac68d7571a33b0bf07b7",
+      "reason": "BINDING",
+      "sql_count": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "observed-mismatch",
+      "observed": [],
+      "output_sha256": "01d673c1423c552d4b82e61cd663a8b9be3e3be4c735ac68d7571a33b0bf07b7",
+      "reason": "BINDING",
+      "sql_count": 0,
+      "status": "HOLD"
+    }
+  ],
+  "full": "NOT_GRANTED",
+  "status": "AUTHOR_SMOKE_NOT_INDEPENDENT",
+  "verified_files": 93
+}
