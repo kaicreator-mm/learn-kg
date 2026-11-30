@@ -1,0 +1,126 @@
+{
+  "contrasts": {
+    "cue_same_item": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "independent_retest": [
+      3,
+      5,
+      4,
+      5
+    ],
+    "initial": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "reduced_complexity": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "task": "MATH"
+  },
+  "courses": {
+    "C_COMPARE": [
+      "U_COMPARE"
+    ],
+    "C_CONFIRM": [
+      "U_CONFIRM"
+    ]
+  },
+  "creation": {
+    "constraints": {
+      "distinct": true,
+      "first": "LESS",
+      "second": "EQUAL"
+    },
+    "task": "MATH"
+  },
+  "cue": {
+    "id": "FRACTION-CROSS-PRODUCT-PROMPT",
+    "provides_answer": false,
+    "text": "Compare a*d and c*b; do not supply the comparison result."
+  },
+  "development_condition_keys": [
+    "preferred_text_language",
+    "requested_support"
+  ],
+  "edges": [
+    [
+      "U_COMPARE",
+      "U_CONFIRM",
+      "RECOMMENDED_ORDER"
+    ]
+  ],
+  "experiment": {
+    "fixed_left_first_two": [
+      1,
+      2
+    ],
+    "problems": [
+      [
+        1,
+        2,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "task": "MATH",
+    "variable": "RIGHT_FRACTION_VALUE"
+  },
+  "negative": "Course order is not necessary prerequisite; fixed responses are synthetic, no human developmental or cognitive inference, no actual task authorization.",
+  "projects": {
+    "J_PLAN": [
+      "C_COMPARE",
+      "C_CONFIRM"
+    ]
+  },
+  "role_prompt": {
+    "facilitator": "Appointment at 9?",
+    "role": "SYNTHETIC_RESPONDENT",
+    "task": "ZH",
+    "verified_actual_hour": 10
+  },
+  "scope": "Original bounded mathematical comparison and confirmation tasks; no actual human data, permission or delivery.",
+  "tasks": {
+    "MATH": {
+      "construct": "FRACTION_COMPARISON",
+      "goal": "Compare two nonnegative rational numbers with positive denominators",
+      "task": "M01.TASK.COMPARE"
+    },
+    "ZH": {
+      "construct": "CONFIRMATION",
+      "goal": "Confirm or disconfirm a verified prior time proposition",
+      "task": "H06.CONFIRM.TASK"
+    }
+  },
+  "units": {
+    "U_COMPARE": {
+      "objective": "Compare rational numbers",
+      "task": "MATH"
+    },
+    "U_CONFIRM": {
+      "objective": "Confirm a stated time",
+      "task": "ZH"
+    }
+  },
+  "version": "RESEARCH-FIXTURE-1"
+}
