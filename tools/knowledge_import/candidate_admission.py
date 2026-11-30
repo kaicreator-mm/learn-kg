@@ -1,5 +1,5 @@
 """Bounded candidate-only consumption interface; no approved or raw-query path."""
-import json,hashlib
+import json,hashlib,math
 from pathlib import Path
 from .restricted_admission import canonical,dig,key
 from .v00_prototype import load_record
@@ -12,7 +12,11 @@ def strict_json(b):
    out[k]=v
   return out
  def invalid(x):raise ValueError('nonfinite')
- return json.loads(b,object_pairs_hook=pairs,parse_constant=invalid)
+ def finite_float(x):
+  v=float(x)
+  if not math.isfinite(v):raise ValueError('nonfinite')
+  return v
+ return json.loads(b,object_pairs_hook=pairs,parse_constant=invalid,parse_float=finite_float)
 def same(a,b):
  try:return canonical(a)==canonical(b)
  except (ValueError,TypeError,RecursionError):return False
@@ -33,10 +37,13 @@ class CandidateAdmission:
  def bind_manifest(self,raw,claimed):
   self._bound=False
   if type(raw)is not bytes or type(claimed)is not str or sha(raw)!=claimed or raw!=self._manifest:return 'HOLD_MANIFEST_PIN_OR_POLICY'
+  if self._gate.bound_manifest_sha256!=self._manifest_pin:return 'HOLD_MANIFEST_PIN_OR_POLICY'
   self._bound=True
   return 'BOUND_RESTRICTED_RESEARCH_ONLY'
  def lookup(self,x):
-  if not self._bound:return result('HOLD_MANIFEST_UNBOUND')
+  if not self._bound or self._gate.bound_manifest_sha256!=self._manifest_pin:
+   self._bound=False
+   return result('HOLD_MANIFEST_UNBOUND')
   if type(x) in (bytes,str):
    try:x=strict_json(x)
    except (ValueError,TypeError,UnicodeError,RecursionError):return result('HOLD_REQUEST')

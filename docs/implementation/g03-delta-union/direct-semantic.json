@@ -1,0 +1,3653 @@
+{
+  "actual_FAE_P_requirement_union": 64,
+  "already_reviewed_direct": 30,
+  "crosswalk_sha256": "ae9a266e950ca50c5558771704dc65748cec6e5ffd6cfe9438458d8a7491cda7",
+  "new_direct_rows": 34,
+  "prior_review": 7267144449,
+  "prospective_reviewed_complement": 89,
+  "rows": [
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "现代普通话/现代汉语指定分析范围；例子为原创调查夹具，不是语料统计",
+            "正文定位仍需逐命题核证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "字数不能决定词身份",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H03/H03-QUALIFICATION-01.json",
+          "raw_sha256": "00d8192b0522cd06c8c47de78e3bb4a37d113ff4637efb59d36a1c474b0cf02c",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.01.01.D4.01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "4305812f8db5f8073b4a598347059ecd0c28eb050336d74afdf2c6a5d498390f",
+          "statement": "汉语书写通常无词间空格，词切分依分析及标注约定；字数不是词身份"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目候选规则，非实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "字数不能决定词身份",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H03/H03-QUALIFICATION-01.json",
+          "raw_sha256": "8db280fd9fad7b866d225f086b61aea29333506a75a019b8485358c947058ae9",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.01.01.D4.02",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "f278116e923f43878c6548abba89172767a61cb9aef917bb6b43ee758580b7b8",
+          "statement": "保存语料标注版本和词项证据；未知保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "只适用于明确给出的分析框架、证据及输入条件；未核实条件返回HOLD。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "token 不等于词典词条；不可把分词标准泛化为唯一词身份。",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/H03/H03-QUALIFICATION-01.json",
+          "raw_sha256": "d3b63a798321b99beabb114f3201beeeea86531ee7e005dcdb90db558206a7a6",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.01.01.R1.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "TEXT_RECHECKED_LIMITED_PENDING_INDEPENDENT_QUALIFICATION",
+          "sql_sha256": "ca76ef9eb1f3d7fc86eec828e31ebc42264392c1dac0ba3954df3a7ea72ac3a0",
+          "statement": "同一结果复合或可能补语在不同标注规范中可以有不同 token 边界：UD Chinese-HK 分开，Penn Chinese 视条件而定。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A01",
+            "A02",
+            "A06",
+            "F02"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            134,
+            151,
+            160,
+            203
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.01.01.R1.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "H03.01.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "H03.01.01.RQ01",
+      "negative": "字数不能决定词身份",
+      "release": "HOLD",
+      "residual": "独立词性/句法证据、语料词边界与词身份判别",
+      "scope": "词边界、独立性、语法及语料证据",
+      "semantic_scope": "UD Chinese-HK与Penn边界差异仅限各自标注条件"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "现代汉语指定分析与交际条件；示例为原创合成夹具",
+            "正文定位仍需逐命题核证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "词类不等于句法成分",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H04/H04-QUALIFICATION-01.json",
+          "raw_sha256": "5a2b111e9be51fdd7421edd8209d38a11ade77ad7d4e865e0eac5b6c3ea440ea",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.01.02.D4.01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "3640d8a5426de085ed842149580f59b98ca8cdaff3701757033640a2a7e54abb",
+          "statement": "句法成分是句中的关系角色而不是词类；名词短语可在不同句中作主语或宾语"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选项目规则，非实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "词类不等于句法成分",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H04/H04-QUALIFICATION-01.json",
+          "raw_sha256": "f82c48f1d189654e14eae3e7b2b5bc252d609ab9a8392307b28f17948c30883d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.01.02.D4.02",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "cb818c96593a7a515ae7be590e2ab5a1f99251dd47ade86ce8da62283d0934bf",
+          "statement": "保留同词不同句法功能；缺少条件保留UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "指定 UD_ZH_V2；明确角色及介词存在布尔条件；未分型核心宾语、仅知介词宾语或斜格附加语保持 HOLD。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不从词类、介词或表层词序自动解析句法；不将附加语当论元，不将通用核心宾语直接标 obj。",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/H04/H04-QUALIFICATION-01.json",
+          "raw_sha256": "8851616eb1a8e3310a86a72c5d0368a6ba6045b95e58839795e2221604f8614e",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.01.02.R1.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "TEXT_RECHECKED_LIMITED_PENDING_INDEPENDENT_QUALIFICATION",
+          "sql_sha256": "7ab423b0cbe45c444f0eaa85f1e391c5cf862ebea33ab11e220decdbd8507309",
+          "statement": "UD 汉语区分名词主语、核心直接宾语 obj、核心间接宾语 iobj 与介词引入的斜格论元 obl:arg；仅在角色已独立明确时路由标签。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A01",
+            "A02",
+            "A06",
+            "F02"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            135,
+            152,
+            157,
+            204
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.01.02.R1.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "H04.01.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "H04.01.02.RQ01",
+      "negative": "词类不等于句法成分",
+      "release": "HOLD",
+      "residual": "主谓宾定状补与UD框架完整映射及歧义例；词类非成分",
+      "scope": "主谓宾定状补等功能与分析框架",
+      "semantic_scope": "角色已明确时UD核心宾语与介词斜格论元标签可复用"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "现代汉语指定分析与交际条件；示例为原创合成夹具",
+            "直接专业研究及例证待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "同一形式不必执行请求",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H05/H05-QUALIFICATION-01.json",
+          "raw_sha256": "439f8f05069c750c957eb5248555f0420147a7c51fda2e21fb05852ff869b9f5",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H05",
+            "package_id": "chinese",
+            "stable_id": "H05.01.01.D4.01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "9916455f49364b603bfa02205235e294856c66cd017137fb3966de5e603f8766",
+          "statement": "请求的交际功能依说话者意图、对象、负担及语境，同形式可以是询问能力"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选项目规则，非实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "同一形式不必执行请求",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H05/H05-QUALIFICATION-01.json",
+          "raw_sha256": "f3747d2aa77b642cadbc5e9857f8789d8c53e210c0038a0a9b39bcf63bb737cd",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H05",
+            "package_id": "chinese",
+            "stable_id": "H05.01.01.D4.02",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "78441e7a58fad2aba811549d529381c7819ab156b84e6351d3d168a120fe499d",
+          "statement": "给明确角色及任务，评价是否理解和回应请求；缺少条件保留UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "限研究中的确认请求形式；必须已有独立核定的请求功能、前序命题及应答类型；不由表层形式或应答自行推定。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "表层形式不独立证明请求意图；本规则只记录给定合成序列。",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/H05/H05-QUALIFICATION-01.json",
+          "raw_sha256": "b27b3df85e107f57e2a73fd0c4ba607590816e49877c8826a7f8442a45a972ed",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H05",
+            "package_id": "chinese",
+            "stable_id": "H05.01.01.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "TEXT_RECHECKED_LIMITED_PENDING_INDEPENDENT_QUALIFICATION",
+          "sql_sha256": "0448ccb1945f415b2de1cea31a18b4f4f357197f28b75c919bd67b158277315c",
+          "statement": "该普通话会话研究发现确认请求可用陈述、附加问句、反问、正反问及名词短语实现；需结合前序命题及应答。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A01",
+            "A02",
+            "A06",
+            "F02"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            136,
+            153,
+            158,
+            205
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H05",
+            "package_id": "chinese",
+            "stable_id": "H05.01.01.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "H05.01.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "H05.01.01.RQ01",
+      "negative": "同一形式不必执行请求",
+      "release": "HOLD",
+      "residual": "一般请求角色关系、成本、语境与实际语用判别",
+      "scope": "请求形式、角色关系、成本和语境",
+      "semantic_scope": "确认请求形式多样，须结合前序与应答"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "目标、来源和版本明确；夹具为合成例，非真实学习者或私有原文",
+            "局部定位候选，非已资格化"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "单总分不代表所有技能",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H06/H06-QUALIFICATION-01.json",
+          "raw_sha256": "6265c2e655cd5166b86d776ca701df3c95d4410a708c4a42c8984f7a67a3ab54",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.06.03.D4.01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "b05e46c68e1004bb4eb084383ba9a60dd2092c0fa2ef6bc4827da4921a006f27",
+          "statement": "新版HSK介绍按听说读写及高级翻译描述技能；分数解释须保留技能维度和任务条件"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选项目规则，非实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "单总分不代表所有技能",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H06/H06-QUALIFICATION-01.json",
+          "raw_sha256": "02ef5ba4fa1830b4572a2e2d4a648731cbce792e10210c00dd6b153afb1f317f",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.06.03.D4.02",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "ca5231c15285a07c5cbbdbb43a451e4dc625d05310c2258f14c3881712984632",
+          "statement": "分别报告观测，不能用总分替代各维度；未知保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "仅限明示框架、版本及合成输入条件；缺失或不匹配保持HOLD。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "此处仅为描述维度记录，不是评分标准、等级推导或认证。",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/H06/H06-QUALIFICATION-01.json",
+          "raw_sha256": "5c081145c954a16996a71735a4304ea5d8e75859e7bbc5559c3f202722ad1cca",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.06.03.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "TEXT_RECHECKED_LIMITED_PENDING_INDEPENDENT_QUALIFICATION",
+          "sql_sha256": "4a9d1bc2776e1daa785f45d151207bc409f229e245bac862d25d99d4a060544d",
+          "statement": "ACTFL 2024概述以活动功能、准确度、交际条件与内容、语篇复杂性描述四项语言领域的水平。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A01",
+            "A05",
+            "F01"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            131,
+            148,
+            195
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H06",
+            "package_id": "chinese",
+            "stable_id": "H06.06.03.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "H06.06.03.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "H06.06.03.RQ01",
+      "negative": "单总分不代表所有技能",
+      "release": "HOLD",
+      "residual": "译/中介维度另立，与K09量规接口、独立观察及不可汇总边界",
+      "scope": "听说读写译维度、量规与K09接口",
+      "semantic_scope": "ACTFL 2024活动功能、准确度、语境内容、复杂度四域描述"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "目标、来源和版本明确；夹具为合成例，非真实学习者或私有原文",
+            "局部定位候选，非已资格化"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不能把括号级别或合并等级扁平化",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H07/H07-QUALIFICATION-01.json",
+          "raw_sha256": "f94941f62223ef832b22a1e8ff8802dab5301c90e65f550c3195af87c55507cc",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.03.03.D4.01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PDF_LOCATED_CANDIDATE_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "6eba78dcc0767c1c5308a5f33edbaa43c1783a197c3cea3ee3c42fd790217e5d",
+          "statement": "印刷77页词表包含序号、等级、词语、拼音及词性，部分等级和词性有括号，必须保留原串与映射未知"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选项目规则，非实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不能把括号级别或合并等级扁平化",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/H07/H07-QUALIFICATION-01.json",
+          "raw_sha256": "2a69035f62f0a389eb18a80a512f28ec34ec9783486ce628a876292a42e3a63c",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.03.03.D4.02",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY_HISTORICAL_NOT_REQUALIFIED",
+          "sql_sha256": "ef0211a7282e060b6cf1dfe7e715edbe494fd68a0d29e14c91db6e90bdbdcecf",
+          "statement": "不扁平化括号级别或拆出未证义项，QD4-15保留；未知保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "仅限明示框架、版本及合成输入条件；缺失或不匹配保持HOLD。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "未建立词义、官方成员、先修、掌握和发布资格。",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/H07/H07-QUALIFICATION-01.json",
+          "raw_sha256": "8d94be9bee326e96f8e82928eb17f88c5aa0c3bedfd7e797ee7e4bd9ba3ff289",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.03.03.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "source_status": "PROJECT_RECEIPT_BOUND_PENDING_REVIEW",
+          "sql_sha256": "1ff165dbbb2602def640ddf8213f821feb746952cf19007c87c9f20df24682eb",
+          "statement": "私有HSK01转换的词表或字表条目仅是给定来源记录的成员关系；不得由原始行、等级标签或语料数量推出规范身份。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A01",
+            "A02",
+            "F02"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            138,
+            155,
+            161
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "H07",
+            "package_id": "chinese",
+            "stable_id": "H07.03.03.R2.C01",
+            "version": "0.1.0-chinese-cumulative-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "H07.03.03.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "H07.03.03.RQ01",
+      "negative": "不能把括号级别或合并等级扁平化",
+      "release": "HOLD",
+      "residual": "实际原序号、等级括号、原读音词性串及义项多对多映射",
+      "scope": "序号、原始等级、词形、读音词性原串和义项映射",
+      "semantic_scope": "私有转换条目仅原来源成员身份，不推出规范身份"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "单被试、20分钟至31日的指定程序"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "不是总体或个体统一遗忘曲线；节省量不是回忆概率",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K02/K02-QUALIFICATION-01.json",
+          "raw_sha256": "ba9e623efc9558ebb9b6978d11665fdbcd3868487aea704c63eff1c03fc3e44d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K02",
+            "package_id": "learning-core",
+            "stable_id": "K02.06.03.D4.01",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "ba5a1519f8b2277c06abc9ca5d97e1b06432cc4b02ea2856dfb4eb8d0e8597cd",
+          "statement": "Murre与Dros的2015复现以一个被试学习/再学习音节材料，在多个延迟上得到与历史节省曲线相近的形态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "Murre与Dros讨论比较的函数和数据"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "高拟合度不保证机制正确或外部预测可靠",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K02/K02-QUALIFICATION-01.json",
+          "raw_sha256": "c73521a3a230e04f4d0d45942a8adc4d628ce5c9e4602e0f56532e048fc42a07",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K02",
+            "package_id": "learning-core",
+            "stable_id": "K02.06.03.D4.02",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "e968d6497af8979d86b03f3521e9b8806d2d2d83f27e963ee9259acb16de3ce6",
+          "statement": "不同遗忘函数可拟合相似观测，原始与复现数据的最佳拟合不必相同。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "至少比较不同延迟和适用域"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "禁止将历史节省百分比填入BKT/HLR概率字段",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K02/K02-QUALIFICATION-01.json",
+          "raw_sha256": "d8bb6a50f82a288511d5d093c6ae7109bd7666236b7fa16617cf3bda539b2bb7",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K02",
+            "package_id": "learning-core",
+            "stable_id": "K02.06.03.D4.03",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "98bbc0dcb803f9cb1a97a33d064c15e929f448fd94bdb312a8337d50a11ba241",
+          "statement": "保持时距、任务指标与模型版本分开，K10.03专责概率模型/拟合；K02不重建HLR知识。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P05"
+          ],
+          "edge_indices": [
+            57
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K02",
+            "package_id": "learning-core",
+            "stable_id": "K02.06.03.D4.03",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K02.06.03.RQ01"
+        }
+      ],
+      "disposition": "PROSE_SCOPE_STILL_UNRESOLVED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K02.06.03.RQ01",
+      "negative": "不设统一个人遗忘曲线",
+      "release": "HOLD",
+      "residual": "原收据为prose限制，须逐条解释复现事实与模型范围；不得复用未确认经验结论",
+      "scope": "保持间隔、遗忘模型及参数适用域",
+      "semantic_scope": "候选：材料、保持时距和模型版本区分，禁止统一个人曲线"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "Barnett和Ceci分类框架"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "完全重复原题不是迁移",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+          "raw_sha256": "8f41bedc844e74f7d4c777b4248a803d67c345b8fc890af66435eceda3f7b662",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.01.D4.01",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "PDF_LOCATED_CANDIDATE",
+          "sql_sha256": "28c2c3405900c7b95fbbecfe66f194c5ff912f13d107aa1d315ff6659da3db38",
+          "statement": "近迁移描述训练与新任务在所声明维度上的相近程度；仍需不同于原练习的目标观察。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "目标任务不在训练集合"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "近迁移候选不自动作为远迁移",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+          "raw_sha256": "06d9d1f031f9cc3642fdecddaa22b192fe90f9efa7a21d023d87673f798b85b4",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.01.D4.02",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "34849960827f40df07cb0b41c1f098afc94d59ca02a6eec64eb61fe8a59a7272",
+          "statement": "先核训练和测试任务身份、具体变化、提示及基线；相近性按维度记录。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P05"
+          ],
+          "edge_indices": [
+            58
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.01.D4.02",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K04.04.01.RQ01"
+        }
+      ],
+      "disposition": "PROSE_SCOPE_STILL_UNRESOLVED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K04.04.01.RQ01",
+      "negative": "重复原题非迁移",
+      "release": "HOLD",
+      "residual": "原prose边界需明确，原训练与独立目标任务及提示/基线的实际绑定",
+      "scope": "相近任务的变化维度与独立性",
+      "semantic_scope": "候选：近迁移必须是独立新任务且声明变化维度"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "2002 Fig.1框架主要聚焦人类认知技能"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "不将九维压成无依据的统一距离或机械阈值",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+          "raw_sha256": "1140456fc562913e94c555744d682e8e6d1926562ed5752802a74581ea736c8c",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.02.D4.01",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "PDF_LOCATED_CANDIDATE",
+          "sql_sha256": "9e0156126e8f9364f2e017c4736594be346ddfb0e41f48860b584e54b65e7996",
+          "statement": "Barnett和Ceci将迁移分成内容与情境两方面；内容含所学技能、表现变化与记忆要求，情境含领域、物理、时间、功能、社会和模态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "不从近迁移外推"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "新地点或延迟本身不足以称远迁移",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+          "raw_sha256": "35691767f9a2720fe2ff80e2c8bafc9080b7817ea9bace7fb57419ab5db1f6a2",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.02.D4.02",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "1286ec4a51ff39de9a841e94f66c2c33b77cf01c4e25f96795a4fec9fccbf9fe",
+          "statement": "远迁移结论须有预定目标维度、独立测试及适当比较；维度缺失保留未知。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "有明确先前训练、新领域学习目标及可比基线/比较条件；记录新学习暴露"
+          ],
+          "disposition": "REQUIRES_PROSE_SCOPE_INTERPRETATION",
+          "negative": "单组后来学得快不识别先前训练的因果效应；不把即时失败判为不存在任何迁移。",
+          "prior_route": "INTERPRET_PROSE_RESTRICTED_QUALIFICATION",
+          "qualification": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+          "raw_sha256": "d1a0ca60a10fbc18a53a0f0fe91f78fbbd934d076cb6aee10ce293f33ceebd34",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.02.F01.01",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "source_status": "BODY_LOCATOR_RECHECKED_BUILDER_ONLY",
+          "sql_sha256": "cb02d12aa77b189c1ebcda51f4d8cd18c34cebc21cce96c61a9d79e2340bce2f",
+          "statement": "迁移也可通过新领域后续学习的速度或成本变化观察，而不仅限于初次陌生任务的即时成功；两者需要独立定义指标。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P09"
+          ],
+          "edge_indices": [
+            79
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K04",
+            "package_id": "learning-core",
+            "stable_id": "K04.04.02.D4.02",
+            "version": "0.1.0-foundation-candidate-3"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K04.04.02.RQ01"
+        }
+      ],
+      "disposition": "PROSE_SCOPE_STILL_UNRESOLVED",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K04.04.02.RQ01",
+      "negative": "不从近迁移外推远迁移",
+      "release": "HOLD",
+      "residual": "原prose限制与实际维度组合、对照及目标条件，不能把近迁移当远迁移",
+      "scope": "领域、情境、时间、功能维度及对照",
+      "semantic_scope": "候选：迁移内容/情境维度及远迁移必要比较；指标分别定义"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "两次学习，事实材料，复习次数受控"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "不存在统一最优间隔",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K05/K05-QUALIFICATION-02.json",
+          "raw_sha256": "119f3d39dc6ce7ec89951b1f0ddb696d63531f6dfd6470b57b62ed15340c5233",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K05",
+            "package_id": "learning-core",
+            "stable_id": "K05.02.01.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "R10_OBSERVED_BOUNDED_BUILDER_SOURCE_CHECK",
+          "sql_sha256": "87736a6502a1d56f80dd4a555f1de4a16c1e68989c16ab07d34e73e0fd0ab7d5",
+          "statement": "同一事实的学习间隔与末次学习后的保持间隔共同影响终测；观察到非单调间隔收益。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目设计草案；不是实证效果或正式策略"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "不存在统一最优间隔",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K05/K05-QUALIFICATION-02.json",
+          "raw_sha256": "87a9e51213b0bed28106c543dfdbd6c438e420055cdd02be2e02b78f9e05d73d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K05",
+            "package_id": "learning-core",
+            "stable_id": "K05.02.01.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "a0e483c0b8196115ec44db6e89025c63081c86440a4d9ba92dd74f2cf5ac93fe",
+          "statement": "候选工程守卫：计算学习间隔和保持间隔；若证据不足则保留未知，不自动晋升掌握状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "不存在统一最优间隔",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K05/K05-QUALIFICATION-02.json",
+          "raw_sha256": "9c93835d65b28c732ca459643d7a718583c2916bd5a200bd69555dea5ab4dc7b",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K05",
+            "package_id": "learning-core",
+            "stable_id": "K05.02.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "992ed58d05502b36d28c77576655700a0cd653b29f7d5ae7689caf4e7af12e1d",
+          "statement": "学习间隔与最后暴露到终测的保持间隔是不同变量；匹配次数、材料、单位与测试条件。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K05"
+          ],
+          "direct_P_consumers": [
+            "P05"
+          ],
+          "edge_indices": [
+            16,
+            19,
+            59
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K05",
+            "package_id": "learning-core",
+            "stable_id": "K05.02.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K05.02.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K05.02.01.RQ01",
+      "negative": "不存在统一最优间隔",
+      "release": "HOLD",
+      "residual": "匹配总量、材料、单位、测试条件；间隔计算方法/工程守卫另裁决",
+      "scope": "总练习量、间隔及保持期限的对照",
+      "semantic_scope": "有限来源：学习间隔与保持间隔共同影响终测且非单调"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "EEF学校综述，非固定时机规则"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "给分不等于有效反馈",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "b6ddb69d2a1b2f7a31798d61e3ee6c969e9e84a448883c343cd075345d1000d3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.01.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "R10_OBSERVED_BOUNDED_BUILDER_SOURCE_CHECK",
+          "sql_sha256": "dae0f2b6623f0545cf4dfee002d6d4b4bdecb95d63bf99ba1307743712b43743",
+          "statement": "结果反馈应针对任务目标说明表现；提供反馈可以发生在不同时间，某些反馈也可能产生负面影响。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非经验效果，未冻结"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "给分不等于有效反馈",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "6d16ef178eafdb8122fc37c4fcd5f4161084caff894f7a55bfdac6b58cce93b7",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.01.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "1dc28fee08be902ae318a5020d0c92b62ef11c30cf78469c533190e13357c302",
+          "statement": "记录反馈内容及后续行为；证据不足时保留UNKNOWN，不自动宣告学习有效或掌握。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "给分不等于有效反馈",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "898fa51777c5ee969c0d891f4b8beddb00469840966dc5d6f12ab646e2f1273b",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "9ebc6428ddf81fcb7b051ada6c1eb6eaaf5e32d25cb7370e9d1b928b138a8f4d",
+          "statement": "结果反馈应说明当前表现相对于目标的差距；显示正确答案和独立纠正不同。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P06"
+          ],
+          "edge_indices": [
+            62
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K06.06.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K06.06.01.RQ01",
+      "negative": "给分不等于有效反馈",
+      "release": "HOLD",
+      "residual": "反馈内容时机及独立纠正，记录行为的策略/方法适用性与实际例",
+      "scope": "正确性反馈、目标标准与时机",
+      "semantic_scope": "有限来源：反馈针对目标表现且效果有条件"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "EEF掌握学习证据确定性低；80%是常见做法非普适阈值"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "重复原讲解不一定解决障碍",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "998b7e6446167a8a700f98f8bbcd45ba165236ac090c504b067d0adea96df5cd",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.04.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "R10_OBSERVED_BOUNDED_BUILDER_SOURCE_CHECK",
+          "sql_sha256": "999e4c6fb93ed5d7e503898274571c19c8e31fa5bfca9a82aa1ae902e81ccbb5",
+          "statement": "掌握学习安排预定目标、检测、针对额外支持和再检测循环；并非所有学习任务共享固定通过标准。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非经验效果，未冻结"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "重复原讲解不一定解决障碍",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "4a1d85a8b5694c779c2b841b615413d151d7f379e4154b8528d0fba31a6ff67a",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.04.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "ecab76fe50e3da8e979a880d78f09ae79d9eae25f58218ced75a034283ab2f22",
+          "statement": "重教目标由可区分证据决定；证据不足时保留UNKNOWN，不自动宣告学习有效或掌握。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "重复原讲解不一定解决障碍",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+          "raw_sha256": "20418c4e82b6da7855d23fd3cb135a1dd00d4376f058161d3c34e71c0a93c7bd",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.04.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "438437188b331bd716b62493325928e928c64668ef1a1762f8c2b47350cf8ae2",
+          "statement": "重教需绑定可修复缺口、干预、独立复测、预算与替代方案。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K06"
+          ],
+          "direct_P_consumers": [
+            "P06"
+          ],
+          "edge_indices": [
+            22,
+            23,
+            63
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K06",
+            "package_id": "learning-core",
+            "stable_id": "K06.06.04.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K06.06.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K06.06.04.RQ01",
+      "negative": "重复原讲解不一定解决障碍",
+      "release": "HOLD",
+      "residual": "竞争诊断、补救目标、预算、替代及独立新题，PT策略另裁决",
+      "scope": "诊断、补救目标、变式复测和预算",
+      "semantic_scope": "有限来源：目标、检测、额外支持及再测循环，不同任务阈值不同"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "EEF学校研究汇总、低确定性；无普适正确率"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "单次正确不证明掌握",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K07/K07-QUALIFICATION-02.json",
+          "raw_sha256": "23fdf13374a0df4a72c1c5b89cb44d7e61f56f53904d601f0b9a95692aa5297a",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K07",
+            "package_id": "learning-core",
+            "stable_id": "K07.04.01.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "R10_OBSERVED_BOUNDED_BUILDER_SOURCE_CHECK",
+          "sql_sha256": "17240d7af573edd1764ce5bd2823d985b2bf564fd456c053f48514da2b6c616d",
+          "statement": "掌握学习通常在学习结果固定的情况下允许学习时间变化，并在进阶前检查表现；实践中的阈值及组织形式不同。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目设计候选，非实证，不是冻结规则"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "单次正确不证明掌握",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K07/K07-QUALIFICATION-02.json",
+          "raw_sha256": "e655a877dfa9a9c0225d2984cc066a7b5fa0ad94bc4ce020f38bbd9098b2948d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K07",
+            "package_id": "learning-core",
+            "stable_id": "K07.04.01.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "b319cf473dd83a2f7b9602c715fb2dccd94fe3f6c3e566024d66686a63d9be49",
+          "statement": "当前证据与完整掌握判定分离；证据缺失时保留UNKNOWN，不自动晋升掌握。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "框架与工程操作化；不证明某个界面效果"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不以持续参与度代替目标或强制推进。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K07/K07-QUALIFICATION-02.json",
+          "raw_sha256": "09eb0cada6ff11565e77b3b7c64a31a78290b61e1be2b7b5717dafbc90305708",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K07",
+            "package_id": "learning-core",
+            "stable_id": "K07.04.01.D4.03",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PDF_LOCATED_CANDIDATE",
+          "sql_sha256": "0631cb806e5bd670f9801aa656245ae5843b2c3fd45bce56513aa22d5f70cb66",
+          "statement": "学习者应参与目标理解、同伴互助及自我调节；反馈路径需允许学习者理解、选择及采用建议。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "单次正确不证明掌握",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K07/K07-QUALIFICATION-02.json",
+          "raw_sha256": "7b9e1c76e02c6270e222a6cb360a8a157e141d10e94c40a77e880c12fa38e10f",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K07",
+            "package_id": "learning-core",
+            "stable_id": "K07.04.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "6bbe009a3304df2c5f66dfbe34e6104ab99e27c0274399932a13afdedd04bd35",
+          "statement": "掌握标准应指定独立性、构念、证据量、保持期限与不确定性；通过门槛非真实掌握定律。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K07"
+          ],
+          "direct_P_consumers": [
+            "P09"
+          ],
+          "edge_indices": [
+            24,
+            26,
+            80
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K07",
+            "package_id": "learning-core",
+            "stable_id": "K07.04.01.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K07.04.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K07.04.01.RQ01",
+      "negative": "单次正确不证明掌握",
+      "release": "HOLD",
+      "residual": "独立性、构念、证据量、保持期限及不确定性实际守卫；排除声明不复用",
+      "scope": "独立任务、证据量、保持和不确定性",
+      "semantic_scope": "有限来源：目标固定、时间可变、进阶前检查，不同阈值"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "Zimmerman、Pintrich与Winne比较"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "任务完成不证明能力增长",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "9840c99148353f9b0d63130421d736df0ae484fb60c97b88b29b60158a2df988",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.04.04.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "R10_OBSERVED_BOUNDED_BUILDER_SOURCE_CHECK",
+          "sql_sha256": "278e856ebcb929f487f48c8bc3ae77e3815cd8c2d86d6260a1c830f589bde666",
+          "statement": "自我观察与进度监控支持学习调节；不同模型的阶段划分和过程粒度并不相同。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目候选守卫，非实证，未冻结"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "任务完成不证明能力增长",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "7d55e453c4e238d411aa62edc3e7a1ce0cd4da31f18711b39d7f7f6030eab0dd",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.04.04.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "f4b21110316925e6769116de83de93515fc917151a41f2b78c3032fd42ea3e83",
+          "statement": "区分执行进度与目标差距；证据不足保留UNKNOWN，禁止未经同意推断稳定人格、医疗状态或替代用户价值选择。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "任务完成不证明能力增长",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "0ecd26ec9aed0700ee23f25581401a6e3f38a1796eee58173b919909c8562e19",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.04.04.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "11f2446a9fad0ea040079f882c7c7af3d91fd8333dfa4a47fc4abaf3d768d31b",
+          "statement": "监控可在目标、计划、实施中发生；进度与目标表现是不同状态。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P07"
+          ],
+          "edge_indices": [
+            67
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.04.04.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K08.04.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K08.04.04.RQ01",
+      "negative": "任务完成不证明能力增长",
+      "release": "HOLD",
+      "residual": "执行/差距分离、UNKNOWN及自主选择的策略适用性与实际任务",
+      "scope": "执行进度、目标差距和不确定性",
+      "semantic_scope": "有限来源：自我观察与进度监控支持调节"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "模型比较；休息权利、预算为项目守卫"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不强迫坚持或牺牲休息",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "bb3aeb46480b4abcbd77b883709ec56d968b517fb2052a39105f1bf6602bec24",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.05.04.D4.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "bcb00cef3e4068c4cea7b9f49c2a47323baf506e61be9907ed569c5a30278378",
+          "statement": "自我调节模型包括维持投入及调节行为、动机和环境的过程；不能仅由学习时长判定努力质量。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目候选守卫，非实证，未冻结"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "不强迫坚持或牺牲休息",
+          "prior_route": "REVIEW_ORIGINAL_POLICY_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "b92d83e0e7b0bb6dba1c2eeff5791f3613630243d151300ee5529175fef4515d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.05.04.D4.02",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "2b0600e2953bb5d051c10e21bfbef67b93a72a0288d77b86a74b27739f645083",
+          "statement": "记录投入与自主停止选择；证据不足保留UNKNOWN，禁止未经同意推断稳定人格、医疗状态或替代用户价值选择。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REQUIRES_METHOD_POLICY_APPLICABILITY",
+          "negative": "不强迫坚持或牺牲休息",
+          "prior_route": "REVIEW_ORIGINAL_METHOD_ONLY_NOT_EMPIRICAL",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "2e8964f92f9f31ccbe585b225d0b20f65499cb295fedd31bdcf9e5f48936a7c3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.05.04.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "df619e058dfc515b10c60ef49ae54ebac16394416d1f979d68c61e7bfd0c572c",
+          "statement": "努力调节可涉及注意、策略、环境与帮助调整；休息和停止是本人选择，时长不是努力质量。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "综述层面的构念范围；非时长比较实验。"
+          ],
+          "disposition": "REUSE_SOURCE_PREDICATE_ONLY",
+          "negative": "不能由学习时长推断努力质量；休息与许可是项目守卫。",
+          "prior_route": "REVIEW_NARROW_SOURCE_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+          "raw_sha256": "569a714592447ae0c67fd1b5841725687e8cd74537162c7556321c7af19cc060",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.05.04.R9.S01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "source_status": "PRIOR_INDEPENDENT_REVIEWER_REPORTED_NARROW_SCOPE_ONLY",
+          "sql_sha256": "d3dfe6d2884345a8e091187b244d71f2c1c0b9dc86c30cfafe0d3c3cf26c4cc1",
+          "statement": "Panadero的自我调节综述讨论努力调节及自我效能等与学业表现相关的心理变量，指出多种自我调节模型涵盖这些变量。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P07",
+            "P10"
+          ],
+          "edge_indices": [
+            68,
+            83
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K08",
+            "package_id": "learning-core",
+            "stable_id": "K08.05.04.PT.01",
+            "version": "0.1.0-practice-teaching-candidate-10"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K08.05.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K08.05.04.RQ01",
+      "negative": "不强迫坚持或牺牲休息",
+      "release": "HOLD",
+      "residual": "投入、休息、资源、恢复与自主停止的实际规则；不由时长推断努力",
+      "scope": "投入、休息、资源限制与恢复",
+      "semantic_scope": "有限来源：综述讨论努力调节、自我效能等变量"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "分类风险和内容约束另判"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "达到题数上限不证明精度足够",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "296eab7013c6fc430ba0149260da1ec37bf82c8f516a7340b7291f78ddac7e5f",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.D4.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "9f77b9d6fe8b38b65d631f383384c695c55bd92d16d819493cc4f7217e67e5fa",
+          "statement": "精度达到与最大题数是不同停止原因"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选规则；未冻结"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "达到题数上限不证明精度足够",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "fb62e1ddc7793dd968746908ba81a8cf69586251ed34976eaddee2eaf5da58d1",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.D4.02",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "6ba522ed21e285366a29687c8f9e760fc8f1e1cda2dda7df40aa2a56b5f75e97",
+          "statement": "停止并报告精度不足；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "阈值和估计方法预先声明"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "达到题数上限或题库用尽不证明达到精度。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "61c4e02dc7a6c36e9790b5e3567facf2ae36b0aa50040580c42313608ed3eb07",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.D4.03",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "f315e7128d73d27995c55a8f9eb84ba7c9df5500b2c7b202dc9b7ac3f1f3d858",
+          "statement": "以测量精度为目标时可设定能力估计标准误阈值；分类决策与精度估计可以有不同终止目标。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "摘要级，不核公式及性能"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不从摘要推断PSER在所有题库优越。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "8691d2ea9ee6f0f098d3216027ed3cce62a037e7cabcc0ac6744f2f890840aef",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.D4.04",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "ABSTRACT_LIMITED",
+          "sql_sha256": "19808fcece32cf1df647245e7b210bdfe936ca2a7fe82e662066f41d3a45ee6a",
+          "statement": "在信息分布不均的题库中，固定SE目标可能难以达到；预测标准误减少量是研究比较的另一种停止依据。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "达到题数上限不证明精度足够",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "8467c2ba487f87590d5eed15df961e0f50625009b1ef37aaf59ea0ee2e5daf96",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.ME.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "c16505cb75669ff2f741c115c0a0d543fa76bbf8b11f101861c3fe7484ba3d09",
+          "statement": "分开精度达标、分类风险、内容完成、题数/时间上限及无可行题；达到上限不代表精度达标。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K09"
+          ],
+          "direct_P_consumers": [
+            "P08"
+          ],
+          "edge_indices": [
+            12,
+            15,
+            74
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.05.04.ME.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K09.05.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K09.05.04.RQ01",
+      "negative": "达到题数上限不证明精度足够",
+      "release": "HOLD",
+      "residual": "实际联合判定、模型/内容匹配及全部停止分支",
+      "scope": "精度、分类风险、题数及内容约束的联合判定",
+      "semantic_scope": "分开精度、分类风险、内容、上限及无可行题，停止不等于达标"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "期末分数非延迟迁移证据"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "期末成绩不等于保持或迁移",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "b34f63378adf9f705270ba2274cab574114e07719b0ee05e0e4b6cf9e2397865",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.07.02.D4.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "8d56e6ef275d72f6d383a2bd8dd889dc860fce9f2a0d5153d153612ce1333ea8",
+          "statement": "总结性报告需说明目标、分数量尺及适用范围"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选规则；未冻结"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "期末成绩不等于保持或迁移",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "77ec9198337558a2f8729cf881bd8cd885d03843df93dd9aa7eba4e9b3aa7a50",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.07.02.D4.02",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "ed06a3c4a69045e36c35d8b13693186e0793d54c2c251d5f7dc83c6fcd1fcffb",
+          "statement": "另测保持与迁移；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "专业标准适用性另核；非专门总结性评价实证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "课程完成分数不代表保持、迁移或跨版等级。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "e4c0f3454754fea069ee74e37c54b78a1ddd7edca1794a4caea104c6aba35868",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.07.02.D4.03",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "PDF_LOCATED_CANDIDATE",
+          "sql_sha256": "1cd964568efcfd6e03bb20d599dc9fce1193b6b2d586544bbadb7117959e4572",
+          "statement": "总结性分数报告必须把解释与具体使用目标及可比条件绑定；跨表单可互换需要独立证据。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "期末成绩不等于保持或迁移",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+          "raw_sha256": "3a3e2320e83d979546a5f5cbf1d91e4d9044b3f8017830c30d488990b846ae5b",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.07.02.ME.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "42e95439cf6f73d533561814abdd3523ae53ad056d830e6be73cbd9cc4d6224c",
+          "statement": "总结性分数报告绑定目标、阶段、量尺、施测条件与解释边界，不能从一次结业测验推断永久保持。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P09"
+          ],
+          "edge_indices": [
+            81
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K09",
+            "package_id": "learning-core",
+            "stable_id": "K09.07.02.ME.01",
+            "version": "0.1.0-measurement-candidate-4"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K09.07.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K09.07.02.RQ01",
+      "negative": "期末成绩不等于保持或迁移",
+      "release": "HOLD",
+      "residual": "具体报告、阶段目标与独立延迟/迁移观察",
+      "scope": "阶段目标、报告解释和使用边界",
+      "semantic_scope": "阶段分数绑定目标、量尺、条件，不推出保持/迁移"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "历史合成政策，不代表实际预算系统"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不得超预算强制学习",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "87f64e6aa492edd7d9ca66ae20a84b7d60076e5778e959b871238f4704489e7a",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.02.04.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "e380480dbf3a98574c984b9dc70704c45cb1b2cd919e34da74c78aff4891c669",
+          "statement": "预算是预计成本上限，候选不得超过剩余时间；暂停或退出优先于学习数量"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得超预算强制学习",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "62a40e75fb48671e76d29bbae6fede704f583869068bbd2f463f9e2b0da50351",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.02.04.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "b8cf586cffacad38c2512e6ead00f56996ba0e039d68c0e2696bfd137eb8c106",
+          "statement": "延期而非强制执行；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得超预算强制学习",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "77c9c225c1aff4e1edd7c752b1ee93d0059a4dadb7f378e26d9dfd5c1bee51c4",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.02.04.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "cd0994e5ba83260abefce28546a6d1d058020216b8a7e4edd525c6d1b03c53e9",
+          "statement": "预算检查包括预估全部动作成本、剩余时间及退出。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K11"
+          ],
+          "direct_P_consumers": [
+            "P05"
+          ],
+          "edge_indices": [
+            48,
+            52,
+            61
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.02.04.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.02.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.02.04.RQ01",
+      "negative": "不得超预算强制学习",
+      "release": "HOLD",
+      "residual": "实际各项成本、停止/恢复、不同预算单位与超限反例",
+      "scope": "任务预计耗时、可用预算、停止和恢复",
+      "semantic_scope": "预估全部动作成本、剩余时间与退出，延期非强制"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "测量三角；挑战最优直接证据待补"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "固定难度比例不普适",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "d8584784969c4d78c5fb5abdf1fd819951afa43bfa6fdb596b66c771489da8e8",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.03.01.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "86beb6275ca597b9fdb7415b3fb7de04599fe9b15f92429263c98b9e83c39ee6",
+          "statement": "任务与目标能力模型须协调；难度匹配依估计、题目条件及目标，不设通用正确率"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "固定难度比例不普适",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "77c92934f8ad382134aa8fc63bf6f2038599b78553b7708258f49314e3a8948d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.03.01.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "6308b578008664f2ce5d6b4a8eade940645d1abd61245e46061ab07575d81e59",
+          "statement": "匹配目标及证据条件；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "固定难度比例不普适",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "cf92c896af5d5be1f83561b43da9d61ca6ef1fb0e7d780ebf16febf7713a47a4",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.03.01.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "88af4399855bce4add501a0eb7ace21aa9bcc1b4d0d0121060fc68d23c9f48c6",
+          "statement": "以目标构念及可施测条件匹配任务难度，不能设普适正确率区间。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P08"
+          ],
+          "edge_indices": [
+            76
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.03.01.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.03.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.03.01.RQ01",
+      "negative": "固定难度比例不普适",
+      "release": "HOLD",
+      "residual": "实际能力估计与任务条件、挑战选择及未知证据反例",
+      "scope": "能力估计、任务要求、挑战及不确定性",
+      "semantic_scope": "目标构念及可施测条件匹配难度，无普适比例"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "一般约束模型；教育转移另核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "计划顺序不等于必需先修",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "137cd5349f2bdb8572def739dab7d62831a62a70aa9b6ec5302c88912c1c2829",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.04.02.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "a57b4970ff848c7eeb4ce954f994a6a16eb0b034cd3622dd11fdb2f2ec4a5b0c",
+          "statement": "序列规划要同时满足依赖、预算、动作可行性及终止条件；计划变化需重新验证"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "计划顺序不等于必需先修",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "941a72294c12af93d8896335cfe7c851a4e773496c0af8ba61b621940b7d4976",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.04.02.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "e645416159d4de4161d014478ec44689327e587c2a2a4979a57d39f339a5ca0d",
+          "statement": "重规划而非强制执行B；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "计划顺序不等于必需先修",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "5dbcce9aff50887c345f137679205c26989e37ea57400a2a4fd9db4590409909",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.04.02.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "b79448be7ac26c80cb44278e4766474e805b6ca186abe1d3c7a9aac9c98bc630",
+          "statement": "序列逐节点检查前置依赖、版本、预算；动态插入后重算。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P04"
+          ],
+          "edge_indices": [
+            54
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.04.02.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.04.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.04.02.RQ01",
+      "negative": "计划顺序不等于必需先修",
+      "release": "HOLD",
+      "residual": "实际序列执行、终止重规划及必要先修与建议顺序分辨",
+      "scope": "任务依赖、状态转移、预算、终止及重规划",
+      "semantic_scope": "逐节点依赖/版本/预算检查、动态插入重算"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目交互守卫"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得用猜测填充未知状态",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "aa9018fa83aeda6bda192b669f040286d63af417cb6ec2d10aae32bf11c0986c",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.01.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "cf5b058421d8e7406230bd4176bb52f166e4d27498996aef1e1f568e2e325344",
+          "statement": "信息不足时可请求最小必要澄清；记录成本、可拒绝及未知，不用猜测补齐状态"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得用猜测填充未知状态",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "3c481188b2cad189b3624a8627a04831bf9707219a72a11c8799a63fae5ad0e8",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.01.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "9ea16aa292ed4cbfccaef0fec5a4d16578ae2d4f8906e774ca68e715569051d6",
+          "statement": "可询问或保留HOLD；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得用猜测填充未知状态",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "5f09ca01904daf6dc1b54a02707063b44b44816716f49adaaf150cd792378d8b",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.01.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "8b778afc75f660c491de276aa375c831ac13ef4836218597d509aad2ef210a66",
+          "statement": "澄清针对影响可行性或目标的最小缺失信息；允许拒答。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P08"
+          ],
+          "edge_indices": [
+            77
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.01.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.05.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.05.01.RQ01",
+      "negative": "不得用猜测填充未知状态",
+      "release": "HOLD",
+      "residual": "具体缺失条件与澄清/拒答成本和状态变化验证",
+      "scope": "缺失条件、澄清成本及可拒绝问题",
+      "semantic_scope": "最小必要澄清、成本可拒绝，未知不猜填"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "测量三角；教学干预由K06主责"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "单错误不确定唯一补救",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "cfc1107c8329dbbf364c0579591aa4a5c043a5acf0d1f07ea9c58448857173d0",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.02.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "865f58ffadb18129df98eee09e74e699055b4390c5fef5f04473b036a213f9d8",
+          "statement": "补救应与观测所支持的能力差距匹配；竞争原因须通过区分证据处理"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "单错误不确定唯一补救",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "9c1f5c1a915b1aeebbac2dd7b1debd2e27f859e1ebb946650f8b1aa45e67f7bf",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.02.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "8d2f238be485d464e1da9cf55a9cf6b05f2e50bc61b77db4014947d0aed32141",
+          "statement": "先区分读题与规则理解；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "ECD设计方法，不证明补救效果"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "单次错误不是唯一知识缺口。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "13637621952e1081b2163c8d4b647024299b7902b63330fc98b800de98bdb9a9",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.02.D4.03",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "02df5c1464fbb50fc8d02abfead54b4fbda373e08b0c62e2777ac531853dfd4e",
+          "statement": "补救前要区分目标能力与额外任务要求；针对相同目标可设计识别与产出等不同证据任务。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "单错误不确定唯一补救",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "7537bea3f55ff31be172212d30c49859a152906d4492d30be3d2dd54494e67e5",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.02.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "b3599a78833c50efd933bac151918c585d37d8bdef715ab8710c86585bd62f5f",
+          "statement": "补救任务应针对已支持的差距，缺口竞争解释需区分。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A03",
+            "A04",
+            "F06"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            140,
+            180,
+            191
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.02.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.05.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.05.02.RQ01",
+      "negative": "单错误不确定唯一补救",
+      "release": "HOLD",
+      "residual": "实际诊断候选、差异干预、预算与独立复测联合验证",
+      "scope": "诊断候选、干预、预算及独立复测",
+      "semantic_scope": "补救针对已支持缺口、竞争解释须区分"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目安全合同"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不能无限循环或强制继续",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "82fa7ab53393b9b65954b90a616a8092d954534f579d005957548a7d59d5b60f",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.04.D4.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "27d991f2b3975ba8e0293a0791357ecefe0d4afd93feb4311f5155135809645d",
+          "statement": "终止条件包括用户退出、预算、未知风险和无进展；人工升级不自动执行外部动作"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目规则；非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不能无限循环或强制继续",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "565a1888be98c4ca1c70c8614355c6009609c8fed8d987cbe7bb47c861227cda",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.04.D4.02",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "c7c963345844c6d715ff451ee9c2f468dbfbc2c0c8e6758413b5249a3d82f653",
+          "statement": "停止或请求支持，不无限循环；保留UNKNOWN和候选状态。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不能无限循环或强制继续",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+          "raw_sha256": "28eda3ff418d82cfcca511019eea56cb298d50b1ab5101912421d8f1825be7d0",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.04.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "8e118893636c9b27a5f916a066697ff27f639ae593deb0cb3cc90d2c543f1d7f",
+          "statement": "退出、预算耗尽及未知风险触发停止；升级为人工选项而非授权。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K11"
+          ],
+          "direct_P_consumers": [
+            "P04",
+            "P10"
+          ],
+          "edge_indices": [
+            49,
+            53,
+            55,
+            84
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K11",
+            "package_id": "learning-core",
+            "stable_id": "K11.05.04.TR.01",
+            "version": "0.1.0-trace-adaptation-resources-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K11.05.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K11.05.04.RQ01",
+      "negative": "不能无限循环或强制继续",
+      "release": "HOLD",
+      "residual": "无进展有界次数、风险、退出及人工支持真实状态联动",
+      "scope": "无进展、预算、风险、用户退出和人工支持",
+      "semantic_scope": "退出、耗尽及未知风险停止，人工选项非授权"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "设备缺失不等于能力不足",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "6614d09af71549f9935618aacf89a286f87f4b50b68665230ae42dc4616fbfe3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.02.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "115d9c555b68fa2591d4b854575265d8a3ed9cc6ed7abd62779030fb38b6a002",
+          "statement": "数字学习依赖设备与连接条件；操作失败可由技术障碍而非知识不足引起"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，不是实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "设备缺失不等于能力不足",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "fb19d0724da5b96228ac4fee03cd0f2aadc816ea0570e3ea08cc758a096e0b67",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.02.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "df78b0571f6e21e51cdd8c262e15aabb2e22fb757d096a09c88ce1b33807d29c",
+          "statement": "记录离线状态及替代方式；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "政策层结论；具体故障归因需日志。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "离线无提交不等于答错。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "ae78c25ed8c03344fee57d4158308e3153507f7e0f2ebabe30f38effd1ee4e21",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.02.D4.03",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "bc001dbeab5a72860735c19f0f5ffa7c6918f73ccfc33ab8c971357d6fc7dbe2",
+          "statement": "技术接入需同时考虑可负担的连接与无障碍资源，接入不足会限制学习机会。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "设备缺失不等于能力不足",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "c2a998b98805da9c77984ee5eb3060b92b84aff55207d3390b85224f17d2fbec",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "008627575f25ddb24d5d5a04ccd5bccf980fd1591d636de69f46e0d632f0b364",
+          "statement": "技术可及性先于知识缺口推断。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A07",
+            "F07"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            113,
+            121
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K13.04.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K13.04.02.RQ01",
+      "negative": "设备缺失不等于能力不足",
+      "release": "HOLD",
+      "residual": "实际设备、网络、功能与选择，替代不得改变构念",
+      "scope": "设备能力、网络、交互条件及替代路径",
+      "semantic_scope": "先核技术可及性而非知识缺口，离线与替代路径记录"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "指定来源正文定位，仍需逐命题核证"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "资源提供不保证实际可用",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "b9acfd3f6a7d28c22a6fc166664c5c9f2a0579eb641c45ca7c885aeab827cc98",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.04.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "3fb398110418698e3bafa666fe74cf9ecec229c02cada16017fb20d2ca876f2f",
+          "statement": "学习机会由动机、兴趣及可获得机会共同限制，资源存在不表示已经使用"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，不是实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "资源提供不保证实际可用",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "675fd9678cb0501b13a65e9b40ce0e84543bed7c4674a6c1de8cbf0d23bfd805",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.04.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "41b274b9d5507b9a159e417acfbbd7ab9a1cd2ab4297f809e1e03e97d115de8a",
+          "statement": "检查可达性和实际使用；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "资源提供不保证实际可用",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+          "raw_sha256": "d3ccbf7e8a526bace2f4839b2322811cf3d5a8dc7c3d986522f79b02ce8478a7",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.04.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "1280de2a9a6f8c2e5bdecfe49129c1aeb96ad12073a50af611a4eaee269a4514",
+          "statement": "机会、兴趣、自述目标及实际参与分别记录。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P07"
+          ],
+          "edge_indices": [
+            69
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K13",
+            "package_id": "learning-core",
+            "stable_id": "K13.04.04.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K13.04.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K13.04.04.RQ01",
+      "negative": "资源提供不保证实际可用",
+      "release": "HOLD",
+      "residual": "实际资源可达、角色支持及机会差异观察",
+      "scope": "资源可达、角色支持、参与及机会差异",
+      "semantic_scope": "机会、兴趣、自述目标与实际参与分存"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "近迁移不能无条件推断远迁移",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K14/K14-QUALIFICATION-01.json",
+          "raw_sha256": "7ac1a6df3bee501bc127ff7e9ccea7bbe0c1d2b4dee5be4a6d5a9613710c5a44",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K14",
+            "package_id": "learning-core",
+            "stable_id": "K14.05.04.D4.01",
+            "version": "0.1.0-domain-development-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "15abe400104f5428b16b8dce21d3e80a3293791748b58539ac31ced2d27ab506",
+          "statement": "迁移主张需界定源任务、目标任务与变化维度；近迁移不保证远迁移"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，不是实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "近迁移不能无条件推断远迁移",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K14/K14-QUALIFICATION-01.json",
+          "raw_sha256": "6b55b48faf99aa92705ec7eb0f8f99ee5768222ffe693174a26fa6e660153c20",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K14",
+            "package_id": "learning-core",
+            "stable_id": "K14.05.04.D4.02",
+            "version": "0.1.0-domain-development-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "a0000dbe01439172480d54c8f9374631afed3ca306103b756d51eb08dc87aa24",
+          "statement": "改到实际测量问题检验；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "该章近远迁移定义；不同研究分类不同。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "短时同类题成功不证明远迁移。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K14/K14-QUALIFICATION-01.json",
+          "raw_sha256": "397891675e5e67dd33b77664ea01a8e596bebfb2656990a5ca99ef47d0dc4eb1",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K14",
+            "package_id": "learning-core",
+            "stable_id": "K14.05.04.D4.03",
+            "version": "0.1.0-domain-development-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "2a7a5566def62285fe91bb188a556e0f04c6baa01f9845f520547077233b44c5",
+          "statement": "迁移评价需标明训练与使用场景、时间间隔和任务组合；近远迁移区分应明确所用定义。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "近迁移不能无条件推断远迁移",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K14/K14-QUALIFICATION-01.json",
+          "raw_sha256": "f01dad300e29ca02603f01ed5b8c7beba7849e8b02ae515b2c735269c3035553",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K14",
+            "package_id": "learning-core",
+            "stable_id": "K14.05.04.DD.01",
+            "version": "0.1.0-domain-development-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "0f72d26485bc9aeb8b4daf767154c8a5f4b84f85ffc724530aac0567a3420cff",
+          "statement": "转移检验声明源与目标任务、时间、表面/结构变化和提示。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A05",
+            "A08",
+            "F08"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            144,
+            198,
+            217
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K14",
+            "package_id": "learning-core",
+            "stable_id": "K14.05.04.DD.01",
+            "version": "0.1.0-domain-development-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K14.05.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K14.05.04.RQ01",
+      "negative": "近迁移不能无条件推断远迁移",
+      "release": "HOLD",
+      "residual": "实际领域环境时间对照与新情境；不得外推远迁移",
+      "scope": "领域、任务、环境、时间变化及反例",
+      "semantic_scope": "迁移声明源/目标任务、时间、表面/结构变化和提示"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "改变测试构念不能仍称等价",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "5f77e5ec49c6b588fca6996afff401b0b30609893e18556fdc065123163f6a5e",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.03.04.D4.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "009621e97c4fa913216fbb39e8c7855e2e4e17a66ff8a471d8db18bf6459efa8",
+          "statement": "合理调整应减少构念无关障碍，同时记录是否改变被测能力"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "改变测试构念不能仍称等价",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "f5162ef62a3abba22478e8bfdfff6c6819c21aec784137e57f4c843a364aa796",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.03.04.D4.02",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "6136473ae8bfd1044cd7c72d6299723ece235fd85a1fb695751bf2e463afccc9",
+          "statement": "另标不同构念或核等效证据；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "指南正文l149；合理调整的法律条件另核。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不能移除被测目标能力后仍宣称同一能力。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "7287a0d1c8ff95e35e4e3ca04d3dbd41685b3ceda21d26faf8b94c2fb35c7181",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.03.04.D4.03",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "a3f4d1076c2e3b91fb74752dc2a51e1be878fdf3a0f94c253dd8ec15a25e32e7",
+          "statement": "不同表达媒介对任务的适切性不同，多种媒介可用于减少交流障碍。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "改变测试构念不能仍称等价",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "c8f002dcebb4cd6a99a1d0fce5c493b401c7fd2e34d715be6f70ee479d2bf992",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.03.04.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "a09bfd7993d2b6bde851fbdebff937bffe21b94e45bbff09e0d7b7308b90aa99",
+          "statement": "测量适配区分构念相关和无关障碍；条件变化写入评分解释。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [
+            "K16"
+          ],
+          "direct_P_consumers": [
+            "P08",
+            "P10"
+          ],
+          "edge_indices": [
+            35,
+            38,
+            78,
+            86
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.03.04.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K16.03.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K16.03.04.RQ01",
+      "negative": "改变测试构念不能仍称等价",
+      "release": "HOLD",
+      "residual": "实际需求、调整、目标不变或另立构念及复核",
+      "scope": "个体需求、目标构念、实际调整与复核",
+      "semantic_scope": "适配区分构念相关/无关障碍，条件变化写入解释"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "项目方法候选，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得从行为代理固化身份",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "006587e65a3f705871569a84f9afc871f71b2c55829c3c0bb55583c1d17bfdb7",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.05.03.D4.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "362173d1afb6c9cba435777392f33ea9ef8729a092eaee6b1faaf5273e93a6b4",
+          "statement": "标签用途、证据、修正和撤回须明确；不得将行为代理永久固化为身份"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得从行为代理固化身份",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "b06b80e547d04c68d81875ed0b486726d054ed8e4a5423996f4ffe877d042ca5",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.05.03.D4.02",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "de58a6d04230c48332435254fb2eae293f8870012ed7ad9a2433597ff546bfe4",
+          "statement": "记偏好而非固定风格；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "不得从行为代理固化身份",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+          "raw_sha256": "863f67b11de8c924eef90ff2ba996a4e6c36fff35d78e56ac51506faa0e7121d",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.05.03.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "b44e74c7fb1d9f0979116f909dbbe3ad04f1a2c15b31a7adfada04a53413eefb",
+          "statement": "标签须有特定用途、有效证据、版本及撤回纠正途径。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P07"
+          ],
+          "edge_indices": [
+            71
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K16",
+            "package_id": "learning-core",
+            "stable_id": "K16.05.03.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K16.05.03.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K16.05.03.RQ01",
+      "negative": "不得从行为代理固化身份",
+      "release": "HOLD",
+      "residual": "实际误判、纠正、撤回与公平审查",
+      "scope": "标签用途、误判、纠正、撤回与公平",
+      "semantic_scope": "标签用途/证据/版本/纠错撤回，行为代理非身份"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "正文定位；适用条件及直接证据另核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "事后发现不冒充事前假设",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "85f0f2ca5d8a75ae78a65dfda11a906eecc70927e131776d1e3175fb52e7a013",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.02.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "06363b7a1f01611b751fffb30987a1f2d4909872b846c7db742e2c3c1c80b78a",
+          "statement": "研究假设应事前说明预期方向、条件及分析；事后探索另标，不能伪装为验证性检验"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "事后发现不冒充事前假设",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "71157e4be2dc3451c6f937ad3739fb390d09c97de670a05876427d9b75fd48ac",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.02.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "8abc6def6987a3042f64f754bead45a1354e80ad9ae11f8cc843553b4dc4c36e",
+          "statement": "登记原假设及探索分析；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "事后发现不冒充事前假设",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "212fafc224cc3a6e88950d57ace9efaaf9a374ed8511588bbb01f5cfb421c728",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "6315567bed71e35b7c40cd773b568397ccad782cb4b5b26589e23b480476f0b8",
+          "statement": "预先登记主要结果、时间点、对照与检验；探索性分析另立身份。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A08",
+            "E01"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            123,
+            220
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.01.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.01.02.RQ01",
+      "negative": "事后发现不冒充事前假设",
+      "release": "HOLD",
+      "residual": "具体可证伪方向/范围与实际封存证据，非真实研究结果",
+      "scope": "可证伪预测、方向、范围及事前登记",
+      "semantic_scope": "预登记主要结果、时间点、对照和检验，探索另立身份"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "正文定位；适用条件及直接证据另核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "设计名称不能保证识别",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "4d0ee972c6461373f09d858a6d0473ae28de476a8301a67d410b9d60d4d11afd",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.03.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "d023db6bebfdb45d0893e1db02f97032bbc85ceed7b7af773a8310d40780f0f9",
+          "statement": "因果研究应先定义目标效应、干预、比较条件、对象及时间，再检查识别假设"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "设计名称不能保证识别",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "8600e761da82d9256068514943eba037234643b5bbcd0665e97fbf8a5317b388",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.03.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "dfc620602784504794e6465ab2e66dadb6586061c4a2f2bca1fbcfd8429479ce",
+          "statement": "明确目标试验与选择机制；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "设计名称不能保证识别",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "044b6524b0fd0636d299411472758d13c01e3f8827c66aaf3583a482c322d2cf",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.03.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "bed6aec27c2992329e99cf8bf39658a31d49efdb99dec7e66330ed53b3ad0865",
+          "statement": "目标效应应先定义人群、处理版本、比较、结果及时间。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A08",
+            "E01"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            124,
+            221
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.01.03.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.01.03.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.01.03.RQ01",
+      "negative": "设计名称不能保证识别",
+      "release": "HOLD",
+      "residual": "实际估计量、选择机制和设计识别边界",
+      "scope": "问题、目标估计量、对象、对照与时间",
+      "semantic_scope": "目标效应先定义人群、处理、比较、结果与时间"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "正文定位；适用条件及直接证据另核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "随机标签不保证执行无偏",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "91d0aa1f2f774cbe8c8a599585f168921f72121853845669836c5d229630b073",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.02.02.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "e88bac9b59199c3fec0a94d2d162347ba30bee1940cf2c289058ad960b2b6a60",
+          "statement": "理想随机分配可支持可交换性；干扰、脱落、测量及实际处理仍会改变解释"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "随机标签不保证执行无偏",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "4f9975738cc68bd7a77b785042b6bb14bb85254b806df7344dd6934498abc183",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.02.02.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "9a85584777a5d6a30e96beb7876ffeb5ee381584697a2f1a2fc00a3fb3e13492",
+          "statement": "按预设估计量分析并核脱落；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "随机标签不保证执行无偏",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "7d9a2b9f7012e37dbb0b42681946640d3c6bc955363466493954890274aa7331",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.02.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "5b7b82383b7cc23427f7b2d8fa4735d73c096bc182c87d1d24b67aed4b03e1df",
+          "statement": "随机分配与实际接受分开；以分配效应为预设目标时保留原组。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A08",
+            "E01"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            125,
+            222
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.02.02.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.02.02.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.02.02.RQ01",
+      "negative": "随机标签不保证执行无偏",
+      "release": "HOLD",
+      "residual": "实际对照、干扰、脱落与处理观测；无实际试验声称",
+      "scope": "随机分配、对照、干扰、脱落及实际处理",
+      "semantic_scope": "随机分配与实际接受分离，分配效应保留原组"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "单次复制失败不自动推翻理论",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "b36ffd642ff94fc46baa54bdcf16f8b79f8058badbc6f760f8704bf08022c007",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.01.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "56b9832ba568f948b6d19ced717ab751a3de52ca18e67748acbfac6de004d84e",
+          "statement": "计算复现用原数据与代码，复制研究使用新数据检验同一问题；术语需注明约定"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "单次复制失败不自动推翻理论",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "91ea1a22df6b83506064dc383337f8eae6f7f841e74692b0cf033cb295936cf2",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.01.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "163b88c48b8bc9be4407ef0a8e3714151d82416c1b83b3250449e07c735b261e",
+          "statement": "另设计新样本复制；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "NASEM术语约定。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "同一合成夹具重复执行不等于独立复制。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "e942beea42ed876bb44c176d03807fe0c30171ca2332ec2ed5ed959a4dd22f62",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.01.D4.03",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "1b5e57e776cc5f2a356193a1745c5782b2d4e821db78d48fed5fb4ac52d148a2",
+          "statement": "计算复现使用原数据、代码与分析条件；复制研究另收集数据回答同一问题。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "单次复制失败不自动推翻理论",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "aed62ec7c6c771ec68c68c227ef48c7779bd45da790e015063cb9a4167ce8377",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.01.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "5300419c4bf18e8368a17e192658e6a97f0b82f3c750c94f992107ad9d8f06d7",
+          "statement": "计算复现与独立新样本复制分开；本项目以精确输入、算法和环境记录计算复现。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A08",
+            "E01"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [],
+          "edge_indices": [
+            126,
+            223
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.01.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.06.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.06.01.RQ01",
+      "negative": "单次复制失败不自动推翻理论",
+      "release": "HOLD",
+      "residual": "具体复制目标、条件差异和新样本证据；复现不等于复制",
+      "scope": "直接/概念复制、目标效应、条件及差异",
+      "semantic_scope": "计算复现与新样本复制分离，精确输入算法环境"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "样本内效果不能无条件外推",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "298e3b1ef5c006d03a4ff0ee6a3a25f22d255e6381ef50f730c0b9ef92a4feb3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.03.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "1fb932325a20c0d73309402d13103aec14dea0b9862504da79864bc310f0aaf2",
+          "statement": "外推需明确目标人群、任务、环境及效应修饰；样本效应不无条件迁移"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "样本内效果不能无条件外推",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "3bd6d5fadff15270c2808e67fd38028ef92d56f35481a9a6288e0f82f8219d96",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.03.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "95fdbdf85f2a26a366a4d6e83040f8ce7029ee73753bfcaa33f312d6773f0182",
+          "statement": "检查差异及外部证据；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "抽样教材；因果效应运输条件未完整支持。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不以单校大样本推广所有成人学习者。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "7cf4d6822b1c248cfb1452e7f452277af061b4278357fe9cbb5357a07fe04a1b",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.03.D4.03",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "5adc8fda1acdcf298238289d94da679fb7c2e005ce57ed11327d378a3594c85d",
+          "statement": "代表性取决于纳入机制和无响应等；便利样本的结果推广需论证目标总体差异。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "样本内效果不能无条件外推",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "75a4ff527f4d288511707792394cb709bdabacb8b140d75bca2176f4dcf8bb26",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.03.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "d46651a79cd3f9e2e0a646b37d28962e96bd3d0674b3b891dc9fe22f44e259e5",
+          "statement": "目标总体及效应修饰变量匹配后再评估外推。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [
+            "A05",
+            "A08",
+            "F08"
+          ],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P09"
+          ],
+          "edge_indices": [
+            82,
+            145,
+            199,
+            218
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.03.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.06.03.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.06.03.RQ01",
+      "negative": "样本内效果不能无条件外推",
+      "release": "HOLD",
+      "residual": "场景、任务、时间、干预差异与外部证据",
+      "scope": "人群、场景、任务、时间、干预及边界",
+      "semantic_scope": "总体和效应修饰变量匹配再评估外推"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "平均效果不能掩盖实施差异",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "add1f6f51805a86e76be6d61acc1e4040ba2c3fdf4c82cc1b6ce4ff8d5396da6",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.04.D4.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "e69fbe57d0c1b47fb0497450874bffe8c1ecb31b43010a11ba8bd25cecc6deb4",
+          "statement": "实施差异包括处理版本、实际剂量与适配；按意向或实际处理估计的目标不同"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "平均效果不能掩盖实施差异",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "485e9f669fd672f1d35f662b62dcef3b7188b6879e0c602e71cea4d738bcaf48",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.04.D4.02",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "017980169442fbd18ce01446bf29905db805f300ee16e530a80a5a2b066dc7c0",
+          "statement": "记录实际实施和估计量；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "Cochrane §8.4.4；缺失结局需另处理，非教育效应估计。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不把完成课程者的平均成绩当ITT。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "e125dcdb26e3c5fe972880b95ddf4d4ffbd1ba42148dfad99b4358b9f75572f3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.04.D4.03",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "70440809882c50078d33be8b288c7a91454a5c74cc1fabee8ce116e0be2114ec",
+          "statement": "随机试验的分配效应与遵循干预效应是不同目标；按实际治疗分组或简单排除不遵循者可能破坏随机比较。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "平均效果不能掩盖实施差异",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+          "raw_sha256": "c4a5ca56fa5a26ac9652be806c3f7babc6cf70dbb6988e9794224ed3724371f3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.04.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "21656165ed86b2e045284204112acb6c7c5f23da2cbd37978349d5b7d7a9a8b6",
+          "statement": "分配效应与实际处理效应分离；实际剂量和实施版本需观测。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P10"
+          ],
+          "edge_indices": [
+            87
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K17",
+            "package_id": "learning-core",
+            "stable_id": "K17.06.04.SR.01",
+            "version": "0.1.0-social-research-candidate-2"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K17.06.04.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K17.06.04.RQ01",
+      "negative": "平均效果不能掩盖实施差异",
+      "release": "HOLD",
+      "residual": "实际实施适配、忠实度及因果解释条件",
+      "scope": "计划、执行、适配、忠实度及因果解释",
+      "semantic_scope": "分配效应与实际处理效应分离，观测剂量版本"
+    },
+    {
+      "claim_evidence": [
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "上位框架或索引，直接专业证据待核",
+            "法规适用性、具体义务及司法辖区须另核；非法律结论"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "可采集不等于必须采集",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K19/K19-QUALIFICATION-01.json",
+          "raw_sha256": "22a977008b33118d3d439343620516dbba8c88e888ef2daa9035ca83e7ef231f",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K19",
+            "package_id": "learning-core",
+            "stable_id": "K19.02.01.D4.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "HOLD_SOURCE_DETAIL",
+          "sql_sha256": "165c08f1773321678f1ada09bc5820ed79d4ccd0cc5513a69bb602a28a27c8c2",
+          "statement": "数据最小化要求字段与明确目的相称；适用法律、保留与必要性需具体核验"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "候选工程规则，非实证"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "可采集不等于必须采集",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K19/K19-QUALIFICATION-01.json",
+          "raw_sha256": "39f2d3685e8ec1743c722897fe391b3cc626c8df125c087898ab456a58cc37ea",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K19",
+            "package_id": "learning-core",
+            "stable_id": "K19.02.01.D4.02",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "PROJECT_POLICY",
+          "sql_sha256": "9d3a0ce62f522e130610afffded5529cb866529299733acc648a9d8417286a30",
+          "statement": "拒绝非必要采集；证据不足保持UNKNOWN。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "FIPP定义，项目须另核适用法律。"
+          ],
+          "disposition": "EXCLUDED_EXACT_DO_NOT_CONSUME",
+          "negative": "不能据术语定义决定法域合规。",
+          "prior_route": "EXCLUDE_NONCANDIDATE_OR_PRIOR_EXCLUSION",
+          "qualification": "evidence/tasks/K19/K19-QUALIFICATION-01.json",
+          "raw_sha256": "45f8ff2ae6857e28d07765ce79588015c4cf730917bd07f36e4fa57b1b2be9b0",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K19",
+            "package_id": "learning-core",
+            "stable_id": "K19.02.01.D4.03",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "HTML_LOCATED_CANDIDATE",
+          "sql_sha256": "fb6ebf27bd7f40ab2983abea1229e535faae226b2b7a8503a3c646a4a9f2ea4a",
+          "statement": "个人信息的收集、使用和存储应限于明确且有合法依据的必要目的。"
+        },
+        {
+          "active_premise": "NOT_GRANTED",
+          "conditions": [
+            "按原D3范围与合成案例明确条件执行；适用性、因果及外推待独立专业审查。"
+          ],
+          "disposition": "REUSE_EXACT_PRIOR_CLAIM_RESTRICTED_ONLY",
+          "negative": "可采集不等于必须采集",
+          "prior_route": "REVIEW_EXACT_PRIOR_RESTRICTED_SCOPE_ONLY",
+          "qualification": "evidence/tasks/K19/K19-QUALIFICATION-01.json",
+          "raw_sha256": "ab0fcac89136c5978b6d830dcce26b0e3bf2f2f972a9d1355b9eacf4b6f75cd3",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K19",
+            "package_id": "learning-core",
+            "stable_id": "K19.02.01.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "source_status": "ORIGINAL_METHOD_DERIVATION_NOT_EMPIRICAL_FINDING",
+          "sql_sha256": "861c32ae47d3c1927f7329f5c02a5c5bdab4b113b3d92fcb2ac2341af77c6dae",
+          "statement": "项目数据字段须与声明用途相称，额外敏感字段默认不采集。"
+        }
+      ],
+      "direct_anchors": [
+        {
+          "direct_FAE_consumers": [],
+          "direct_K_local_consumers": [],
+          "direct_P_consumers": [
+            "P07"
+          ],
+          "edge_indices": [
+            73
+          ],
+          "priority": "REVIEW_ACTUAL_CONSUMPTION_PREDICATE",
+          "ref": {
+            "kind": "Claim",
+            "owner": "K19",
+            "package_id": "learning-core",
+            "stable_id": "K19.02.01.TG.01",
+            "version": "0.1.0-technology-inclusion-governance-candidate-1"
+          },
+          "release_necessity": "NOT_ESTABLISHED",
+          "requirement": "K19.02.01.RQ01"
+        }
+      ],
+      "disposition": "PROPOSED_RESTRICTED_REUSE_WITH_RESIDUAL",
+      "full_requirement": "NOT_GRANTED",
+      "id": "K19.02.01.RQ01",
+      "negative": "可采集不等于必须采集",
+      "release": "HOLD",
+      "residual": "实际必需字段、保留周期及可删除范围/权限",
+      "scope": "目的、必需字段、保留周期与可删除范围",
+      "semantic_scope": "字段与声明目的相称，非必要敏感字段拒绝"
+    }
+  ],
+  "status": "AUTHOR_PENDING_INDEPENDENT_SEMANTIC_DISPOSITION",
+  "untouched_after_acceptance": 351
+}
