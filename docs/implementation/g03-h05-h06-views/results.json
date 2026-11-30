@@ -1,0 +1,5443 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "词义未掌握",
+          "语境选择错误"
+        ],
+        "next_evidence": [
+          "脱离语境释义正确",
+          "脱离语境释义错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "词义未掌握",
+          "语境选择错误"
+        ],
+        "next_evidence": [
+          "脱离语境释义正确",
+          "脱离语境释义错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "认读正确、释义错误",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "b0749f88df0ab21e055c00115cb5629766c93e35571df90a6bec81c63d96a0b4",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "语境选择错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "语境选择错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "脱离语境释义正确",
+        "observation": "认读正确、释义错误",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "3bda43bc7bc254d888238eecaea879632ba80055f812b8cd4c5ed8f3ebcd3028",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "词义未掌握"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "词义未掌握"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "脱离语境释义错误",
+        "observation": "认读正确、释义错误",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "dc37e8abf216a513677bce35dc22dbec80d499cbbe6db186b0c935b172ac5a29",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "脱离语境释义正确",
+          "脱离语境释义错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "脱离语境释义正确",
+          "脱离语境释义错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "认读正确、释义错误",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "1a1a7ca85f8b3480a232079e3cfc349876842da6cf67d9e19a407cfcab6a9bb5",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "单词释义探测"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "单词释义探测"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "ISOLATED_TOKEN",
+          "CONTEXT_TEXT"
+        ],
+        "budget_seconds": 12,
+        "choice": "CONTINUE",
+        "goal": "区分识别与理解",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "2d50534fc9cf963df379799ee555556f2c3e1f25b8e4f6cf5a56b65da4ff6f0f",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "换语境释义探测"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "换语境释义探测"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CONTEXT_TEXT"
+        ],
+        "budget_seconds": 12,
+        "choice": "CONTINUE",
+        "goal": "区分识别与理解",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "048c03a27dc3cded19b37b1284a9909683c483584f0b0718b93e3e873e25eb0d",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "单词释义探测",
+            "requires": "ISOLATED_TOKEN"
+          },
+          {
+            "cost_seconds": 12,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "换语境释义探测",
+            "requires": "CONTEXT_TEXT"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "ISOLATED_TOKEN",
+          "CONTEXT_TEXT"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "区分识别与理解",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "733c162ed792b22ba8c4ee1eecd19ef4f5dd5da93a09003fe239c170d9dc417b",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.01.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "ISOLATED_TOKEN",
+          "CONTEXT_TEXT"
+        ],
+        "budget_seconds": 12,
+        "choice": "DECLINE",
+        "goal": "区分识别与理解",
+        "rq": "H06.03.01.RQ01"
+      },
+      "input_sha256": "5225a9282e0a1a54aeb6b186a76edbcdb6684d98b2b74f872d6ad43e43935354",
+      "passed": true,
+      "rq": "H06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "连接关系误判",
+          "题意误解"
+        ],
+        "next_evidence": [
+          "复述题意正确",
+          "复述题意错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "连接关系误判",
+          "题意误解"
+        ],
+        "next_evidence": [
+          "复述题意正确",
+          "复述题意错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "主旨正确、句间关系错误",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "15a955d6e326390fe7d657c665ba483154a3038e4a93b50efa7b3321fd1c4437",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "连接关系误判"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "连接关系误判"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "复述题意正确",
+        "observation": "主旨正确、句间关系错误",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "6e76396b50051bb9d81ca94990fe8fea509f50f0c7ac79fc6cd46e3bfa1cbb88",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "题意误解"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "题意误解"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "复述题意错误",
+        "observation": "主旨正确、句间关系错误",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "06e51d26a3bbd39791841aafd5c0c3bed53d2004befc5c39b6c5fbe58d7e736b",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "复述题意正确",
+          "复述题意错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "复述题意正确",
+          "复述题意错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "主旨正确、句间关系错误",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "1b5c0af29f5adf2d3d5517f9ace5f363dcaf09b6e737ba1ca659efb5f7b8ac09",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先澄清问题再作答"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "ELIGIBLE",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先澄清问题再作答"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 12,
+        "choice": "CONTINUE",
+        "goal": "定位限制与替代关系",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "19bb8537352789d1ca448d7f0972b9646ad2b3c2dcda9a225cde74f2c3ffaae4",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "CONDITION_MISSING",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先澄清问题再作答"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "CONDITION_MISSING",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先澄清问题再作答"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 12,
+        "choice": "CONTINUE",
+        "goal": "定位限制与替代关系",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "b313497bc8bf37cae77cdcb8bc3447ee56de4b90246adb43afe6563a17d66bc9",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 12,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "关系选择并定位支持句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先澄清问题再作答",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "定位限制与替代关系",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "bbb8ff57896d68dae552023ae9699634ba7b34c6331fcda26dc43ad714880946",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.02.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 12,
+        "choice": "DECLINE",
+        "goal": "定位限制与替代关系",
+        "rq": "H06.03.02.RQ01"
+      },
+      "input_sha256": "3cb4e572640bfe0fed79b1d2986d0ef79a9669c78d5df82793c1bdea7881f240",
+      "passed": true,
+      "rq": "H06.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "定位错误",
+          "抄录错误"
+        ],
+        "next_evidence": [
+          "定位正确",
+          "定位错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "定位错误",
+          "抄录错误"
+        ],
+        "next_evidence": [
+          "定位正确",
+          "定位错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "时间答案错误",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "0f24a8722f0b2a24b600968901635510987bc88bf3d15f9c7d1e5ed5dc17bfe3",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "抄录错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "抄录错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "定位正确",
+        "observation": "时间答案错误",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "e6bc8cd76ece35346ced7a787b68c32c832ac800890d552dc652536425dad884",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "定位错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "定位错误"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "定位错误",
+        "observation": "时间答案错误",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "f35de264ffa00ae003d35ecc72d5034adf92e161b4c1cd07bfad091d5c9f76ce",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "定位正确",
+          "定位错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "定位正确",
+          "定位错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "时间答案错误",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "c2aa9816ae1188d3b1df228c4c64aa57476f7ec1f401cb1751e661cc88d3a755",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对已定位字段"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对已定位字段"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "KNOWN_LINE"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "定位并核对时间",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "040ff0670d07d7a28864cf396599942c4657fe04250ce76d52e0e0d83fc82d08",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对已定位字段"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对已定位字段"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "KNOWN_LINE"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "定位并核对时间",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "2f0be16006955a191402d8cd8d53c33233b107c8a6ffa36d133464cdb7e020d4",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "标记来源及行号",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对已定位字段",
+            "requires": "KNOWN_LINE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "KNOWN_LINE"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "定位并核对时间",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "921ab9ef29ba0368ff7bbb2b531cf33cb045a98c0d3481f46cace105edb3425c",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.03.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "KNOWN_LINE"
+        ],
+        "budget_seconds": 6,
+        "choice": "DECLINE",
+        "goal": "定位并核对时间",
+        "rq": "H06.03.03.RQ01"
+      },
+      "input_sha256": "88dfd30e31d60042c7b956a7af33230a2bda1d65cb5d0405e4b5e06f2050cc91",
+      "passed": true,
+      "rq": "H06.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "条件误读",
+          "外部信息未核验"
+        ],
+        "next_evidence": [
+          "条件复述正确",
+          "条件复述错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "条件误读",
+          "外部信息未核验"
+        ],
+        "next_evidence": [
+          "条件复述正确",
+          "条件复述错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "将条件句当实际事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "837c6b94455f7a6887853eaead938874b7e9146d32f9ddc6cdbc78bac7e7c236",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "外部信息未核验"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "外部信息未核验"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "条件复述正确",
+        "observation": "将条件句当实际事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "aed66b4cea24ffb432b9c472d2310561a22b96b75bdaed92c87ba599509142f0",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "条件误读"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "条件误读"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "条件复述错误",
+        "observation": "将条件句当实际事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "a9da4c83875daa9ba30a529c78de0aaa7ca8925470d3b45ec0040bfebcb49f77",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "条件复述正确",
+          "条件复述错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "条件复述正确",
+          "条件复述错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "将条件句当实际事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "f55e3cd61ed6dfa7f61cb5ef4fb472a7e0f36b50b09bd976e67b50ed44b05147",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "复述条件句"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "复述条件句"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "EXTERNAL_SOURCE"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "区分条件与事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "47f519238eafb38b2e3350dc7f0b9b5bf68a8a4d026a63762ca261c7d0cb48c9",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "查证独立天气信息"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "查证独立天气信息"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "EXTERNAL_SOURCE"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "区分条件与事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "683868ed3d661dbfb5ad02ee8628fc7cff2df1a82ef78c2dabe9b6fe61cba6ad",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "复述条件句",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "查证独立天气信息",
+            "requires": "EXTERNAL_SOURCE"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "EXTERNAL_SOURCE"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "区分条件与事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "8eb28d13a81f712ae9d6be6e711e1307f683fdf3a97c7edfce0527119e25467d",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.04.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "EXTERNAL_SOURCE"
+        ],
+        "budget_seconds": 15,
+        "choice": "DECLINE",
+        "goal": "区分条件与事实",
+        "rq": "H06.03.04.RQ01"
+      },
+      "input_sha256": "f51aa9918b90383f9628638674491f825619abd7c51b25c7d24d0d334d44a024",
+      "passed": true,
+      "rq": "H06.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "遗漏反向观察",
+          "混淆立场与证据"
+        ],
+        "next_evidence": [
+          "反向观察定位正确",
+          "反向观察定位错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "遗漏反向观察",
+          "混淆立场与证据"
+        ],
+        "next_evidence": [
+          "反向观察定位正确",
+          "反向观察定位错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "主张正确、反向观察错误",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "c8d9eb5229718911d98e4fdfa3857be1d4005c567eab298ce44bd6807121da5c",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "混淆立场与证据"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "混淆立场与证据"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "反向观察定位正确",
+        "observation": "主张正确、反向观察错误",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "06deaeca518e64ec0ae8be34a6111424d008ad34dbaec7a067988cd24bc45218",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "遗漏反向观察"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "遗漏反向观察"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "反向观察定位错误",
+        "observation": "主张正确、反向观察错误",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "20dadfd48dbaa91e0280bf4425463a40c14a986bd4ed7806216095918a0fcbe7",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "反向观察定位正确",
+          "反向观察定位错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "反向观察定位正确",
+          "反向观察定位错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "主张正确、反向观察错误",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "04bc89cef02b4cdd280d7939f4d9a6070ab69ce0f9b08bc9b4f6cfb488960485",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "澄清观点不是评分依据"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "澄清观点不是评分依据"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "区分主张与反向观察",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "16afc0cdc39fe478de08a879acf96aac84fb23504f67e4871ab0f568742548ac",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "澄清观点不是评分依据"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "澄清观点不是评分依据"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "区分主张与反向观察",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "19bea3573636f339fb99b84254ecf3f56074e4ae4d3b4963a458cbed4173876e",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "定位第二句反向观察",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "澄清观点不是评分依据",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "区分主张与反向观察",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "4f4e345d9f584038c49c8fa00e9e4554fde83bca01783101703d7d17c1879a35",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.03.05.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "DECLINE",
+        "goal": "区分主张与反向观察",
+        "rq": "H06.03.05.RQ01"
+      },
+      "input_sha256": "7efaf9a8ee620d39248f1ecfe3f00e8faf9b216073ae707fd4deca27f70bcecb",
+      "passed": true,
+      "rq": "H06.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "日期信息错",
+          "可接受集合外表达"
+        ],
+        "next_evidence": [
+          "日期核对正确",
+          "日期核对错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "日期信息错",
+          "可接受集合外表达"
+        ],
+        "next_evidence": [
+          "日期核对正确",
+          "日期核对错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "固定确认任务未命中",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "e7fdca1582e42f5e862e1c44b713325a0e8f6a9d339bb47f837a88e543730853",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "可接受集合外表达"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "可接受集合外表达"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "日期核对正确",
+        "observation": "固定确认任务未命中",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "92dee559ed5426c54d56d905fdc85986cb6f61297e8267d04ac0bbbd3b2668c4",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "日期信息错"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "日期信息错"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "日期核对错误",
+        "observation": "固定确认任务未命中",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "ea10724a1ebb57a1aaa79a708332a9214d5f0c4a2d8b4ca219f86789049ed21e",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "日期核对正确",
+          "日期核对错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "日期核对正确",
+          "日期核对错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "固定确认任务未命中",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "2be3e96140dfdeb3fdbd5def6674e60174495e29a8141d48304af64eb9f5b28b",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对日期时间"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对日期时间"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "HUMAN_REVIEW"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "确认约定信息",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "ae829f6ca42df8a4b69bc3282e068e3f1aed36bc4324afeb6e4782e2e156e406",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "人工审阅集合外表达"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "人工审阅集合外表达"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "HUMAN_REVIEW"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "确认约定信息",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "08abfc62b6af9bc0e85f40bdb14de7cf52947b6f562e89fe274e83d4d1048867",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对日期时间",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "人工审阅集合外表达",
+            "requires": "HUMAN_REVIEW"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "HUMAN_REVIEW"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "确认约定信息",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "dd475bd65ffd33c513f8fb0f52014a148c1490b569d392c9f2ad5dc21611e6af",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.02.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "HUMAN_REVIEW"
+        ],
+        "budget_seconds": 15,
+        "choice": "DECLINE",
+        "goal": "确认约定信息",
+        "rq": "H06.04.02.RQ01"
+      },
+      "input_sha256": "e5630e53af0bcae30e05ee1056148a5ecf4fb8d4fa3fdb492afc471bce66caf0",
+      "passed": true,
+      "rq": "H06.04.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "任务顺序误读",
+          "组织选择不同"
+        ],
+        "next_evidence": [
+          "复述规定顺序正确",
+          "复述规定顺序错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "任务顺序误读",
+          "组织选择不同"
+        ],
+        "next_evidence": [
+          "复述规定顺序正确",
+          "复述规定顺序错误"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "通知必要信息齐全但顺序不符",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "cf067a551376abdf02a1984ec9063f9922e84fe171f65a20af9d7f9b44ce7d98",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "组织选择不同"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "组织选择不同"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "复述规定顺序正确",
+        "observation": "通知必要信息齐全但顺序不符",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "47ffaa01f0fc1c898e25c7c676dbda8d15992a1161944b6327695f7ec2a87b2f",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "任务顺序误读"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "任务顺序误读"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "复述规定顺序错误",
+        "observation": "通知必要信息齐全但顺序不符",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "9beeb9705087f80234830d308595943afeecf93a5cc14468eccb2c191f8efad0",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "复述规定顺序正确",
+          "复述规定顺序错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "复述规定顺序正确",
+          "复述规定顺序错误"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "通知必要信息齐全但顺序不符",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "88fe41f5a3b5a665e6a31e53f04a5700572ebc5812c6a50e78e05b2900a1b505",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对题目顺序要求"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核对题目顺序要求"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "按固定通知要求组织",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "62049b47f105e53e0b65e30eadf6c7dc464b625536a95bf2f189d7dd7d48fed6",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "CONDITION_MISSING",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "请作者解释组织选择"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "CONDITION_MISSING",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "请作者解释组织选择"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "按固定通知要求组织",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "b81067b56bf027e9b4ee83a867aec6f36c70f7804609b6a26064782a43563a0a",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核对题目顺序要求",
+            "requires": "TEXT"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "请作者解释组织选择",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "按固定通知要求组织",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "6a12c9aab7f5334306c75769916dd21ac0c80c1622b6b4154ae6aead63b87b67",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.03.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "TEXT",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "DECLINE",
+        "goal": "按固定通知要求组织",
+        "rq": "H06.04.03.RQ01"
+      },
+      "input_sha256": "92053a451908dc63ded5872b52c62bbe425c5c6013a9faf0d728478700595ef3",
+      "passed": true,
+      "rq": "H06.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "本人独立修改",
+          "外部协助修改"
+        ],
+        "next_evidence": [
+          "有独立身份及无协助证据",
+          "有外部协助记录"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "本人独立修改",
+          "外部协助修改"
+        ],
+        "next_evidence": [
+          "有独立身份及无协助证据",
+          "有外部协助记录"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "修改后文本变化",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "62f46da70968537b1bbd8b18d32c02f5d2b1f2134e1e9886d4671a0611bc1457",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "本人独立修改"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "本人独立修改"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "有独立身份及无协助证据",
+        "observation": "修改后文本变化",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "f881f2743cc0165691e979ac30680fb5bae9917ec31afe96a34dbc366fe47bce",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "外部协助修改"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "外部协助修改"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "有外部协助记录",
+        "observation": "修改后文本变化",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "f1084905e218f082d5e870fe929ecd72948ae3bb0aa2922757e1622dd7f2b11b",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "有独立身份及无协助证据",
+          "有外部协助记录"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "有独立身份及无协助证据",
+          "有外部协助记录"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "修改后文本变化",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "4cc47e60006a7a952a838a0b5dd6c1aced454c0623c15646771c91e660d47514",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "ELIGIBLE",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "索取修订身份及协助记录"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "ELIGIBLE",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "索取修订身份及协助记录"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "AUTH_LOG",
+          "NEW_TASK"
+        ],
+        "budget_seconds": 20,
+        "choice": "CONTINUE",
+        "goal": "建立独立产出证据",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "a6c8f4b22b251e098883a5c4046a34642a312628d4e89617bcd16ac91537bbc2",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "ELIGIBLE",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另设独立新文本任务"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "ELIGIBLE",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另设独立新文本任务"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "NEW_TASK"
+        ],
+        "budget_seconds": 20,
+        "choice": "CONTINUE",
+        "goal": "建立独立产出证据",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "c84572abefed529046aed5d28dff687e64f53bd0c7a6232cd290a79b05d0cded",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "索取修订身份及协助记录",
+            "requires": "AUTH_LOG"
+          },
+          {
+            "cost_seconds": 20,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "另设独立新文本任务",
+            "requires": "NEW_TASK"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "AUTH_LOG",
+          "NEW_TASK"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "建立独立产出证据",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "620f3edc3a2c3c79ee89105cfe0f47200b6b31fb85b1727ed25ac5cfbac654d0",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.04.04.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "AUTH_LOG",
+          "NEW_TASK"
+        ],
+        "budget_seconds": 20,
+        "choice": "DECLINE",
+        "goal": "建立独立产出证据",
+        "rq": "H06.04.04.RQ01"
+      },
+      "input_sha256": "21b21494da72f7b41f1a40b984f288b478080a1b21ff6c4366828056647103af",
+      "passed": true,
+      "rq": "H06.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "音频未交付",
+          "听辨尚未观察"
+        ],
+        "next_evidence": [
+          "设备记录无音频",
+          "合法音频已交付但未作答"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "音频未交付",
+          "听辨尚未观察"
+        ],
+        "next_evidence": [
+          "设备记录无音频",
+          "合法音频已交付但未作答"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "阅读有答案、听辨无独立证据",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "d1123a613e034b3c0b15fa96514bb550c437d560c7cd3f0930591d2bb2301b66",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "音频未交付"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "音频未交付"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "设备记录无音频",
+        "observation": "阅读有答案、听辨无独立证据",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "8fff1784c25577ee66498f1f3b2261b6e9752edf84610a0a3d4d5af4f981842a",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "听辨尚未观察"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "听辨尚未观察"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "合法音频已交付但未作答",
+        "observation": "阅读有答案、听辨无独立证据",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "a27712904aeffc26b60015399fe2ff2739af4c84d6355a3ccd995f3624215d96",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "设备记录无音频",
+          "合法音频已交付但未作答"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "设备记录无音频",
+          "合法音频已交付但未作答"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "阅读有答案、听辨无独立证据",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "594342bfdd74a15cfae5395a2cc3b4d1056f064cd89579bf06da6cba166ff2c6",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另立阅读目标"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "ELIGIBLE",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另立阅读目标"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "LAWFUL_AUDIO",
+          "EXPLICIT_NEW_GOAL"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "保持听辨构念",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "a9bb52b6363d0cd5a0e7a7ca40c52f02417e8df8da2137d451c36d9fd01c528f",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "CONDITION_MISSING",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另立阅读目标"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "CONDITION_MISSING",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "另立阅读目标"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "EXPLICIT_NEW_GOAL"
+        ],
+        "budget_seconds": 15,
+        "choice": "CONTINUE",
+        "goal": "保持听辨构念",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "6e6a1c389a257701a0d6f8dc159720e6bde89807ab51f288f2ab423cb0631824",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 15,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "等待合法音源和设备",
+            "requires": "LAWFUL_AUDIO"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "另立阅读目标",
+            "requires": "EXPLICIT_NEW_GOAL"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "LAWFUL_AUDIO",
+          "EXPLICIT_NEW_GOAL"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "保持听辨构念",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "f3d4e02929cf419c693ab91d5278f397ff0c54870ee0c49de8d9bcd2720130ed",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H06.06.01.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "LAWFUL_AUDIO",
+          "EXPLICIT_NEW_GOAL"
+        ],
+        "budget_seconds": 15,
+        "choice": "DECLINE",
+        "goal": "保持听辨构念",
+        "rq": "H06.06.01.RQ01"
+      },
+      "input_sha256": "a9a56b7c1463a8997ad2dcb6ffa0f8d3cf1792fb40a90fee35664b772f5d8e59",
+      "passed": true,
+      "rq": "H06.06.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请",
+          "询问日程"
+        ],
+        "next_evidence": [
+          "后续明确共同活动",
+          "后续仅核对日程"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请",
+          "询问日程"
+        ],
+        "next_evidence": [
+          "后续明确共同活动",
+          "后续仅核对日程"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "对方说“周六有空吗”",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "63feb616b7bc1a917da95a5a049d2ca52d7548c29f3bfdca314d6f1f76c85333",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "后续明确共同活动",
+        "observation": "对方说“周六有空吗”",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "49e2a2541dac043062064f78340ce15ecf7eed6681e2327886a4cb03c28d8af7",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "询问日程"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "询问日程"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "后续仅核对日程",
+        "observation": "对方说“周六有空吗”",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "90e25d3e4f88372093c3d0a69a1e3186bc2800274032b11327df42251673dd67",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确共同活动",
+          "后续仅核对日程"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确共同活动",
+          "后续仅核对日程"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "对方说“周六有空吗”",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "65619b3574736cf6e08bb814086a29331ac010a4cbdc4472e9c26e6ed34caa3e",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先询问日程再确认活动"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先询问日程再确认活动"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "明确活动邀约",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "6655560110ed142ff5222e6795f2a8b36add7b093343f6c33b422f4d2689fc75",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先询问日程再确认活动"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先询问日程再确认活动"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "CONTINUE",
+        "goal": "明确活动邀约",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "6c9f0b241938c1b5f5b661d2d2299aa3a89495b4aac8e9101220adb76eab897e",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "说明共同活动并允许拒绝",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先询问日程再确认活动",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "明确活动邀约",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "8c6790a08c637fec1b514b1cf8ee02596387fee2b886783d7af7185d1c7a24ff",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 8,
+        "choice": "DECLINE",
+        "goal": "明确活动邀约",
+        "rq": "H05.01.02.RQ01"
+      },
+      "input_sha256": "0ce980dbafdbb43aef06801acdea1154edd5b8f78833790fd311bd74ee54c424",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "间接拒绝",
+          "尚未决定"
+        ],
+        "next_evidence": [
+          "后续明确不参加",
+          "后续表示需核对时间"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "间接拒绝",
+          "尚未决定"
+        ],
+        "next_evidence": [
+          "后续明确不参加",
+          "后续表示需核对时间"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "对方说“我再看看”",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "9f7e3666696955c9c22b3ad4cebfd5f9343b0bab7b87274570f5388d2e283417",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "间接拒绝"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "间接拒绝"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "后续明确不参加",
+        "observation": "对方说“我再看看”",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "8ece9b0d0e86b3bab678396ac732fe73bc445dfdd8da0e8cb18ffb5bf6fc6832",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "尚未决定"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "尚未决定"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "后续表示需核对时间",
+        "observation": "对方说“我再看看”",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "6f37a835b7f18ce4e97ae49694020a706e6abf5b63ffac47afbde3dcbe631439",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确不参加",
+          "后续表示需核对时间"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确不参加",
+          "后续表示需核对时间"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "对方说“我再看看”",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "2b98d60fe9a5c3a1b9176185edf208ba67a38da395d941070e76d7f5af431012",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "提供明确拒绝选项"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "ELIGIBLE",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "提供明确拒绝选项"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "确认是否接受邀约",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "c89abbfe57a8e1217c16f2e2c9b0c0866271c2cd8f2d58e2c823d9fc76eeaaf7",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "CONDITION_MISSING",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "询问是否需要时间"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "CONDITION_MISSING",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "询问是否需要时间"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "确认是否接受邀约",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "0821c7b6c4003e2ae19ef9360d726012fb3621da6bf8ad0661518b09010038e2",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 5,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "提供明确拒绝选项",
+            "requires": "OPTIONAL_ACTIVITY"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "询问是否需要时间",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "确认是否接受邀约",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "da3021f4678fcbf5a180db6ff1d03bbcdf61ab21708b45fc5010181bc74937d5",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_ACTIVITY",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 6,
+        "choice": "DECLINE",
+        "goal": "确认是否接受邀约",
+        "rq": "H05.01.03.RQ01"
+      },
+      "input_sha256": "bff81fda7c5ae0b1fee295e607adef3402e7b444e1570f45bd20bfe3f42e2876",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "对造成不便道歉",
+          "引起注意"
+        ],
+        "next_evidence": [
+          "后续承认迟到责任",
+          "后续提出问路请求"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "对造成不便道歉",
+          "引起注意"
+        ],
+        "next_evidence": [
+          "后续承认迟到责任",
+          "后续提出问路请求"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "对方说“对不起”",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "ef240166bb168807e1f6d8bb5a86ec72d106b9fd856d1a0e830c1ed496078ee9",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "对造成不便道歉"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "对造成不便道歉"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "后续承认迟到责任",
+        "observation": "对方说“对不起”",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "bd9b127d0fcfdb7c37dcb76fa65855d958b95131aa697575c0fe862cb2276a84",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "引起注意"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "引起注意"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "后续提出问路请求",
+        "observation": "对方说“对不起”",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "80f8b786ae4f5f1e18e20b7c18a3cd25f88f146ef7a32a9d376d45ff75badd18",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续承认迟到责任",
+          "后续提出问路请求"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续承认迟到责任",
+          "后续提出问路请求"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "对方说“对不起”",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "5ee5f1a7d0af3ecaacdfc23bb870370eccf423548127f09ebf3492170bf39040",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先核实发生了什么"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先核实发生了什么"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "RESPONSIBILITY_CONFIRMED",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 10,
+        "choice": "CONTINUE",
+        "goal": "处理已明示的不便",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "372229e3ba7489e24dca3ac63637e72c274ad21f3504f8e9b9c93b2d9ff0fc7d",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "CONDITION_MISSING",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先核实发生了什么"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "CONDITION_MISSING",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "先核实发生了什么"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 10,
+        "choice": "CONTINUE",
+        "goal": "处理已明示的不便",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "c1d75d75c0209990c1bef7cfd07ee6a6e098036d400d9c6fda3828e0160d827f",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 10,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "承认具体责任并提出补救",
+            "requires": "RESPONSIBILITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "先核实发生了什么",
+            "requires": "CLARIFICATION"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "RESPONSIBILITY_CONFIRMED",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "处理已明示的不便",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "0a2a4d9736a47afe2c16122cf4c6dc49877b105ad1515c810232b7f74e6e53aa",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "RESPONSIBILITY_CONFIRMED",
+          "CLARIFICATION"
+        ],
+        "budget_seconds": 10,
+        "choice": "DECLINE",
+        "goal": "处理已明示的不便",
+        "rq": "H05.01.04.RQ01"
+      },
+      "input_sha256": "e4d68b72b3bf564cdabaa96c5410b98642f2cd409ef8fabd146d4134422a3fec",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "感谢具体帮助",
+          "结束服务互动"
+        ],
+        "next_evidence": [
+          "后续明确感谢借书帮助",
+          "仅在服务结束告别"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "感谢具体帮助",
+          "结束服务互动"
+        ],
+        "next_evidence": [
+          "后续明确感谢借书帮助",
+          "仅在服务结束告别"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "对方说“谢谢”",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "4d111fded302e9e395daad58524fd95d291337de787037ca49dda529afe9aab1",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "感谢具体帮助"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "感谢具体帮助"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "后续明确感谢借书帮助",
+        "observation": "对方说“谢谢”",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "31b8d0d1d417e4a6c7184a4c4153fa821626d746405ae80e48bc2e97d62254d9",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "结束服务互动"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "结束服务互动"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "仅在服务结束告别",
+        "observation": "对方说“谢谢”",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "7602481bc670e56c83aafe3a82c043d9922466a98ffb18baf5916b5d826735dc",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确感谢借书帮助",
+          "仅在服务结束告别"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "后续明确感谢借书帮助",
+          "仅在服务结束告别"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "对方说“谢谢”",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "0a383c340b72f4515c43deb3d5d0e679504cd04a3174697da912e6f5e6073216",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "礼貌结束服务"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "礼貌结束服务"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "HELP_CONFIRMED",
+          "SERVICE_END"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "确认感谢对象及事项",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "3322636c66b6f03e60ea47676c7462fa6ffdc1693bc956ba1cd0f09fa5bf7ec9",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "礼貌结束服务"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "ELIGIBLE",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "礼貌结束服务"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "SERVICE_END"
+        ],
+        "budget_seconds": 6,
+        "choice": "CONTINUE",
+        "goal": "确认感谢对象及事项",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "6ed20e9ed6a457a0b91d5a839a06885fa4740174ce82e3e077904caf998394dc",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "明确帮助对象与事项",
+            "requires": "HELP_CONFIRMED"
+          },
+          {
+            "cost_seconds": 4,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "礼貌结束服务",
+            "requires": "SERVICE_END"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "HELP_CONFIRMED",
+          "SERVICE_END"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "确认感谢对象及事项",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "169767e14fe05892a2302462ebdf413be91646a2c1ea4e26d0318c0d556ec9e8",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "HELP_CONFIRMED",
+          "SERVICE_END"
+        ],
+        "budget_seconds": 6,
+        "choice": "DECLINE",
+        "goal": "确认感谢对象及事项",
+        "rq": "H05.01.05.RQ01"
+      },
+      "input_sha256": "7aeb22f3fa85df390246cb6dfff72eb2d73706d9097e016817eb43bbf458397a",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "建议",
+          "命令",
+          "邀请"
+        ],
+        "next_evidence": [
+          "可自由拒绝且提供共同活动",
+          "明确职责要求及授权",
+          "提供可选择行动而无共同活动"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "建议",
+          "命令",
+          "邀请"
+        ],
+        "next_evidence": [
+          "可自由拒绝且提供共同活动",
+          "明确职责要求及授权",
+          "提供可选择行动而无共同活动"
+        ],
+        "status": "MULTIPLE_CANDIDATES"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:B-multiple",
+      "input": {
+        "additional_evidence": null,
+        "observation": "对方说“请明天来”",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "e16e0376f3737b7d910c827573ec3d93913ef251efbcac6a839ef0e0976db349",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "邀请"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:B-discriminator-0",
+      "input": {
+        "additional_evidence": "可自由拒绝且提供共同活动",
+        "observation": "对方说“请明天来”",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "8d856fe1b9554c02ad4dbba1f742c0391ac5cb1c0bac861f096866d1fbfc60cb",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "命令"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "命令"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:B-discriminator-1",
+      "input": {
+        "additional_evidence": "明确职责要求及授权",
+        "observation": "对方说“请明天来”",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "e94a269d2a7a6c2c6d56203b246bcea14695c99393b21b44abce34973ed866a4",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "建议"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "建议"
+        ],
+        "next_evidence": [],
+        "status": "CONDITIONAL_FIXTURE_CANDIDATE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:B-discriminator-2",
+      "input": {
+        "additional_evidence": "提供可选择行动而无共同活动",
+        "observation": "对方说“请明天来”",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "137a6a7f0db6e8befac330cfc57aa5390216ac15278b556014a1d8a322b2b5a1",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "可自由拒绝且提供共同活动",
+          "明确职责要求及授权",
+          "提供可选择行动而无共同活动"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [],
+        "next_evidence": [
+          "可自由拒绝且提供共同活动",
+          "明确职责要求及授权",
+          "提供可选择行动而无共同活动"
+        ],
+        "status": "HOLD_UNSUPPORTED_EVIDENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:D-unsupported-evidence",
+      "input": {
+        "additional_evidence": "未核验的额外陈述",
+        "observation": "对方说“请明天来”",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "b444b24e330239551652f2a08e0392bbcc0aaaa2ad66017f9b3e81bfa65c0406",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "给出可选建议"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "ELIGIBLE",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "ELIGIBLE",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "给出可选建议"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:C-compare",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_CHOICE",
+          "AUTHORITY_CONFIRMED",
+          "OPTIONAL_ACTIVITY"
+        ],
+        "budget_seconds": 10,
+        "choice": "CONTINUE",
+        "goal": "明确行动选择与义务",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "fe851fcbe520310e9d54c5bb5e0b450f12c41b8f35b4e44e117e2751dd7109fd",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核实职责与授权后说明要求"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "CONDITION_MISSING",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "ELIGIBLE",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "CONDITION_MISSING",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "SUGGEST_LOWEST_DECLARED_COST_FIXTURE",
+        "suggested": "核实职责与授权后说明要求"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:C-condition",
+      "input": {
+        "available_conditions": [
+          "AUTHORITY_CONFIRMED"
+        ],
+        "budget_seconds": 10,
+        "choice": "CONTINUE",
+        "goal": "明确行动选择与义务",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "5b0c2146f6ad1b53d56ca6cce5c104bc499c73f8b277af96bb7da15bbe45239e",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "给出可选建议",
+            "requires": "OPTIONAL_CHOICE"
+          },
+          {
+            "cost_seconds": 10,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "核实职责与授权后说明要求",
+            "requires": "AUTHORITY_CONFIRMED"
+          },
+          {
+            "cost_seconds": 8,
+            "eligibility": "BUDGET_EXCEEDED",
+            "name": "说明共同活动邀请",
+            "requires": "OPTIONAL_ACTIVITY"
+          }
+        ],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_NO_FEASIBLE_STRATEGY",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:D-no-budget",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_CHOICE",
+          "AUTHORITY_CONFIRMED",
+          "OPTIONAL_ACTIVITY"
+        ],
+        "budget_seconds": 0,
+        "choice": "CONTINUE",
+        "goal": "明确行动选择与义务",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "3d188d84598e03206600f1666cc0572b2fb288d812f2ba7cda2dacf566932fe2",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [],
+        "effect": "NOT_ESTABLISHED",
+        "status": "HOLD_OR_STOP",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:D-decline",
+      "input": {
+        "available_conditions": [
+          "OPTIONAL_CHOICE",
+          "AUTHORITY_CONFIRMED",
+          "OPTIONAL_ACTIVITY"
+        ],
+        "budget_seconds": 10,
+        "choice": "DECLINE",
+        "goal": "明确行动选择与义务",
+        "rq": "H05.01.06.RQ01"
+      },
+      "input_sha256": "50ccbe2323c1442b89dd211e8b85b932cf4e14dcd79738e48ec425fc6874903a",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "evidence": "邀约活动明确",
+        "function": "INVITATION",
+        "real_intent": "UNKNOWN",
+        "response": "ACCEPT",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "author_expected": {
+        "evidence": "邀约活动明确",
+        "function": "INVITATION",
+        "real_intent": "UNKNOWN",
+        "response": "ACCEPT",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:A-context",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.02.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "周六有空吗？我想请你来参加生日会，可以拒绝。",
+        "turn2": "好，我参加。"
+      },
+      "input_sha256": "1fb15bba5a84bbc7a3715da973d24ddec6782ff7906e4551422a604c46fddeb2",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "author_expected": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.02.RQ01:D-form-only",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.02.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "周六有空吗？我想请你来参加生日会，可以拒绝。",
+        "turn2": null
+      },
+      "input_sha256": "a2da1d06044052c101f272266792362fd678690de541b3637fd798f08258e86d",
+      "passed": true,
+      "rq": "H05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "evidence": "明确不参加",
+        "function": "INVITATION",
+        "real_intent": "UNKNOWN",
+        "response": "DECLINE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "author_expected": {
+        "evidence": "明确不参加",
+        "function": "INVITATION",
+        "real_intent": "UNKNOWN",
+        "response": "DECLINE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:A-context",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.03.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "周六来参加生日会吧。",
+        "turn2": "谢谢，这次我不能参加。"
+      },
+      "input_sha256": "c94ec307af7301c9ed680913a60d01124dfe480234444bddc49f6d0bb992dac4",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "author_expected": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.03.RQ01:D-form-only",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.03.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "周六来参加生日会吧。",
+        "turn2": null
+      },
+      "input_sha256": "0959874ce8c7d766475094ad43fa1b1a3f3d043ebc6e8057ea883dc22546d12e",
+      "passed": true,
+      "rq": "H05.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "evidence": "责任明示但补救未观察",
+        "function": "APOLOGY",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "author_expected": {
+        "evidence": "责任明示但补救未观察",
+        "function": "APOLOGY",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:A-context",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.04.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "对不起，我迟到了。",
+        "turn2": "我知道了，请先说明如何补救。"
+      },
+      "input_sha256": "d46372fdab4b29effe0f7e69bda111c2906e3ba529f44aa90d8d02fe6fe8aab3",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "author_expected": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.04.RQ01:D-form-only",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.04.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "对不起，我迟到了。",
+        "turn2": null
+      },
+      "input_sha256": "1e8dd8987a8bc87f53d8902c1c96a53312d362c7608818b7a043c725b6ee1100",
+      "passed": true,
+      "rq": "H05.01.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "evidence": "帮助对象和事项明示",
+        "function": "THANKS",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "author_expected": {
+        "evidence": "帮助对象和事项明示",
+        "function": "THANKS",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:A-context",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.05.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "谢谢你帮我借书。",
+        "turn2": "不客气。"
+      },
+      "input_sha256": "27a712756cf22ab4f657a411a4d803be7fe71a6f16325b859dca1e2fb5d61da0",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "author_expected": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.05.RQ01:D-form-only",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.05.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "谢谢你帮我借书。",
+        "turn2": null
+      },
+      "input_sha256": "e8e184b8a0b7592b1a5a43fe312831cd204c011bd3c2c193840ff5d841dd4ad1",
+      "passed": true,
+      "rq": "H05.01.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "evidence": "无强制及共同活动条件",
+        "function": "SUGGESTION",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "author_expected": {
+        "evidence": "无强制及共同活动条件",
+        "function": "SUGGESTION",
+        "real_intent": "UNKNOWN",
+        "response": "ACKNOWLEDGE",
+        "status": "FIXED_ANNOTATED_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:A-context",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.06.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "请明天来。这是可选择的建议，不是规定，也不是共同活动邀请。",
+        "turn2": "我明白了，我再决定。"
+      },
+      "input_sha256": "b92457f64e78edd0b4ae38596f105f6027739d9440b8225908003364b4b1902d",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "author_expected": {
+        "function": null,
+        "real_intent": "UNKNOWN",
+        "response": null,
+        "status": "HOLD_CONTEXT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.01.06.RQ01:D-form-only",
+      "input": {
+        "assisted": false,
+        "response_role": "SYNTHETIC_B",
+        "rq": "H05.01.06.RQ01",
+        "speaker_role": "SYNTHETIC_A",
+        "turn1": "请明天来。这是可选择的建议，不是规定，也不是共同活动邀请。",
+        "turn2": null
+      },
+      "input_sha256": "2f1f3a875ec512c2576021e4171d7b9a0b9c6c1419beac206e69889a542f78bf",
+      "passed": true,
+      "rq": "H05.01.06.RQ01",
+      "view": "COUNTEREXAMPLE"
+    }
+  ],
+  "counts": {
+    "H05": 51,
+    "H06": 72
+  },
+  "design": [
+    {
+      "boundary": "两种探测均为进一步取证，不是疗效。",
+      "discriminators": [
+        {
+          "candidate": "语境选择错误",
+          "observation": "脱离语境释义正确"
+        },
+        {
+          "candidate": "词义未掌握",
+          "observation": "脱离语境释义错误"
+        }
+      ],
+      "goal": "区分识别与理解",
+      "hypotheses": [
+        "词义未掌握",
+        "语境选择错误"
+      ],
+      "id": "H06.03.01.RQ01",
+      "observed": "认读正确、释义错误",
+      "strategies": [
+        {
+          "cost_seconds": 8,
+          "name": "单词释义探测",
+          "requires": "ISOLATED_TOKEN"
+        },
+        {
+          "cost_seconds": 12,
+          "name": "换语境释义探测",
+          "requires": "CONTEXT_TEXT"
+        }
+      ]
+    },
+    {
+      "boundary": "策略与缺失条件绑定，不宣称篇章理解。",
+      "discriminators": [
+        {
+          "candidate": "连接关系误判",
+          "observation": "复述题意正确"
+        },
+        {
+          "candidate": "题意误解",
+          "observation": "复述题意错误"
+        }
+      ],
+      "goal": "定位限制与替代关系",
+      "hypotheses": [
+        "连接关系误判",
+        "题意误解"
+      ],
+      "id": "H06.03.02.RQ01",
+      "observed": "主旨正确、句间关系错误",
+      "strategies": [
+        {
+          "cost_seconds": 12,
+          "name": "关系选择并定位支持句",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 8,
+          "name": "先澄清问题再作答",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "核对依赖行号已知；命中不证明全篇。",
+      "discriminators": [
+        {
+          "candidate": "抄录错误",
+          "observation": "定位正确"
+        },
+        {
+          "candidate": "定位错误",
+          "observation": "定位错误"
+        }
+      ],
+      "goal": "定位并核对时间",
+      "hypotheses": [
+        "定位错误",
+        "抄录错误"
+      ],
+      "id": "H06.03.03.RQ01",
+      "observed": "时间答案错误",
+      "strategies": [
+        {
+          "cost_seconds": 6,
+          "name": "标记来源及行号",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 4,
+          "name": "核对已定位字段",
+          "requires": "KNOWN_LINE"
+        }
+      ]
+    },
+    {
+      "boundary": "无外部来源不得生成当天实际地点。",
+      "discriminators": [
+        {
+          "candidate": "外部信息未核验",
+          "observation": "条件复述正确"
+        },
+        {
+          "candidate": "条件误读",
+          "observation": "条件复述错误"
+        }
+      ],
+      "goal": "区分条件与事实",
+      "hypotheses": [
+        "条件误读",
+        "外部信息未核验"
+      ],
+      "id": "H06.03.04.RQ01",
+      "observed": "将条件句当实际事实",
+      "strategies": [
+        {
+          "cost_seconds": 6,
+          "name": "复述条件句",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 15,
+          "name": "查证独立天气信息",
+          "requires": "EXTERNAL_SOURCE"
+        }
+      ]
+    },
+    {
+      "boundary": "理由未另评分；外部可信度未知。",
+      "discriminators": [
+        {
+          "candidate": "混淆立场与证据",
+          "observation": "反向观察定位正确"
+        },
+        {
+          "candidate": "遗漏反向观察",
+          "observation": "反向观察定位错误"
+        }
+      ],
+      "goal": "区分主张与反向观察",
+      "hypotheses": [
+        "遗漏反向观察",
+        "混淆立场与证据"
+      ],
+      "id": "H06.03.05.RQ01",
+      "observed": "主张正确、反向观察错误",
+      "strategies": [
+        {
+          "cost_seconds": 8,
+          "name": "定位第二句反向观察",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 5,
+          "name": "澄清观点不是评分依据",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "有限集合外不自动认定开放写作错误。",
+      "discriminators": [
+        {
+          "candidate": "可接受集合外表达",
+          "observation": "日期核对正确"
+        },
+        {
+          "candidate": "日期信息错",
+          "observation": "日期核对错误"
+        }
+      ],
+      "goal": "确认约定信息",
+      "hypotheses": [
+        "日期信息错",
+        "可接受集合外表达"
+      ],
+      "id": "H06.04.02.RQ01",
+      "observed": "固定确认任务未命中",
+      "strategies": [
+        {
+          "cost_seconds": 6,
+          "name": "核对日期时间",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 15,
+          "name": "人工审阅集合外表达",
+          "requires": "HUMAN_REVIEW"
+        }
+      ]
+    },
+    {
+      "boundary": "固定顺序不等于一般写作质量。",
+      "discriminators": [
+        {
+          "candidate": "组织选择不同",
+          "observation": "复述规定顺序正确"
+        },
+        {
+          "candidate": "任务顺序误读",
+          "observation": "复述规定顺序错误"
+        }
+      ],
+      "goal": "按固定通知要求组织",
+      "hypotheses": [
+        "任务顺序误读",
+        "组织选择不同"
+      ],
+      "id": "H06.04.03.RQ01",
+      "observed": "通知必要信息齐全但顺序不符",
+      "strategies": [
+        {
+          "cost_seconds": 5,
+          "name": "核对题目顺序要求",
+          "requires": "TEXT"
+        },
+        {
+          "cost_seconds": 8,
+          "name": "请作者解释组织选择",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "此处仅选择取证方案，未实施新任务，非质量评分。",
+      "discriminators": [
+        {
+          "candidate": "本人独立修改",
+          "observation": "有独立身份及无协助证据"
+        },
+        {
+          "candidate": "外部协助修改",
+          "observation": "有外部协助记录"
+        }
+      ],
+      "goal": "建立独立产出证据",
+      "hypotheses": [
+        "本人独立修改",
+        "外部协助修改"
+      ],
+      "id": "H06.04.04.RQ01",
+      "observed": "修改后文本变化",
+      "strategies": [
+        {
+          "cost_seconds": 8,
+          "name": "索取修订身份及协助记录",
+          "requires": "AUTH_LOG"
+        },
+        {
+          "cost_seconds": 20,
+          "name": "另设独立新文本任务",
+          "requires": "NEW_TASK"
+        }
+      ]
+    },
+    {
+      "boundary": "阅读目标须另立，不替代听力；无合法音源保持HOLD。",
+      "discriminators": [
+        {
+          "candidate": "音频未交付",
+          "observation": "设备记录无音频"
+        },
+        {
+          "candidate": "听辨尚未观察",
+          "observation": "合法音频已交付但未作答"
+        }
+      ],
+      "goal": "保持听辨构念",
+      "hypotheses": [
+        "音频未交付",
+        "听辨尚未观察"
+      ],
+      "id": "H06.06.01.RQ01",
+      "observed": "阅读有答案、听辨无独立证据",
+      "strategies": [
+        {
+          "cost_seconds": 15,
+          "name": "等待合法音源和设备",
+          "requires": "LAWFUL_AUDIO"
+        },
+        {
+          "cost_seconds": 8,
+          "name": "另立阅读目标",
+          "requires": "EXPLICIT_NEW_GOAL"
+        }
+      ]
+    },
+    {
+      "boundary": "问句本身不证明邀约。",
+      "discriminators": [
+        {
+          "candidate": "邀请",
+          "observation": "后续明确共同活动"
+        },
+        {
+          "candidate": "询问日程",
+          "observation": "后续仅核对日程"
+        }
+      ],
+      "goal": "明确活动邀约",
+      "hypotheses": [
+        "邀请",
+        "询问日程"
+      ],
+      "id": "H05.01.02.RQ01",
+      "observed": "对方说“周六有空吗”",
+      "strategies": [
+        {
+          "cost_seconds": 8,
+          "name": "说明共同活动并允许拒绝",
+          "requires": "OPTIONAL_ACTIVITY"
+        },
+        {
+          "cost_seconds": 6,
+          "name": "先询问日程再确认活动",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "不以单一文化策略判定礼貌或真实意图。",
+      "discriminators": [
+        {
+          "candidate": "间接拒绝",
+          "observation": "后续明确不参加"
+        },
+        {
+          "candidate": "尚未决定",
+          "observation": "后续表示需核对时间"
+        }
+      ],
+      "goal": "确认是否接受邀约",
+      "hypotheses": [
+        "间接拒绝",
+        "尚未决定"
+      ],
+      "id": "H05.01.03.RQ01",
+      "observed": "对方说“我再看看”",
+      "strategies": [
+        {
+          "cost_seconds": 5,
+          "name": "提供明确拒绝选项",
+          "requires": "OPTIONAL_ACTIVITY"
+        },
+        {
+          "cost_seconds": 6,
+          "name": "询问是否需要时间",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "道歉表达不证明补救成功。",
+      "discriminators": [
+        {
+          "candidate": "对造成不便道歉",
+          "observation": "后续承认迟到责任"
+        },
+        {
+          "candidate": "引起注意",
+          "observation": "后续提出问路请求"
+        }
+      ],
+      "goal": "处理已明示的不便",
+      "hypotheses": [
+        "对造成不便道歉",
+        "引起注意"
+      ],
+      "id": "H05.01.04.RQ01",
+      "observed": "对方说“对不起”",
+      "strategies": [
+        {
+          "cost_seconds": 10,
+          "name": "承认具体责任并提出补救",
+          "requires": "RESPONSIBILITY_CONFIRMED"
+        },
+        {
+          "cost_seconds": 6,
+          "name": "先核实发生了什么",
+          "requires": "CLARIFICATION"
+        }
+      ]
+    },
+    {
+      "boundary": "不得由表达推断真实情绪。",
+      "discriminators": [
+        {
+          "candidate": "感谢具体帮助",
+          "observation": "后续明确感谢借书帮助"
+        },
+        {
+          "candidate": "结束服务互动",
+          "observation": "仅在服务结束告别"
+        }
+      ],
+      "goal": "确认感谢对象及事项",
+      "hypotheses": [
+        "感谢具体帮助",
+        "结束服务互动"
+      ],
+      "id": "H05.01.05.RQ01",
+      "observed": "对方说“谢谢”",
+      "strategies": [
+        {
+          "cost_seconds": 6,
+          "name": "明确帮助对象与事项",
+          "requires": "HELP_CONFIRMED"
+        },
+        {
+          "cost_seconds": 4,
+          "name": "礼貌结束服务",
+          "requires": "SERVICE_END"
+        }
+      ]
+    },
+    {
+      "boundary": "同一形式不能确定强制程度或真实权限。",
+      "discriminators": [
+        {
+          "candidate": "邀请",
+          "observation": "可自由拒绝且提供共同活动"
+        },
+        {
+          "candidate": "命令",
+          "observation": "明确职责要求及授权"
+        },
+        {
+          "candidate": "建议",
+          "observation": "提供可选择行动而无共同活动"
+        }
+      ],
+      "goal": "明确行动选择与义务",
+      "hypotheses": [
+        "建议",
+        "命令",
+        "邀请"
+      ],
+      "id": "H05.01.06.RQ01",
+      "observed": "对方说“请明天来”",
+      "strategies": [
+        {
+          "cost_seconds": 6,
+          "name": "给出可选建议",
+          "requires": "OPTIONAL_CHOICE"
+        },
+        {
+          "cost_seconds": 10,
+          "name": "核实职责与授权后说明要求",
+          "requires": "AUTHORITY_CONFIRMED"
+        },
+        {
+          "cost_seconds": 8,
+          "name": "说明共同活动邀请",
+          "requires": "OPTIONAL_ACTIVITY"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    [
+      "H05.01.02.RQ01",
+      "周六有空吗？我想请你来参加生日会，可以拒绝。",
+      "好，我参加。",
+      "INVITATION",
+      "ACCEPT",
+      "邀约活动明确",
+      "接受邀约不证明关系或情绪。"
+    ],
+    [
+      "H05.01.03.RQ01",
+      "周六来参加生日会吧。",
+      "谢谢，这次我不能参加。",
+      "INVITATION",
+      "DECLINE",
+      "明确不参加",
+      "拒绝表达不证明礼貌效果。"
+    ],
+    [
+      "H05.01.04.RQ01",
+      "对不起，我迟到了。",
+      "我知道了，请先说明如何补救。",
+      "APOLOGY",
+      "ACKNOWLEDGE",
+      "责任明示但补救未观察",
+      "接收道歉不证明修复。"
+    ],
+    [
+      "H05.01.05.RQ01",
+      "谢谢你帮我借书。",
+      "不客气。",
+      "THANKS",
+      "ACKNOWLEDGE",
+      "帮助对象和事项明示",
+      "不推断实际情绪。"
+    ],
+    [
+      "H05.01.06.RQ01",
+      "请明天来。这是可选择的建议，不是规定，也不是共同活动邀请。",
+      "我明白了，我再决定。",
+      "SUGGESTION",
+      "ACKNOWLEDGE",
+      "无强制及共同活动条件",
+      "同形不证明真实权限。"
+    ]
+  ],
+  "full_RQ": 0,
+  "real_learner": false,
+  "source": {
+    "anchors": [
+      {
+        "index": 163,
+        "length": 357,
+        "sha256": "53cde492c516a362534edec55a312d3364532f07df4f53428993a4c7192e5d4c"
+      },
+      {
+        "index": 173,
+        "length": 74,
+        "sha256": "4ea3840b1d75b50fdf111f9393c15abf23d738946f2a5867f6f50c11177a9ec4"
+      },
+      {
+        "index": 176,
+        "length": 64,
+        "sha256": "52714f1ac5a0c3ed885c9ebd5294738d3bc7f01242dddcf82abe2dc2a116cf47"
+      },
+      {
+        "index": 177,
+        "length": 124,
+        "sha256": "6208449c160fe3c8bd0a91f7f0afac4dff734a238fed267d561511df14023768"
+      },
+      {
+        "index": 179,
+        "length": 80,
+        "sha256": "27df7795fa7ccb0ac845d1e3a9410a24dc379fcea7ef6777b8e74b3676b702b2"
+      },
+      {
+        "index": 180,
+        "length": 67,
+        "sha256": "3854850bf0d548ff5e2435f2c1e6d63f4b3dea0b65ab1bb1dc4fa483a9873ae2"
+      }
+    ],
+    "bytes": 85145,
+    "rights": "HOLD",
+    "scope": "Instructional performance framework and communication context only; no evidence of Chinese specific pragmatic inference or effect.",
+    "sha256": "5f4a103cd2685afce7feca148ed23d0158619794255ddf6dfb1e7c2d5a02e6d3",
+    "url": "https://www.actfl.org/educator-resources/actfl-performance-descriptors"
+  },
+  "status": "AUTHOR_FINITE_PLANNING_ONLY_PENDING_INDEPENDENT_REVIEW"
+}
