@@ -1,5 +1,5 @@
 # v0.1.0 正式 Task DAG — D013 R3-R / D014
-R3-R #6 comment 7211695681 / #2 7211696630，审查HEAD 05a0a759bc10051adefd3eb966f16694cb2c03fc，ACCEPT_SCOPED；8/8原问题关闭。唯一P2修正G03显式V01/DB03前置。D014文本优先，不生成持久SQLite。候选、资格、冻结、发布独立；详见[实施合同](task-execution-contract.md)。
+R3-R #6 comment 7211695681 / #2 7211696630，审查HEAD 05a0a759bc10051adefd3eb966f16694cb2c03fc，ACCEPT_SCOPED；8/8原问题关闭。唯一P2修正G03显式V01/DB03前置。D014文本优先，不生成持久SQLite。候选、资格、冻结、发布独立；详见[实施合同](../task-execution-contract.md)。
 
 ## 任务账本（78节点，420边，19波次）
 | ID | Issue | 前置 | 任务 | 交付 | 验收 |

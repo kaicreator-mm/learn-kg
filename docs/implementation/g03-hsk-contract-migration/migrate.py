@@ -1,5 +1,6 @@
 """Build successor contracts without changing any historical receipt-bound bytes."""
 import json,hashlib,copy,subprocess
+from impact import analyze
 from pathlib import Path
 H=Path(__file__).resolve().parent;R=H.parents[2];D=H.parent
 def load(p):return json.loads(p.read_text())
@@ -23,6 +24,7 @@ for id,t in ts.items():
  if id in affected:
   rows.append(dict(task=id,old_receipt=pin(p),old_receipt_id=r['receipt_id'],old_content_digest=r['content_digest'],old_output_count=len(r['output']),old_input_count=len(r['input']),state='SUCCESSOR_REQUALIFICATION_REQUIRED',successor_receipt=None,old_scope='HISTORICAL_RESTRICTED_ONLY'))
 assert len(rows)==6
+union=analyze(ts,affected);save(H/'impact-plan.json',union)
 impact=set(affected);changed=True
 while changed:
  n=impact|{c for d in impact for c in consumers.get(d,set())};changed=n!=impact;impact=n
@@ -54,6 +56,9 @@ coverage=load(D/'coverage-ledger.json')
 for z in coverage['items']:
  if z['id'] in replacements:
   z['historical_expected_positive']=z['expected_positive'];z['expected_positive']=replacements[z['id']][1];z['hold_or_na_reason']='HSK successor exact fixture/oracle and independent requalification required; no automatic PASS/NA'
+for z in coverage['items']:
+ if z['id']=='CQ25':
+  z['historical_expected_negative']=z['expected_negative'];z['expected_negative']+='；不支持学科在导入前拒绝'
 coverage['status']='HSK_SUCCESSOR_PENDING_INDEPENDENT_REQUALIFICATION';coverage['historical_contract']=pin(D/'coverage-ledger.json')
 save(H/'coverage-ledger.json',coverage)
 s01=load(D/'s01/scope-candidate.json');s01['historical_scope']=pin(D/'s01/scope-candidate.json');s01['scope_policy']+=' Concrete subject HSK only; retain all general K/H/P/F/A/E predicates, defer only second-subject positive witness; no automatic NA.';s01['cq_lc']['successor_fixture_plan']=pin(H/'cq-contract.json');s01['status']='HSK_SUCCESSOR_PENDING_INDEPENDENT_REQUALIFICATION';save(H/'s01-successor.json',s01)
@@ -79,7 +84,7 @@ for oldt,t in zip(base['tasks'],dag['tasks']):
  if oldt['acceptance']!=t['acceptance']:
   # Some Markdown cells are shortened: preserve historical table and append exact authoritative acceptance delta.
   prefix='| '+t['id']+' |';lines=md.splitlines();i=next(i for i,line in enumerate(lines) if line.startswith(prefix));assert lines[i].endswith(' |');lines[i]=lines[i].rsplit(' | ',1)[0]+' | '+t['acceptance']+' |';md='\n'.join(lines)+'\n'
-(H/'task-dag.md').write_text(md)
+(H/'task-dag.md').write_text(md.replace('(task-execution-contract.md)','(../task-execution-contract.md)'))
 l=(D/'learning-lifecycle-acceptance.md').read_text()
 l=l.replace('能否复用通用过程到不同学科且隔离无关库？','能否复用通用过程到不同HSK任务且隔离无关学科库？').replace('复用辨别/反馈模板到汉语和另一个最小学科示范','复用辨别/反馈模板到HSK购物与时间确认不同任务；独立任务/构念/量规和条件，实际按需路由').replace('LC11第二学科可用原创且专业可核证的小切片，不要求全量英语/数学导入。','LC11当前HSK单学科；第二学科正向见证延期至后续版本，保留历史见证与通用扩展、隔离及拒绝合同。不支持具体学科在导入前拒绝。')
 (H/'learning-lifecycle-acceptance.md').write_text(l)
@@ -98,4 +103,10 @@ out=dict(status='CANDIDATE_SUCCESSOR_NOT_REGISTERED',scope_review=7284965662,aff
 save(H/'migration-results.json',out)
 for p in (H/'learning-lifecycle-acceptance.md',H/'source-calibration.md'):
  p.write_text('\n'.join(line.rstrip() for line in p.read_text().splitlines())+'\n')
+s01=load(H/'s01-successor.json')
+s01['authoritative_successor_contracts']={k:pin(H/f) for k,f in [('fixture','cq-contract.json'),('ledger','coverage-ledger.json'),('inventory','scope-inventory.json'),('source_calibration','source-calibration.md')]}
+s01['contract_precedence']='After independent registration only, use these exact successor pins for HSK current scope; old fixture/ledger/inventory/source links are historical evidence, never alternative current contract. Before registration successor HOLD; no active gate changes.'
+save(H/'s01-successor.json',s01)
+out['receipt_graph_impact']=union['receipt_reachable'];out['union_impact']=union['union_reachable'];out['union_impact_count']=len(union['union_reachable']);out['impact_plan']=pin(H/'impact-plan.json')
+save(H/'migration-results.json',out)
 print('CONTRACTS',26,'DAG',78,'DIRECT',len(rows),'TRANSITIVE',len(impact),'S03',s03['id'])
