@@ -145,13 +145,15 @@ class CandidateComposition:
    scores.append(dict(id=e['id'],sha256=e['sha256'],score=v,category='INDEPENDENT_TASK_ONLY' if v else 'ERROR'))
   if x['hypotheses']!=['RULE','INSTRUCTION']:return out(reason='DIAGNOSTIC')
   dt=dict(initial=scores[0],retest=None,hypotheses=x['hypotheses'],candidate_hypothesis=None,feedback=None,unique_cause='NOT_ESTABLISHED',learning_effect='NOT_ESTABLISHED',transfer='NOT_ESTABLISHED',planned_cost_seconds=c)
-  if scores[0]['score']==1:return out('RAW_INITIAL_ONLY','INITIAL_CORRECT',dt)
   dg=x['diagnostic_observation'];f=x['feedback_event']
   if dg is None:
    if any(x[k] is not None for k in ('diagnostic_pin','feedback_event','feedback_pin','feedback_target')):return out(reason='DIAGNOSTIC')
+   if scores[0]['score']==1:return out('RAW_INITIAL_ONLY','INITIAL_CORRECT',dt)
    return out('RAW_REQUEST_DISCRIMINATOR','COMPETING_EXPLANATIONS',dt)
   if not same(dg,t['diagnostic_observation']) or x['diagnostic_pin']!=t['diagnostic_pin'] or dig(dg)!=x['diagnostic_pin'] or not a['recorded_at']<dg['observed_at']<=dg['recorded_at']:return out(reason='DIAGNOSTIC')
   if not same(f,t['feedback_event']) or x['feedback_pin']!=t['feedback_pin'] or dig(f)!=x['feedback_pin'] or x['feedback_target']!='RULE' or not dg['recorded_at']<f['at']<b['observed_at']:return out(reason='FEEDBACK')
+  # Validate even unused optional evidence before returning a positive initial score.
+  if scores[0]['score']==1:return out('RAW_INITIAL_ONLY','INITIAL_CORRECT',dt)
   dt.update(retest=scores[1],candidate_hypothesis='RULE',diagnostic=dict(id=dg['id'],sha256=x['diagnostic_pin'],scope='STIPULATED_INSTRUCTION_OPERATION_ONLY'),feedback=dict(id=f['id'],sha256=x['feedback_pin'],kind=f['kind'],target=f['target']))
   return out('RAW_FEEDBACK_RETEST_CANDIDATE','DISTINCT_DELAYED_TASK',dt)
  def _voluntary(self,x,out):
