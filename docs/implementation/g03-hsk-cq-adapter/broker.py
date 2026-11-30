@@ -6,7 +6,8 @@ from contextlib import contextmanager
 from adapter import canon,eq
 H=Path(__file__).resolve().parent;R=H.parents[2];D=H.parent;sys.path.insert(0,str(R))
 from tools.knowledge_import.importer import Importer,ManifestPin
-from tools.knowledge_import.v00_prototype import load_record
+from tools.knowledge_import.v00_prototype import load_record,condition
+from structural_runtime import Runtime
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def dig(v):return hashlib.sha256(canon(v).encode()).hexdigest()
 def load(p):return json.loads(p.read_text())
@@ -14,6 +15,8 @@ def mod(n,p):
  s=importlib.util.spec_from_file_location(n,p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 M=mod('hsk_model',D/'v01-cq-model-evidence/run.py')
 S=mod('hsk_structural',D/'g03-structural-and-text-composition/run.py')
+from build import p09_policy_eval,check as process_guard
+STRUCTURAL=Runtime(S,p09_policy_eval,process_guard)
 BINDINGS_SHA='0c4463b0230d4f828551a8a1470cf4207ba0015613eb6c5891a68039d4890ac3'
 class Broker:
  def __init__(self,binding_path,root=R,selection_path=None,hook=None):
@@ -26,6 +29,13 @@ class Broker:
    path=D/n/'fixtures.json';assert sha(path)==self.b['source_pins'][path.relative_to(R).as_posix()]
    rows=load(path)['cases'];self.witnesses[domain]=[z['input'] for z in rows if z['id'] in (domain+'.positive',domain+'.wrong_response')]
    assert len(self.witnesses[domain])==2
+  self.qualification_paths={}
+  for o,z in self.b['owners'].items():
+   h=z['qualification_sha256']
+   if h is not None:
+    matches=[n for n,v in self.b['source_pins'].items() if v==h and n.startswith('evidence/tasks/'+o+'/')]
+    if len(matches)!=1:raise ValueError('QUALIFICATION_PIN')
+    self.qualification_paths[o]=matches[0]
   # Receipt metadata only, not a subject package read.
   for o,z in self.b['owners'].items():
    if sha(self.root/z['receipt_path'])!=z['receipt_sha256']:raise ValueError('RECEIPT')
@@ -56,14 +66,31 @@ class Session:
  def task(self,t):
   z=self.read(t['task']);assert eq(z['construct_ref'],t['construct']) and eq(z['object_refs'],t['objects']) and t['observation'] in z['observation_refs'] and z['scoring_spec']==t['rubric']
   for r in [t['construct'],t['observation'],*t['objects']]:self.read(r)
- def measurement_claims(self):
-  for id in ('K09.01.01.ME.01','K09.02.03.ME.01','K09.02.04.ME.01','K16.05.02.TG.01','K19.01.03.TG.01'):M.claim(self.im,id,{})
+ def claim(self,id):
+  o=id.split('.')[0];b=self.p.b['owners'][o];k=tuple(b['package']);r=dict(package_id=k[0],version=k[1],owner=o,kind='Claim',stable_id=id)
+  v=self.read(r);assert self.im.packages[k][3][id]['status']=='CANDIDATE'
+  for path,h in [(b['receipt_path'],b['receipt_sha256']),(self.p.qualification_paths[o],b['qualification_sha256'])]:
+   raw=self.p.root/path;assert sha(raw)==h;scope=load(raw)['scope_restriction']
+   assert id in scope['candidate_claim_ids'] and id not in scope.get('excluded_claim_ids',[]) and id not in scope.get('source_limited_candidate_claim_ids',[])
+  return v
+ def measurement_claims(self,control):
+  for id in ('K09.01.01.ME.01','K09.02.03.ME.01','K09.02.04.ME.01','K16.05.02.TG.01','K19.01.03.TG.01'):self.claim(id)
   # A08 current policy/composition identity; do not infer validity/fairness.
-  self.read(S.dur.ref('A08','CompositionSpec','A08.COMPOSITION'))
+  c=self.read(S.dur.ref('A08','CompositionSpec','A08.COMPOSITION'));guard=S.dur.ref('A08','ConditionSpec','A08.R4.GUARD')
+  assert guard in c['condition_refs'] and c['effect']=='CANDIDATE_DECISION_ONLY'
+  if condition(self.im,guard,control) is not True:raise ValueError('A08_GUARD')
  def model(self,id,v):
-  out=M.model(self.im,id,v,{},{});self.p.events.append(dict(call=id,actual=out));return out
+  # Same actual model AST and parameter validator; exact qualification paths replace dynamic DAG lookup.
+  import math
+  m=self.read(dict(package_id=self.p.b['owners']['K09']['package'][0],version=self.p.b['owners']['K09']['package'][1],owner='K09',kind='ModelSpec',stable_id=id));assert m['missing_policy']=='HOLD'
+  for r in m['claim_refs']:
+   assert r['owner']=='K09' and r['kind']=='Claim' and [r['package_id'],r['version']]==self.p.b['owners']['K09']['package'];self.claim(r['stable_id'])
+  values=M.validate_model_parameters(m,v,M.DOMAIN,model_id=id);binary=m['numeric_domain']=='BINARY64'
+  if binary:values={k:float(z) for k,z in values.items()}
+  result={r['name']:M.ast(r['expr'],values,binary) for r in m['formulas']};assert all(math.isfinite(float(z)) for z in result.values())
+  out={k:round(z,12) if binary else str(z) for k,z in result.items()};self.p.events.append(dict(call=id,actual=out));return out
  def structural(self,d,t,w):
-  a=S.shopping(self.im,w) if d=='SHOP' else S.st.evaluate(self.im,w)
+  a=STRUCTURAL.run(self.im,w)
   if not isinstance(a,dict):raise ValueError('STRUCTURAL_EXECUTION')
   assert eq(a.get('task',a['A05']['task']),t['task']) or a['A05']['task']==t['task']['stable_id']
   flow=self.p.b['common_strategy']['flow'];self.read(flow);self.read(self.p.b['common_strategy']['composition'])

@@ -73,7 +73,7 @@ def evaluate(q,port_factory):
   with p.session(domain) as s:
    s.task(task)
    if op=='CQ09':
-    s.measurement_claims()
+    s.measurement_claims(dict(permission=q['consent'],exit=q['exit']))
     r=dict(task=task,group_difference=pair(delta),group_comparability='UNKNOWN',empirical_validity='NOT_ESTABLISHED',reliability='UNKNOWN',sem_squared='UNKNOWN',sem_rounded12='UNKNOWN',interpretation='DESCRIPTIVE_ONLY')
     reason='DESCRIPTIVE_ONLY'
     if params is not None:
