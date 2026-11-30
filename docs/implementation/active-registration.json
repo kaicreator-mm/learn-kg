@@ -1,0 +1,84 @@
+{
+  "authoritative_dag": {
+    "path": "docs/implementation/g03-hsk-registration-delta/successor-task-dag.json",
+    "sha256": "2e5bfbcb2b297965fefe216a1a09a0e4505f1c96bf8a118301dd093cb6b5a056"
+  },
+  "controller": {
+    "path": "docs/implementation/g03-registration-activation/controller.py",
+    "sha256": "12253f5a99e77950b3266675219aad533b6ddc24d0c7e86dce801c2e07df806f"
+  },
+  "expected_previous_version": "cfe5f7b9aa17be325c46dc273b7fe45fd469f32f",
+  "formal": "73/78",
+  "future_gates": [
+    "G03",
+    "G04",
+    "V02",
+    "G05",
+    "REL01"
+  ],
+  "historical_dag": {
+    "path": "docs/implementation/task-dag.json",
+    "sha256": "c9c6889e56a3a117c892201d8234eb5bf7f5881f1d9da85d57550618b6bad92c"
+  },
+  "independent_index": {
+    "path": "docs/implementation/g03-registration-activation/independent-index.json",
+    "sha256": "bcf5e27ee74b6591edcd18ac6d3f4c48e4224850e695937bd431423aa8a5fcbb"
+  },
+  "independent_review": 7291969292,
+  "mandatory_requirements": {
+    "DB02": {
+      "content_digest": "9989c6791ea17b21fe2a91f48cfcedba3560d4cc242f081776130017411d8791",
+      "pin": {
+        "path": "evidence/tasks/IF01/IF01-HSK-SUCCESSOR-01.json",
+        "sha256": "d04f41f81371578db4577c04a407c75c09342155d8503c099c630969616cdca8"
+      },
+      "receipt": "CANDIDATE_READY",
+      "receipt_id": "TASK:IF01:IF01-HSK-SUCCESSOR-01",
+      "task_id": "IF01",
+      "version": "1e8d17de142b22c0c77b84d81ff1cd6a25ae6ffd"
+    }
+  },
+  "owner_scope": {
+    "path": "docs/implementation/g03-hsk-registration-delta/scope-policy.json",
+    "sha256": "afd2bfde40899b26385363dc35e72d5bf81f36a0c7afe08e8e1e2210fae098ae"
+  },
+  "precedence": "Only successor tasks current pointers and qualification pointers; old DAG/embedded KR02 pointer/old runtime bindings are historical evidence. Preserve restriction and use KR02-HSK-SUCCESSOR-01. Four S01 authority pins prevail. No fallback. Pending receipts adopted at intended historical states by #105 only.",
+  "product_runtime": "NOT_ACTIVATED",
+  "reviewed_head": "486c584ad0a6031166d40e491bbe2d79ae5d98f6",
+  "reviewed_tree": "b47eb82f23099a509c886a8bf990bbf38ccb6e71",
+  "s01_authority": {
+    "fixture": {
+      "path": "docs/implementation/g03-hsk-contract-migration/cq-contract.json",
+      "sha256": "f6f43bf4bdf647cefd086d22c638ef044df8d220dc19fdffab25bbd894217479"
+    },
+    "inventory": {
+      "path": "docs/implementation/g03-hsk-contract-migration/scope-inventory.json",
+      "sha256": "1325d6085f10ea030129d041f4743b9d57ba7218025b89b3cad5328acdb6805b"
+    },
+    "ledger": {
+      "path": "docs/implementation/g03-hsk-contract-migration/coverage-ledger.json",
+      "sha256": "d4f60def8a23537563f254abf363bd561b12334859f5ac118a8e6bca1470692e"
+    },
+    "source_calibration": {
+      "path": "docs/implementation/g03-hsk-contract-migration/source-calibration.md",
+      "sha256": "b73d285d1c1780f4162f7fdf018f7e35dccd7e18c94da958c4832b662c66ab55"
+    }
+  },
+  "s01_manifest": {
+    "path": "docs/implementation/g03-hsk-contract-migration/s01-successor.json",
+    "sha256": "e6371eaf517fdc859ca0c9464917f6bd0e325439e8737c714bebfd2cae4483c8"
+  },
+  "sc89_map": {
+    "path": "docs/implementation/g03-hsk-registration-delta/sc89-consumption-map.json",
+    "sha256": "d5d840a5ae37a08a4b1417a229fa1e27be2a6b17740e3c043bf33815dca22d3d"
+  },
+  "screening": {
+    "path": "docs/implementation/g03-hsk-registration-delta/g03-scope-screening.json",
+    "sha256": "7a521f465736c7a98ec38e4f7049802000b02295e6af9782f6f1b17077da05b8"
+  },
+  "status": "ACTIVE_REGISTRATION_CANDIDATE_DISPATCH_ONLY",
+  "transition": {
+    "path": "docs/implementation/g03-hsk-registration-delta/transition.json",
+    "sha256": "9a13398f16eb0a97fe83a94c2704d401c76fdc9a78c580a3f513693e2fcfec8a"
+  }
+}
