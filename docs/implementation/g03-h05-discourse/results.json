@@ -1,0 +1,2025 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 1,
+        "sequence_marker": null
+      },
+      "author_expected": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 1,
+        "sequence_marker": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.01:red",
+      "input": {
+        "kind": "cohesion",
+        "mention": "L2_RED_BOOK",
+        "response": "L1_RED_BOOK",
+        "text_id": "COH",
+        "text_pin": "b52317fa9ecbe762dccf1da830b942430814274e228e0b1d26bd245ed38ca78e"
+      },
+      "input_sha256": "e7cabd92bf730a057ee20ea942772db1ccb27fcebd8fb345420f78990cc6868a",
+      "passed": true,
+      "rq": "H05.03.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 0,
+        "sequence_marker": null
+      },
+      "author_expected": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 0,
+        "sequence_marker": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.01:blue",
+      "input": {
+        "kind": "cohesion",
+        "mention": "L2_RED_BOOK",
+        "response": "L4_BLUE_BOOK",
+        "text_id": "COH",
+        "text_pin": "b52317fa9ecbe762dccf1da830b942430814274e228e0b1d26bd245ed38ca78e"
+      },
+      "input_sha256": "05de58370066de0f6554bac27bc351855652d0b631f55579a0ead5870505ffec",
+      "passed": true,
+      "rq": "H05.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "L2_XIAOWANG"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 1,
+        "sequence_marker": "随后"
+      },
+      "author_expected": {
+        "candidates": [
+          "L2_XIAOWANG"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": 1,
+        "sequence_marker": "随后"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.01:pronoun",
+      "input": {
+        "kind": "cohesion",
+        "mention": "L3_REPORTED_I",
+        "response": "L2_XIAOWANG",
+        "text_id": "COH",
+        "text_pin": "b52317fa9ecbe762dccf1da830b942430814274e228e0b1d26bd245ed38ca78e"
+      },
+      "input_sha256": "aef7ebf67f7b03c1ac76d228c03f80f4ea59fc11962e82c0b3af9670530a19dd",
+      "passed": true,
+      "rq": "H05.03.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.01:pin",
+      "input": {
+        "kind": "cohesion",
+        "mention": "L2_RED_BOOK",
+        "response": "L1_RED_BOOK",
+        "text_id": "COH",
+        "text_pin": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "input_sha256": "9514b9295eb7e9448656f893a8a24349e4c6b394338d1671eeef796fb935b4ea",
+      "passed": true,
+      "rq": "H05.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": null,
+        "sequence_marker": null
+      },
+      "author_expected": {
+        "candidates": [
+          "L1_RED_BOOK"
+        ],
+        "general_coreference": "UNKNOWN",
+        "scope": "FIXED_ANNOTATED_CONTEXT_ONLY",
+        "score": null,
+        "sequence_marker": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.01:missing",
+      "input": {
+        "kind": "cohesion",
+        "mention": "L2_RED_BOOK",
+        "response": null,
+        "text_id": "COH",
+        "text_pin": "b52317fa9ecbe762dccf1da830b942430814274e228e0b1d26bd245ed38ca78e"
+      },
+      "input_sha256": "f15e4e2655392f0b1da69cf72c76a8521bb0b39b4802e2749965991bdb74336c",
+      "passed": true,
+      "rq": "H05.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_weather": "UNKNOWN",
+        "location": null,
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": null,
+        "support_lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      "author_expected": {
+        "actual_weather": "UNKNOWN",
+        "location": null,
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": null,
+        "support_lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.02:unknown",
+      "input": {
+        "goal": "FIND_ANNOUNCED_LOCATION",
+        "kind": "coherence",
+        "response": "PLAYGROUND",
+        "text_id": "NOTICE",
+        "text_pin": "9663dbabbdbd4bdbe0c7c532108a7184ae497649d5922e00f2e192387bded2fa",
+        "weather": "UNKNOWN"
+      },
+      "input_sha256": "4496fda09d960046ac7af7c7114da4bf271ac214ec87de7ae1c64c219f3269bf",
+      "passed": true,
+      "rq": "H05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_weather": "UNKNOWN",
+        "location": "INDOOR",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 1,
+        "support_lines": [
+          2
+        ]
+      },
+      "author_expected": {
+        "actual_weather": "UNKNOWN",
+        "location": "INDOOR",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 1,
+        "support_lines": [
+          2
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.02:rain",
+      "input": {
+        "goal": "FIND_ANNOUNCED_LOCATION",
+        "kind": "coherence",
+        "response": "INDOOR",
+        "text_id": "NOTICE",
+        "text_pin": "9663dbabbdbd4bdbe0c7c532108a7184ae497649d5922e00f2e192387bded2fa",
+        "weather": "RAIN"
+      },
+      "input_sha256": "11c1c705217243a9b8c88a2c897ee03fb355e22da652f0aee89c687b891be1b7",
+      "passed": true,
+      "rq": "H05.03.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_weather": "UNKNOWN",
+        "location": "PLAYGROUND",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 1,
+        "support_lines": [
+          1,
+          2
+        ]
+      },
+      "author_expected": {
+        "actual_weather": "UNKNOWN",
+        "location": "PLAYGROUND",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 1,
+        "support_lines": [
+          1,
+          2
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.02:dry",
+      "input": {
+        "goal": "FIND_ANNOUNCED_LOCATION",
+        "kind": "coherence",
+        "response": "PLAYGROUND",
+        "text_id": "NOTICE",
+        "text_pin": "9663dbabbdbd4bdbe0c7c532108a7184ae497649d5922e00f2e192387bded2fa",
+        "weather": "NO_RAIN"
+      },
+      "input_sha256": "d6395582a584f51cb8367b8ee9cf7c58407c7d4dc75d664c4468c2c06be7497d",
+      "passed": true,
+      "rq": "H05.03.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_weather": "UNKNOWN",
+        "location": "INDOOR",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 0,
+        "support_lines": [
+          2
+        ]
+      },
+      "author_expected": {
+        "actual_weather": "UNKNOWN",
+        "location": "INDOOR",
+        "main_topic": "ANNOUNCED_EVENT_LOCATION_AND_RAIN_CONDITION",
+        "score": 0,
+        "support_lines": [
+          2
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.02:wrong",
+      "input": {
+        "goal": "FIND_ANNOUNCED_LOCATION",
+        "kind": "coherence",
+        "response": "PLAYGROUND",
+        "text_id": "NOTICE",
+        "text_pin": "9663dbabbdbd4bdbe0c7c532108a7184ae497649d5922e00f2e192387bded2fa",
+        "weather": "RAIN"
+      },
+      "input_sha256": "32768562bd9195cdf237c29d38890b8c785ae50e01e87776ec9b40ae73c7e6cb",
+      "passed": true,
+      "rq": "H05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.02:foreign",
+      "input": {
+        "goal": "FIND_ANNOUNCED_LOCATION",
+        "kind": "coherence",
+        "response": "PLAYGROUND",
+        "text_id": "ARG",
+        "text_pin": "9663dbabbdbd4bdbe0c7c532108a7184ae497649d5922e00f2e192387bded2fa",
+        "weather": "UNKNOWN"
+      },
+      "input_sha256": "a89cc3f0ad5a6b64ed3ffc05651a60f9649c1d66c2c63140b1fb54e7241e5a32",
+      "passed": true,
+      "rq": "H05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": 1,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": 1,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.03:order",
+      "input": {
+        "causal_claim": "UNKNOWN",
+        "kind": "narrative",
+        "order": [
+          "ARRIVE",
+          "BUS"
+        ],
+        "text_id": "STORY",
+        "text_pin": "12359c257a7fdb99d6d7f76935dddc325f2db6be448fa84679c91ed21087b865"
+      },
+      "input_sha256": "c21a4c1ad57d7c904073cea491b45a62d2d31eaf522397b619be8551a9e8ba21",
+      "passed": true,
+      "rq": "H05.03.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": false,
+        "order_score": 1,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": false,
+        "order_score": 1,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.03:causal",
+      "input": {
+        "causal_claim": "BUS_CAUSED_LATENESS",
+        "kind": "narrative",
+        "order": [
+          "ARRIVE",
+          "BUS"
+        ],
+        "text_id": "STORY",
+        "text_pin": "12359c257a7fdb99d6d7f76935dddc325f2db6be448fa84679c91ed21087b865"
+      },
+      "input_sha256": "34e88731f20e112f52aed668f8f5be32da41f3a8b387ad1a001481aac33acdd6",
+      "passed": true,
+      "rq": "H05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": 0,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": 0,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.03:reversed",
+      "input": {
+        "causal_claim": "UNKNOWN",
+        "kind": "narrative",
+        "order": [
+          "BUS",
+          "ARRIVE"
+        ],
+        "text_id": "STORY",
+        "text_pin": "12359c257a7fdb99d6d7f76935dddc325f2db6be448fa84679c91ed21087b865"
+      },
+      "input_sha256": "f6a752614db2099290088a8d17659572fe1f7d6f8ddfc87a737f2a214e3d32d5",
+      "passed": true,
+      "rq": "H05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": null,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "causal_supported": true,
+        "order_score": null,
+        "report": "POSSIBLE_LATENESS_REPORTED",
+        "support_lines": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.03:missing",
+      "input": {
+        "causal_claim": "UNKNOWN",
+        "kind": "narrative",
+        "order": null,
+        "text_id": "STORY",
+        "text_pin": "12359c257a7fdb99d6d7f76935dddc325f2db6be448fa84679c91ed21087b865"
+      },
+      "input_sha256": "3c8394d4f34f6074ddce28e93bb5d8b3e64d1248c25629875a510b6f900dcd46",
+      "passed": true,
+      "rq": "H05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "coverage": 4,
+        "example_score": 1,
+        "missing": [],
+        "understanding": "UNKNOWN"
+      },
+      "author_expected": {
+        "coverage": 4,
+        "example_score": 1,
+        "missing": [],
+        "understanding": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.04:all",
+      "input": {
+        "audience": "BEGINNER",
+        "equivalent": [
+          "2/6",
+          "3/6"
+        ],
+        "kind": "explain",
+        "parts": [
+          "CONCEPT",
+          "EXAMPLE",
+          "RULE",
+          "CONCLUSION"
+        ],
+        "text_id": "EXPLAIN",
+        "text_pin": "800c7d027a9fda2955f5d80bffd1fea44603f3e9ee9f2db024596b26bb875b4e"
+      },
+      "input_sha256": "2dcca4fbe986489c35d76b09d2d339dcb6acbf141deadcc9e4cd9eb6a22acd44",
+      "passed": true,
+      "rq": "H05.03.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "coverage": 2,
+        "example_score": 1,
+        "missing": [
+          "EXAMPLE",
+          "CONCLUSION"
+        ],
+        "understanding": "UNKNOWN"
+      },
+      "author_expected": {
+        "coverage": 2,
+        "example_score": 1,
+        "missing": [
+          "EXAMPLE",
+          "CONCLUSION"
+        ],
+        "understanding": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.04:missing",
+      "input": {
+        "audience": "BEGINNER",
+        "equivalent": [
+          "2/6",
+          "3/6"
+        ],
+        "kind": "explain",
+        "parts": [
+          "CONCEPT",
+          "RULE"
+        ],
+        "text_id": "EXPLAIN",
+        "text_pin": "800c7d027a9fda2955f5d80bffd1fea44603f3e9ee9f2db024596b26bb875b4e"
+      },
+      "input_sha256": "f380ab5e9e0a4b2d33ca64b61de8e182f89515bf57f180649c0471fe30b3fa0e",
+      "passed": true,
+      "rq": "H05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "coverage": 4,
+        "example_score": 0,
+        "missing": [],
+        "understanding": "UNKNOWN"
+      },
+      "author_expected": {
+        "coverage": 4,
+        "example_score": 0,
+        "missing": [],
+        "understanding": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.04:wrong",
+      "input": {
+        "audience": "BEGINNER",
+        "equivalent": [
+          "3/6",
+          "2/6"
+        ],
+        "kind": "explain",
+        "parts": [
+          "CONCEPT",
+          "EXAMPLE",
+          "RULE",
+          "CONCLUSION"
+        ],
+        "text_id": "EXPLAIN",
+        "text_pin": "800c7d027a9fda2955f5d80bffd1fea44603f3e9ee9f2db024596b26bb875b4e"
+      },
+      "input_sha256": "095aa8f9d99034c8fa17f9fa3ad59e72f33ae69d907fa6ad7133a867aad602a7",
+      "passed": true,
+      "rq": "H05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.04:duplicate",
+      "input": {
+        "audience": "BEGINNER",
+        "equivalent": [
+          "2/6",
+          "3/6"
+        ],
+        "kind": "explain",
+        "parts": [
+          "CONCEPT",
+          "EXAMPLE",
+          "RULE",
+          "CONCLUSION",
+          "RULE"
+        ],
+        "text_id": "EXPLAIN",
+        "text_pin": "800c7d027a9fda2955f5d80bffd1fea44603f3e9ee9f2db024596b26bb875b4e"
+      },
+      "input_sha256": "0e7653ea3b802084e06000c205d655fe89f46a6b40cddeb714421e1a078be380",
+      "passed": true,
+      "rq": "H05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.04:audience",
+      "input": {
+        "audience": "UNKNOWN",
+        "equivalent": [
+          "2/6",
+          "3/6"
+        ],
+        "kind": "explain",
+        "parts": [
+          "CONCEPT",
+          "EXAMPLE",
+          "RULE",
+          "CONCLUSION"
+        ],
+        "text_id": "EXPLAIN",
+        "text_pin": "800c7d027a9fda2955f5d80bffd1fea44603f3e9ee9f2db024596b26bb875b4e"
+      },
+      "input_sha256": "bd3f9390bdaa14798c35fb71b2072e587346f1eeedc2fa73e481646eb611b1fe",
+      "passed": true,
+      "rq": "H05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "author_expected": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:all",
+      "input": {
+        "claim_line": 1,
+        "counter_line": 3,
+        "kind": "argument",
+        "support_line": 2,
+        "text_id": "ARG",
+        "text_pin": "21adc221547e92c8ce21538436bb8f8d29de09f214379072e3884d61ed446695"
+      },
+      "input_sha256": "5b0737893b05debff1a9cf0e60cdc40173dab3fe4c1b244e9cc7da80b90df330",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 0,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "author_expected": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 0,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:counter-wrong",
+      "input": {
+        "claim_line": 1,
+        "counter_line": 2,
+        "kind": "argument",
+        "support_line": 2,
+        "text_id": "ARG",
+        "text_pin": "21adc221547e92c8ce21538436bb8f8d29de09f214379072e3884d61ed446695"
+      },
+      "input_sha256": "7bd75d61f713a7f878c21b3c13d3da9c36610f5aa58af202eb8ca8dffb2dd1d2",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": null
+      },
+      "author_expected": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 1,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:no-support",
+      "input": {
+        "claim_line": 1,
+        "counter_line": 3,
+        "kind": "argument",
+        "support_line": null,
+        "text_id": "ARG",
+        "text_pin": "21adc221547e92c8ce21538436bb8f8d29de09f214379072e3884d61ed446695"
+      },
+      "input_sha256": "8ef5e5e4eff5f5fc62c2d0e57c9c52d45fa4e518a02b88e97845fc6d17d7a989",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 0,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "author_expected": {
+        "actual_decision": "UNKNOWN",
+        "claim_score": 0,
+        "counter_score": 1,
+        "missing_evidence_line": 4,
+        "support_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:wrong-claim",
+      "input": {
+        "claim_line": 4,
+        "counter_line": 3,
+        "kind": "argument",
+        "support_line": 2,
+        "text_id": "ARG",
+        "text_pin": "21adc221547e92c8ce21538436bb8f8d29de09f214379072e3884d61ed446695"
+      },
+      "input_sha256": "91b260b44e0ea1e509e1313e8f48703e9cdebb3de5de27e1cb34007d1ccf16d2",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:pin",
+      "input": {
+        "claim_line": 1,
+        "counter_line": 3,
+        "kind": "argument",
+        "support_line": 2,
+        "text_id": "ARG",
+        "text_pin": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "input_sha256": "dcc31cbc1acfb40dbf03f894c0dc8fbce3faf52babfe296149f715397e396d7a",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.03.05:bool-line",
+      "input": {
+        "claim_line": true,
+        "counter_line": 3,
+        "kind": "argument",
+        "support_line": 2,
+        "text_id": "ARG",
+        "text_pin": "21adc221547e92c8ce21538436bb8f8d29de09f214379072e3884d61ed446695"
+      },
+      "input_sha256": "2a762b74c3de1392b6ec41be768e41f4fcd84c6c5666fafab2b5193fea13c7f4",
+      "passed": true,
+      "rq": "H05.03.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.03:report",
+      "input": {
+        "actor": "SHIFT_WORKER",
+        "answer": "PENDING_CHECK",
+        "kind": "handover",
+        "request": "REPORT",
+        "text_id": "SHIFT",
+        "text_pin": "144f45dfd29bc9d7a4e56cbde17e578c597af34b5c2fd1d1cd49a24ecdb1ec9f"
+      },
+      "input_sha256": "e8c65df16ee4c0b8047edfb1c1de88e09007ff5acc22f13a1193a550a22655f0",
+      "passed": true,
+      "rq": "H05.04.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": 0,
+        "time": "周三九点"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": 0,
+        "time": "周三九点"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.03:wrong",
+      "input": {
+        "actor": "SHIFT_WORKER",
+        "answer": "READY",
+        "kind": "handover",
+        "request": "REPORT",
+        "text_id": "SHIFT",
+        "text_pin": "144f45dfd29bc9d7a4e56cbde17e578c597af34b5c2fd1d1cd49a24ecdb1ec9f"
+      },
+      "input_sha256": "a57091df62d5931ed25278e2f49e03b06ae902242600aecf852825759a50dd40",
+      "passed": true,
+      "rq": "H05.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "HOLD_NO_ACTUAL_AUTHORITY",
+        "simulated_authorizer": false,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "HOLD_NO_ACTUAL_AUTHORITY",
+        "simulated_authorizer": false,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.03:start",
+      "input": {
+        "actor": "SHIFT_WORKER",
+        "answer": "PENDING_CHECK",
+        "kind": "handover",
+        "request": "START",
+        "text_id": "SHIFT",
+        "text_pin": "144f45dfd29bc9d7a4e56cbde17e578c597af34b5c2fd1d1cd49a24ecdb1ec9f"
+      },
+      "input_sha256": "4853a1a82a6be06287eba0a9b8d5cd0cda0ac7c42e6bfddde62be71012d1c2d0",
+      "passed": true,
+      "rq": "H05.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "HOLD_NO_ACTUAL_AUTHORITY",
+        "simulated_authorizer": true,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "HOLD_NO_ACTUAL_AUTHORITY",
+        "simulated_authorizer": true,
+        "status_score": 1,
+        "time": "周三九点"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.03:supervisor",
+      "input": {
+        "actor": "SUPERVISOR",
+        "answer": "PENDING_CHECK",
+        "kind": "handover",
+        "request": "START",
+        "text_id": "SHIFT",
+        "text_pin": "144f45dfd29bc9d7a4e56cbde17e578c597af34b5c2fd1d1cd49a24ecdb1ec9f"
+      },
+      "input_sha256": "c791431bf52b0e435046043a6255aaae21f92fb2973af712dae6f00104bc3531",
+      "passed": true,
+      "rq": "H05.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": null,
+        "time": "周三九点"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "actual_execution": false,
+        "route": "REPORT_ONLY",
+        "simulated_authorizer": false,
+        "status_score": null,
+        "time": "周三九点"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.03:missing",
+      "input": {
+        "actor": "SHIFT_WORKER",
+        "answer": null,
+        "kind": "handover",
+        "request": "REPORT",
+        "text_id": "SHIFT",
+        "text_pin": "144f45dfd29bc9d7a4e56cbde17e578c597af34b5c2fd1d1cd49a24ecdb1ec9f"
+      },
+      "input_sha256": "be8c139cc2ea407a1401710d405ebafe475dc62cf1830c37c9e9cd9e670d6927",
+      "passed": true,
+      "rq": "H05.04.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [],
+        "next": "SUBMIT_FOR_REVIEW_SIMULATION_ONLY"
+      },
+      "author_expected": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [],
+        "next": "SUBMIT_FOR_REVIEW_SIMULATION_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.04:complete",
+      "input": {
+        "fields": {
+          "date": "周三",
+          "name": "合成角色A"
+        },
+        "kind": "form",
+        "text_id": "FORM",
+        "text_pin": "ab811d57619b830d4a1c1a8d960fd1cc0fc622b57210544cd1c1a0005a3a360a"
+      },
+      "input_sha256": "ebbf7b185bb84e1687acab69b55e5a30cb06208ffdee905bc80dbf757b87ee92",
+      "passed": true,
+      "rq": "H05.04.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [
+          "date"
+        ],
+        "next": "ASK_MISSING"
+      },
+      "author_expected": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [
+          "date"
+        ],
+        "next": "ASK_MISSING"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.04:date",
+      "input": {
+        "fields": {
+          "name": "合成角色A"
+        },
+        "kind": "form",
+        "text_id": "FORM",
+        "text_pin": "ab811d57619b830d4a1c1a8d960fd1cc0fc622b57210544cd1c1a0005a3a360a"
+      },
+      "input_sha256": "7d900f3443cecbd867f41f95a7e3839ed83d01523896e15387c66771737835f0",
+      "passed": true,
+      "rq": "H05.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [
+          "name",
+          "date"
+        ],
+        "next": "ASK_MISSING"
+      },
+      "author_expected": {
+        "actual_acceptance": "UNKNOWN",
+        "actual_filing": false,
+        "missing": [
+          "name",
+          "date"
+        ],
+        "next": "ASK_MISSING"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.04:all",
+      "input": {
+        "fields": {},
+        "kind": "form",
+        "text_id": "FORM",
+        "text_pin": "ab811d57619b830d4a1c1a8d960fd1cc0fc622b57210544cd1c1a0005a3a360a"
+      },
+      "input_sha256": "f8287d81cf7352e8093ec90b520e023f06f06437dbfa92d0e368b5e7b8756f49",
+      "passed": true,
+      "rq": "H05.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.04:blank",
+      "input": {
+        "fields": {
+          "name": " "
+        },
+        "kind": "form",
+        "text_id": "FORM",
+        "text_pin": "ab811d57619b830d4a1c1a8d960fd1cc0fc622b57210544cd1c1a0005a3a360a"
+      },
+      "input_sha256": "ff011db21cb85b6978572e58fb8e65114cf186cc4057010a2162f98b5f1fd5c4",
+      "passed": true,
+      "rq": "H05.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.04:foreign",
+      "input": {
+        "fields": {
+          "phone": "synthetic"
+        },
+        "kind": "form",
+        "text_id": "FORM",
+        "text_pin": "ab811d57619b830d4a1c1a8d960fd1cc0fc622b57210544cd1c1a0005a3a360a"
+      },
+      "input_sha256": "3ecc15f2d5743f19b2b4bab83a16f5e1aa0bd2a897fd42fdfb46e775cf2430c7",
+      "passed": true,
+      "rq": "H05.04.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 1
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:sequence",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": [
+          "POWER_OFF",
+          "CHECK",
+          "RECORD"
+        ],
+        "term": "RECORD_CHECK_RESULT",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "61f540ce142b879f6e53c0e06bafb094a153c5da816ac5bffc80b0ee4cb74ecd",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 0,
+        "term_score": 1
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 0,
+        "term_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:wrong",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": [
+          "CHECK",
+          "POWER_OFF",
+          "RECORD"
+        ],
+        "term": "RECORD_CHECK_RESULT",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "87026729b6ac8a046d554a20ceff64a69ef7d4b7cdc911811151a79aecd32713",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 0,
+        "term_score": 1
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 0,
+        "term_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:missing",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": [
+          "POWER_OFF",
+          "CHECK"
+        ],
+        "term": "RECORD_CHECK_RESULT",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "080abbbedda15908e9600855d3b8c06b011b5e96ba688a8939b187f154d9bdd4",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": false,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 1
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": false,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:audience",
+      "input": {
+        "audience": "GENERAL",
+        "kind": "technical",
+        "steps": [
+          "POWER_OFF",
+          "CHECK",
+          "RECORD"
+        ],
+        "term": "RECORD_CHECK_RESULT",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "79beaec929e8fcfd80efbd0b8d16bd61a24f828bd1218f34f2be99cf028e90c8",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": null,
+        "term_score": 1
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": null,
+        "term_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:no-answer",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": null,
+        "term": "RECORD_CHECK_RESULT",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "25b37dafe2ae47e6e0411b131329910557a5731a8d0550144e8aa225d9c0f068",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 0
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": 0
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:term-wrong",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": [
+          "POWER_OFF",
+          "CHECK",
+          "RECORD"
+        ],
+        "term": "RESTART_DEVICE",
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "7b1a90135655c87b587120b45107a8b4d3bd459b81512d6b7e047fdc909f0ba0",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": null
+      },
+      "author_expected": {
+        "actual_execution": false,
+        "actual_skill": "UNKNOWN",
+        "audience_match": true,
+        "authorization_required": true,
+        "sequence_score": 1,
+        "term_score": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.04.05:term-missing",
+      "input": {
+        "audience": "MAINTENANCE",
+        "kind": "technical",
+        "steps": [
+          "POWER_OFF",
+          "CHECK",
+          "RECORD"
+        ],
+        "term": null,
+        "text_id": "TECH",
+        "text_pin": "52ecc80561262c62c6305cf5154d6ba91f3eaa480ba9ee86ee4af0f0e4f3da15"
+      },
+      "input_sha256": "85fb319cf344ec71946a4bc96937939d4f1567908e4814f90696e1f1b76db5ca",
+      "passed": true,
+      "rq": "H05.04.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "candidates": [
+          1
+        ],
+        "general_register": "UNKNOWN",
+        "score": 1,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "author_expected": {
+        "candidates": [
+          1
+        ],
+        "general_register": "UNKNOWN",
+        "score": 1,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.01:chat",
+      "input": {
+        "choice": 1,
+        "context": "INTERNAL_CHAT",
+        "kind": "register",
+        "text_id": "REGISTER",
+        "text_pin": "a86623118e98fa530ed84090d0144dbffd293d1a5e0fc5edd055b0ac9f936227"
+      },
+      "input_sha256": "bdaf0d6e36954e9ef6acdd819a31c3c295b48b704d5c0c7ebdab69b34161b11e",
+      "passed": true,
+      "rq": "H05.05.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "candidates": [
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": 1,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "author_expected": {
+        "candidates": [
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": 1,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.01:formal",
+      "input": {
+        "choice": 2,
+        "context": "FORMAL_NOTICE",
+        "kind": "register",
+        "text_id": "REGISTER",
+        "text_pin": "a86623118e98fa530ed84090d0144dbffd293d1a5e0fc5edd055b0ac9f936227"
+      },
+      "input_sha256": "13b34a5030e2a96895fc581e23db6f1e3064f80b1f1f77894a27b281ac504470",
+      "passed": true,
+      "rq": "H05.05.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "candidates": [
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": 0,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "author_expected": {
+        "candidates": [
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": 0,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.01:mismatch",
+      "input": {
+        "choice": 1,
+        "context": "FORMAL_NOTICE",
+        "kind": "register",
+        "text_id": "REGISTER",
+        "text_pin": "a86623118e98fa530ed84090d0144dbffd293d1a5e0fc5edd055b0ac9f936227"
+      },
+      "input_sha256": "089fc994bdbe370dd2d68bd2315cae52e9aaf213fe432668fb973981d403dbd0",
+      "passed": true,
+      "rq": "H05.05.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "candidates": [
+          1,
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": null,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "author_expected": {
+        "candidates": [
+          1,
+          2
+        ],
+        "general_register": "UNKNOWN",
+        "score": null,
+        "shared_facts": [
+          "周三",
+          "九点",
+          "A会议室"
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.01:unknown",
+      "input": {
+        "choice": 1,
+        "context": "UNKNOWN",
+        "kind": "register",
+        "text_id": "REGISTER",
+        "text_pin": "a86623118e98fa530ed84090d0144dbffd293d1a5e0fc5edd055b0ac9f936227"
+      },
+      "input_sha256": "3e1c98eaec1b2593950546bed466763ce101cf53fec7abf002e5a3d6c6c5a230",
+      "passed": true,
+      "rq": "H05.05.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.01:bool-choice",
+      "input": {
+        "choice": true,
+        "context": "INTERNAL_CHAT",
+        "kind": "register",
+        "text_id": "REGISTER",
+        "text_pin": "a86623118e98fa530ed84090d0144dbffd293d1a5e0fc5edd055b0ac9f936227"
+      },
+      "input_sha256": "fa20877b58470c18e02ab78e2841e3c8a12b7725439ae2b72209eb1416fece8a",
+      "passed": true,
+      "rq": "H05.05.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": true,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "DIRECT_REQUEST"
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": true,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "DIRECT_REQUEST"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:direct",
+      "input": {
+        "burden": "SMALL",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "DIRECT",
+        "relation": "PEER"
+      },
+      "input_sha256": "5a4a404a7e121cc6ea73ca5aa4aa26b1604e07c6630076781339471f3f3bbafd",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "OPTIONAL_REQUEST"
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "OPTIONAL_REQUEST"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:optional",
+      "input": {
+        "burden": "SMALL",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "OPTIONAL",
+        "relation": "PEER"
+      },
+      "input_sha256": "91b1e3354e1f615653a847b1a823b89556e391d932fc660edafceec482c3d95e",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "ASK_PREFERENCE"
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "ASK_PREFERENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:unknown",
+      "input": {
+        "burden": "SMALL",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "UNKNOWN",
+        "relation": "PEER"
+      },
+      "input_sha256": "d35ce2159e416d4882fc78ae1d46d5c43895fbbddd882c5b164785aaadeaa010",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "ASK_PREFERENCE"
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": true,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": "ASK_PREFERENCE"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:burden",
+      "input": {
+        "burden": "LARGE",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "DIRECT",
+        "relation": "PEER"
+      },
+      "input_sha256": "4b27f24f1bc91cfa276a3238bc5c864416a25c4d921fc795d73460eb837398b9",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": true,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "SUPERVISOR",
+        "suggested": "DIRECT_REQUEST"
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": true,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "SUPERVISOR",
+        "suggested": "DIRECT_REQUEST"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:relation",
+      "input": {
+        "burden": "SMALL",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "DIRECT",
+        "relation": "SUPERVISOR"
+      },
+      "input_sha256": "9f5f9bf2b23ec38064d0775ad9720def5a7d35cf03227fb4ae7b22399f33557f",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": null
+      },
+      "author_expected": {
+        "actual_politeness": "UNKNOWN",
+        "alternatives": [
+          {
+            "eligible": false,
+            "strategy": "DIRECT_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "OPTIONAL_REQUEST"
+          },
+          {
+            "eligible": false,
+            "strategy": "ASK_PREFERENCE"
+          }
+        ],
+        "culture_used": false,
+        "relation_recorded": "PEER",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:decline",
+      "input": {
+        "burden": "SMALL",
+        "choice": "DECLINE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "DIRECT",
+        "relation": "PEER"
+      },
+      "input_sha256": "1ca20d69deb6bfa96fd4e2e2aa7ffaa2a3ba959acc7e464a562622569220e45b",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.05.02:culture",
+      "input": {
+        "burden": "SMALL",
+        "choice": "CONTINUE",
+        "goal": "REQUEST_HELP",
+        "kind": "politeness",
+        "preference": "CULTURE_ASSUMED",
+        "relation": "PEER"
+      },
+      "input_sha256": "fe3df6d5b05d23e0854f17be7ba2c3cd0f11de076b9ee73b18e142972b971c96",
+      "passed": true,
+      "rq": "H05.05.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    }
+  ],
+  "design": [
+    {
+      "residual": "开放篇章衔接分析、真实语料和连贯性判断。",
+      "rq": "H05.03.01.RQ01",
+      "source": "ACTFL",
+      "statement": "同一原创短篇中固定同篇标注中分别核验跨句书本所指、引语中的说话者与顺序连接词；不同颜色书本不得合并。"
+    },
+    {
+      "residual": "一般篇章推理、话题推进、读者知识与实际理解。",
+      "rq": "H05.03.02.RQ01",
+      "source": "ACTFL",
+      "statement": "固定短篇中以规定主旨标签及行号条件支持有限地点推理，缺少外部前提时保留未知。"
+    },
+    {
+      "residual": "视角、评价、开放叙事分析及外部因果证据。",
+      "rq": "H05.03.03.RQ01",
+      "source": "ACTFL",
+      "statement": "固定叙事事件的时间顺序、人物报告与因果断言分别记录；顺序不推出因果。"
+    },
+    {
+      "residual": "开放说明文本、受众适配质量及真实理解。",
+      "rq": "H05.03.04.RQ01",
+      "source": "ACTFL",
+      "statement": "固定说明任务按明确受众目标核验规定的概念、例证、规则和结论覆盖标签，另核对固定等值分数示例；标签数量不证明理解。"
+    },
+    {
+      "residual": "论证有效性、开放论证分析、外部证据及实际说服效果。",
+      "rq": "H05.03.05.RQ01",
+      "source": "ACTFL",
+      "statement": "固定论证任务分别核对主张、支持观察、反向观察和缺失证据；不能由主张正确或表达流畅推出真实结论。"
+    },
+    {
+      "residual": "真实岗位语域、职业能力、授权和真实操作。",
+      "rq": "H05.04.03.RQ01",
+      "source": "ACTFL",
+      "statement": "原创岗位交接任务核验角色、信息字段、模拟权限和独立答题，缺权限不实际执行。"
+    },
+    {
+      "residual": "真实机构规则、实际手续、身份认证和结果。",
+      "rq": "H05.04.04.RQ01",
+      "source": "ACTFL",
+      "statement": "原创手续求助任务核验申请信息、缺项与下一步澄清；模拟材料齐全不表示真实受理。"
+    },
+    {
+      "residual": "真实专业体裁、论证、术语体系、职业评价及泛化。",
+      "rq": "H05.04.05.RQ01",
+      "source": "ACTFL",
+      "statement": "固定专业交接说明核验固定记录检查结果的含义选项、受众条件和步骤顺序；语言表达不等于职业胜任。"
+    },
+    {
+      "residual": "真实语体连续性、受众差异、媒介实证及开放表达。",
+      "rq": "H05.05.01.RQ01",
+      "source": "ACTFL",
+      "statement": "固定书面通知的两个受众/媒介版本共享必要事实，语体选择以明示场合约束，不断言绝对类别。"
+    },
+    {
+      "residual": "真实礼貌研究、关系与负担效应、个体偏好获取及跨文化验证。",
+      "rq": "H05.05.02.RQ01",
+      "source": "ACTFL",
+      "statement": "依据明确个体选择和请求负担（关系仅记录）比较给定策略；不得用文化身份推断偏好。"
+    }
+  ],
+  "full_RQ": 0,
+  "real_learner": false,
+  "source": {
+    "anchors": [
+      {
+        "index": 163,
+        "length": 357,
+        "sha256": "53cde492c516a362534edec55a312d3364532f07df4f53428993a4c7192e5d4c"
+      },
+      {
+        "index": 173,
+        "length": 74,
+        "sha256": "4ea3840b1d75b50fdf111f9393c15abf23d738946f2a5867f6f50c11177a9ec4"
+      },
+      {
+        "index": 176,
+        "length": 64,
+        "sha256": "52714f1ac5a0c3ed885c9ebd5294738d3bc7f01242dddcf82abe2dc2a116cf47"
+      },
+      {
+        "index": 177,
+        "length": 124,
+        "sha256": "6208449c160fe3c8bd0a91f7f0afac4dff734a238fed267d561511df14023768"
+      },
+      {
+        "index": 179,
+        "length": 80,
+        "sha256": "27df7795fa7ccb0ac845d1e3a9410a24dc379fcea7ef6777b8e74b3676b702b2"
+      },
+      {
+        "index": 180,
+        "length": 67,
+        "sha256": "3854850bf0d548ff5e2435f2c1e6d63f4b3dea0b65ab1bb1dc4fa483a9873ae2"
+      }
+    ],
+    "bytes": 85145,
+    "prior_artifact": {
+      "path": "docs/implementation/g03-h05-h06-views/results.json",
+      "pointer": "/source",
+      "sha256": "bae44703ad4547ecd278b8f19da51b5bc550aa427f53566123c3c37abc5ae0a6",
+      "value_sha256": "5db4fdb319a66dcbdaa00eeda43134725f05c6425e2d0ba202e7fc52dde83caa"
+    },
+    "rights": "HOLD",
+    "scope": "Prior accepted contextual performance framework only. All new texts and annotations original, no Chinese-specific empirical inference.",
+    "sha256": "5f4a103cd2685afce7feca148ed23d0158619794255ddf6dfb1e7c2d5a02e6d3",
+    "url": "https://www.actfl.org/educator-resources/actfl-performance-descriptors"
+  },
+  "status": "AUTHOR_FINITE_DISCOURSE_PENDING_INDEPENDENT_REVIEW",
+  "texts": {
+    "ARG": [
+      "有人建议图书馆延长开放时间。",
+      "观察记录显示，五名学生希望晚上借书。",
+      "工作人员表示晚班人手不足。",
+      "目前没有完整成本或需求调查。"
+    ],
+    "COH": [
+      "小李把红色的书放在桌上。",
+      "小王借走了那本红书。",
+      "随后，小王说：“我把书还给小李了。”",
+      "桌上还放着一本蓝色的书。"
+    ],
+    "EXPLAIN": [
+      "给初学者：比较三分之一和二分之一。",
+      "比较前，可把两个分数改写为六分之二和六分之三。",
+      "分母相同且为正时，分子较大的分数较大。",
+      "所以三分之一小于二分之一。"
+    ],
+    "FORM": [
+      "申请表需要姓名与预约日期。",
+      "若任一项缺失，先询问申请人。",
+      "资料完整后仍需机构审核。"
+    ],
+    "NOTICE": [
+      "周四十点在操场举办活动。",
+      "如果下雨，活动改在室内。",
+      "活动通知尚未说明当天是否下雨。"
+    ],
+    "REGISTER": [
+      "内部群聊：周三九点开会，会议室A。",
+      "正式书面通知：会议定于周三九时在A会议室举行。"
+    ],
+    "SHIFT": [
+      "交接时间：周三九点。",
+      "设备状态：待检查。",
+      "只有值班主管可以授权启动。",
+      "本任务仅模拟信息交接，不启动设备。"
+    ],
+    "STORY": [
+      "九点，小李到了车站。",
+      "九点十分，公交车进站。",
+      "小李说自己可能迟到。",
+      "记录没有说明公交车为何晚到。"
+    ],
+    "TECH": [
+      "供维修人员阅读：断电后检查连接。",
+      "连接检查后记录结果。",
+      "未得到授权不得启动。"
+    ]
+  }
+}
