@@ -1,0 +1,557 @@
+{
+  "active_premise": "NOT_GRANTED",
+  "actual_audio": false,
+  "actual_listener": false,
+  "anchors": {
+    "ax_counts": {
+      "blocks": [
+        361
+      ],
+      "characters": 448,
+      "sha256": "fa6134c0dbfcaa9fd1278fc305747fec5acea82fb116d3b31676df2d3a3a7644",
+      "source": "ax",
+      "verified_predicates": 7
+    },
+    "ax_design": {
+      "blocks": [
+        291,
+        294,
+        298,
+        316
+      ],
+      "characters": 2908,
+      "sha256": "c71bdce24b017391a8e03f00372cd687d5535d5dd625ef15863d36c95f3bccd9",
+      "source": "ax",
+      "verified_predicates": 8
+    },
+    "ax_metrics": {
+      "blocks": [
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339
+      ],
+      "characters": 1224,
+      "sha256": "080b12063beed57b6491d0af0ab1f35f3ba2e9a90018eca755be4017f2a98e4b",
+      "source": "ax",
+      "verified_predicates": 8
+    },
+    "ax_pretest": {
+      "blocks": [
+        304,
+        305,
+        306,
+        307,
+        312
+      ],
+      "characters": 2118,
+      "sha256": "3d459568790f44f6b0753149e0430b2d41459070622a6e78616a0e1453b95f1c",
+      "source": "ax",
+      "verified_predicates": 5
+    },
+    "ax_sample": {
+      "blocks": [
+        42,
+        162
+      ],
+      "characters": 1816,
+      "sha256": "5bac67050cb18f6700913d5bd6ca862ab58a77416b26ae5efce142d4250ff82e",
+      "source": "ax",
+      "verified_predicates": 4
+    },
+    "id_design": {
+      "blocks": [
+        296,
+        298,
+        301,
+        307
+      ],
+      "characters": 1222,
+      "sha256": "3f14ce54a48187059e8672facbf365c70d4b0a1991a9bfedeb894424b70eec52",
+      "source": "id",
+      "verified_predicates": 5
+    },
+    "id_direction": {
+      "blocks": [
+        312
+      ],
+      "characters": 611,
+      "sha256": "474a54273947f3c4104fa39bce39129d788f1cb3938b466a60cfb7f6c7fd655e",
+      "source": "id",
+      "verified_predicates": 3
+    },
+    "id_sample": {
+      "blocks": [
+        288,
+        290,
+        292
+      ],
+      "characters": 1238,
+      "sha256": "90a40af2339597b6e672a7ee2ca4f2bd730d7d051380e8202b23ec17d07624e3",
+      "source": "id",
+      "verified_predicates": 5
+    }
+  },
+  "checks": [
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          5,
+          16
+        ],
+        "corrected_hit": [
+          17,
+          22
+        ],
+        "d_prime": 1.236635006,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          2,
+          7
+        ],
+        "hit_rate": [
+          4,
+          5
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "corrected_false_alarm": [
+          5,
+          16
+        ],
+        "corrected_hit": [
+          17,
+          22
+        ],
+        "false_alarm_rate": [
+          2,
+          7
+        ],
+        "hit_rate": [
+          4,
+          5
+        ]
+      },
+      "id": "interior",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          1,
+          16
+        ],
+        "corrected_hit": [
+          21,
+          22
+        ],
+        "d_prime": 3.224742174,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          0,
+          1
+        ],
+        "hit_rate": [
+          1,
+          1
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "corrected_false_alarm": [
+          1,
+          16
+        ],
+        "corrected_hit": [
+          21,
+          22
+        ]
+      },
+      "id": "perfect",
+      "input": {
+        "different": 10,
+        "false_alarms": 0,
+        "hits": 10,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          15,
+          16
+        ],
+        "corrected_hit": [
+          21,
+          22
+        ],
+        "d_prime": 0.156501085,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          1,
+          1
+        ],
+        "hit_rate": [
+          1,
+          1
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "corrected_false_alarm": [
+          15,
+          16
+        ],
+        "corrected_hit": [
+          21,
+          22
+        ],
+        "false_alarm_rate": [
+          1,
+          1
+        ],
+        "hit_rate": [
+          1,
+          1
+        ]
+      },
+      "id": "all-different",
+      "input": {
+        "different": 10,
+        "false_alarms": 7,
+        "hits": 10,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          1,
+          16
+        ],
+        "corrected_hit": [
+          1,
+          22
+        ],
+        "d_prime": -0.156501085,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          0,
+          1
+        ],
+        "hit_rate": [
+          0,
+          1
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "corrected_false_alarm": [
+          1,
+          16
+        ],
+        "corrected_hit": [
+          1,
+          22
+        ],
+        "false_alarm_rate": [
+          0,
+          1
+        ],
+        "hit_rate": [
+          0,
+          1
+        ]
+      },
+      "id": "all-same",
+      "input": {
+        "different": 10,
+        "false_alarms": 0,
+        "hits": 0,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          1,
+          2
+        ],
+        "corrected_hit": [
+          1,
+          2
+        ],
+        "d_prime": 0.0,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          1,
+          2
+        ],
+        "hit_rate": [
+          1,
+          2
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "d_prime": 0.0
+      },
+      "id": "equal-balanced",
+      "input": {
+        "different": 8,
+        "false_alarms": 4,
+        "hits": 4,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 8
+      },
+      "passed": true
+    },
+    {
+      "actual": {
+        "corrected_false_alarm": [
+          17,
+          18
+        ],
+        "corrected_hit": [
+          1,
+          18
+        ],
+        "d_prime": -3.186437636,
+        "evidence": "SYNTHETIC_STATISTICS_ONLY",
+        "false_alarm_rate": [
+          1,
+          1
+        ],
+        "hit_rate": [
+          0,
+          1
+        ],
+        "listening": "NOT_ESTABLISHED",
+        "mastery": "UNKNOWN"
+      },
+      "expected_subset": {
+        "corrected_false_alarm": [
+          17,
+          18
+        ],
+        "corrected_hit": [
+          1,
+          18
+        ]
+      },
+      "id": "reverse-balanced",
+      "input": {
+        "different": 8,
+        "false_alarms": 8,
+        "hits": 0,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 8
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "wrong-mode",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "ACTUAL_LISTENER",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "no-audio",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "TEXT_ONLY",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "bool",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": true,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "float",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8.0,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "missing-denom",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 0
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "bad-hits",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 11,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "bad-fa",
+      "input": {
+        "different": 10,
+        "false_alarms": 8,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "negative",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": -1,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "over-cap",
+      "input": {
+        "different": 10001,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "extra",
+      "input": {
+        "authority": "APPROVED",
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE",
+        "same": 7
+      },
+      "passed": true
+    },
+    {
+      "actual": "HOLD",
+      "expected_subset": "HOLD",
+      "id": "missing-key",
+      "input": {
+        "different": 10,
+        "false_alarms": 2,
+        "hits": 8,
+        "mode": "SYNTHETIC_CONTINGENCY_TABLE"
+      },
+      "passed": true
+    }
+  ],
+  "full": "NOT_GRANTED",
+  "source_count_reconciliation": {
+    "ax_descriptive": 4873,
+    "ax_planned": 4896,
+    "ax_valid_response": 4825,
+    "id_trials": 1566,
+    "raw_trial_records": false
+  },
+  "sources": {
+    "ax": {
+      "blocks": 907,
+      "bytes": 429311,
+      "doi": "10.1186/s40862-026-00470-0",
+      "rights": "HOLD_CONSULT_ONLY",
+      "sha256": "b27a485c2f407e9d83699daca842681b7e92786e12a49fef073b9d19ee0a9910",
+      "title": "Cao and Xu (2026), Mandarin /a/ allophone discrimination",
+      "url": "https://link.springer.com/article/10.1186/s40862-026-00470-0"
+    },
+    "id": {
+      "blocks": 855,
+      "bytes": 455886,
+      "doi": "10.1186/s40862-026-00394-9",
+      "rights": "HOLD_CONSULT_ONLY",
+      "sha256": "c4c9a8ed16e4b191d3235f36a4e5bb7a4cd6151ed290a32f61860698cfc78b48",
+      "title": "Zhu and Lee (2026), Mandarin vowel identification",
+      "url": "https://link.springer.com/article/10.1186/s40862-026-00394-9"
+    }
+  },
+  "status": "AUTHOR_SOURCE_AND_FINITE_METHOD_PENDING_REVIEW"
+}
