@@ -1,0 +1,2348 @@
+{
+  "bank": {
+    "A1": [
+      1,
+      4,
+      2,
+      4
+    ],
+    "A2": [
+      3,
+      5,
+      1,
+      5
+    ],
+    "B1": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "B2": [
+      3,
+      4,
+      2,
+      5
+    ]
+  },
+  "cases": [
+    {
+      "actual": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 0
+      },
+      "author_expected": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 0
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:recognize-not-recall",
+      "input": {
+        "choice": "购买",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": false,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": "出售",
+        "recall_options": [],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "6c2e304430ba071f8c7172e59590a4d08b3c4c70be4ef9f7e0872125a168e68b",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 1
+      },
+      "author_expected": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:both",
+      "input": {
+        "choice": "购买",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": false,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": "买进",
+        "recall_options": [],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "dce7e9c62438bf09a2501c39757a7c4c13ad9081b81049855ea2b952454766de",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "choice_score": 0,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 0
+      },
+      "author_expected": {
+        "choice_score": 0,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": 0
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:distractor",
+      "input": {
+        "choice": "借用",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": false,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": "出售",
+        "recall_options": [],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "5c7fedaafc5ab92a1e58bed283d508e710a7aa1b6eb0cbbf6e947660ec035ddc",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": null
+      },
+      "author_expected": {
+        "choice_score": 1,
+        "delay_seconds": 86400,
+        "mastery": "UNKNOWN",
+        "recall_score": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:missing",
+      "input": {
+        "choice": "购买",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": false,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": null,
+        "recall_options": [],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "4442f151f92d9c46db5e9b920f3a2353c612a7fd015dda161a126a6b7875716d",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:hinted-recall",
+      "input": {
+        "choice": "购买",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": false,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": "出售",
+        "recall_options": [
+          "购买",
+          "出售"
+        ],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "b720fbbfe0db39e8b0c5c46fc4d2de5b1ebbc3e28913e80e2dae58772b11fc37",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.01.02:exposed",
+      "input": {
+        "choice": "购买",
+        "choice_target": "购买",
+        "delay": 86400,
+        "feedback_exposed": true,
+        "kind": "recall",
+        "options": [
+          "购买",
+          "出售",
+          "借用"
+        ],
+        "recall": "出售",
+        "recall_options": [],
+        "recall_prompt": "买的意思是？"
+      },
+      "input_sha256": "d02e6598c8ed7a2031e12bdf606d6d07964e1112c2f47aa80375bb361f548368",
+      "passed": true,
+      "rq": "K05.01.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "effect": "UNKNOWN",
+        "optimal_policy": "UNKNOWN",
+        "same_practice_seconds": 80,
+        "scores": [
+          2,
+          1
+        ],
+        "switches": [
+          1,
+          3
+        ]
+      },
+      "author_expected": {
+        "effect": "UNKNOWN",
+        "optimal_policy": "UNKNOWN",
+        "same_practice_seconds": 80,
+        "scores": [
+          2,
+          1
+        ],
+        "switches": [
+          1,
+          3
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:matched",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "6daf1de76d326cadf193a128d92c58eae61a87501364bacec62cf2b298af5c8c",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "effect": "UNKNOWN",
+        "optimal_policy": "UNKNOWN",
+        "same_practice_seconds": 80,
+        "scores": [
+          2,
+          2
+        ],
+        "switches": [
+          1,
+          3
+        ]
+      },
+      "author_expected": {
+        "effect": "UNKNOWN",
+        "optimal_policy": "UNKNOWN",
+        "same_practice_seconds": 80,
+        "scores": [
+          2,
+          2
+        ],
+        "switches": [
+          1,
+          3
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:equal-scores",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "LT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "d2d6b726ef3c98e50d928038d2593ad3235e131b31938c0d37c87bf37b5c9f49",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD_NOT_COMPARABLE",
+      "author_expected": "HOLD_NOT_COMPARABLE",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:repeated",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A1",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "eb3553bd6f12727377fe1be140ce09d5d1fc07061f151d040f23da6cd8cbdea0",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD_NOT_COMPARABLE",
+      "author_expected": "HOLD_NOT_COMPARABLE",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:cost",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 90
+      },
+      "input_sha256": "b7978ba53bfd1a9f43faa49e70a7b2575ed0c0b37b9d5e00222a5cb39ad64782",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD_NOT_COMPARABLE",
+      "author_expected": "HOLD_NOT_COMPARABLE",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:delay",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 1,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "3fe807beb0e50e22e6de6162d2f82e631bbea87f41c4e436b1600cf0d2b9d6ec",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD_NOT_COMPARABLE",
+      "author_expected": "HOLD_NOT_COMPARABLE",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:assisted",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "STRATEGY",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P1",
+          "P2"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "60d4fa53c11c1f7e173a0adc4b5c31578e94e689748272ea7b5154a5bb813e5c",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD_NOT_COMPARABLE",
+      "author_expected": "HOLD_NOT_COMPARABLE",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.02:different-post",
+      "input": {
+        "a": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "b": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "delay_a": 86400,
+        "delay_b": 86400,
+        "hint_a": "NONE",
+        "hint_b": "NONE",
+        "kind": "arrangement",
+        "post_a": [
+          "P1",
+          "P2"
+        ],
+        "post_b": [
+          "P2",
+          "P1"
+        ],
+        "responses_a": [
+          "LT",
+          "LT"
+        ],
+        "responses_b": [
+          "LT",
+          "GT"
+        ],
+        "seconds_a": 80,
+        "seconds_b": 80
+      },
+      "input_sha256": "3f4fcf6abd81413b8b364803c62f507f7873b08721d3b2710eb8293579b2f65f",
+      "passed": true,
+      "rq": "K05.03.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "author_expected": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:new",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "NONE",
+        "kind": "variant",
+        "response": "GT",
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_construct": "FRACTION_COMPARISON",
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "c5dfa50b151d303ad37a7437f30984d0d2cd029554b4bc9c4837235bcbcc9a15",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 0,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "author_expected": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 0,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:new-wrong",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "NONE",
+        "kind": "variant",
+        "response": "LT",
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_construct": "FRACTION_COMPARISON",
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "712c3916822d4ae79b9cb268f7df6effa76f3388a7f7edb17ff0e08dbc5251e9",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:same",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "NONE",
+        "kind": "variant",
+        "response": "GT",
+        "target": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "target_construct": "FRACTION_COMPARISON",
+        "target_id": "N1",
+        "target_pin": "237ad46d38357d54324458a0c8cc2b97f2884a5602fba3ee482906a212a8994c"
+      },
+      "input_sha256": "48720fb36195fd6e56d0976bfea391f85e8b3e83f2e503d6e7fce7be291fc390",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:foreign",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "NONE",
+        "kind": "variant",
+        "response": "GT",
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_construct": "OTHER",
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "1d75267dc28956ea813db486792689b91acbc61d7d1d65c5712afceb34756ebd",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "ASSISTED_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "author_expected": {
+        "far_transfer": "UNKNOWN",
+        "observation": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "ASSISTED_ONLY"
+        },
+        "structure": "SAME_FIXED_COMPARISON_OPERATION",
+        "surface_changed": true
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:assist",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "STRATEGY",
+        "kind": "variant",
+        "response": "GT",
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_construct": "FRACTION_COMPARISON",
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "c507b40834a3eaf1009c9af1c2cf7d2afb0f03b8f5555f372368b9003b482b35",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.03:pin",
+      "input": {
+        "construct": "FRACTION_COMPARISON",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "hint": "NONE",
+        "kind": "variant",
+        "response": "GT",
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_construct": "FRACTION_COMPARISON",
+        "target_id": "N1",
+        "target_pin": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "input_sha256": "fb090d5a37f18dfd892306fe4c2eb618efdb53f261bf190b5931c2a7efb6bfcf",
+      "passed": true,
+      "rq": "K05.03.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "left": 1,
+        "right": 1,
+        "whole": 1,
+        "whole_mastery": "UNKNOWN"
+      },
+      "author_expected": {
+        "left": 1,
+        "right": 1,
+        "whole": 1,
+        "whole_mastery": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.04:all",
+      "input": {
+        "kind": "component",
+        "left": 9,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "right": 8
+      },
+      "input_sha256": "761fb7638479a9fe21b96237b19dd7a06bf1dd0c8b8959ee95c935ec85a6832a",
+      "passed": true,
+      "rq": "K05.03.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "left": 1,
+        "right": 1,
+        "whole": 0,
+        "whole_mastery": "UNKNOWN"
+      },
+      "author_expected": {
+        "left": 1,
+        "right": 1,
+        "whole": 0,
+        "whole_mastery": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.04:parts-not-whole",
+      "input": {
+        "kind": "component",
+        "left": 9,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "LT",
+        "right": 8
+      },
+      "input_sha256": "3d233a97d24a9e5c6da8cddf8f8fa70fb97a48052b74b14125bfc28afeb9ecd2",
+      "passed": true,
+      "rq": "K05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "left": 0,
+        "right": 1,
+        "whole": 1,
+        "whole_mastery": "UNKNOWN"
+      },
+      "author_expected": {
+        "left": 0,
+        "right": 1,
+        "whole": 1,
+        "whole_mastery": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.04:whole-not-parts",
+      "input": {
+        "kind": "component",
+        "left": 7,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "right": 8
+      },
+      "input_sha256": "0dd8ba5972cff894cee3ba7152e21d65b5ce0b4979ba34c0a116e3be924af323",
+      "passed": true,
+      "rq": "K05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K05.03.04:bad-denominator",
+      "input": {
+        "kind": "component",
+        "left": 9,
+        "problem": [
+          3,
+          0,
+          2,
+          3
+        ],
+        "response": "GT",
+        "right": 8
+      },
+      "input_sha256": "9e12996d4ad8ba44228ef4b43e0cab72c37888def4a31084c6803863e4013fb5",
+      "passed": true,
+      "rq": "K05.03.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "observations": [
+          {
+            "category": "DEMONSTRATION_INPUT",
+            "score": null,
+            "step": "MODEL"
+          },
+          {
+            "category": "ASSISTED_ONLY",
+            "score": 1,
+            "step": "GUIDED"
+          },
+          {
+            "category": "INDEPENDENT_TASK_ONLY",
+            "score": 1,
+            "step": "INDEPENDENT"
+          }
+        ],
+        "psychological_process": "UNKNOWN",
+        "status": "DESIGN_SEQUENCE_ONLY"
+      },
+      "author_expected": {
+        "observations": [
+          {
+            "category": "DEMONSTRATION_INPUT",
+            "score": null,
+            "step": "MODEL"
+          },
+          {
+            "category": "ASSISTED_ONLY",
+            "score": 1,
+            "step": "GUIDED"
+          },
+          {
+            "category": "INDEPENDENT_TASK_ONLY",
+            "score": 1,
+            "step": "INDEPENDENT"
+          }
+        ],
+        "psychological_process": "UNKNOWN",
+        "status": "DESIGN_SEQUENCE_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.01.03:ordered",
+      "input": {
+        "activities": [
+          {
+            "hint": "ANSWER",
+            "problem": [
+              1,
+              3,
+              2,
+              3
+            ],
+            "response": "LT",
+            "step": "MODEL"
+          },
+          {
+            "hint": "STRATEGY",
+            "problem": [
+              2,
+              5,
+              3,
+              5
+            ],
+            "response": "LT",
+            "step": "GUIDED"
+          },
+          {
+            "hint": "NONE",
+            "problem": [
+              3,
+              4,
+              2,
+              3
+            ],
+            "response": "GT",
+            "step": "INDEPENDENT"
+          }
+        ],
+        "kind": "steps"
+      },
+      "input_sha256": "47d870df175b8fe4c0d5b671c1793f8036737f0b970fd3e25ee214e187eb5030",
+      "passed": true,
+      "rq": "K06.01.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.01.03:wrong-order",
+      "input": {
+        "activities": [
+          {
+            "hint": "STRATEGY",
+            "problem": [
+              2,
+              5,
+              3,
+              5
+            ],
+            "response": "LT",
+            "step": "GUIDED"
+          },
+          {
+            "hint": "ANSWER",
+            "problem": [
+              1,
+              3,
+              2,
+              3
+            ],
+            "response": "LT",
+            "step": "MODEL"
+          },
+          {
+            "hint": "NONE",
+            "problem": [
+              3,
+              4,
+              2,
+              3
+            ],
+            "response": "GT",
+            "step": "INDEPENDENT"
+          }
+        ],
+        "kind": "steps"
+      },
+      "input_sha256": "0fcf4b3109bf65197c42951d741c0244f3da37ae0f3524534020c1372defb9d3",
+      "passed": true,
+      "rq": "K06.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.01.03:reused",
+      "input": {
+        "activities": [
+          {
+            "hint": "ANSWER",
+            "problem": [
+              1,
+              3,
+              2,
+              3
+            ],
+            "response": "LT",
+            "step": "MODEL"
+          },
+          {
+            "hint": "STRATEGY",
+            "problem": [
+              2,
+              5,
+              3,
+              5
+            ],
+            "response": "LT",
+            "step": "GUIDED"
+          },
+          {
+            "hint": "NONE",
+            "problem": [
+              1,
+              3,
+              2,
+              3
+            ],
+            "response": "GT",
+            "step": "INDEPENDENT"
+          }
+        ],
+        "kind": "steps"
+      },
+      "input_sha256": "c48161a3f8962873bfbb51cecda58a290ac22f8eb1c9f3dbbfe1d4de748c6d29",
+      "passed": true,
+      "rq": "K06.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.01.03:assisted-independent",
+      "input": {
+        "activities": [
+          {
+            "hint": "ANSWER",
+            "problem": [
+              1,
+              3,
+              2,
+              3
+            ],
+            "response": "LT",
+            "step": "MODEL"
+          },
+          {
+            "hint": "STRATEGY",
+            "problem": [
+              2,
+              5,
+              3,
+              5
+            ],
+            "response": "LT",
+            "step": "GUIDED"
+          },
+          {
+            "hint": "STRATEGY",
+            "problem": [
+              3,
+              4,
+              2,
+              3
+            ],
+            "response": "GT",
+            "step": "INDEPENDENT"
+          }
+        ],
+        "kind": "steps"
+      },
+      "input_sha256": "a5b031aea442165ee9984491fcd2684ae50b913238687a2893860b24b00c7b31",
+      "passed": true,
+      "rq": "K06.01.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "author_expected": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:new",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "model",
+        "response": "GT",
+        "shown_conclusion": "LT",
+        "shown_products": [
+          3,
+          6
+        ],
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "9e400a296f535ac8b1e129f24018c79098743b901d8da640bb546c5864160885",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 0,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "author_expected": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 0,
+          "status": "INDEPENDENT_TASK_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:wrong",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "model",
+        "response": "LT",
+        "shown_conclusion": "LT",
+        "shown_products": [
+          3,
+          6
+        ],
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "69586b410f42d97493dfb82f700ce8eccdbee7a2b41e9d82914f573c6d757f04",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD_BAD_DEMONSTRATION",
+      "author_expected": "HOLD_BAD_DEMONSTRATION",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:bad-model",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "model",
+        "response": "GT",
+        "shown_conclusion": "LT",
+        "shown_products": [
+          4,
+          6
+        ],
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "6d650d19f927e9be9d2921b2ace3118f10f03baafe3100dae5a2bc90d062af17",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:reused",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "model",
+        "response": "GT",
+        "shown_conclusion": "LT",
+        "shown_products": [
+          3,
+          6
+        ],
+        "target": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "237ad46d38357d54324458a0c8cc2b97f2884a5602fba3ee482906a212a8994c"
+      },
+      "input_sha256": "21a12c1b602514d0a5d6775db665ef314522c047985f3cc0ec44f5dac142761c",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "ASSISTED_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "author_expected": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": 1,
+          "status": "ASSISTED_ONLY"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:assisted",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "STRATEGY",
+        "kind": "model",
+        "response": "GT",
+        "shown_conclusion": "LT",
+        "shown_products": [
+          3,
+          6
+        ],
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "7c51996cb89c9affb2175ef26f5975125778936e14fd4bab43bce230d2cd47f7",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": null,
+          "status": "MISSING"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "author_expected": {
+        "demonstration": {
+          "conclusion": "LT",
+          "learner_score": null,
+          "products": [
+            3,
+            6
+          ]
+        },
+        "new_task": {
+          "mastery": "UNKNOWN",
+          "score": null,
+          "status": "MISSING"
+        },
+        "transfer": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.02.02:missing",
+      "input": {
+        "actor": "SYNTHETIC",
+        "example": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "example_id": "E1",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "model",
+        "response": null,
+        "shown_conclusion": "LT",
+        "shown_products": [
+          3,
+          6
+        ],
+        "target": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "target_id": "N1",
+        "target_pin": "8f4d91156a17455e8b080ddfa1f7b8ac8abceefdae9c489f535bbe85e66b3a4b"
+      },
+      "input_sha256": "55ada1ced153232823e061f458ab310080324aceb91be31636aa1388908d2e5f",
+      "passed": true,
+      "rq": "K06.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": 1,
+        "status": "INDEPENDENT_TASK_ONLY"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": 1,
+        "status": "INDEPENDENT_TASK_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:no-hint",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "eeaecda1b3988f12bd60c81d1530536ec2c98060d4d788dee7667992918ff62d",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T1"
+      },
+      "input_sha256": "556c71fedf4f6e3c303688eaddd2d861be68751b7e7b3af720e1f0c3c7bc4126",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": 1,
+        "status": "ASSISTED_ONLY"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": 1,
+        "status": "ASSISTED_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:strategy",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "271e36bd924417bc2b5a88534d50012e7fdafecfeec373dd2a3666e469aa070f",
+        "generated": false,
+        "hint": "STRATEGY",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T1"
+      },
+      "input_sha256": "45f6385e850277fbd1328fe6655a10e5fa6cf284af43a5516150d7b8c1c7284a",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "ANSWER_EXPOSED"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "ANSWER_EXPOSED"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:answer",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "3f3c6a2178c3f420104d6ba216f680257ebaf2a885d442a981eb4c7ada018c69",
+        "generated": false,
+        "hint": "ANSWER",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T1"
+      },
+      "input_sha256": "8d82def03c1714c11afa69db6db12bc85bcfe07996f7d9212f07cfe4c85c4b90",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "MISSING"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "MISSING"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:missing",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "96fff906baf59c1d883d0d9cbe00c5d101b22600b47a0194ab14c32b271a58f0",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": null,
+        "version": "T1"
+      },
+      "input_sha256": "eda84627706519c3c1efaec0a8d2f4bdcfc8f5dcf496ba59df273d5e00a223b2",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "HOLD"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "HOLD"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:AI",
+      "input": {
+        "actor": "AI",
+        "event_pin": "0d900a8c572ab166bf786f6fcdca04f202f6b9b4583aa6e3c02a76904f2f2b47",
+        "generated": true,
+        "hint": "NONE",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T1"
+      },
+      "input_sha256": "1990952ceab74eb38c99c3d84e52871dfd72acf1b3a8f0c41f20774dd4633b40",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "HOLD"
+      },
+      "author_expected": {
+        "mastery": "UNKNOWN",
+        "score": null,
+        "status": "HOLD"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:stale",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "04164f9afb79a63fd9a1baeb27287c6e65fbc63de502859ac6fb99def644d1d6",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T0"
+      },
+      "input_sha256": "5b80f67d41893c12da272d0c43073fbe3adb0a89593e1522a8d9ec6967df28dc",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:pin",
+      "input": {
+        "actor": "SYNTHETIC",
+        "event_pin": "0000000000000000000000000000000000000000000000000000000000000000",
+        "generated": false,
+        "hint": "NONE",
+        "kind": "hint",
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "response": "GT",
+        "version": "T1"
+      },
+      "input_sha256": "20f589fad20c00129829f5f5c9993f0f050db3dff4b968c4906f70d8f91752e5",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": true,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": "STRATEGY_PROMPT"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": true,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": "STRATEGY_PROMPT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:known-rule",
+      "input": {
+        "budget": 20,
+        "choice": "CONTINUE",
+        "conditions": [
+          "RULE_KNOWN"
+        ],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "e77d9d84748d45cf44ef22555a4e811ac10f9969c9d31ecf8cae93d479a7943b",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": true,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": true,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:unknown-rule",
+      "input": {
+        "budget": 20,
+        "choice": "CONTINUE",
+        "conditions": [
+          "RULE_UNKNOWN"
+        ],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "43cdb3f50c88fb70d2d9a3abd8ab06140ac5315f5d7abc6c1fa4944c3ed3410a",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "INTERVENTION"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:budget",
+      "input": {
+        "budget": 5,
+        "choice": "CONTINUE",
+        "conditions": [
+          "RULE_KNOWN"
+        ],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "1b8cc6ee1ada6610ed8dca5bafef543e7449b4a7ed59a8b281628ecf8794e197",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:decline",
+      "input": {
+        "budget": 20,
+        "choice": "DECLINE",
+        "conditions": [
+          "RULE_KNOWN"
+        ],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "2b6f91d4be7d2c0ceb6d39b6d881a1e8fbd5f4be6ffa4d9ff36fff4aa3bb8a01",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:conflicting-condition",
+      "input": {
+        "budget": 20,
+        "choice": "CONTINUE",
+        "conditions": [
+          "RULE_KNOWN",
+          "RULE_UNKNOWN"
+        ],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "e1583334adf79a4b277cf1fde9920353723b088f1069666d37e389218a6229d0",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": null
+      },
+      "author_expected": {
+        "alternatives": [
+          {
+            "cost_seconds": 6,
+            "eligible": false,
+            "requires": "RULE_KNOWN",
+            "strategy": "STRATEGY_PROMPT"
+          },
+          {
+            "cost_seconds": 20,
+            "eligible": false,
+            "requires": "RULE_UNKNOWN",
+            "strategy": "WORKED_EXAMPLE_THEN_DISTINCT_TASK"
+          }
+        ],
+        "effect": "UNKNOWN",
+        "suggested": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.03.01:unknown-condition",
+      "input": {
+        "budget": 20,
+        "choice": "CONTINUE",
+        "conditions": [],
+        "goal": "INDEPENDENT_FRACTION_COMPARISON",
+        "kind": "help_plan"
+      },
+      "input_sha256": "a758a6f9930f4aa02a3aebc1cc87addebf994afd96d58d29b3039e181516fa21",
+      "passed": true,
+      "rq": "K06.03.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR",
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Compute both cross products and state their comparison independently."
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR",
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Compute both cross products and state their comparison independently."
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:ambiguous",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": null,
+        "response": "LT"
+      },
+      "input_sha256": "271bb228847d23ec7a6ddce65f4bca92acfd4fb2fa63eadf4687155e957f6dc2",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:products-correct",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": [
+          9,
+          8
+        ],
+        "response": "LT"
+      },
+      "input_sha256": "26efb5bd16be0129af7125a300d2135e616de545fd58a1ccbf63aa830971807e",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:product-error",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": [
+          7,
+          8
+        ],
+        "response": "LT"
+      },
+      "input_sha256": "e890c9385473b034e7f52ba6b5ca2c73946744e5664f291142ce64897b9a2b3d",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR",
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "author_expected": {
+        "actual_cause": "UNKNOWN",
+        "candidates": [
+          "PRODUCT_CALCULATION_ERROR",
+          "COMPARISON_DIRECTION_ERROR"
+        ],
+        "next_evidence": "Verify on a distinct unassisted problem."
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:both-errors",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": [
+          10,
+          8
+        ],
+        "response": "LT"
+      },
+      "input_sha256": "f6073bec2c7a19a34fb4e9e0be3fcd54a8d436dd2ad724b9b31cd5fa848107b8",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:assisted",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": false,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": [
+          9,
+          8
+        ],
+        "response": "LT"
+      },
+      "input_sha256": "ce15dea3275cbcbe3f912ddbf40ff13639e5306bf697c828296fdd8e575301a3",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:not-error",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": null,
+        "response": "GT"
+      },
+      "input_sha256": "86e0fb13b369508cce6aab82dbfcbb8731c7d81536189df16147ad1e3b8b80c0",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "K06.06.03:invalid",
+      "input": {
+        "kind": "diagnosis",
+        "probe_independent": true,
+        "problem": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "products": [
+          true,
+          8
+        ],
+        "response": "LT"
+      },
+      "input_sha256": "7847846747eabcc696b6d6b053c3ffd9bfae0bd9b05677437fb4e43dfe14bedf",
+      "passed": true,
+      "rq": "K06.06.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    }
+  ],
+  "categories": {
+    "A1": "SAME_DENOMINATOR",
+    "A2": "SAME_DENOMINATOR",
+    "B1": "DIFFERENT_DENOMINATOR",
+    "B2": "DIFFERENT_DENOMINATOR"
+  },
+  "design": [
+    {
+      "residual": "实际干扰项效度、无提示自由回忆、群体效果与延迟真实观测。",
+      "rq": "K05.01.02.RQ01",
+      "source": "WWC2007",
+      "statement": "同一知识目标的选项辨别与后续无选项回忆须分开记录，固定例中的干扰项不计为目标答案。"
+    },
+    {
+      "residual": "随机组别、基线、真实交错/组块学习效果及适用对象。",
+      "rq": "K05.03.02.RQ01",
+      "source": "WWC2007",
+      "statement": "固定同量同材料的组块/交错练习以类别切换数描述安排差异；相同独立后测条件下分别算分，不把切换数当效果。"
+    },
+    {
+      "residual": "多种变式维度、真实远迁移、独立效度和效应。",
+      "rq": "K05.03.03.RQ01",
+      "source": "WWC2007",
+      "statement": "固定分数比较新题变式须分别核验表面参数变化、结构与无帮助评分；不由新题正确推断跨结构迁移。"
+    },
+    {
+      "residual": "复杂任务分段与整体训练比较、认知负荷及真实协调效果。",
+      "rq": "K05.03.04.RQ01",
+      "source": "WWC2007",
+      "statement": "固定分数比较的交叉乘积子步骤与整题作答分别观察；两个乘积正确不保证最终大小判断。"
+    },
+    {
+      "residual": "不同学科步骤分析、真实先备能力与教学实施。",
+      "rq": "K06.01.03.RQ01",
+      "source": "WWC2007",
+      "statement": "固定教学活动的题目、步骤依赖和可观察结果分别绑定，检查示范、引导与独立作答的前序条件，不将活动流程视为心理过程。"
+    },
+    {
+      "residual": "实际教师示范质量、动作技能、学习者习得和迁移。",
+      "rq": "K06.02.02.RQ01",
+      "source": "WWC2007",
+      "statement": "示范中给出实际交叉乘积及判断依据，独立新题由原始输入另算，观看或复现示例不计独立习得。"
+    },
+    {
+      "residual": "提示层级的真实诊断、教学效果及具体对象适用性。",
+      "rq": "K06.03.01.RQ01",
+      "source": "WWC2007",
+      "statement": "固定分数比较中无提示、策略提示、答案暴露、缺失与AI代答分别记录；最小帮助按声明前提选择，不认定真实最优。"
+    },
+    {
+      "residual": "开放错误成因、真实鉴别效度、实际反馈干预与独立复测效果。",
+      "rq": "K06.06.03.RQ01",
+      "source": "WWC2007",
+      "statement": "固定错误观察保留计算失误、比较方向错误等候选，通过独立子步骤检查区分条件；真实误概念保持未知。"
+    }
+  ],
+  "full_RQ": 0,
+  "post": {
+    "P1": [
+      2,
+      5,
+      3,
+      5
+    ],
+    "P2": [
+      3,
+      7,
+      1,
+      2
+    ]
+  },
+  "real_learner": false,
+  "source": {
+    "anchors": [
+      {
+        "anchor_sha256": "71af62d9553cda5f8b992eb16c0410188358ae3cbecde9610c9e4a5f69883c1f",
+        "body_sha256": "32e93f1e1ce6fb191cdafe98b54dd479a727664513907672bd68fd7e1cd3665c",
+        "prior_anchor_sha256": "d58b2269660da3c21dca9fe381b45a738b8c9ce4bd8433634c34e5899f1ce985",
+        "prior_pointer": "/anchors/16"
+      },
+      {
+        "anchor_sha256": "3c5642ea3aacf6de6d89dea499b0eccd13c0d6e7891e6bf63d6977c18c984072",
+        "body_sha256": "32e93f1e1ce6fb191cdafe98b54dd479a727664513907672bd68fd7e1cd3665c",
+        "prior_anchor_sha256": "a2f385be8f65ab641e6a6c704236c96f19d8057790cdf5ad3981f57095c637c9",
+        "prior_pointer": "/anchors/18"
+      },
+      {
+        "anchor_sha256": "2cb9ff6d72a560fda72104a01a8dfd5149608162f24fdcaad55cbf415a756ca8",
+        "body_sha256": "32e93f1e1ce6fb191cdafe98b54dd479a727664513907672bd68fd7e1cd3665c",
+        "prior_anchor_sha256": "6ef71e99e99a0ef6f41e97641e2433b958afd131fc59ffa393b0782c4d828f31",
+        "prior_pointer": "/anchors/20"
+      },
+      {
+        "anchor_sha256": "7d5cd79cdd9c39745d3c3792a5794542d13f99aa974842a62189a8c31a8bef8e",
+        "body_sha256": "32e93f1e1ce6fb191cdafe98b54dd479a727664513907672bd68fd7e1cd3665c",
+        "prior_anchor_sha256": "bf9998d11b39e8d889c1be7ebb4ec899033ff0430e7b088a0a03a8422dbad096",
+        "prior_pointer": "/anchors/17"
+      }
+    ],
+    "bytes": 61507,
+    "id": "WWC2007",
+    "prior_artifact": {
+      "path": "docs/implementation/g03-r03-practice-source/results.json",
+      "pointer": "/sources/1",
+      "sha256": "1da79c5bcfd4ed723d3fc3875cd345f5ea8eac8fcfa3d19267a49cc8f35ae20c",
+      "value_sha256": "84b99506d91f6e32ed88b51cee802d56e7d02f2f9f4158ab91e420d15ff610ef"
+    },
+    "prior_review": [
+      7255329421,
+      7255612082
+    ],
+    "rights": "HOLD",
+    "scope": "Official recommendation web body only. Worked-example/problem alternation is not categorical interleaving evidence. All new procedures and synthetic comparisons are original methods, not research efficacy claims.",
+    "sha256": "475680c2dfd73b825338426aa68b635f212cc1c42cca915574565135f28a1cab",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1"
+  },
+  "status": "AUTHOR_PARTIAL_METHODS_PENDING_INDEPENDENT_REVIEW"
+}
