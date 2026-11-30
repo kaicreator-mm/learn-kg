@@ -1,0 +1,1562 @@
+{
+  "ambiguity_annotations": {
+    "A": {
+      "gloss": "老师喜欢小李",
+      "parse": "[喜欢小李的][老师]"
+    },
+    "B": {
+      "gloss": "某人喜欢小李的老师",
+      "parse": "喜欢[小李的老师]"
+    }
+  },
+  "cases": [
+    {
+      "actual": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "MATCHED_STIPULATED_RECORD"
+      },
+      "author_expected": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "MATCHED_STIPULATED_RECORD"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.01:matched",
+      "input": {
+        "evidence": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "evidence_status": "STIPULATED",
+        "kind": "statement",
+        "text": "图书馆周三九点开门。"
+      },
+      "input_sha256": "c2f18b4ded38a0ee36989e518d7e6f37494f0f5f168e09ed78fff067419d6f09",
+      "passed": true,
+      "rq": "H04.02.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "CONFLICTING_STIPULATED_RECORD"
+      },
+      "author_expected": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "CONFLICTING_STIPULATED_RECORD"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.01:conflict",
+      "input": {
+        "evidence": {
+          "day": "周三",
+          "hour": 10,
+          "place": "图书馆"
+        },
+        "evidence_status": "STIPULATED",
+        "kind": "statement",
+        "text": "图书馆周三九点开门。"
+      },
+      "input_sha256": "ee3d77d1cb2b9470c7bce0087a504f858bfdd7987850df9ac887254307fc3ac5",
+      "passed": true,
+      "rq": "H04.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "UNKNOWN"
+      },
+      "author_expected": {
+        "proposition": {
+          "day": "周三",
+          "hour": 9,
+          "place": "图书馆"
+        },
+        "real_truth": "UNKNOWN",
+        "support": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.01:missing",
+      "input": {
+        "evidence": {},
+        "evidence_status": "MISSING",
+        "kind": "statement",
+        "text": "图书馆周三九点开门。"
+      },
+      "input_sha256": "eb83b4c6725c1f1124ea1e5cd23e53c6ebabca7462320c8ac35def87ad50793c",
+      "passed": true,
+      "rq": "H04.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.01:type",
+      "input": {
+        "evidence": {
+          "day": "周三",
+          "hour": 9.0,
+          "place": "图书馆"
+        },
+        "evidence_status": "STIPULATED",
+        "kind": "statement",
+        "text": "图书馆周三九点开门。"
+      },
+      "input_sha256": "3b0702e0f4fb4ad823792eefc7acca680d0d5a1497f25aefc59269fa08291ff6",
+      "passed": true,
+      "rq": "H04.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "VOLUNTARY_REQUEST",
+        "politeness": "UNKNOWN"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "VOLUNTARY_REQUEST",
+        "politeness": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.04:context",
+      "input": {
+        "context": "VOLUNTARY_REQUEST",
+        "context_addressee": "小李",
+        "form": "COMMAND_OMITTED",
+        "kind": "command",
+        "text": "请关门。"
+      },
+      "input_sha256": "524ae7036ca8e6c2ed90c25cb250e9491cac67ffb4fea7a69b0578345378ad9a",
+      "passed": true,
+      "rq": "H04.02.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": null,
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "UNKNOWN",
+        "politeness": "UNKNOWN"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": null,
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "UNKNOWN",
+        "politeness": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.04:unknown",
+      "input": {
+        "context": "UNKNOWN",
+        "context_addressee": null,
+        "form": "COMMAND_OMITTED",
+        "kind": "command",
+        "text": "请关门。"
+      },
+      "input_sha256": "c082b7965599b3e33785170442ecfce9edba8777219b4ec0b80533c570b4ce02",
+      "passed": true,
+      "rq": "H04.02.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "STIPULATED_DUTY",
+        "politeness": "UNKNOWN"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": null,
+        "force": "STIPULATED_DUTY",
+        "politeness": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.04:duty",
+      "input": {
+        "context": "STIPULATED_DUTY",
+        "context_addressee": "小李",
+        "form": "COMMAND_OMITTED",
+        "kind": "command",
+        "text": "请关门。"
+      },
+      "input_sha256": "95b3a693139471d7ae8225a3b56d714eaaf939e08e832a9b1876733337a40dae",
+      "passed": true,
+      "rq": "H04.02.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": "小李",
+        "force": "VOLUNTARY_REQUEST",
+        "politeness": "UNKNOWN"
+      },
+      "author_expected": {
+        "actual_authority": "UNBOUND",
+        "context_addressee": "小李",
+        "directive_subject": "OMITTED_IN_DIRECTIVE",
+        "explicit_addressee": "小李",
+        "force": "VOLUNTARY_REQUEST",
+        "politeness": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.04:explicit",
+      "input": {
+        "context": "VOLUNTARY_REQUEST",
+        "context_addressee": "小李",
+        "form": "COMMAND_EXPLICIT",
+        "kind": "command",
+        "text": "小李，请关门。"
+      },
+      "input_sha256": "a81bc88521f2ae90ba8248a1b3c47eac5c6779316cbf0d69c27b5b790e20d121",
+      "passed": true,
+      "rq": "H04.02.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.02.04:conflict",
+      "input": {
+        "context": "VOLUNTARY_REQUEST",
+        "context_addressee": "小王",
+        "form": "COMMAND_EXPLICIT",
+        "kind": "command",
+        "text": "小李，请关门。"
+      },
+      "input_sha256": "1dd9137a11b3ae61a1980c33575cf1c6a696e62dd0d4c369d152369765a9fd79",
+      "passed": true,
+      "rq": "H04.02.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "action": "写",
+        "asserted_result": "完成",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "action": "写",
+        "asserted_result": "完成",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.03:result",
+      "input": {
+        "form": "RESULT",
+        "kind": "result",
+        "text": "他写完了作业。"
+      },
+      "input_sha256": "a09150015a8b183850a5cfa159c329a1587e4abc31a7a8a8419ef88f9c221465",
+      "passed": true,
+      "rq": "H04.05.03.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "action": "写作业",
+        "asserted_result": null,
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "action": "写作业",
+        "asserted_result": null,
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.03:sequence",
+      "input": {
+        "form": "SEQUENCE",
+        "kind": "result",
+        "text": "他写作业，然后去散步。"
+      },
+      "input_sha256": "b55cd5df57fd2ee764c2a71b25f2edd218e19b3d4fbec6870865956cad5f93f4",
+      "passed": true,
+      "rq": "H04.05.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.03:wrong-label",
+      "input": {
+        "form": "RESULT",
+        "kind": "result",
+        "text": "他写作业，然后去散步。"
+      },
+      "input_sha256": "0b14012b14f541d6e3af99fa66cbd09f87706ff9c71051277b139b9822168616",
+      "passed": true,
+      "rq": "H04.05.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "completion": "UNKNOWN",
+        "mode": "ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "UNKNOWN",
+        "mode": "ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.06:POSSIBLE",
+      "input": {
+        "form": "POSSIBLE",
+        "kind": "possible",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "79775b0d50d084fddc66b237cab6bcab147a16703946fc8478194873c8a38bf3",
+      "passed": true,
+      "rq": "H04.05.06.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "completion": "UNKNOWN",
+        "mode": "NOT_ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "UNKNOWN",
+        "mode": "NOT_ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.06:IMPOSSIBLE",
+      "input": {
+        "form": "IMPOSSIBLE",
+        "kind": "possible",
+        "text": "这本书我看不完。"
+      },
+      "input_sha256": "fd36554958f01d61e212dde19bd0ef098309ca574d7159f7411afa96b23f924d",
+      "passed": true,
+      "rq": "H04.05.06.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "completion": "UNKNOWN",
+        "mode": "PERMITTED",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "UNKNOWN",
+        "mode": "PERMITTED",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.06:PERMISSION",
+      "input": {
+        "form": "PERMISSION",
+        "kind": "possible",
+        "text": "老师允许我看这本书。"
+      },
+      "input_sha256": "d4591ac1e975918c100e9271667894e8faaf939d7cc7835abe3b86b6ef540bbd",
+      "passed": true,
+      "rq": "H04.05.06.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.05.06:foreign",
+      "input": {
+        "form": "POSSIBLE",
+        "kind": "possible",
+        "text": "老师允许我看这本书。"
+      },
+      "input_sha256": "32f8fb0db6286a27dc36ad94f73462e510ee62ffe569c3f9c9f3de9467919958",
+      "passed": true,
+      "rq": "H04.05.06.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "MISSING"
+      },
+      "author_expected": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "MISSING"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.01:zero",
+      "input": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "judgment": "MISSING",
+        "kind": "judgment",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "790915da87bd311a097c09507d3bd8b152a6672059da88b4070ef0318b566a6c",
+      "passed": true,
+      "rq": "H04.07.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "context": "KNOWN",
+        "corpus_hits": 100,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "MISSING"
+      },
+      "author_expected": {
+        "context": "KNOWN",
+        "corpus_hits": 100,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "MISSING"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.01:many",
+      "input": {
+        "context": "KNOWN",
+        "corpus_hits": 100,
+        "judgment": "MISSING",
+        "kind": "judgment",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "e0fc6412fea864817240ab16f8672aecbb3fc71a2ee4a7976d1f028b1233bf4a",
+      "passed": true,
+      "rq": "H04.07.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "STIPULATED_ACCEPT"
+      },
+      "author_expected": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "count_status": "STIPULATED_NOT_MEASURED",
+        "general_grammaticality": "UNKNOWN",
+        "judgment": "STIPULATED_ACCEPT"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.01:stipulated",
+      "input": {
+        "context": "KNOWN",
+        "corpus_hits": 0,
+        "judgment": "STIPULATED_ACCEPT",
+        "kind": "judgment",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "67492cd5d7cbd2b9a495604e2ad6701e116bbc0c1dd46d5b4f8995c957f36a50",
+      "passed": true,
+      "rq": "H04.07.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.01:no-context",
+      "input": {
+        "context": "UNKNOWN",
+        "corpus_hits": 0,
+        "judgment": "STIPULATED_REJECT",
+        "kind": "judgment",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "ca7bb6352856e0f611c400e1567da291913883d33afcb718c7808b252be619ae",
+      "passed": true,
+      "rq": "H04.07.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.01:bool",
+      "input": {
+        "context": "KNOWN",
+        "corpus_hits": true,
+        "judgment": "MISSING",
+        "kind": "judgment",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "dd62fed72f8501af69af24903efa7b03e67de36798c16428f27fded310f95aba",
+      "passed": true,
+      "rq": "H04.07.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "这本书，小李看完了。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "author_expected": {
+        "candidates": [
+          "这本书，小李看完了。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.02:topic",
+      "input": {
+        "alternatives": [
+          "这本书，小李看完了。",
+          "小李看完了这本书。"
+        ],
+        "context": "OBJECT_IS_TOPIC",
+        "kind": "context"
+      },
+      "input_sha256": "2c39cb5068d493b421f129f820281d86be2301162b4abacab2c7ef6d6643f5b5",
+      "passed": true,
+      "rq": "H04.07.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "小李看完了这本书。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "author_expected": {
+        "candidates": [
+          "小李看完了这本书。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.02:event",
+      "input": {
+        "alternatives": [
+          "这本书，小李看完了。",
+          "小李看完了这本书。"
+        ],
+        "context": "REPORT_WHOLE_EVENT",
+        "kind": "context"
+      },
+      "input_sha256": "7a05c2c9f5298cbdc724bc4bcce4777be184a99a2d2649e6a615f01f2dcfcd75",
+      "passed": true,
+      "rq": "H04.07.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "candidates": [
+          "这本书，小李看完了。",
+          "小李看完了这本书。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "author_expected": {
+        "candidates": [
+          "这本书，小李看完了。",
+          "小李看完了这本书。"
+        ],
+        "general_acceptability": "UNKNOWN",
+        "scope": "STIPULATED_TASK_CHOICE_ONLY"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.02:unknown",
+      "input": {
+        "alternatives": [
+          "这本书，小李看完了。",
+          "小李看完了这本书。"
+        ],
+        "context": "UNKNOWN",
+        "kind": "context"
+      },
+      "input_sha256": "379b26434e7eadf0d3e85e49a10e9dcdb392059e1149d809f148ef4eabf311e1",
+      "passed": true,
+      "rq": "H04.07.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.02:foreign",
+      "input": {
+        "alternatives": [
+          "这本书，小李看完了。"
+        ],
+        "context": "OBJECT_IS_TOPIC",
+        "kind": "context"
+      },
+      "input_sha256": "c4dd82b11b661a1ea2c002ef8fec5185af6393051ac1cc87d7ffc41e1c76878a",
+      "passed": true,
+      "rq": "H04.07.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "老师喜欢小李",
+            "id": "A",
+            "parse": "[喜欢小李的][老师]"
+          },
+          {
+            "gloss": "某人喜欢小李的老师",
+            "id": "B",
+            "parse": "喜欢[小李的老师]"
+          }
+        ]
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "老师喜欢小李",
+            "id": "A",
+            "parse": "[喜欢小李的][老师]"
+          },
+          {
+            "gloss": "某人喜欢小李的老师",
+            "id": "B",
+            "parse": "喜欢[小李的老师]"
+          }
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.03:multiple",
+      "input": {
+        "evidence": "UNKNOWN",
+        "kind": "ambiguity",
+        "text": "喜欢小李的老师"
+      },
+      "input_sha256": "d4a1b38946a6a730d729b1ed974bcd8505c48f5a27e781690f04436bff2c38a2",
+      "passed": true,
+      "rq": "H04.07.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "老师喜欢小李",
+            "id": "A",
+            "parse": "[喜欢小李的][老师]"
+          }
+        ]
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "老师喜欢小李",
+            "id": "A",
+            "parse": "[喜欢小李的][老师]"
+          }
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.03:teacher",
+      "input": {
+        "evidence": "TEACHER_LIKES_XIAOLI",
+        "kind": "ambiguity",
+        "text": "喜欢小李的老师"
+      },
+      "input_sha256": "70ef6cfbe1e668cde7c7179c8f15bef2299f5e3ba59056f41f2ccf82f4f1079c",
+      "passed": true,
+      "rq": "H04.07.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "某人喜欢小李的老师",
+            "id": "B",
+            "parse": "喜欢[小李的老师]"
+          }
+        ]
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          {
+            "gloss": "某人喜欢小李的老师",
+            "id": "B",
+            "parse": "喜欢[小李的老师]"
+          }
+        ]
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.03:someone",
+      "input": {
+        "evidence": "SOMEONE_LIKES_XIAOLIS_TEACHER",
+        "kind": "ambiguity",
+        "text": "喜欢小李的老师"
+      },
+      "input_sha256": "605ffa056e4a1d2cbd8878c0a27962d5b0585facfbbc5ad1abbf646196d943e1",
+      "passed": true,
+      "rq": "H04.07.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.03:unsupported",
+      "input": {
+        "evidence": "NEAREST_NOUN",
+        "kind": "ambiguity",
+        "text": "喜欢小李的老师"
+      },
+      "input_sha256": "e0318d65babbdf9a22080465ccb8a2234484413f17ac7109efd37426d3ec180f",
+      "passed": true,
+      "rq": "H04.07.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "completion": "UNKNOWN",
+        "mode": "ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "UNKNOWN",
+        "mode": "ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.04:POSSIBLE",
+      "input": {
+        "form": "POSSIBLE",
+        "kind": "contrast",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "cd479c73e208f49a0ede56934b57df17a5a3f6c440709c9d11c81b2f00e59487",
+      "passed": true,
+      "rq": "H04.07.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "completion": "UNKNOWN",
+        "mode": "NOT_ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "UNKNOWN",
+        "mode": "NOT_ATTAINABLE",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.04:IMPOSSIBLE",
+      "input": {
+        "form": "IMPOSSIBLE",
+        "kind": "contrast",
+        "text": "这本书我看不完。"
+      },
+      "input_sha256": "5d4494f2ad9f9da112fdc7b2dd9112000f928d3a7b15a0b4a2c7841d5cffe7ad",
+      "passed": true,
+      "rq": "H04.07.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "completion": "ASSERTED_NOT_VERIFIED",
+        "mode": "ASSERTED_COMPLETED",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "ASSERTED_NOT_VERIFIED",
+        "mode": "ASSERTED_COMPLETED",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.04:COMPLETED",
+      "input": {
+        "form": "COMPLETED",
+        "kind": "contrast",
+        "text": "这本书我看完了。"
+      },
+      "input_sha256": "1bb27bc5c6d2f353f7c28b4891d4041ec896c67d228b2cec4fe9eb1de556a978",
+      "passed": true,
+      "rq": "H04.07.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "completion": "ASSERTED_NOT_VERIFIED",
+        "mode": "ASSERTED_INCOMPLETE",
+        "real_event": "UNKNOWN"
+      },
+      "author_expected": {
+        "completion": "ASSERTED_NOT_VERIFIED",
+        "mode": "ASSERTED_INCOMPLETE",
+        "real_event": "UNKNOWN"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.04:FAILED",
+      "input": {
+        "form": "FAILED",
+        "kind": "contrast",
+        "text": "我看了这本书，但没看完。"
+      },
+      "input_sha256": "d6ec30369288cb8162b5d7a53cdc5ab74631bbe49aa4a4b415cbe8d6d0fed85c",
+      "passed": true,
+      "rq": "H04.07.04.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H04.07.04:foreign",
+      "input": {
+        "form": "COMPLETED",
+        "kind": "contrast",
+        "text": "这本书我看得完。"
+      },
+      "input_sha256": "23d000d8dd62bcc8cc8fdf9e326727143f59d9998cc7db9b1fcd46a6495faebc",
+      "passed": true,
+      "rq": "H04.07.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 1,
+        "topic_score": 1
+      },
+      "author_expected": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 1,
+        "topic_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.01:correct",
+      "input": {
+        "kind": "topic",
+        "subject": "小李",
+        "text": "这本书，小李看完了。",
+        "topic": "这本书"
+      },
+      "input_sha256": "9f0d056c7cdb1ea8fdfd10c8915fabb5d50cdeefce4411285731799c0d0fccb1",
+      "passed": true,
+      "rq": "H05.02.01.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 0,
+        "topic_score": 1
+      },
+      "author_expected": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 0,
+        "topic_score": 1
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.01:merge",
+      "input": {
+        "kind": "topic",
+        "subject": "这本书",
+        "text": "这本书，小李看完了。",
+        "topic": "这本书"
+      },
+      "input_sha256": "6e8f247d0f0baeb8531468447d5f91a306b10f4da4ceaf0cbb70c498b60f399d",
+      "passed": true,
+      "rq": "H05.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 0,
+        "topic_score": 0
+      },
+      "author_expected": {
+        "scope": "FIXED_ANNOTATION_ONLY",
+        "subject_score": 0,
+        "topic_score": 0
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.01:reverse",
+      "input": {
+        "kind": "topic",
+        "subject": "这本书",
+        "text": "这本书，小李看完了。",
+        "topic": "小李"
+      },
+      "input_sha256": "e78ee8b40eff80d7d7ca83832bcc5acbb93e44839ba5189b65fa6f2562bca83b",
+      "passed": true,
+      "rq": "H05.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.01:other",
+      "input": {
+        "kind": "topic",
+        "subject": "小李",
+        "text": "小李看完了这本书。",
+        "topic": "这本书"
+      },
+      "input_sha256": "01c084d4d55446735673c4ca6d3c05918f7d4a6ad620466082aa5cc8375aa7a0",
+      "passed": true,
+      "rq": "H05.02.01.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "小李"
+      },
+      "author_expected": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "小李"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.02:person",
+      "input": {
+        "answer": "小李周三买了书。",
+        "kind": "focus",
+        "question": "谁买了书？"
+      },
+      "input_sha256": "bff67b76300fbb4de43278d9a821317b8622c9ba114666ecf3e496033138de47",
+      "passed": true,
+      "rq": "H05.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "周三"
+      },
+      "author_expected": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "周三"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.02:time",
+      "input": {
+        "answer": "小李周三买了书。",
+        "kind": "focus",
+        "question": "哪天买了书？"
+      },
+      "input_sha256": "4cffc0bbe567ad62617fc01ff7c1606007b0fa9cd0d6c9e610cf223d66c19d39",
+      "passed": true,
+      "rq": "H05.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "书"
+      },
+      "author_expected": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": "书"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.02:object",
+      "input": {
+        "answer": "小李周三买了书。",
+        "kind": "focus",
+        "question": "买了什么？"
+      },
+      "input_sha256": "4d33e113a0ea0e20cc8772644752621817cf959273b9b78ea4006c63298bde25",
+      "passed": true,
+      "rq": "H05.02.02.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": null
+      },
+      "author_expected": {
+        "actual_focus": "UNKNOWN",
+        "actual_stress": "UNKNOWN",
+        "requested_information": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.02:no-context",
+      "input": {
+        "answer": "小李周三买了书。",
+        "kind": "focus",
+        "question": null
+      },
+      "input_sha256": "395820887adbf754c58c367adf8773e0b133300ffe76a88f335c94c35a47503d",
+      "passed": true,
+      "rq": "H05.02.02.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "RED_BOOK",
+          "BLUE_BOOK"
+        ],
+        "referent": null
+      },
+      "author_expected": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "RED_BOOK",
+          "BLUE_BOOK"
+        ],
+        "referent": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.03:multiple",
+      "input": {
+        "kind": "deictic",
+        "pointed": null,
+        "text": "请把那本书给我。",
+        "visible": [
+          "RED_BOOK",
+          "BLUE_BOOK"
+        ]
+      },
+      "input_sha256": "e4fe372ea7a5f76b4508b65624a2a511611c3e54498b704d1a70ab02dbbd7f8d",
+      "passed": true,
+      "rq": "H05.02.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "RED_BOOK"
+        ],
+        "referent": "RED_BOOK"
+      },
+      "author_expected": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "RED_BOOK"
+        ],
+        "referent": "RED_BOOK"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.03:red",
+      "input": {
+        "kind": "deictic",
+        "pointed": "RED_BOOK",
+        "text": "请把那本书给我。",
+        "visible": [
+          "RED_BOOK",
+          "BLUE_BOOK"
+        ]
+      },
+      "input_sha256": "a19d6bb3711c88e68cbdcc707029bb88d056e4ade245c98ab83df8a9877baf98",
+      "passed": true,
+      "rq": "H05.02.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "BLUE_BOOK"
+        ],
+        "referent": "BLUE_BOOK"
+      },
+      "author_expected": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [
+          "BLUE_BOOK"
+        ],
+        "referent": "BLUE_BOOK"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.03:blue",
+      "input": {
+        "kind": "deictic",
+        "pointed": "BLUE_BOOK",
+        "text": "请把那本书给我。",
+        "visible": [
+          "RED_BOOK",
+          "BLUE_BOOK"
+        ]
+      },
+      "input_sha256": "8781cf2b2dd60c122b8a875a4f372e812c1befe96b2d18ab2cf5a7a62192ace8",
+      "passed": true,
+      "rq": "H05.02.03.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.03:not-visible",
+      "input": {
+        "kind": "deictic",
+        "pointed": "BLUE_BOOK",
+        "text": "请把那本书给我。",
+        "visible": [
+          "RED_BOOK"
+        ]
+      },
+      "input_sha256": "f73b269d5a9b900d2ed97eccd1b28a9c75706fc24535a7822b6e1a14bca0c967",
+      "passed": true,
+      "rq": "H05.02.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [],
+        "referent": null
+      },
+      "author_expected": {
+        "actual_shared_knowledge": "UNKNOWN",
+        "candidates": [],
+        "referent": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.03:none",
+      "input": {
+        "kind": "deictic",
+        "pointed": null,
+        "text": "请把那本书给我。",
+        "visible": []
+      },
+      "input_sha256": "d04f949e60871321ec53e9527bfa7ce71db3e3fe56348dc1f47e2ac0b74e9dd2",
+      "passed": true,
+      "rq": "H05.02.03.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小李",
+          "小王"
+        ],
+        "referent": null
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小李",
+          "小王"
+        ],
+        "referent": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.04:multiple",
+      "input": {
+        "evidence": "UNKNOWN",
+        "kind": "pronoun",
+        "text": "小李告诉小王，他明天要出差。"
+      },
+      "input_sha256": "0612cea8d1112cfe34b2b03d7f6afc2946a373d2ab2c643f44c0aa6bd6394578",
+      "passed": true,
+      "rq": "H05.02.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小李"
+        ],
+        "referent": "小李"
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小李"
+        ],
+        "referent": "小李"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.04:first",
+      "input": {
+        "evidence": "XIAOLI_TRAVELS",
+        "kind": "pronoun",
+        "text": "小李告诉小王，他明天要出差。"
+      },
+      "input_sha256": "da705d09117115aa6f06013bb7ae83745c51213a8f8e1199b76be4890c4bfad0",
+      "passed": true,
+      "rq": "H05.02.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小王"
+        ],
+        "referent": "小王"
+      },
+      "author_expected": {
+        "actual_intent": "UNKNOWN",
+        "candidates": [
+          "小王"
+        ],
+        "referent": "小王"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.04:second",
+      "input": {
+        "evidence": "XIAOWANG_TRAVELS",
+        "kind": "pronoun",
+        "text": "小李告诉小王，他明天要出差。"
+      },
+      "input_sha256": "81fb0e7390515b133e32043947d07969a5f69956030550c4bd531d90e3430ad2",
+      "passed": true,
+      "rq": "H05.02.04.RQ01",
+      "view": "REVERSE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.04:nearest",
+      "input": {
+        "evidence": "NEAREST_NOUN",
+        "kind": "pronoun",
+        "text": "小李告诉小王，他明天要出差。"
+      },
+      "input_sha256": "21fbf66a334754e914cfdf9f8220e2294f9191cb90d0b33d2467b9f63e006537",
+      "passed": true,
+      "rq": "H05.02.04.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": {
+        "action": "去",
+        "complete": true,
+        "day": "周三",
+        "place": "图书馆"
+      },
+      "author_expected": {
+        "action": "去",
+        "complete": true,
+        "day": "周三",
+        "place": "图书馆"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.05:library",
+      "input": {
+        "kind": "ellipsis",
+        "question": "你哪天去图书馆？",
+        "response": "周三。"
+      },
+      "input_sha256": "6925a182f5e66f382b0c57bb67f399aba7f38089385ba4b48557f30a6120a749",
+      "passed": true,
+      "rq": "H05.02.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "action": "去",
+        "complete": true,
+        "day": "周三",
+        "place": "医院"
+      },
+      "author_expected": {
+        "action": "去",
+        "complete": true,
+        "day": "周三",
+        "place": "医院"
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.05:hospital",
+      "input": {
+        "kind": "ellipsis",
+        "question": "你哪天去医院？",
+        "response": "周三。"
+      },
+      "input_sha256": "d7e80deeff11b4811d04f55fc28fd49cd35e1842e6c2bb38be432d6e6c99cbc4",
+      "passed": true,
+      "rq": "H05.02.05.RQ01",
+      "view": "FORWARD"
+    },
+    {
+      "actual": {
+        "action": null,
+        "complete": false,
+        "day": "周三",
+        "place": null
+      },
+      "author_expected": {
+        "action": null,
+        "complete": false,
+        "day": "周三",
+        "place": null
+      },
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.05:missing",
+      "input": {
+        "kind": "ellipsis",
+        "question": null,
+        "response": "周三。"
+      },
+      "input_sha256": "82c9734a18015dead864b7b2d77e92eef6987b806690dbeb61e41ed9334da3f3",
+      "passed": true,
+      "rq": "H05.02.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    },
+    {
+      "actual": "HOLD",
+      "author_expected": "HOLD",
+      "evidence": "NEW_AUTHOR_EXECUTION",
+      "id": "H05.02.05:foreign",
+      "input": {
+        "kind": "ellipsis",
+        "question": "你哪天去图书馆？",
+        "response": "周四。"
+      },
+      "input_sha256": "e38a7232a0c9142e3ee4b5cbc1625205eb26390d3f119dde15771728aebf7806",
+      "passed": true,
+      "rq": "H05.02.05.RQ01",
+      "view": "COUNTEREXAMPLE"
+    }
+  ],
+  "design": [
+    {
+      "residual": "开放陈述构式、语气语境、真实事实核验与语言判断。",
+      "rq": "H04.02.01.RQ01",
+      "source": "UD",
+      "statement": "固定陈述句中按固定原始句标注记录命题，并分别核验规定的模拟记录是否匹配；陈述形式不推出事实为真。"
+    },
+    {
+      "residual": "真实指令语用、隐含主语分析、语域及礼貌判断。",
+      "rq": "H04.02.04.RQ01",
+      "source": "UD",
+      "statement": "固定请求指令中区分明确受话人和省略主语，交际关系及强制程度需另有条件；不从祈使形式推断不礼貌。"
+    },
+    {
+      "residual": "结果补语语义组合、构式限制与专业语料分析。",
+      "rq": "H04.05.03.RQ01",
+      "source": "UD",
+      "statement": "固定动补对比中将动作与明示结果分列，区别动作并列；结果形式不自动证明现实事件。"
+    },
+    {
+      "residual": "一般可能构式、能字义项、否定及适用条件。",
+      "rq": "H04.05.06.RQ01",
+      "source": "UD",
+      "statement": "固定可能补语对比区分可达成与不可达成及一般情态许可，不能用可能表达推断实际完成。"
+    },
+    {
+      "residual": "真实语法判断实验、地域差异、可接受性及评分效度。",
+      "rq": "H04.07.01.RQ01",
+      "source": "UD",
+      "statement": "固定句子判断任务分别记录假设语料命中数、提供的判断条件和语义可支持性；无判断证据不以低频判不合语法。"
+    },
+    {
+      "residual": "实际语境效度、构式选择、信息结构、说话者差异。",
+      "rq": "H04.07.02.RQ01",
+      "source": "UD",
+      "statement": "有限信息状态任务中比较两个规定语境下的给定表达选择；缺失语境不强制唯一答案。"
+    },
+    {
+      "residual": "真实歧义分析、语义范围、更多构式及人工判断。",
+      "rq": "H04.07.03.RQ01",
+      "source": "UD",
+      "statement": "固定歧义句保留两个括号分析和对应释义，以追加的明确释义条件筛选；缺少证据不排除任一合法候选。"
+    },
+    {
+      "residual": "完整构式对比、自然语料、语法可接受性及教学效果。",
+      "rq": "H04.07.04.RQ01",
+      "source": "UD",
+      "statement": "有限最小对比任务分别判断明示完成、可达成与动作未成功；比较给定条件，不能仅由共享词形判功能等价。"
+    },
+    {
+      "residual": "语篇话题、句法分析、语境及真实语言使用。",
+      "rq": "H05.02.01.RQ01",
+      "source": "ACTFL",
+      "statement": "固定话题句分别标记话题和小句主语，不能直接合并两种关系。"
+    },
+    {
+      "residual": "真实语音重音、焦点类型、语境与韵律证据。",
+      "rq": "H05.02.02.RQ01",
+      "source": "ACTFL",
+      "statement": "固定书面对比问答中以明示问题确定所询问信息；不由书面材料推断实际重音。"
+    },
+    {
+      "residual": "真实共同知识、指示行为、定指与不定指的语用证据。",
+      "rq": "H05.02.03.RQ01",
+      "source": "ACTFL",
+      "statement": "有限指示词任务用规定的可见对象和明示指示条件确定所指，多个候选时保留歧义。"
+    },
+    {
+      "residual": "真实跨句共指分析、上下文及省略的多样情况。",
+      "rq": "H05.02.04.RQ01",
+      "source": "ACTFL",
+      "statement": "固定代词句的两个可能先行项均保留，依据追加明示信息筛选，不将最近名词当唯一所指。"
+    },
+    {
+      "residual": "真实句法省略、可恢复性判断和实际交际效果。",
+      "rq": "H05.02.05.RQ01",
+      "source": "ACTFL",
+      "statement": "固定省略问答用前文明确共享信息恢复任务字段；缺少必要前文时不自动补全。"
+    }
+  ],
+  "forms": {
+    "COMMAND_EXPLICIT": {
+      "addressee": "小李",
+      "subject": "OMITTED_IN_DIRECTIVE",
+      "text": "小李，请关门。"
+    },
+    "COMMAND_OMITTED": {
+      "addressee": null,
+      "subject": "OMITTED_IN_DIRECTIVE",
+      "text": "请关门。"
+    },
+    "COMPLETED": {
+      "completion": "ASSERTED_NOT_VERIFIED",
+      "mode": "ASSERTED_COMPLETED",
+      "text": "这本书我看完了。"
+    },
+    "FAILED": {
+      "completion": "ASSERTED_NOT_VERIFIED",
+      "mode": "ASSERTED_INCOMPLETE",
+      "text": "我看了这本书，但没看完。"
+    },
+    "IMPOSSIBLE": {
+      "completion": "UNKNOWN",
+      "mode": "NOT_ATTAINABLE",
+      "text": "这本书我看不完。"
+    },
+    "PERMISSION": {
+      "completion": "UNKNOWN",
+      "mode": "PERMITTED",
+      "text": "老师允许我看这本书。"
+    },
+    "POSSIBLE": {
+      "completion": "UNKNOWN",
+      "mode": "ATTAINABLE",
+      "text": "这本书我看得完。"
+    },
+    "RESULT": {
+      "action": "写",
+      "result": "完成",
+      "text": "他写完了作业。"
+    },
+    "SEQUENCE": {
+      "action": "写作业",
+      "result": null,
+      "text": "他写作业，然后去散步。"
+    },
+    "STATEMENT": {
+      "proposition": {
+        "day": "周三",
+        "hour": 9,
+        "place": "图书馆"
+      },
+      "text": "图书馆周三九点开门。"
+    }
+  },
+  "full_RQ": 0,
+  "real_learner": false,
+  "sources": {
+    "ACTFL": {
+      "bytes": 85145,
+      "prior_artifact": {
+        "path": "docs/implementation/g03-h05-h06-views/results.json",
+        "pointer": "/source",
+        "sha256": "bae44703ad4547ecd278b8f19da51b5bc550aa427f53566123c3c37abc5ae0a6",
+        "value_sha256": "5db4fdb319a66dcbdaa00eeda43134725f05c6425e2d0ba202e7fc52dde83caa"
+      },
+      "rights": "HOLD",
+      "scope": "Prior accepted contextual performance framework only; no Chinese-specific empirical pragmatic evidence.",
+      "sha256": "5f4a103cd2685afce7feca148ed23d0158619794255ddf6dfb1e7c2d5a02e6d3",
+      "url": "https://www.actfl.org/educator-resources/actfl-performance-descriptors"
+    },
+    "UD": {
+      "files": {
+        "LICENSE.txt": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+        "README.md": "ac036d793c868a0606dc170090edc21ac3bfd2cdf8b880cd0ed503d817755166",
+        "zh_gsdsimp-ud-dev.conllu": "342a2969df6d6d08bdc25dbc067c93c86ab3099bb054a9921ae7067cbc2c53ad",
+        "zh_gsdsimp-ud-test.conllu": "573f59b799b499a920d2d5bdc0e3c1dbd7bcacf86bdece4334ecbd03e21b6150",
+        "zh_gsdsimp-ud-train.conllu": "9074cc5dc86dc2a65d8c135a7feac97170321e4f73e629ef261f6b9fabd358da"
+      },
+      "head": "9b1fc1d388b8f4ac7cf12a704995618571454b80",
+      "prior_artifact": {
+        "path": "docs/implementation/g03-h04-corpus2/results.json",
+        "pointer": "/source",
+        "sha256": "ff8e04da9b6429e32412166e61ce79928c2080dd34f14cb49f47dc6bf08b1f9e",
+        "value_sha256": "2802ae9deea069857d361733e2cd063779ed0a771a58a025b98d847d2283f84d"
+      },
+      "rights": "HOLD",
+      "scope": "Prior accepted annotation corpus identity and limitations only; original annotated examples are not extracted from or validated by this corpus.",
+      "url": "https://github.com/UniversalDependencies/UD_Chinese-GSDSimp"
+    }
+  },
+  "status": "AUTHOR_FINITE_ANNOTATED_CONTEXT_PENDING_INDEPENDENT_REVIEW"
+}
