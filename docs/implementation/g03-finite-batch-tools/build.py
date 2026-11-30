@@ -1,5 +1,6 @@
 """Separate candidate with original fixed annotations, contextual source identity only."""
 import importlib.util,sys
+if not __debug__:raise RuntimeError("Optimized Python is not supported by author checks")
 from pathlib import Path
 H=Path(sys.argv[1]).resolve();ROOT=Path(__file__).resolve().parents[3];D=H.parent;assert H.parent==ROOT/"docs/implementation";sys.path.insert(0,str(ROOT))
 import json
@@ -16,6 +17,12 @@ for n,z in source_map.items():
  prior=ROOT/z['prior_artifact']['path'];assert sha(prior)==z['prior_artifact']['sha256'];v=load(prior)
  for part in z['prior_artifact']['pointer'].split('/')[1:]:v=v[int(part)] if isinstance(v,list) else v[part.replace('~1','/').replace('~0','~')]
  assert dig(v)==z['prior_artifact']['value_sha256']
+ # Bind every original source field except explicitly narrowed contextual scope.
+ # New provenance metadata is allowed; an existing identity field cannot change or disappear.
+ if type(v) is not dict or type(z) is not dict or any(k not in z or canon(z[k])!=canon(val) for k,val in v.items() if k!='scope'):
+  raise ValueError('SOURCE_IDENTITY_MISMATCH')
+ if set(z)-set(v)-{'prior_artifact','scope'}:raise ValueError('SOURCE_UNDECLARED_FIELDS')
+ if z.get('rights')!='HOLD' or type(z.get('scope')) is not str or not z['scope']:raise ValueError('SOURCE_SCOPE_OR_RIGHTS')
  sources[n]=add(E,'EVIDENCE','Source',config['source_prefix']+'.'+n,[pr(rp,('/sources/'+n if 'sources' in r else '/source'),'ACTUAL_PRESERVED_CONTEXTUAL_SOURCE'),pr(prior,z['prior_artifact']['pointer'],'PRIOR_ACCEPTED_SOURCE_IDENTITY')],[z['scope']],'No empirical validation of authored Chinese examples, publication permission, real learner, or general language parser.',title=n,identifier=z['url'],access='ACTUAL_BYTES',rights='HOLD',qualification='HOLD',bibliography=canon(z),recorded_locator='Exact prior artifact and preserved source hashes',recorded_rights='HOLD')
 coverage=[]
 for i,z in enumerate(r['design']):
