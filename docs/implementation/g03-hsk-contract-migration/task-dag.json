@@ -1,0 +1,3708 @@
+{
+  "branch": "version/v0.1.0",
+  "correction_base": "c9667a7fe3476d2726854768122947d07c562271",
+  "current_task_state_note": "V01 restricted text validation candidate registered per #50; 94 cases/146 sealed assertions, full CQ/LC NOT_GRANTED. G03 READY for supplemental engineering and independent exact scope review, no freeze or publication.; HSK-only successor contract candidate, no state or receipt pointer promoted",
+  "delivery_policy": {
+    "authoritative_artifact": "UTF-8 human-readable versioned knowledge source files",
+    "decision": "D014",
+    "primary_formats": [
+      "Markdown narrative",
+      "JSON structured records",
+      "JSONL large record sets"
+    ],
+    "release": "approved readable source package + schemas + importer + validation reports and manifest; no .sqlite/.db binary files",
+    "sqlite": "optional downstream derived import target; no persistent SQLite deliverable or default build output",
+    "validation": "static schema and semantic validation first; later importer tests use in-memory SQLite by default; physical SQLite tests only in separately authorized scope, report untested obligations explicitly"
+  },
+  "dispatch": {
+    "allowed_before_review_historical": {
+      "DB01": "INVESTIGATION_AND_DRAFT_ONLY",
+      "S01": "INVESTIGATION_AND_DRAFT_ONLY",
+      "SRC01": "NONDESTRUCTIVE_PRESERVATION_ONLY"
+    },
+    "current_task_state_note": "SRC01 restricted preservation candidate awaits independent review; historical PDF byte identity, rights and visual layout remain HOLD. HS00/HSK01 remain blocked pending PRESERVATION_VERIFIED.",
+    "execution_constraints": "D014 text authority; no persistent SQLite; eligible only current required receipts; SRC01 partial blocks HS00; no auto qualification.",
+    "historical_case_aliases": {
+      "P01": "CASE-P01",
+      "P02": "CASE-P02",
+      "P03": "CASE-P03",
+      "P04": "CASE-P04"
+    },
+    "initial_allowed": [
+      "S01",
+      "DB01",
+      "SRC01"
+    ],
+    "planning_gate": "ACCEPT_SCOPED",
+    "receipt_namespace": "TASK:<id>",
+    "residual_p2": {
+      "disposition": "G03 requires V01 and DB03 CANDIDATE_READY receipts; G04 independently freezes actual evidence.",
+      "id": "R3R-P2-01",
+      "status": "BUILDER_CORRECTED_STRUCTURAL_CHECKS_PASS"
+    },
+    "review_exact_head": "05a0a759bc10051adefd3eb966f16694cb2c03fc",
+    "review_result_comment_id": 7211695681,
+    "review_task_comment_id": 7211643850,
+    "source_evidence_restriction": {
+      "applies_to": "KR02 author-trace-only source-dependent assertions and prior K09 author trace claims; immutable historical decisions retained, not blanket external source qualification.",
+      "consumer": "Check exact restricted qualification and 33 source propositions allowlist; nonempirical project operations only outside it. Mandatory source gaps remain HOLD.",
+      "current_kr02_receipt": "evidence/tasks/KR02/KR02-FORMAL-02.json",
+      "current_kr02_receipt_sha256": "0f19f9dc3ae770e91844439df9da78b48fb03ac1568701b438be5fd0f339c5bd",
+      "g03": "Must verify corrected indispensable source support or explicitly adjudicate affected scopes; cannot consume trace-only source support.",
+      "path": "docs/implementation/source-evidence-correction/trace-disposition.json",
+      "review_comment": 7220019599,
+      "scope_disposition": "knowledge/v0.1.0/practice-teaching-r10/source-consumer-dispositions.json",
+      "scope_disposition_sha256": "7a014129d97c9f0afef9432d0e85e2a6e685667b2d038a00b36238708ca528dc",
+      "sha256": "fe267d992a90e2535e3635744c36923b90fe2978d083ca497d3ed1171532c3f8",
+      "stale_receipts": "docs/implementation/source-evidence-correction/r10-stale-receipts.json",
+      "stale_receipts_sha256": "279dfc6d9bf60a4aa65399d46d5ce21f7175e63db2d07e8e462face29566f1e8",
+      "status": "RESTRICTED_REQUALIFICATION_REGISTERED"
+    },
+    "version_review_comment_id": 7211696630
+  },
+  "master_issue": 1,
+  "orchestration_issue": 6,
+  "planning_base": "848a05488cbed08bd3d97c2d4bf46ab8d579a210",
+  "qualification_by_module": {
+    "H01": "HR01",
+    "H02": "HR01",
+    "H03": "HR01",
+    "H04": "HR01",
+    "H05": "HR02",
+    "H06": "HR02",
+    "H07": "HR02",
+    "K01": "KR01",
+    "K02": "KR01",
+    "K03": "KR01",
+    "K04": "KR01",
+    "K05": "KR02",
+    "K06": "KR02",
+    "K07": "KR02",
+    "K08": "KR02",
+    "K09": "KR03",
+    "K10": "KR03",
+    "K11": "KR03",
+    "K12": "KR03",
+    "K13": "KR04",
+    "K14": "KR04",
+    "K15": "KR04",
+    "K16": "KR04",
+    "K17": "KR05",
+    "K18": "KR05",
+    "K19": "KR05",
+    "P01": "PR01",
+    "P02": "PR01",
+    "P03": "PR01",
+    "P04": "PR01",
+    "P05": "PR01",
+    "P06": "PR01",
+    "P07": "PR02",
+    "P08": "PR02",
+    "P09": "PR02",
+    "P10": "PR02"
+  },
+  "repo": "kaicreator-mm/learn-kg",
+  "review_comment_id": 7189271304,
+  "schema_version": 2,
+  "semantics": {
+    "dependency": "typed prerequisite receipts, exact consumed content; CANDIDATE_READY allows candidate work, not qualification; QUALIFICATION_RECEIPTS require independent local verdicts; G03 verifies closure; G04/G05 exact gate receipts",
+    "parallel": "candidate interfaces and drafts parallel; exact-head CAS; no duplicate fact ownership",
+    "review": "per-module independent qualification within batches; local qualification does not imply qualified dependency closure; stale transitive consumers must rebind/revalidate",
+    "status": "READY is structural only; planning dispatch enabled; current typed receipts independently required.",
+    "storage": "D014 text-first authoritative source; SQLite import target only; G04 freeze source/schema/import contract; immutable text manifest"
+  },
+  "status": "PLANNING_ACCEPTED_SCOPED_DISPATCH_ENABLED",
+  "tasks": [
+    {
+      "acceptance": "按 coverage-ledger.json 模板生成机器可读清单，逐D3覆盖/遗漏理由、唯一主责、适用性、条件/反例/证据；核对D001–D015，不伪造事实；具体学科仅HSK，历史分类保留，逐谓词适用性裁决",
+      "current_receipt": "evidence/tasks/S01/S01-FORMAL-01.json",
+      "deliverable": "K/H/P/A/F/E范围库存、D2/D3/D4需求与主责、CQ01–26逐项路由、LC覆盖、来源及资格计划、HSK标准候选",
+      "depends_on": [],
+      "id": "S01",
+      "issue": 3,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [],
+      "status": "CANDIDATE_READY",
+      "stream": "scope",
+      "title": "专业范围与来源校准"
+    },
+    {
+      "acceptance": "独立exact SHA；逐域、CQ、遗漏/不适用理由、来源发现状态完整；P0/P1关闭，P2明确处置；非专业命题资格",
+      "current_receipt": "evidence/tasks/G01/G01-FORMAL-01.json",
+      "deliverable": "范围及CQ/D4需求账本独立裁决",
+      "depends_on": [
+        "S01"
+      ],
+      "id": "G01",
+      "issue": 3,
+      "kind": "review",
+      "output_receipt": "GATE_ACCEPTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "S01"
+        }
+      ],
+      "status": "GATE_ACCEPTED",
+      "stream": "gate",
+      "title": "范围累计独立审核"
+    },
+    {
+      "acceptance": "文本是唯一事实源；字段和关系可直接解析，无手工二次编写；跨库类型/版本/权限resolver，候选/正式/个人隔离；无SQLite文件生成；G04冻结",
+      "current_receipt": "evidence/tasks/DB01/DB01-FORMAL-01.json",
+      "deliverable": "分域文本包、JSON/JSONL schema、Markdown专业说明、稳定ID及类型端点、版本依赖、SQLite表映射和文本包发布设计",
+      "depends_on": [],
+      "id": "DB01",
+      "issue": 4,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [],
+      "status": "CANDIDATE_READY",
+      "stream": "database",
+      "title": "人类可读知识源格式与SQLite导入映射设计"
+    },
+    {
+      "acceptance": "文本先校验；内存SQLite实际FK、类型/孤儿/版本/缺包拒绝、重复导入、路由/EXPLAIN；默认不写数据库文件。持久输出仅下游显式选择，当前不执行；物理跨库崩溃测试未授权则HOLD，不伪报；文本manifest激活/恢复测试",
+      "current_receipt": "evidence/tasks/DB02/DB02-FORMAL-01.json",
+      "deliverable": "规范解析、语义校验、导入API/CLI、SQLite DDL与映射、拒绝原因、可复现测试",
+      "depends_on": [
+        "DB01"
+      ],
+      "id": "DB02",
+      "issue": 4,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "database",
+      "title": "文本校验器与SQLite导入工具"
+    },
+    {
+      "acceptance": "实读既有数据、导出并在隔离位置恢复比对；原PDF身份/权利、文本hash与PDF hash区分；缺失明确BLOCKED/HOLD；禁止公开全文及删除原数据",
+      "current_nonqualifying_evidence": "evidence/tasks/SRC01/SRC01-FORMAL-PARTIAL-01.json",
+      "current_receipt": "evidence/tasks/SRC01/SRC01-FORMAL-02.json",
+      "deliverable": "非破坏性原始来源与RDF/抽取文本保全；备份manifest、hash、导出和独立恢复记录",
+      "depends_on": [],
+      "id": "SRC01",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "PRESERVATION_VERIFIED",
+      "qualification_scope": "RESTRICTED_PRESERVATION",
+      "requirements": [],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "保全既有HSK来源和RDF staging"
+    },
+    {
+      "acceptance": "11000词汇/4288成员/3088字/94源块/9能力/823分类逐类对账；102括号级别、合并级、页序号/原始字段、来源身份和scopeTopic语义；可阅读且可解析、未知保留、权利不明保持私有；不生成SQLite文件",
+      "current_receipt": "evidence/tasks/HSK01/HSK01-FORMAL-01.json",
+      "deliverable": "私有UTF-8 JSONL/JSON原始记录及语义候选文本、RDF/源逐字段映射、差异账本与导入映射",
+      "depends_on": [
+        "SRC01",
+        "HS00",
+        "IF01"
+      ],
+      "id": "HSK01",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_PRIVATE",
+      "requirements": [
+        {
+          "receipt": "PRESERVATION_VERIFIED",
+          "task_id": "SRC01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "HSK人类可读源文件转换与对账"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K01/K01-FORMAL-03.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K01",
+      "issue": 6,
+      "kind": "implementation",
+      "local_qualification": "QUALIFIED_LOCAL",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR01",
+      "qualification_receipt": "evidence/tasks/K01/K01-QUALIFICATION-01.json",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习理论与科学基础模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K02/K02-FORMAL-03.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K02",
+      "issue": 6,
+      "kind": "implementation",
+      "local_qualification": "QUALIFIED_LOCAL",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR01",
+      "qualification_receipt": "evidence/tasks/K02/K02-QUALIFICATION-01.json",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "认知、记忆与注意模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K03/K03-FORMAL-03.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K03",
+      "issue": 6,
+      "kind": "implementation",
+      "local_qualification": "QUALIFIED_LOCAL",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR01",
+      "qualification_receipt": "evidence/tasks/K03/K03-QUALIFICATION-01.json",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "知识结构与理解模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K04/K04-FORMAL-03.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K04",
+      "issue": 6,
+      "kind": "implementation",
+      "local_qualification": "QUALIFIED_LOCAL",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR01",
+      "qualification_receipt": "evidence/tasks/K04/K04-QUALIFICATION-01.json",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "技能形成与迁移模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K05/K05-FORMAL-02.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K02",
+        "K04",
+        "IF01"
+      ],
+      "id": "K05",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR02",
+      "qualification_receipt": "evidence/tasks/K05/K05-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习策略与练习调度模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K06/K06-FORMAL-02.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K03",
+        "K04",
+        "IF01"
+      ],
+      "id": "K06",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR02",
+      "qualification_receipt": "evidence/tasks/K06/K06-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "教学设计与教学法模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K07/K07-FORMAL-02.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K03",
+        "K04",
+        "IF01"
+      ],
+      "id": "K07",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR02",
+      "qualification_receipt": "evidence/tasks/K07/K07-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习目标、课程与路径模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K08/K08-FORMAL-02.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K08",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR02",
+      "qualification_receipt": "evidence/tasks/K08/K08-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "动机、元认知与自我调节模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K09/K09-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K09",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR03",
+      "qualification_receipt": "evidence/tasks/K09/K09-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "教育测量与评价模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K10/K10-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K02",
+        "K09",
+        "IF01"
+      ],
+      "id": "K10",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR03",
+      "qualification_receipt": "evidence/tasks/K10/K10-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习者建模与知识追踪模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K11/K11-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K05",
+        "K08",
+        "K10",
+        "IF01"
+      ],
+      "id": "K11",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR03",
+      "qualification_receipt": "evidence/tasks/K11/K11-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "自适应决策与学习规划模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K12/K12-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K03",
+        "K06",
+        "K09",
+        "IF01"
+      ],
+      "id": "K12",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR03",
+      "qualification_receipt": "evidence/tasks/K12/K12-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "教学内容、练习与资源模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K13/K13-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K13",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR04",
+      "qualification_receipt": "evidence/tasks/K13/K13-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习环境与社会文化模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K14/K14-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K04",
+        "K06",
+        "IF01"
+      ],
+      "id": "K14",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR04",
+      "qualification_receipt": "evidence/tasks/K14/K14-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学科与情境学习模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K15/K15-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K06",
+        "K09",
+        "IF01"
+      ],
+      "id": "K15",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR04",
+      "qualification_receipt": "evidence/tasks/K15/K15-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "教育技术与智能辅导模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K16/K16-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K02",
+        "K13",
+        "IF01"
+      ],
+      "id": "K16",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR04",
+      "qualification_receipt": "evidence/tasks/K16/K16-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "个体差异与可及性模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K17/K17-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "IF01"
+      ],
+      "id": "K17",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR05",
+      "qualification_receipt": "evidence/tasks/K17/K17-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习研究方法与证据评价模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K18/K18-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K02",
+        "IF01"
+      ],
+      "id": "K18",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR05",
+      "qualification_receipt": "evidence/tasks/K18/K18-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "发展与学习生物基础模块专业深化"
+    },
+    {
+      "acceptance": "模块完整覆盖账本，主责明确；事实/模型/策略分离；有条件适用和负例，不按知识点数量验收；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/K19/K19-FORMAL-01.json",
+      "deliverable": "全域D2–D4、逐原子知识及来源定位、条件/反例、关系/组合案例、CQ及验证；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "K13",
+        "K17",
+        "IF01"
+      ],
+      "id": "K19",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "KR05",
+      "qualification_receipt": "evidence/tasks/K19/K19-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "knowledge",
+      "title": "学习公平、伦理与治理模块专业深化"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/KR01/KR01-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "K01",
+        "K02",
+        "K03",
+        "K04"
+      ],
+      "id": "KR01",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "knowledge",
+      "title": "K模块累计独立审核 K01/K02/K03/K04"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/KR02/KR02-FORMAL-02.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "K05",
+        "K06",
+        "K07",
+        "K08"
+      ],
+      "id": "KR02",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "knowledge",
+      "title": "K模块累计独立审核 K05/K06/K07/K08"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/KR03/KR03-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "K09",
+        "K10",
+        "K11",
+        "K12"
+      ],
+      "id": "KR03",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "knowledge",
+      "title": "K模块累计独立审核 K09/K10/K11/K12"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/KR04/KR04-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "K13",
+        "K14",
+        "K15",
+        "K16"
+      ],
+      "id": "KR04",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K14"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "knowledge",
+      "title": "K模块累计独立审核 K13/K14/K15/K16"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/KR05/KR05-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "K17",
+        "K18",
+        "K19"
+      ],
+      "id": "KR05",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K18"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "knowledge",
+      "title": "K模块累计独立审核 K17/K18/K19"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H01/H01-FORMAL-02.json",
+      "deliverable": "声母/韵母/声调、拼音、语音规则及听辨任务；不由字形推断读音；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "IF01"
+      ],
+      "id": "H01",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR01",
+      "qualification_receipt": "evidence/tasks/H01/H01-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "语音与音系模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H02/H02-FORMAL-02.json",
+      "deliverable": "认读/书写等级、字符身份、构形/部件、字音及证据；不猜造部件；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "HS00",
+        "IF01"
+      ],
+      "id": "H02",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR01",
+      "qualification_receipt": "evidence/tasks/H02/H02-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "汉字与书写系统模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H03/H03-FORMAL-02.json",
+      "deliverable": "11000词汇源记录保留，拼音/词性/义项按证据拆分，词义及搭配候选；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "HS00",
+        "IF01"
+      ],
+      "id": "H03",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR01",
+      "qualification_receipt": "evidence/tasks/H03/H03-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "词汇、构词与词汇语义模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H04/H04-FORMAL-02.json",
+      "deliverable": "语法源块→可核证构式与条件、正反例；不可靠分列保持HOLD；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "HS00",
+        "IF01"
+      ],
+      "id": "H04",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR01",
+      "qualification_receipt": "evidence/tasks/H04/H04-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "语法与构式模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H05/H05-FORMAL-01.json",
+      "deliverable": "任务/话题源块→语用/语篇与场景，证据及边界；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "HS00",
+        "IF01",
+        "H03",
+        "H04"
+      ],
+      "id": "H05",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR02",
+      "qualification_receipt": "evidence/tasks/H05/H05-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "语用、语篇与交际模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H06/H06-FORMAL-01.json",
+      "deliverable": "听说读写译、技能与表现任务、标准化观测及评价；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "IF01"
+      ],
+      "id": "H06",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR02",
+      "qualification_receipt": "evidence/tasks/H06/H06-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "语言技能与表现任务模块专业深化"
+    },
+    {
+      "acceptance": "完整D2–D4范围账本、来源定位/资格、原文可追溯、未解析保留；正负例与语义校验；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/H07/H07-FORMAL-01.json",
+      "deliverable": "HSK版本/等级/范围、GF0025-2021与旧标准边界、能力映射；不等同先修或掌握；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "HSK01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "HS00",
+        "H01",
+        "IF01"
+      ],
+      "id": "H07",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "HR02",
+      "qualification_receipt": "evidence/tasks/H07/H07-QUALIFICATION-01.json",
+      "qualification_scope": "RESTRICTED_PARTIAL_PROFESSIONAL_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "规范、等级与课程映射模块专业深化"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/HR01/HR01-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "H01",
+        "H02",
+        "H03",
+        "H04"
+      ],
+      "id": "HR01",
+      "issue": 5,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "hsk",
+      "title": "汉语基础模块累计审核"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/HR02/HR02-FORMAL-01.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "H05",
+        "H06",
+        "H07"
+      ],
+      "id": "HR02",
+      "issue": 5,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H07"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "hsk",
+      "title": "交际、技能与标准累计审核"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P01/P01-FORMAL-04.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K13",
+        "IF01"
+      ],
+      "id": "P01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P01/P01-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "学习模式结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P02/P02-FORMAL-04.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "IF01"
+      ],
+      "id": "P02",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P02/P02-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "目标与学习准备结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P03/P03-FORMAL-04.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K12",
+        "IF01"
+      ],
+      "id": "P03",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P03/P03-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "学习活动单元结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P04/P04-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K06",
+        "K07",
+        "K11",
+        "K12",
+        "P01",
+        "P02",
+        "P03",
+        "IF01"
+      ],
+      "id": "P04",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P04/P04-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "学习流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P05/P05-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K02",
+        "K04",
+        "K05",
+        "K10",
+        "K11",
+        "P03",
+        "P04",
+        "IF01"
+      ],
+      "id": "P05",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P05/P05-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "练习与保持流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P06/P06-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K06",
+        "K09",
+        "K10",
+        "K12",
+        "P03",
+        "P04",
+        "IF01"
+      ],
+      "id": "P06",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR01",
+      "qualification_receipt": "evidence/tasks/P06/P06-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "观测与反馈流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P07/P07-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K08",
+        "K13",
+        "K16",
+        "K19",
+        "P02",
+        "P03",
+        "IF01"
+      ],
+      "id": "P07",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR02",
+      "qualification_receipt": "evidence/tasks/P07/P07-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "动机与激励流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P08/P08-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K09",
+        "K10",
+        "K11",
+        "K16",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "IF01"
+      ],
+      "id": "P08",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR02",
+      "qualification_receipt": "evidence/tasks/P08/P08-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "自适应调节流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P09/P09-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K04",
+        "K07",
+        "K09",
+        "K17",
+        "P04",
+        "P06",
+        "IF01"
+      ],
+      "id": "P09",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR02",
+      "qualification_receipt": "evidence/tasks/P09/P09-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "评价与迁移流程结构化模板"
+    },
+    {
+      "acceptance": "声明式、可执行契约；未知/替代/停止、预算与恢复、证据独立；不将模板执行等同教育效果；逐D3状态/理由、源定位/命题/条件/反例/案例/验证链，四视角按适用性；数值模型独立oracle，未知HOLD；仅CANDIDATE_READY，不等同独立资格或发布；角色/守卫/预算/停止/恢复/幂等及竞争解释负例；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/P10/P10-FORMAL-03.json",
+      "deliverable": "可复用模式/活动/流程或策略、条件、角色、证据、状态转移、输入输出及案例；canonical结构化输入、D3/D4覆盖账本、精确消费引用与独立资格收据待审；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "G01",
+        "DB01",
+        "K08",
+        "K11",
+        "K15",
+        "K16",
+        "K17",
+        "K19",
+        "P08",
+        "P09",
+        "IF01"
+      ],
+      "id": "P10",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_gate": "PR02",
+      "qualification_receipt": "evidence/tasks/P10/P10-QUALIFICATION-02.json",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "process",
+      "title": "连贯学习与治理结构化模板"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/PR01/PR01-FORMAL-02.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "id": "PR01",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P06"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "process",
+      "title": "模式与流程模块累计审核"
+    },
+    {
+      "acceptance": "逐模块exact SHA与内容身份，P0/P1关闭、P2明确处置；可审候选依赖但仅局部资格，G03验闭包；输入变化使受影响资格/消费/验证收据STALE，须重新绑定及有限复核",
+      "current_receipt": "evidence/tasks/PR02/PR02-FORMAL-02.json",
+      "deliverable": "批次内每模块独立资格收据（内容hash/消费tuple/证据/裁决），不是整批自动资格",
+      "depends_on": [
+        "P07",
+        "P08",
+        "P09",
+        "P10"
+      ],
+      "id": "PR02",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "QUALIFICATION_RECEIPTS",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P10"
+        }
+      ],
+      "status": "QUALIFICATION_RECEIPTS",
+      "stream": "process",
+      "title": "激励、调节与长期过程累计审核"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F01/F01-FORMAL-01.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K03",
+        "K04",
+        "K07",
+        "K09",
+        "P02",
+        "P09",
+        "H06",
+        "H07",
+        "IF01"
+      ],
+      "id": "F01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "目标与能力组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F02/F02-FORMAL-01.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K03",
+        "K04",
+        "K07",
+        "K12",
+        "P03",
+        "P04",
+        "H03",
+        "IF01",
+        "H04",
+        "H05",
+        "H06",
+        "H07"
+      ],
+      "id": "F02",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H07"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "对象与粒度组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F03/F03-FORMAL-02.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K06",
+        "K12",
+        "K15",
+        "K16",
+        "K19",
+        "P03",
+        "IF01",
+        "P04"
+      ],
+      "id": "F03",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "资源与表达组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F04/F04-FORMAL-02.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K04",
+        "K05",
+        "K06",
+        "K08",
+        "K12",
+        "K13",
+        "K15",
+        "P03",
+        "P06",
+        "IF01"
+      ],
+      "id": "F04",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K12"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "学习交互组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F05/F05-FORMAL-02.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K02",
+        "K03",
+        "K04",
+        "K08",
+        "K09",
+        "K10",
+        "K16",
+        "K18",
+        "P08",
+        "IF01",
+        "P10"
+      ],
+      "id": "F05",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K18"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P10"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "学习者状态组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F06/F06-FORMAL-01.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K02",
+        "K03",
+        "K04",
+        "K06",
+        "K09",
+        "K10",
+        "K11",
+        "K16",
+        "P06",
+        "P08",
+        "H06",
+        "IF01"
+      ],
+      "id": "F06",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K11"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "障碍与补救组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F07/F07-FORMAL-02.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K06",
+        "K13",
+        "K15",
+        "K16",
+        "K19",
+        "P10",
+        "IF01"
+      ],
+      "id": "F07",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K13"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K16"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "环境与角色组合契约与实例"
+    },
+    {
+      "acceptance": "不复制K/H/P知识；对应CQ及LC验收；可追溯且有拒绝/未知语义；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/F08/F08-FORMAL-01.json",
+      "deliverable": "F覆盖索引、唯一主责引用、跨域绑定、具体输入/输出和正负例；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "DB01",
+        "K04",
+        "K06",
+        "K07",
+        "K09",
+        "K14",
+        "K17",
+        "P05",
+        "P09",
+        "H06",
+        "IF01"
+      ],
+      "id": "F08",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K14"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "迁移与实践组合契约与实例"
+    },
+    {
+      "acceptance": "个体观测不直接写正式库；证据/权限/版本隔离；实验效果不虚报；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/E01/E01-FORMAL-02.json",
+      "deliverable": "评价协议、版本、候选修订、审核与发布/回退契约；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "K09",
+        "K15",
+        "K17",
+        "K19",
+        "P10",
+        "IF01"
+      ],
+      "id": "E01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K09"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K15"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K17"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "外部改进闭环"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付；HSK不同任务类型/构念/条件分离，第二学科正向见证延期，保留类型与路由隔离",
+      "current_receipt": "evidence/tasks/A01/A01-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F01",
+        "F02",
+        "IF01"
+      ],
+      "id": "A01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "目标→构念→知识组件贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付；HSK不同任务类型/构念/条件分离，第二学科正向见证延期，保留类型与路由隔离",
+      "current_receipt": "evidence/tasks/A02/A02-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F02",
+        "F03",
+        "F04",
+        "IF01",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "id": "A02",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H06"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "知识→任务→观测贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/A03/A03-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F05",
+        "F06",
+        "IF01"
+      ],
+      "id": "A03",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "观测→诊断→状态贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/A04/A04-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F05",
+        "F06",
+        "P08",
+        "IF01"
+      ],
+      "id": "A04",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "状态→策略→规划贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付；HSK不同任务类型/构念/条件分离，第二学科正向见证延期，保留类型与路由隔离",
+      "current_receipt": "evidence/tasks/A05/A05-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F01",
+        "F08",
+        "IF01"
+      ],
+      "id": "A05",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "教学→表现→保持/迁移贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/A06/A06-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F03",
+        "F04",
+        "K19",
+        "IF01",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "id": "A06",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "K19"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H05"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "内容生成→核查→交付贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/A07/A07-FORMAL-02.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F05",
+        "F07",
+        "IF01"
+      ],
+      "id": "A07",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_CANDIDATE_SCOPE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "环境/发展/差异→支持贯通组合"
+    },
+    {
+      "acceptance": "真正跨域推导/决策而非仅链接；与CQ/LC一致，按需路由；通过owner/type/version/条件校验，竞争/未知/拒绝及独立预期；不得以链接覆盖代替执行；结构化记录可直接校验及映射导入，不以数据库文件作为交付",
+      "current_receipt": "evidence/tasks/A08/A08-FORMAL-01.json",
+      "deliverable": "绑定输入、专业规则、可判定输出、替代方案、失败案例、证据链；canonical输入、逐项CQ/LC证据及消费版本；可人工阅读/审阅的UTF-8权威文本（Markdown解释与结构化JSON/JSONL记录，不重复事实）",
+      "depends_on": [
+        "F08",
+        "E01",
+        "IF01"
+      ],
+      "id": "A08",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_FINITE_COMPOSITION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "E01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "composition",
+      "title": "证据→模型/政策→实证评价贯通组合"
+    },
+    {
+      "acceptance": "全部计划专业模块的局部资格与确切内容hash匹配；依赖消耗tuple逐层核验、STALE拒绝；F/A/E组合独立审查；所有P0/P1关闭、P2处置；形成不可变获准内容清单；V01/DB03当前收据、逐CQ夹具及oracle身份齐全，缺失或STALE不得接受；须绑定经独立注册的HSK范围合同、当前受影响收据及逐项显式延期，不改变原门禁",
+      "deliverable": "逐模块资格收据与完整消费闭包、D3/D4和CQ覆盖账本、跨域一致性裁决及L1内容manifest",
+      "depends_on": [
+        "KR01",
+        "KR02",
+        "KR03",
+        "KR04",
+        "KR05",
+        "HR01",
+        "HR02",
+        "PR01",
+        "PR02",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "E01",
+        "IF01",
+        "HS00",
+        "V01",
+        "DB03"
+      ],
+      "id": "G03",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "GATE_ACCEPTED",
+      "requirements": [
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "KR01"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "KR02"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "KR03"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "KR04"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "KR05"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "HR01"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "HR02"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "PR01"
+        },
+        {
+          "receipt": "QUALIFICATION_RECEIPTS",
+          "task_id": "PR02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "E01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HS00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "V01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB03"
+        }
+      ],
+      "status": "READY",
+      "stream": "gate",
+      "title": "跨域一致性与L1冻结"
+    },
+    {
+      "acceptance": "校验所有文本/typed引用/权利/版本及独立schema；实际内存导入及语义对账、正负例、按需路由、类型关联计数；无默认SQLite文件或数据库发布包；文本包中断/回退、未实测物理跨库义务HOLD；当前HSK/通用包精确闭包，不支持学科在导入前拒绝，无关包零打开；保留通用扩展及负例",
+      "current_receipt": "evidence/tasks/DB03/DB03-FORMAL-03.json",
+      "deliverable": "全视图结构化文本包校验/清单、声明式流程验证器、可选SQLite导入器及映射、文本激活/恢复工具",
+      "depends_on": [
+        "DB02",
+        "HSK01",
+        "P04",
+        "IF01"
+      ],
+      "id": "DB03",
+      "issue": 4,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED_TECHNICAL_CANDIDATE_ONLY",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "HSK01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "database",
+      "title": "文本知识包编排与导入/流程验证工具"
+    },
+    {
+      "acceptance": "候选文本tuple固定，当前具体学科仅HSK；逐CQ/LC适用正负例、显式延期及独立oracle，第二学科正向见证延期；逐项预期/实际/负例/未运行理由，内存SQLite导入可用，影响变更重验；不替代V02",
+      "current_receipt": "evidence/tasks/V01/V01-FORMAL-01.json",
+      "deliverable": "完整候选文本夹具LC01–12/CQ01–26、A01–08绑定、独立oracle与实际运行记录",
+      "depends_on": [
+        "DB03",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "E01",
+        "P10",
+        "H07",
+        "V00",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "id": "V01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "INDEPENDENTLY_ACCEPTED_RESTRICTED_TEXT_VALIDATION_CANDIDATE",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "F08"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "E01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "P10"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "H07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "V00"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A04"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A05"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A06"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A07"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "A08"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "validation",
+      "title": "全生命周期文本贯通切片"
+    },
+    {
+      "acceptance": "V01候选收据与最终冻结tuple对齐或有限重验；无陈旧引用；独立exact SHA，预期不反向修改；不要求SQLite文件；须绑定经独立注册的HSK范围合同、当前受影响收据及逐项显式延期，不改变原门禁",
+      "deliverable": "冻结文本schema/目录/manifest、SQLite映射及导入接口、G03获准文本清单、CQ/LC夹具与独立oracle",
+      "depends_on": [
+        "G03",
+        "DB03",
+        "V01"
+      ],
+      "id": "G04",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "GATE_ACCEPTED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB03"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "V01"
+        }
+      ],
+      "status": "PLANNED",
+      "stream": "gate",
+      "title": "L2文本格式、导入与过程契约冻结"
+    },
+    {
+      "acceptance": "实际内存SQLite导入全视图及字段/关系对账、查询计划和适用CQ/LC正负例；文本manifest回退与公私边界；不适用/实证或物理库测试HOLD有明确裁决，不冒充PASS；不发布或生成持久SQLite文件；须绑定经独立注册的HSK范围合同、当前受影响收据及逐项显式延期，不改变原门禁",
+      "deliverable": "按G03/G04精确获准文本生成版本化可读包、schema、导入工具、manifest；逐CQ/LC实际执行结果、文本/代码/schema/oracle/env hash",
+      "depends_on": [
+        "G04"
+      ],
+      "id": "V02",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G04"
+        }
+      ],
+      "status": "PLANNED",
+      "stream": "validation",
+      "title": "最终文本知识包与真实导入验证"
+    },
+    {
+      "acceptance": "exact SHA、文本hash、冻结tuple及资格闭包有效；P0/P1闭合、P2处置；无SQLite二进制交付，物理数据库保证未实测不得声称成立；工程与实证分离；须绑定经独立注册的HSK范围合同、当前受影响收据及逐项显式延期，不改变原门禁",
+      "deliverable": "独立检查实际文本包/manifest/导入器与映射，复跑关键导入及CQ/LC测试、遗留裁决",
+      "depends_on": [
+        "V02"
+      ],
+      "id": "G05",
+      "issue": 6,
+      "kind": "review",
+      "output_receipt": "GATE_ACCEPTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "V02"
+        }
+      ],
+      "status": "PLANNED",
+      "stream": "gate",
+      "title": "最终文本知识包独立验收"
+    },
+    {
+      "acceptance": "批准文本bytes/hash、权限/权利、历史版本保留、文本包恢复验证；不激活候选/私有数据，不分发.sqlite/.db；#2–#6记录一致；须绑定经独立注册的HSK范围合同、当前受影响收据及逐项显式延期，不改变原门禁",
+      "deliverable": "仅G05批准且合法的可读文本包、schema、导入工具、manifest、验证报告、版本及回退说明",
+      "depends_on": [
+        "G05"
+      ],
+      "id": "REL01",
+      "issue": 2,
+      "kind": "release",
+      "output_receipt": "RELEASED",
+      "requirements": [
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G05"
+        }
+      ],
+      "status": "PLANNED",
+      "stream": "release",
+      "title": "人类可读知识包发布裁定"
+    },
+    {
+      "acceptance": "K/H/P/F/A/E共同引用，源→定位→命题→实体/关系→案例→验证的稳定ID、类型、条件、版本；错误类型/悬空引用/未知拒绝；非G04最终冻结",
+      "current_receipt": "evidence/tasks/IF01/IF01-FORMAL-01.json",
+      "deliverable": "版本化F/P/A共享对象/角色/目标/观测/状态/类型与结构化创作交换合同；候选样例与验证规则",
+      "depends_on": [
+        "S01",
+        "DB01",
+        "G01"
+      ],
+      "id": "IF01",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "S01"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB01"
+        },
+        {
+          "receipt": "GATE_ACCEPTED",
+          "task_id": "G01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "scope",
+      "title": "早期共同语义接口"
+    },
+    {
+      "acceptance": "先于H模块形成候选接口；原PDF/权利未知HOLD；H07最终标准映射仍须完整专业证据",
+      "current_receipt": "evidence/tasks/HS00/HS00-FORMAL-01.json",
+      "deliverable": "版本、来源记录身份、级别原串/合并级别、源页序号、字符与词汇源记录区别、字段解析边界",
+      "depends_on": [
+        "S01",
+        "SRC01"
+      ],
+      "id": "HS00",
+      "issue": 5,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "qualification_scope": "RESTRICTED",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "S01"
+        },
+        {
+          "receipt": "PRESERVATION_VERIFIED",
+          "task_id": "SRC01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "hsk",
+      "title": "HSK标准与来源记录早期接口"
+    },
+    {
+      "acceptance": "只验证有限文本和导入契约；不生成持久SQLite，不替代V01/V02；不晋升专业知识",
+      "current_receipt": "evidence/tasks/V00/V00-FORMAL-01.json",
+      "deliverable": "原创/合成可读夹具、接口、内存SQLite导入/流程原型、预期与失败记录",
+      "depends_on": [
+        "DB02",
+        "IF01"
+      ],
+      "id": "V00",
+      "issue": 6,
+      "kind": "implementation",
+      "output_receipt": "CANDIDATE_READY",
+      "requirements": [
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "DB02"
+        },
+        {
+          "receipt": "CANDIDATE_READY",
+          "task_id": "IF01"
+        }
+      ],
+      "status": "CANDIDATE_READY",
+      "stream": "validation",
+      "title": "有限文本原型与导入可行性"
+    }
+  ],
+  "topological_waves": [
+    [
+      "S01",
+      "DB01",
+      "SRC01"
+    ],
+    [
+      "G01",
+      "DB02",
+      "HS00"
+    ],
+    [
+      "IF01"
+    ],
+    [
+      "HSK01",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K08",
+      "K09",
+      "K13",
+      "K17",
+      "V00"
+    ],
+    [
+      "K05",
+      "K06",
+      "K07",
+      "K10",
+      "K16",
+      "K18",
+      "K19",
+      "KR01",
+      "H01",
+      "H02",
+      "H03",
+      "H04"
+    ],
+    [
+      "K11",
+      "K12",
+      "K14",
+      "K15",
+      "KR02",
+      "KR05",
+      "H05",
+      "HR01",
+      "P01"
+    ],
+    [
+      "KR03",
+      "KR04",
+      "H06",
+      "P02",
+      "P03"
+    ],
+    [
+      "H07",
+      "P04",
+      "P07"
+    ],
+    [
+      "HR02",
+      "P05",
+      "P06",
+      "F02",
+      "F03",
+      "DB03"
+    ],
+    [
+      "P08",
+      "P09",
+      "PR01",
+      "F04"
+    ],
+    [
+      "P10",
+      "F01",
+      "F06",
+      "F08",
+      "A02",
+      "A06"
+    ],
+    [
+      "PR02",
+      "F05",
+      "F07",
+      "E01",
+      "A01",
+      "A05"
+    ],
+    [
+      "A03",
+      "A04",
+      "A07",
+      "A08"
+    ],
+    [
+      "V01"
+    ],
+    [
+      "G03"
+    ],
+    [
+      "G04"
+    ],
+    [
+      "V02"
+    ],
+    [
+      "G05"
+    ],
+    [
+      "REL01"
+    ]
+  ],
+  "version_issue": 2
+}
