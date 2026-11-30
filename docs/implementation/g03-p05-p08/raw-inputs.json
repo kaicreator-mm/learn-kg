@@ -1,0 +1,3669 @@
+{
+  "cases": [
+    {
+      "group": "P06_RAW",
+      "id": "ZH:ambiguous",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": null,
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": null,
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "1ab943ba8f229e479638725e556fd99637caa210050bca80aaa0f57c529ee352"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:instruction-check",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "ddae60fd718daf53eca5863753a8d6b473e3bf899a46b0469c2dc862689177d1"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:wrong-ret-answer",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "CONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "38778435a8aa65c2715edd23762503f6926d12581e3340ea73d36f1d2b98d1d3",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "38778435a8aa65c2715edd23762503f6926d12581e3340ea73d36f1d2b98d1d3"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "98ef9739d8129401bff939b86f6c25cf5debb5317e8d2dc4ecb4cc9d4487d8fd"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:assisted-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": true,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "12c910079bd4b4ce679c249d3356fcb01d6b5096cb1a422ba051ed181a0db802",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "12c910079bd4b4ce679c249d3356fcb01d6b5096cb1a422ba051ed181a0db802"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "af1dbe06e25b4f44597c1ae1b5183a2682c261c68b4558ce045551770c087f38"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:same-problem",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "4179f27fd97fa02d30d3bad11ba1bc91c45c2b0b85e39593a10ba40b91a70301",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "4179f27fd97fa02d30d3bad11ba1bc91c45c2b0b85e39593a10ba40b91a70301"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "8a0c65d4fd89293af6c29d5d07ac5d6cbb80584fbb93bd2b6f21f07bdb2322f3"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:generated-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": true,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "99dcf1a0e4997f928d3dbdd6fa192ee4e067e40a669e62bc1b37dd3d5bd6659c",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "99dcf1a0e4997f928d3dbdd6fa192ee4e067e40a669e62bc1b37dd3d5bd6659c"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "ee9f029c9d99d834235bcf8725e0a7239cc48097e8f1bce99000739890c8e1a0"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:missing-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": null,
+            "response_status": "MISSING",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "bde8bf14105eb0fe919da1a859007656353f597d384e442346e007c441716a1a",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "bde8bf14105eb0fe919da1a859007656353f597d384e442346e007c441716a1a"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "a0d6619dd53b60eee8a12c50e8a8d57f2c4de233572e567b3f90650f01f52764"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:stale-score",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S0",
+            "session": "FIXTURE-ZH",
+            "sha256": "d7e8da73d30decc3c16155c13ca47dd848121b45c3f295316d379a0f724dd190",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "d7e8da73d30decc3c16155c13ca47dd848121b45c3f295316d379a0f724dd190"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "16819376551b209b889907f4679e1302b4efd9fc242fc8713e3a140e9e91cfe2"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:tampered-event",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "7d23024155b5411a01e1df3e6bf93734fb76f3070dbf6960364db701c8f6ee6f"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:answer-exposure",
+      "input": {
+        "answer_exposed": true,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "60d3608e74605438664c569a5d83922937511dfad8eb6eb38a76f2716afb5813"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:budget",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 54,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "907693e1268a7c81012a6dc5243fd2c8f9fa2a9dd62e7d6b391abeead2e443b9"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "ZH:generated-discriminator",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-ZH",
+          "generated": true,
+          "hint_used": false,
+          "id": "NEW.ZH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_EXPLICIT_PROPOSITION",
+          "session": "FIXTURE-ZH"
+        },
+        "domain": "ZH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": {
+              "actual_hour": 10,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 10
+            },
+            "recorded_at": 1700000302,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-ZH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "domain": "ZH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.ZH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.OBS",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": {
+              "actual_hour": 11,
+              "prior_proposition": true,
+              "request_function_verified": true,
+              "requested_hour": 12
+            },
+            "recorded_at": 1700086702,
+            "response": "DISCONFIRM",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-ZH",
+            "sha256": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98",
+            "subject": "SYNTHETIC-ZH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.TASK",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "H06",
+              "package_id": "chinese",
+              "stable_id": "H06.CONFIRM.SKILL",
+              "version": "0.1.0-chinese-cumulative-candidate-2"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.ZH.INITIAL": "9d59b26cca32b83de0b2d2529d0dfa3437b29b01a0b91ebe61316265ea7b5155",
+          "NEW.ZH.RETEST": "9a29716c277dc46b8bc49002d6db4920a0383b32c932cf544bb2eda9b48aac98"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "690697563205ba3c37b1579474832209540640866b85fc2a53d0a741dce5173e"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:ambiguous",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": null,
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": null,
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "aa6d9d73dea9e3c56a569f530ca807dc2f355bf4c2baebcd9a9c4daf148d4708"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:instruction-check",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "cce22585df8eeb4a04abd99534245f6c82780288d0ae60fa0c1c78b0419b2003"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:wrong-ret-answer",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "GREATER",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "c3de8673913a8efeccc9c4b89d3f2df411e99bf365d70a36d7c1cd222f3d0366",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "c3de8673913a8efeccc9c4b89d3f2df411e99bf365d70a36d7c1cd222f3d0366"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "994da13969a068eb8cd0e4e1eafbfd77eff347ddef7cb88133b1945b97c9f8cb"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:assisted-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": true,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "725cf46680e733fd6e016edc929879564535cb6a73043a62bfbd10a62d9edd52",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "725cf46680e733fd6e016edc929879564535cb6a73043a62bfbd10a62d9edd52"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "a3e2c5b0e0d3712a8c252a229a4706362e2466a4e745880a5348ac80f68c1731"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:same-problem",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "91e5f535d5a9b8ba224789b02955bfe688b2ccd45f3045e15dc4b8987023d6ff",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "91e5f535d5a9b8ba224789b02955bfe688b2ccd45f3045e15dc4b8987023d6ff"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "1efce863c1387d55bf4682a2433fcbb99270ad677c52c33af4c3187e3bcabb57"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:generated-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": true,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "5b416c9d39e8bd58e967cef737125fe8c79f33b833adb4c767e381b7978549d4",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "5b416c9d39e8bd58e967cef737125fe8c79f33b833adb4c767e381b7978549d4"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "fb36921eb04dcd4043967a20ab65b0055b3b11fc0d45b7abbdc4eec5098238d6"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:missing-ret",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": null,
+            "response_status": "MISSING",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "14392f70c574d81a90b6590468a10c263c6c68775fafa436ae536a0c3370e67e",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "14392f70c574d81a90b6590468a10c263c6c68775fafa436ae536a0c3370e67e"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "c2c2780017cec313621297348262ead9d628b7749428d1978f302a509ae65173"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:stale-score",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S0",
+            "session": "FIXTURE-MATH",
+            "sha256": "e17a709bf614f3b9461ecc5a5bd8e92749fca9994917fcef6492a04cd6fe43ab",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "e17a709bf614f3b9461ecc5a5bd8e92749fca9994917fcef6492a04cd6fe43ab"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "6e44880085c6060895f12719d826adf03b9ec77704fe530fbe80eb1be7ac5964"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:tampered-event",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "a0e03ed97f27ea2fecba715cc4a55a2dbbd719d5a969889072e6cde13443bda5"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:answer-exposure",
+      "input": {
+        "answer_exposed": true,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "863e74df350f8ada5ca2c8d141c5ce0a90b0e2153dc70a7d34517f1fe6567694"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:budget",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 54,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": false,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "95f33f2b20f8e0f7fd3a6316ab5fafd74c903d0d93dfdd9cb3407c6a56a3e1fb"
+    },
+    {
+      "group": "P06_RAW",
+      "id": "MATH:generated-discriminator",
+      "input": {
+        "answer_exposed": false,
+        "budget_seconds": 60,
+        "choice": "CONTINUE",
+        "costs": {
+          "discriminator": 10,
+          "feedback": 10,
+          "initial": 15,
+          "retest": 20
+        },
+        "diagnostic_observation": {
+          "actor": "SYNTHETIC-MATH",
+          "generated": true,
+          "hint_used": false,
+          "id": "NEW.MATH.DIAG",
+          "kind": "STIPULATED_INSTRUCTION_CHECK",
+          "observed_at": 1700000301,
+          "prompt": "Identify the required response operation, not its answer.",
+          "response": "COMPARE_TWO_FRACTIONS",
+          "session": "FIXTURE-MATH"
+        },
+        "domain": "MATH",
+        "events": [
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.INITIAL",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700000300,
+            "phase": "IMMEDIATE",
+            "problem": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "recorded_at": 1700000302,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          },
+          {
+            "actor": "SYNTHETIC-MATH",
+            "clock": "FIXTURE-UTC",
+            "construct_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "domain": "MATH",
+            "family": "TRAINED_FIXTURE",
+            "generated": false,
+            "hint_used": false,
+            "id": "NEW.MATH.RETEST",
+            "observation_ref": {
+              "kind": "ObservationSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.OBS.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "observed_at": 1700086700,
+            "phase": "DELAYED",
+            "problem": [
+              2,
+              5,
+              1,
+              2
+            ],
+            "recorded_at": 1700086702,
+            "response": "LESS",
+            "response_status": "OBSERVED",
+            "scoring_version": "S1",
+            "session": "FIXTURE-MATH",
+            "sha256": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265",
+            "subject": "SYNTHETIC-MATH",
+            "task_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "task_version": "T1"
+          }
+        ],
+        "fact_bindings": [
+          {
+            "from_ref": {
+              "kind": "TaskSpec",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.TASK.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            },
+            "relation": "TASK_CONSTRUCT",
+            "to_ref": {
+              "kind": "SkillType",
+              "owner": "M01",
+              "package_id": "other-subject",
+              "stable_id": "M01.SKILL.COMPARE",
+              "version": "0.1.0-math-v01-candidate-1"
+            }
+          }
+        ],
+        "feedback_target": "RULE",
+        "fixture_authority": "SYNTHETIC_STIPULATED",
+        "goal_confirmed": true,
+        "hypotheses": [
+          "RULE",
+          "INSTRUCTION"
+        ],
+        "pins": {
+          "NEW.MATH.INITIAL": "af6114fc2c7b9be657d4b347ac2e59d8eaea4802970891206d755bf72d0fd1b6",
+          "NEW.MATH.RETEST": "714dbf438728faf86ebd9d28fde66a25a2570a940281f148c322c391c04e1265"
+        },
+        "real_authority": "UNBOUND"
+      },
+      "input_sha256": "39babbd309cfbf2dd39fcfee36d5aa74845c86bbb8706fbac996c352abc76a25"
+    }
+  ],
+  "prior_result": {
+    "path": "docs/implementation/v01-full-w145/execution/results.json",
+    "pointer": "/cases/18",
+    "sha256": "1395273df615cdcedce72d28e305aac94892da21ff6ed9f818e997ad3d44722a",
+    "value_sha256": "9e44a3078b02e06f9eb23408f4e4ac07e9b1f90c8fc2fc87415d25d3c2e462c5"
+  },
+  "source_fixture": {
+    "path": "docs/implementation/v01-full-w145/fixtures.json",
+    "pointer": "/cases/18",
+    "sha256": "b336fa15b77246bcc5b859493e8b51d24ac0c0c6bd1aabda974a170d7fda8227",
+    "value_sha256": "9ba5d5643760824722a4ea12c0657e242265955100afe89596d7f04c4da5b749"
+  },
+  "status": "INPUT_ONLY_NO_EXPECTED_OUTPUTS"
+}
