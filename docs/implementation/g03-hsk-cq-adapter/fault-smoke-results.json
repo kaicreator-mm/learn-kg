@@ -1,0 +1,75 @@
+{
+  "cases": [
+    {
+      "actual_status": "HOLD",
+      "closed": 0,
+      "id": "CQ09.common.missing_selection",
+      "observed": [],
+      "reason": "TRUSTED_PREFLIGHT"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 0,
+      "id": "CQ09.common.tampered_selection",
+      "observed": [],
+      "reason": "TRUSTED_PREFLIGHT"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 0,
+      "id": "CQ09.common.stale_receipt",
+      "observed": [],
+      "reason": "TRUSTED_PREFLIGHT"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 1,
+      "id": "25.CONFIRM.fault_MISSING_MANIFEST",
+      "observed": [],
+      "reason": "TRUSTED_IO_OR_VALIDATION_FAILURE"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 1,
+      "id": "25.CONFIRM.fault_WRONG_MANIFEST_DIGEST",
+      "observed": [],
+      "reason": "TRUSTED_IO_OR_VALIDATION_FAILURE"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 1,
+      "id": "25.CONFIRM.fault_LATE_SQL",
+      "observed": [
+        {
+          "connections": 18,
+          "phase": "SQL"
+        },
+        {
+          "actual_sql_authorizer": "DENY_SELECT"
+        },
+        {
+          "closed_connections": 18
+        }
+      ],
+      "reason": "TRUSTED_IO_OR_VALIDATION_FAILURE"
+    },
+    {
+      "actual_status": "HOLD",
+      "closed": 1,
+      "id": "25.CONFIRM.fault_LATE_BEFORE_COMMIT",
+      "observed": [
+        {
+          "connections": 18,
+          "phase": "BEFORE_RETURN"
+        },
+        {
+          "closed_connections": 18
+        }
+      ],
+      "reason": "TRUSTED_IO_OR_VALIDATION_FAILURE"
+    }
+  ],
+  "full_cq_lc": "NOT_GRANTED",
+  "matched": 7,
+  "status": "AUTHOR_REPRESENTATIVE_FAULT_SMOKE_NOT_INDEPENDENT"
+}
