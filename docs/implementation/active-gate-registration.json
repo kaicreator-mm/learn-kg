@@ -8,12 +8,11 @@
     "sha256": "8414b89a1676075002562998228d36266744ff787d62e4fe376780eabfdd02e5"
   },
   "controller": {
-    "path": "docs/implementation/final-gates/register.py",
-    "sha256": "56852e7813b0f9bee3c6cb306f9ac278582104cf7f5a61da659a0ca26850b67d"
+    "path": "docs/implementation/final-gates/successor.py",
+    "sha256": "0990fba3f258d401ee43f82e455c1ffdae443ef2fe8911b3d24691867b137570"
   },
-  "formal": "74/78",
+  "formal": "75/78",
   "future_gates": [
-    "G04",
     "V02",
     "G05",
     "REL01"
@@ -22,9 +21,17 @@
     "G03": {
       "path": "evidence/tasks/G03/G03-OWNER-A-FORMAL-01.json",
       "sha256": "8c11e06871efef5045ef81b5279295f89b167cb0c93ed6b29348ce979c358cc4"
+    },
+    "G04": {
+      "path": "evidence/tasks/G04/G04-OWNER-A-FORMAL-01.json",
+      "sha256": "04a72195015e9df8285f31511e44c97dbbc1992ad1183c4527fbe60eef9c7442"
     }
   },
-  "next": "G04",
+  "next": "V02",
+  "pre_g04_snapshot": {
+    "path": "docs/implementation/final-gates/registration-74.json",
+    "sha256": "f6ef5348b6d193c54428626e27c97476f95f4d9019efd5344ac1277074bb8ad3"
+  },
   "precedence": "Original active-registration.json remains exact historical 73-receipt module base; this gate-successor overlay is authoritative for current final gates. No fallback to historic gate state.",
   "product_runtime": "NOT_ACTIVATED",
   "release": "HOLD",
