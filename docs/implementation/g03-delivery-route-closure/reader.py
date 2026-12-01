@@ -73,9 +73,16 @@ class Reader:
   if op=='pair':return self.pair(q['consumer'],q['ref'])
   return hold('HOLD_UNSUPPORTED_OPERATION')
 def main():
- p=argparse.ArgumentParser();p.add_argument('--request',type=Path);a=p.parse_args();d=Reader()
+ p=argparse.ArgumentParser();p.add_argument('--request',type=Path);a=p.parse_args()
+ request=load(a.request) if a.request else None
+ if request is not None:
+  if request.get('subject')!='HSK':
+   print(json.dumps(hold('HOLD_UNSUPPORTED_SUBJECT'),sort_keys=True));return
+  if request.get('mode')!='RESTRICTED_RESEARCH':
+   print(json.dumps(hold('HOLD_APPROVAL_AUTHORITY_UNAVAILABLE'),sort_keys=True));return
+ d=Reader()
  try:
-  if a.request:print(json.dumps(d.dispatch(load(a.request)),ensure_ascii=False,sort_keys=True));return
+  if request is not None:print(json.dumps(d.dispatch(request),ensure_ascii=False,sort_keys=True));return
   records=[d.record(x['ref']) for x in d.records.values()]
   tasks=[d.task(x['ref']) for x in d.offers.values()]
   refs=[d.reference(x['ref']) for x in d.references.values()]
