@@ -1,0 +1,101 @@
+{
+  "actual_reference_counts": {
+    "references/common.jsonl": 751,
+    "references/hsk-source-linked.jsonl": 32,
+    "references/process.jsonl": 511,
+    "references/retained-core-methods.jsonl": 146
+  },
+  "actual_sql": {
+    "actual_foreign_preimport": "REFUSED_ZERO_IMPORT",
+    "actual_pair": {
+      "canonical_sha256": "d3b63a798321b99beabb114f3201beeeea86531ee7e005dcdb90db558206a7a6",
+      "claim": {
+        "kind": "Claim",
+        "owner": "H03",
+        "package_id": "chinese",
+        "stable_id": "H03.01.01.R1.C01",
+        "version": "0.1.0-chinese-cumulative-candidate-2"
+      },
+      "consumer": {
+        "kind": "CompositionSpec",
+        "owner": "A01",
+        "package_id": "learning-process",
+        "stable_id": "A01.COMPOSITION",
+        "version": "0.1.0-process-candidate-4"
+      },
+      "scope": "EXACT_PRIOR_RESTRICTED_REFERENCE_ONLY"
+    },
+    "actual_task": {
+      "kind": "TaskSpec",
+      "owner": "H06",
+      "package_id": "chinese",
+      "stable_id": "H06.CORE.G01.CLOZE",
+      "version": "0.1.0-hsk-core-semantics-candidate-3"
+    },
+    "approved_refused": true,
+    "closed": 2,
+    "execute_refused": true,
+    "field_total": 6477,
+    "packages": [
+      {
+        "fields": 6298,
+        "local_refs": 1475,
+        "package": [
+          "chinese",
+          "0.1.0-hsk-core-semantics-candidate-3"
+        ],
+        "query_plan": [
+          "SEARCH local_registry USING INDEX sqlite_autoindex_local_registry_1 (package_id=? AND version=? AND stable_id=?)"
+        ],
+        "records": 533,
+        "records_sha256": "ee2218f13bfd50c1e640b6e9112cf93a36b56e6e37daea34b75b242eea79d483",
+        "reference_plan": [
+          "SEARCH typed_refs USING INDEX refs_target (target_package=? AND target_version=? AND target_id=?)"
+        ],
+        "refs_sha256": "16852f2ba10aa237fe31047079168488a2ff53c092a5ad8c8e2016315af70494",
+        "typed_refs": 1475
+      },
+      {
+        "fields": 179,
+        "local_refs": 37,
+        "package": [
+          "learning-process",
+          "0.1.0-f05-s2-candidate-1"
+        ],
+        "query_plan": [
+          "SEARCH local_registry USING INDEX sqlite_autoindex_local_registry_1 (package_id=? AND version=? AND stable_id=?)"
+        ],
+        "records": 14,
+        "records_sha256": "86b3727640ac940bee26be6a2e51aac4131cad1993609bf0f2f7ceaf116a23e4",
+        "reference_plan": [
+          "SEARCH typed_refs USING INDEX refs_target (target_package=? AND target_version=? AND target_id=?)"
+        ],
+        "refs_sha256": "68b717c7eeb9b3713ead33c87b2e9d37eaadcd8f82a4f24de20aa9dde6208b95",
+        "typed_refs": 46
+      }
+    ],
+    "python": "3.12.3",
+    "record_total": 547,
+    "ref_total": 1521,
+    "reference_status": "LOCAL_NONEXECUTABLE_REFERENCE_ONLY",
+    "sqlite": "3.45.1"
+  },
+  "archive_bytes": 637297,
+  "archive_files": 39,
+  "archive_reproducible": true,
+  "archive_sha256": "b7b53194974de6ad125b088ebe8bd166e9530c1efa4b1f4ac14f462b2857868e",
+  "formal": "74/78",
+  "g04_contract_sha256": "38c4370be2fc2a684a9c963fae6d844fbea849f9c5c36aff0834df4db87be563",
+  "historical_cq_lc": "REUSE_EXACT_G03_SCOPED_EVIDENCE_ONLY; NO_FULL_CQ_LC_PASS",
+  "immutable_scope_sha256": "64d0fb4ac6134252e1346d57d00c2132bb63068d28dd0e1ea8d972e876e95de6",
+  "physical_database": "NOT_TESTED_NOT_CLAIMED",
+  "release": "HOLD",
+  "rights": "LOCAL_ONLY_NOT_PUBLIC",
+  "rollback": {
+    "active_unchanged_on_failed_selection": true,
+    "corrupt_candidate_refused": true,
+    "restored_exact_known_scope": true,
+    "scope": "ISOLATED_TEXT_MANIFEST_RECOVERY_NOT_PRODUCTION_RELEASE_ROLLBACK"
+  },
+  "status": "ACTUAL_V02_PREFLIGHT_NOT_FORMAL_V02_RECEIPT"
+}
