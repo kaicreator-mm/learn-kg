@@ -1,0 +1,32 @@
+{
+  "base_dag": {
+    "path": "docs/implementation/g03-hsk-registration-delta/successor-task-dag.json",
+    "sha256": "2e5bfbcb2b297965fefe216a1a09a0e4505f1c96bf8a118301dd093cb6b5a056"
+  },
+  "base_registration": {
+    "path": "docs/implementation/active-registration.json",
+    "sha256": "8414b89a1676075002562998228d36266744ff787d62e4fe376780eabfdd02e5"
+  },
+  "controller": {
+    "path": "docs/implementation/final-gates/register.py",
+    "sha256": "56852e7813b0f9bee3c6cb306f9ac278582104cf7f5a61da659a0ca26850b67d"
+  },
+  "formal": "74/78",
+  "future_gates": [
+    "G04",
+    "V02",
+    "G05",
+    "REL01"
+  ],
+  "gate_receipts": {
+    "G03": {
+      "path": "evidence/tasks/G03/G03-OWNER-A-FORMAL-01.json",
+      "sha256": "8c11e06871efef5045ef81b5279295f89b167cb0c93ed6b29348ce979c358cc4"
+    }
+  },
+  "next": "G04",
+  "precedence": "Original active-registration.json remains exact historical 73-receipt module base; this gate-successor overlay is authoritative for current final gates. No fallback to historic gate state.",
+  "product_runtime": "NOT_ACTIVATED",
+  "release": "HOLD",
+  "status": "ACTIVE_GATE_SUCCESSOR_REGISTRATION"
+}

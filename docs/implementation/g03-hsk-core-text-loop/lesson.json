@@ -1,0 +1,137 @@
+{
+  "id": "HSK.CONFIRM.TIME.V1",
+  "subject": "HSK",
+  "status": "ORIGINAL_TEXT_CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "level": "UNKNOWN",
+  "rights": "PROJECT_AUTHORED_NO_THIRD_PARTY_MATERIAL_PUBLICATION_NOT_GRANTED",
+  "goal": "CONFIRMATION",
+  "construct": "H06.CONFIRM.SKILL",
+  "task": "H06.CONFIRM.TASK",
+  "observation": "H06.CONFIRM.OBS",
+  "task_version": "T1",
+  "scoring_version": "S1",
+  "modality": "TEXT",
+  "lexicon": [
+    {
+      "word": "明天",
+      "pinyin": "míngtiān",
+      "sense": "今天之后的下一天",
+      "characters": [
+        "明",
+        "天"
+      ]
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "sense": "本课时间表达中的整点单位",
+      "characters": [
+        "点"
+      ]
+    },
+    {
+      "word": "见",
+      "pinyin": "jiàn",
+      "sense": "在约定地点会面",
+      "characters": [
+        "见"
+      ]
+    },
+    {
+      "word": "对",
+      "pinyin": "duì",
+      "sense": "确认语境中表示相符、正确",
+      "characters": [
+        "对"
+      ]
+    },
+    {
+      "word": "吗",
+      "pinyin": "ma",
+      "sense": "本构式的是非问句语气词",
+      "characters": [
+        "吗"
+      ]
+    },
+    {
+      "word": "不是",
+      "pinyin": "bú shì",
+      "sense": "否认或纠正先前陈述的表达",
+      "characters": [
+        "不",
+        "是"
+      ],
+      "reading_note": "此处为不在四声是前的常见语流读法，不是单字本调。"
+    },
+    {
+      "word": "改",
+      "pinyin": "gǎi",
+      "sense": "本课情境中改变原预约安排",
+      "characters": [
+        "改"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "CONFIRM",
+      "template": "明天{时间}见，对吗？",
+      "scope": "只用于给定预约事实的确认问句；不能据此判定一般句法、口语能力或标准等级。"
+    },
+    {
+      "id": "CORRECT",
+      "template": "不是，改成{时间}见。",
+      "scope": "给定实际预约时间与提问不同的有限纠正回应；其他合理表达本例不自动评分。"
+    }
+  ],
+  "feedback": "先核对实际安排中的时间，再判断提问是否与安排相符；相符可确认，不符要纠正。不确定时先询问。",
+  "items": [
+    {
+      "id": "INIT",
+      "family": "DIRECT_TIME",
+      "phase": "INITIAL",
+      "actual": 8,
+      "requested": 9,
+      "context": "图书馆",
+      "cost": 6
+    },
+    {
+      "id": "CHECK",
+      "family": "DIRECT_TIME",
+      "phase": "DISCRIMINATOR",
+      "actual": 10,
+      "requested": 10,
+      "context": "教室",
+      "cost": 4
+    },
+    {
+      "id": "RETEST",
+      "family": "DIRECT_TIME",
+      "phase": "IMMEDIATE",
+      "actual": 7,
+      "requested": 9,
+      "context": "学校",
+      "cost": 6
+    },
+    {
+      "id": "DELAY",
+      "family": "DIRECT_TIME",
+      "phase": "DELAYED",
+      "actual": 9,
+      "requested": 9,
+      "context": "咖啡店",
+      "cost": 6
+    },
+    {
+      "id": "NOVEL",
+      "family": "SCHEDULE_RECORDS",
+      "phase": "TRANSFER",
+      "actual": 6,
+      "requested": 8,
+      "context": "车站",
+      "distractor": 8,
+      "cost": 6
+    }
+  ],
+  "scope": "原创有限文字任务；非官方HSK词表、等级、听说、广义语言能力或学习效果。"
+}
