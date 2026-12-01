@@ -1,0 +1,24 @@
+{
+  "status": "PREPARED_NOT_EXECUTED_HUMAN_OR_ACOUSTIC_WITNESS_REQUIRED",
+  "subject": "HSK",
+  "inherited_reviews": [7293163352, 7297354494],
+  "source_manifest_sha256": "b69915bcaba448c5df71c0d7c37a9084ceb29f9f2db2170780e6d0333f8a8197",
+  "audio_transport_contract_sha256": "0edbce78bbbcad552fbd26a9416bc46a8e0ccdd1195efe548d86b678c39878cf",
+  "reference_paths": [
+    {"path": "docs/implementation/g03-hsk-core-text-loop/audio-reference/mai3.ogg", "sha256": "6dc2c909aee683407e02670c0b4501fa98498f2937a80b2563a16cfb846b7427"},
+    {"path": "docs/implementation/g03-hsk-core-text-loop/audio-reference/mai4.ogg", "sha256": "0a26c57a310f8b4c34ba9a3a280dd71e849bd09b365cc0fa19bbf3f9dcc0f8b3"}
+  ],
+  "hearing": {
+    "task": "Independently listen to both exact licensed audio clips and identify spoken Mandarin syllable, perceived lexical tone and intended 买/卖 meaning, or UNKNOWN. Do not rely on file names, source labels, metadata or waveform-only inference.",
+    "presentation": "A controller not doing the listening assigns opaque randomized trial IDs and delivers the original audio bytes without revealing the mapping. Seal that mapping before observations. Reviewer must have actual audio access; otherwise retain HOLD_NOT_HEARD.",
+    "required_evidence": ["exact media byte digest associated with opaque trial", "actual playback or audio-capable access", "pre-unblind recorded independent perception and uncertainty", "mapping and source label comparison after observations", "scope only two reference clips, not human learner proficiency"],
+    "rubric": "Record perceived syllable and tone separately from semantic word choice. If ambiguous, retain UNKNOWN; do not force binary success. Match to declared source only after independent observations. No general Mandarin phonetic accuracy claim."
+  },
+  "speaking": {
+    "task": "With explicit voluntary consent, record new utterances in two simple contextual situations: a customer obtaining a book and a seller offering a book. Ask the participant to say a short Mandarin sentence for each; do not supply the answer text or replay the reference during the response.",
+    "required_evidence": ["explicit permitted research role and purpose, ability to decline or exit, and consent for any recording", "actual microphone capture and device access checked", "new response bytes and SHA256, distinct from both references and from each other", "separate presentation/response/observation identity and rubric version", "independent Mandarin listener judges understandable intended meaning and target word/contrast, with uncertain or missing observations left UNKNOWN"],
+    "rubric": "Per response report intelligibility, meaning consistency with assigned situation and target lexical tone as separate observations. Permit a meaningful paraphrase without target word for meaning only; do not score target tone when absent. Do not infer overall speaking proficiency, mastery or learning effect. No publication of recorded voice without specific permission."
+  },
+  "blocking_rule": "No actual playback/hearing, new speech recording, reviewer acoustic capability, device or consent evidence is supplied by this preparation. Existing fixture transport does not satisfy these positives. If the intended version excludes mandatory actual human/audio positives, obtain explicit owner scope disposition preserving original denominators and HOLD; do not silently waive them.",
+  "release": "HOLD"
+}
