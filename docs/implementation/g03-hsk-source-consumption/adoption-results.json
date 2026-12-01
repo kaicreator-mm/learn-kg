@@ -1,0 +1,104 @@
+{
+  "active_selection": "UNCHANGED",
+  "actual_representative": {
+    "event": {
+      "binding_sha256": "48f9f46050eb02da39fbb4815fa7ba7e1aa48e0b27efec7cca8e11f1f0eb1384",
+      "construct": {
+        "kind": "SkillType",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.SKILL",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "observation": {
+        "kind": "ObservationSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.OBS",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "projection_sha256": "1d28c9cf3049fe1344e7e20e12f1c9099a0a49520dd9e5bf4b89bc1f0f9ed0ef",
+      "response": "不对",
+      "scoring_version": "S1",
+      "task": {
+        "kind": "TaskSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.TASK.RETEST",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "task_version": "T1"
+    },
+    "received": {
+      "actor": "SCRIPTED_SYNTHETIC_ENDPOINT",
+      "id": "RETEST",
+      "received_sha256": "1d28c9cf3049fe1344e7e20e12f1c9099a0a49520dd9e5bf4b89bc1f0f9ed0ef",
+      "response": "不对"
+    },
+    "score": {
+      "binding_sha256": "48f9f46050eb02da39fbb4815fa7ba7e1aa48e0b27efec7cca8e11f1f0eb1384",
+      "local_construct": {
+        "kind": "SkillType",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.SKILL",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "local_observation": {
+        "kind": "ObservationSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.OBS",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "local_task": {
+        "kind": "TaskSpec",
+        "owner": "H06",
+        "package_id": "chinese",
+        "stable_id": "H06.TEXT.TASK.RETEST",
+        "version": "0.1.0-confirmation-text-candidate-1"
+      },
+      "mastery": "UNKNOWN",
+      "parent_rule": "P06_FINITE_BINARY_ONLY",
+      "score": 1
+    },
+    "stdout_sha256": "ecaa08e6d8bf7045c947952c0401dc345bf7d6212a4657a2c5dd4b1cce6de834"
+  },
+  "approved_rows": {
+    "CHECK": "ddf1481fc990a463862b1b35884a36eecf340c0c4ac1cc977befcd3cb5e3675c",
+    "DELAY": "bf423d23e7d4b650e4d7d474ab99c01199d72f91f507de801caeaca33a2c093d",
+    "INIT": "9dcc9399402bc06af7d1f6d9ff1dbd8890ddacca16408cb617e6ae511c6c832f",
+    "NOVEL": "d9cb63cb0de1a07e32da65211e288e317f64798a3ddf2fa98bb8bd9f3c645442",
+    "RETEST": "48f9f46050eb02da39fbb4815fa7ba7e1aa48e0b27efec7cca8e11f1f0eb1384"
+  },
+  "binding_manifest_sha256": "803f795025cfd61228c81eb99d6c533f4c3eb01f21118d527041161d3d07fccd",
+  "independent_review": 7297354494,
+  "negative": [
+    {
+      "case": "missing",
+      "reason": "MISSING_OR_UNAPPROVED_BINDING_MANIFEST",
+      "result": "REFUSED"
+    },
+    {
+      "case": "stale",
+      "reason": "MISSING_OR_UNAPPROVED_BINDING_MANIFEST",
+      "result": "REFUSED"
+    }
+  ],
+  "provenance_pins": {
+    "docs/implementation/db01/canonical.schema.json": "909a5c5e2bac142eddd9375d584b7ad07c716dc03b475a5f2942ce77354cc4cd",
+    "docs/implementation/db01/mapping-contract.json": "f249a50282ae762c43b41fbceb057ece7f3c528a597e2f46a9e7d206769ae62a",
+    "docs/implementation/g03-hsk-core-text-loop/capture.py": "cb1892a0cd83c3ba5d4f3bd2485e86749c69d3cb907e7bf18c110b0fe6e4539c",
+    "docs/implementation/g03-hsk-core-text-loop/results.json": "f2db8b1c6da3d70171b8584256435dfd4e54bf7b1b6a863290b33297fd0c06b6",
+    "docs/implementation/g03-hsk-local-binding/binding.py": "f1fa97317fa03166ba4debc25807d42ebd45807d6f740ee8ba82277b756f3219",
+    "docs/implementation/if01/interface-contract.json": "2fe5d0e90f83ac81848dbbc43151a844ac15b62a2f7eff87559a7c18ad376131",
+    "docs/implementation/process-cumulative/semantic_checks.py": "a3644c39b28a24446d99f8ee38b6a67eff3041f338e1e9218bfc4d09ced16e99",
+    "knowledge/v0.1.0/chinese-confirmation-text-v01/chinese.manifest.json": "cbc0cb9074add99a062eefa54d3a790abf0e3ac7a25010bdfe770b4843677847",
+    "knowledge/v0.1.0/chinese-cumulative-r2/H06.jsonl": "452c1ba5366083f8ba0312aca65fd77fc478405f9a90d0aec1c07b8cc4c67e89",
+    "tools/knowledge_import/importer.py": "3375388b3e3eef3b7ede1c25ac25a85851a4d1ef9644fe959331d4c7fe1f9110"
+  },
+  "real_learner": "NONE",
+  "release": "HOLD",
+  "review_body_sha256": "52973a51ab2e5c44b18870e5f237ca7f11cd27cf6c89342d710ba19f4fa4a380",
+  "status": "ADOPTED_EXACT_PINNED_RESEARCH_BINDINGS_ONLY"
+}
