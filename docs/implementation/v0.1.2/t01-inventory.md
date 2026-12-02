@@ -49,7 +49,7 @@ The distinctions are usage- and context-bounded. They do not establish full equi
 
 Seven comparisons: 再/又、还是/或者、刚/刚才、因为/所以、来/去、听/听见、买/卖.
 
-These are not all antonyms or near-synonyms. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should use `usage_contrast` with the explicit `TRANSACTION_PARTICIPANT_ROLE_CONVERSE` subtype. IF01 v1 only defines the endpoint pair for `converse_in_context`; it does not define the semantic meaning, so do not reuse it based on its name alone.
+These are not all antonyms or near-synonyms. The B10 sidecar supplies the exact contrast dimensions REPETITION_TIME, CHOICE_SCOPE, RECENT_TIME_FORM, CAUSE_RESULT, DEICTIC_DIRECTION, PROCESS_RESULT and CONVERSE_ACTION. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should use `usage_contrast` with the explicit `TRANSACTION_PARTICIPANT_ROLE_CONVERSE` subtype. IF01 v1 only defines the endpoint pair for `converse_in_context`; it does not define the semantic meaning, so do not reuse it based on its name alone.
 
 ### 4. Collocations
 

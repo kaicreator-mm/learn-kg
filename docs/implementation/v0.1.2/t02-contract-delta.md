@@ -1,6 +1,6 @@
 # T02 — 最小关系语义与 IF01 endpoint 合同增量
 
-状态：IN_PROGRESS。此文件是候选设计；实际合同修改与验证收据尚未完成。
+状态：COMPLETED_SCOPED。IF01 v2 与 DB01-FORMAL-02 已完成候选验证；独立增量复审与实际关系包消费仍在后续任务中。
 
 ## 结论
 
@@ -46,3 +46,11 @@ T01 已确认 25 组语义对比和 26 组搭配候选均为 HSK 1–3 的项目
 3. IF01 verifier 绑定 DB01-FORMAL-02，接口版本提升至 learn-kg-if01-2，生成新的 interface-contract 和 validation-receipt。
 4. 新增 v0.1.2 针对性关系合同验证，后续由 T03/T04 使用；不重复 90 个 reference path 的历史完整矩阵。
 5. 所有验证完成前，T02 不标记为完成；接口仍是 candidate，不是 G04 freeze。
+
+
+## 实际验证结果
+
+- DB01-FORMAL-02：4 个新增 Sense→Sense 端点类型；mapping contract 结构验证通过；canonical schema 与 importer 未修改。
+- IF01-FORMAL-02：interface version learn-kg-if01-2；16 个 endpoint type；90 个引用字段路径；40 条正向合成记录、107 个 typed refs、17 个负向拒绝案例。
+- v0.1.2 relation contract verifier：PASS_SCOPED；2 个对称查找、1 个有序查找、12 个条件测试。缺失上下文 HOLD，值不匹配 NOT_APPLICABLE，匹配仍为 CANDIDATE。
+- 尚未验证：实际 v0.1.2 package import、SQLite consumer、独立复审、专业资格和学习者效果。
