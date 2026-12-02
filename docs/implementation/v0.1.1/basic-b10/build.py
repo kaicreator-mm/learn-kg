@@ -55,4 +55,19 @@ def main():
   def walk(v):
    if isinstance(v,dict):
     if set(v)=={'package_id','version','kind','owner','stable_id'}:
-     need(v['package_id']=='chinese' and v['version']==V and (v['kind'],v['stable_id']) in ids2,'dangling '+
+     need(v['package_id']=='chinese' and v['version']==V and (v['kind'],v['stable_id']) in ids2,'dangling '+str(v))
+    else:
+     for z in v.values():walk(z)
+   elif isinstance(v,list):
+    for z in v:walk(z)
+  walk(r)
+ byowner=collections.defaultdict(list)
+ for r in out:byowner[r['owner']].append(r)
+ OUT.mkdir(parents=True,exist_ok=True);files=[]
+ for owner,rs in sorted(byowner.items()):
+  q=OUT/(owner+'.jsonl');q.write_text(''.join(json.dumps(r,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n' for r in sorted(rs,key=lambda x:x['stable_id'])),encoding='utf-8');files.append(dict(path=q.name,format='JSONL_RECORDS',record_count=len(rs),sha256=sha(q)))
+ readme_text='''# B10 — common HSK sense gaps and lexical intake\n\nB08 successor snapshot with two new bounded senses: 坐=乘坐交通工具、看=观看电视节目/影片；existing posture/read-text senses remain separate. Add 址 glyph identity and 地址 lexeme/reading from owner Drive word.json level 4. word.json source POS is undefined, so 地址 Lexeme/Reading/Claim remain HOLD and no Sense is created. `打电话`, `睡觉`, `上班`, `开车` are already whole Lexemes; do not split their internal characters into relations. HSK only. No official membership or rights promotion.\n''';(D/'README.md').write_text(readme_text,encoding='utf-8');readme=OUT/'README.md';readme.write_text(readme_text,encoding='utf-8');files.append(dict(path='README.md',format='MARKDOWN',record_count=0,sha256=sha(readme)))
+ meta=dict(schema_version='learn-kg-canonical-candidate-1',package_id='chinese',version=V,status='CANDIDATE',rights='HOLD',owners=sorted(byowner),dependencies=[],files=files,qualification_receipt_refs=[]);mp=OUT/'chinese.manifest.json';mp.write_text(json.dumps(meta,ensure_ascii=False,sort_keys=True,indent=2)+'\n')
+ counts=collections.Counter(r['kind'] for r in out);summary=dict(status='B10_BUILT_CANDIDATE',base_manifest_sha256=B08_SHA,input_records=len(old),output_records=len(out),added_records=len(out)-len(old),counts=dict(counts),new_senses=[x['id'] for x in sense_specs],new_lexeme='H03.B10.L.ADDRESS',new_han_character='H02.B10.U5740',address_sense_created=False,address_hold_reason='word.json POS undefined',manifest_sha256=sha(mp),files=files,source_hashes={'candidate-inputs.json':sha(inputs),'word-json-extract.json':sha(word)})
+ (D/'build-results.json').write_text(json.dumps(summary,ensure_ascii=False,sort_keys=True,indent=2)+'\n');print(json.dumps(summary,ensure_ascii=False,indent=2))
+if __name__=='__main__':main()
