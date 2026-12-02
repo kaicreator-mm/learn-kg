@@ -1,14 +1,14 @@
 # v0.1.2 — HSK 语义关系、知识关联与有条件推理
 
-状态：实施启动；本文件仅为任务基线，不代表任何任务已通过。
+状态：T01 COMPLETE_SCOPED；T02–T06 尚未完成。本文件为任务基线，不代表后续任务已通过。
 
 ## 基线
 
 - Issue: #130
 - Branch: `version/v0.1.2`
 - Parent: `version/v0.1.1`
-- Exact base HEAD: `8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1`
-- Exact base TREE: `667071db01294929027c7099250994ecf71f11cb`
+- Exact base HEAD: `1a46ca3595f01532a451b5dc580a6abceaa075e8`
+- Exact base TREE: `f34d19edc4ad5a9c869588018509d2effd2e5e24`
 - 继承：6,919 canonical records / 10,335 typed refs；B14 6,907 条基线完整保留。
 - v0.1.1 保留的限制：rights=HOLD；official HSK membership=UNKNOWN_HOLD；independent external professional acceptance=NOT_PERFORMED；learner outcome validation=NOT_TESTED。
 
@@ -23,6 +23,7 @@
 - B11：72 个构式的 375 个精确词汇出现位置；出现位置不是 375 个新关系。
 - B15：五篇研究论文的有限筛选结果；关于「了」的两个 Claim 已有六个 typed links，习得顺序仍未定。
 - IF01：当前 12 种关系端点类型；共享接口仍是 candidate，不是 G04 freeze。
+- B09/B10 六个历史侧车文件已从 Owner Drive 原始归档恢复，逐文件匹配；B10 successor verifier 通过，8/8 来源文件 hash 与 25 个关系端点、26 个搭配组件均可解析到 B15。
 
 ## Task DAG
 

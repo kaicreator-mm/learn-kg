@@ -5,12 +5,16 @@ Status: **COMPLETE_SCOPED**. This is a source-pinned inventory and design input,
 ## Exact baseline
 
 - Parent: `version/v0.1.1`
-- Baseline HEAD: `8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1`
-- Baseline TREE: `667071db01294929027c7099250994ecf71f11cb`
+- Baseline HEAD: `1a46ca3595f01532a451b5dc580a6abceaa075e8`
+- Baseline TREE: `f34d19edc4ad5a9c869588018509d2effd2e5e24`
 - B15 package: 6,919 records / 10,335 typed refs; B14's 6,907 records preserved.
 - Rights: HOLD; official HSK membership: UNKNOWN_HOLD; independent external professional acceptance: NOT_PERFORMED; learner outcome validation: NOT_TESTED.
 
 All source paths and Git blob pins are recorded in `baseline.json`.
+
+## B09/B10 sidecar integrity repair
+
+During v0.1.2 preflight, six GitHub support files were found truncated. They were restored byte-for-byte from the original Owner Drive archives and committed into the v0.1.1 base lineage. B09 archive SHA256: `858e1a7a11e38b250933318352aac2220dfb7b8596addcc394df911beac168aa`; B10 archive SHA256: `40c3d7aef8bf54368e72ec78005e19d6cb675ce3a9ed7c60962c2731cf73a869`. All archive files match. B10 successor verifier passes; 8/8 source hashes match; all 25 semantic endpoints and 26 collocation component refs resolve to B15 with zero missing refs. B09 standalone verifier was not rerun because the B08 baseline package is not present in the Git tree; B10's successor verifier covers the B09 candidates after exact B10 rebinding.
 
 ## Reconciled candidate inventory
 
