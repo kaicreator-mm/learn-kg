@@ -1,5 +1,5 @@
 {
-  "schema": "learn-kg-v0.1.2-baseline-v1",
+  "schema": "learn-kg-v0.1.2-baseline-v2",
   "version": "0.1.2",
   "issue": 130,
   "branch": "version/v0.1.2",
@@ -7,9 +7,9 @@
   "base_head": "8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1",
   "base_tree": "667071db01294929027c7099250994ecf71f11cb",
   "inherited_delivery": {
-    "v011_records": 6919,
-    "v011_typed_refs": 10335,
-    "b14_records_preserved": 6907,
+    "canonical_records": 6919,
+    "typed_refs": 10335,
+    "b14_baseline_records_preserved": 6907,
     "b15_added_records": 12,
     "b15_evidence_links": 6,
     "rights": "HOLD",
@@ -19,16 +19,17 @@
   },
   "candidate_inputs": [
     {
-      "id": "B09",
+      "id": "B09-SEMANTIC",
       "path": "docs/implementation/v0.1.1/semantic-b09/semantic-relations.json",
       "git_blob": "92a623dffe895d84e501e7ba54b60fbdefdd62df",
       "antonym_pairs": 11,
       "near_synonym_pairs": 7,
       "usage_contrasts": 7,
+      "total_pairs": 25,
       "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
     },
     {
-      "id": "B09-COL",
+      "id": "B09-COLLOCATION",
       "path": "docs/implementation/v0.1.1/semantic-b09/collocations.json",
       "git_blob": "015e95aabfa579ad407322f61392aa0f4b0bfbbd",
       "collocation_candidates": 22,
@@ -36,29 +37,59 @@
       "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
     },
     {
-      "id": "B10",
+      "id": "B10-SEMANTIC",
       "path": "docs/implementation/v0.1.1/basic-b10/semantic-relations.json",
       "git_blob": "1047dd9abfc34038112b8dee9392d8b158b5a60f",
-      "collocation_candidates_total": 26,
+      "semantic_relation_candidates": 25,
+      "disposition": "B09_PAIRS_REBOUND_TO_B10_EXACT_SENSE_REFS"
+    },
+    {
+      "id": "B10-COLLOCATION",
+      "path": "docs/implementation/v0.1.1/basic-b10/collocations.json",
+      "git_blob": "e4361e944af967667d72b9c39e4881ea71479842",
+      "collocation_candidates": 26,
       "added_collocations": 4,
+      "project_example_attestations": 86,
       "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
     },
     {
-      "id": "B11",
+      "id": "B11-INITIAL-MAP",
       "path": "docs/implementation/v0.1.1/grammar-b11/construction-lexical-map.json",
       "git_blob": "360329a5fdc340ffde4ca42fb4731e02b4508ab0",
       "constructions": 72,
-      "exact_lexical_occurrences": 375,
-      "disposition": "EXACT_OCCURRENCE_MAP_NOT_GENERAL_RELATION"
+      "exact_lexical_occurrences": 360,
+      "unmapped_spans": 27,
+      "ambiguous_spans": 2,
+      "disposition": "SUPERSEDED_BY_B12_CORRECTED_MAP"
     },
     {
-      "id": "B15",
+      "id": "B12-CORRECTED-MAP",
+      "path": "docs/implementation/v0.1.1/basic-b12/construction-lexical-map.json",
+      "git_blob": "fa1d89b5b21ef37272f228adbf6ca14f76f29e8c",
+      "manifest_sha256": "e24333aa811ea10e133a8314ffeeea175f867f8bdce4357489f79879821f0119",
+      "constructions": 72,
+      "exact_lexical_occurrences": 375,
+      "unmapped_spans": 14,
+      "ambiguous_spans": 0,
+      "disposition": "CURRENT_EXACT_EXAMPLE_BINDINGS_NOT_GENERAL_RELATIONS"
+    },
+    {
+      "id": "B15-RESEARCH",
       "path": "docs/implementation/v0.1.1/research-b15/paper-screening.json",
       "git_blob": "a037d2806900ec2d33afd99ed4da4dc04ab6179c",
       "papers_screened": 5,
+      "pdf_pages": 79,
       "p3_claims_linked": 2,
-      "typed_links": 6,
+      "p3_typed_links": 6,
       "disposition": "BOUNDED_CANDIDATE_RESEARCH_EVIDENCE"
+    },
+    {
+      "id": "B15-CHINESE-PACKAGE",
+      "path": "knowledge/v0.1.1/chinese-integrated-b15/chinese.manifest.json",
+      "git_blob": "1e42871c2f848e8180d3eaa0dbbcda181d6dbe61",
+      "manifest_sha256": "601d23c62d3023a7584cb1362988ae9070b58950808c302faaa8d707be26b8db",
+      "records": 6919,
+      "typed_refs": 10335
     },
     {
       "id": "IF01",
@@ -67,7 +98,71 @@
       "interface_version": "learn-kg-if01-1",
       "current_relation_endpoint_types": 12,
       "disposition": "SHARED_CANDIDATE_NOT_G04_FREEZE"
+    },
+    {
+      "id": "DB01-SCHEMA",
+      "path": "docs/implementation/db01/canonical.schema.json",
+      "git_blob": "e833ea88361bfaf3abc631b2e9e626b0b999a140",
+      "relation_type_is_string": true,
+      "relation_has_conditions": true,
+      "relation_has_condition_refs": true,
+      "relation_auto_inverse_const": false,
+      "relation_auto_transitive_const": false,
+      "condition_spec_unknown_const": "HOLD"
     }
+  ],
+  "relation_type_inventory": {
+    "existing_sense_pair_type": "converse_in_context",
+    "existing_prerequisite_types": [
+      "necessary_prerequisite",
+      "recommended_sequence"
+    ],
+    "existing_hsk_relation_records": 245,
+    "existing_hsk_relation_records_meaning": "B13 scope_topic source-membership-to-topic relations; not B09 semantic pairs",
+    "proposed_minimal_new_types": [
+      {
+        "type": "antonym_in_dimension",
+        "from": "Sense",
+        "to": "Sense",
+        "pair_semantics": "symmetric bounded pair",
+        "automatic_inverse": false,
+        "automatic_transitive": false
+      },
+      {
+        "type": "near_synonym_comparison",
+        "from": "Sense",
+        "to": "Sense",
+        "pair_semantics": "symmetric comparison; non-interchangeability retained",
+        "automatic_inverse": false,
+        "automatic_transitive": false
+      },
+      {
+        "type": "usage_contrast",
+        "from": "Sense",
+        "to": "Sense",
+        "pair_semantics": "symmetric contrast; contextual/functional distinction retained",
+        "automatic_inverse": false,
+        "automatic_transitive": false
+      },
+      {
+        "type": "collocation_component",
+        "from": "Sense",
+        "to": "Sense",
+        "pair_semantics": "directed ordered component roles",
+        "automatic_inverse": false,
+        "automatic_transitive": false
+      }
+    ],
+    "reuse_existing_type_for": "买/卖 converse roles may use existing converse_in_context if its bounded semantics match; do not duplicate a generic antonym edge."
+  },
+  "findings": [
+    "B09's 25 semantic pairs are still sidecar candidates; they were not imported as canonical Relation records.",
+    "B10 rebound all 25 semantic pairs to exact B10 Sense refs and extended collocations to 26; four new collocations depend on bounded new senses for 坐 and 看.",
+    "B11's initial map is superseded. Use B12's 375 exact lexical occurrences, 14 unmapped spans and zero ambiguous spans.",
+    "The 375 lexical occurrences prove only exact use in the listed project-authored examples; they do not create 375 semantic relations or unrestricted slot-substitution permissions.",
+    "B15's two 了 research Claims are already linked to three existing constructions by six typed refs; preserve unresolved 了1/了2 acquisition order.",
+    "The 245 existing B13 scope_topic relations must not be counted as HSK lexical semantic relations.",
+    "No HSK necessary-prerequisite or recommended-sequence edge is admitted by the inspected B09-B15 evidence; keep these types available but do not manufacture positive edges."
   ],
   "constraints": [
     "HSK 1-3 only; no HSK 4-9 or other concrete subjects",

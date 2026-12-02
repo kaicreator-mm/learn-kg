@@ -11,11 +11,12 @@
       "id": "T01",
       "title": "Baseline relation inventory and semantic boundary review",
       "depends_on": [],
-      "status": "PLANNED",
+      "status": "COMPLETED_SCOPED",
       "deliverables": [
         "Reconcile B09/B10/B11/B15 and H04 relation candidates against exact v0.1.1 identities",
         "Confirm endpoints, source claims, conditions, examples, exclusions and actual HSK 1-3 relevance",
-        "Set bounded coverage denominator and identify only material gaps"
+        "Set bounded coverage denominator and identify only material gaps",
+        "Source-pinned inventory and semantic boundaries committed in t01-inventory.md/json"
       ],
       "acceptance": [
         "All reused candidate inputs pinned by Git blob/manifest identity",
@@ -33,7 +34,8 @@
       "deliverables": [
         "Define only required HSK relation types and endpoint kind pairs",
         "Specify symmetric-pair representation, directed collocation roles, conditions, negative boundaries, conflicts and UNKNOWN/HOLD behavior",
-        "Update IF01 fixtures/verifier only for the accepted narrow contract delta"
+        "Update IF01 fixtures/verifier only for the accepted narrow contract delta",
+        "Reuse the existing Sense→Sense converse_in_context type for 买/卖 when its semantics match; add only four minimal endpoint categories"
       ],
       "acceptance": [
         "No ambiguous relation direction or accidental equivalence",
@@ -57,7 +59,8 @@
       "acceptance": [
         "Stable IDs and exact typed refs resolve against package manifests",
         "No duplicate Lexeme/Sense/Construction or forced mappings",
-        "All new semantic content remains CANDIDATE/HOLD as supported"
+        "All new semantic content remains CANDIDATE/HOLD as supported",
+        "Do not create 375 Relation records from exact-example lexical occurrences; retain the B12 map as occurrence evidence"
       ]
     },
     {

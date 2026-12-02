@@ -1,0 +1,243 @@
+{
+  "schema": "learn-kg-v0.1.2-t01-inventory-v1",
+  "status": "COMPLETE_SCOPED",
+  "task": "T01",
+  "issue": 130,
+  "baseline_head": "8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1",
+  "summary": {
+    "semantic_pair_candidates": 25,
+    "antonym_pairs": 11,
+    "near_synonym_comparisons": 7,
+    "usage_contrasts": 7,
+    "collocation_candidates_current": 26,
+    "project_collocation_example_attestations": 86,
+    "constructions": 72,
+    "exact_lexical_occurrences": 375,
+    "unmapped_spans": 14,
+    "ambiguous_spans": 0,
+    "research_papers_screened": 5,
+    "research_pdf_pages": 79,
+    "p3_research_claims_linked": 2,
+    "p3_typed_links": 6,
+    "existing_b13_scope_topic_relations": 245
+  },
+  "semantic_pairs": {
+    "antonyms": [
+      [
+        "大",
+        "小",
+        "SIZE"
+      ],
+      [
+        "高",
+        "矮",
+        "VERTICAL_HEIGHT"
+      ],
+      [
+        "多",
+        "少",
+        "QUANTITY"
+      ],
+      [
+        "快",
+        "慢",
+        "SPEED"
+      ],
+      [
+        "早",
+        "晚",
+        "TIME_RELATIVE"
+      ],
+      [
+        "远",
+        "近",
+        "DISTANCE"
+      ],
+      [
+        "热",
+        "冷",
+        "TEMPERATURE"
+      ],
+      [
+        "新",
+        "旧",
+        "NEWNESS_OR_USE"
+      ],
+      [
+        "贵",
+        "便宜",
+        "PRICE"
+      ],
+      [
+        "长",
+        "短",
+        "LENGTH"
+      ],
+      [
+        "难",
+        "容易",
+        "DIFFICULTY"
+      ]
+    ],
+    "near_synonyms": [
+      [
+        "觉得",
+        "认为",
+        "个人感受 vs 明确观点判断"
+      ],
+      [
+        "喜欢",
+        "爱",
+        "好感 vs 更深感情/承诺，依对象和语境"
+      ],
+      [
+        "学",
+        "学习",
+        "简洁口语搭配 vs 更完整/正式活动描述"
+      ],
+      [
+        "说",
+        "讲",
+        "表达 vs 叙述/解释/讲授内容，依宾语和语境"
+      ],
+      [
+        "做",
+        "干",
+        "一般实施活动 vs 更口语泛指做事/工作"
+      ],
+      [
+        "常常",
+        "经常",
+        "重复频率接近，不设绝对强度等级"
+      ],
+      [
+        "和",
+        "跟",
+        "仅限定名词性连接用法，不等同所有介词用法"
+      ]
+    ],
+    "usage_contrasts": [
+      [
+        "再",
+        "又",
+        "计划/后续再次 vs 已发生/当前再次"
+      ],
+      [
+        "还是",
+        "或者",
+        "选择问句 vs 陈述备选"
+      ],
+      [
+        "刚",
+        "刚才",
+        "动作不久前 vs 参照时点前不久时段"
+      ],
+      [
+        "因为",
+        "所以",
+        "原因引出 vs 结果引出；互补功能而非近义"
+      ],
+      [
+        "来",
+        "去",
+        "朝向 vs 远离说话人/参照点"
+      ],
+      [
+        "听",
+        "听见",
+        "听觉活动 vs 感知结果"
+      ],
+      [
+        "买",
+        "卖",
+        "交易参与角色相反；优先检查现有 converse_in_context 类型"
+      ]
+    ]
+  },
+  "collocations": {
+    "original_b09": [
+      "吃饭",
+      "回家",
+      "去学校",
+      "写字",
+      "听音乐",
+      "开门",
+      "喝水",
+      "学汉语",
+      "看书",
+      "等车",
+      "说汉语",
+      "走路",
+      "问老师",
+      "买书",
+      "到家",
+      "做作业",
+      "关门",
+      "回答这个问题",
+      "拿一本书",
+      "离开了教室",
+      "给我一本书",
+      "送她一本书"
+    ],
+    "b10_added": [
+      "坐车",
+      "坐地铁",
+      "看电视",
+      "看电影"
+    ],
+    "excluded_or_held": [
+      [
+        "打电话",
+        "整体词项；不按当前打的击打义拆分"
+      ],
+      [
+        "睡觉",
+        "整体词项；不拆分"
+      ],
+      [
+        "上班",
+        "整体词项；不拆分"
+      ],
+      [
+        "开车",
+        "整体词项；不拆分"
+      ],
+      [
+        "告诉我地址",
+        "HOLD；地址无已接受 Sense/POS"
+      ],
+      [
+        "temporal 起",
+        "不复用起床/向上移动义"
+      ],
+      [
+        "potential 出来",
+        "不复用方向义"
+      ],
+      [
+        "进场",
+        "level 7；不拆分"
+      ],
+      [
+        "proper names",
+        "不建通用 Lexeme"
+      ]
+    ]
+  },
+  "accepted_semantic_decisions": [
+    "Antonym pair is limited to the named Sense and one explicit semantic dimension; no whole-lemma antonymy.",
+    "Near-synonym comparison preserves non-interchangeability and POS/context boundaries.",
+    "Usage contrast is not synonymy; 因为/所以 are complementary discourse functions.",
+    "买/卖 is a converse participant-role relation, not a generic adjective-style antonym.",
+    "Collocation is an ordered, context-bounded component pattern; component co-occurrence is not unrestricted substitution or corpus frequency.",
+    "Construction-to-lexical mapping is exact-example evidence, not a new semantic relation or grammar-slot permission.",
+    "No necessary-prerequisite or recommended-sequence edges are admitted from the inspected HSK evidence."
+  ],
+  "next_decisions_for_t02": [
+    "Add only the four minimal Sense-to-Sense relation endpoint categories listed in baseline.json; reuse converse_in_context for 买/卖 when its semantics match.",
+    "Define deterministic canonical endpoint ordering for symmetric pair types; collocation_component remains ordered.",
+    "Use ConditionSpec only for queryable context fields that are actually required; do not create one per edge by default.",
+    "Keep ConditionSpec unknown behavior HOLD and never infer a missing field.",
+    "Keep automatic inverse/transitive false; no closure."
+  ]
+}
