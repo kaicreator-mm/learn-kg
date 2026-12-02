@@ -39,18 +39,29 @@
     {
       "id": "B10-SEMANTIC",
       "path": "docs/implementation/v0.1.1/basic-b10/semantic-relations.json",
-      "git_blob": "1047dd9abfc34038112b8dee9392d8b158b5a60f",
+      "git_blob": "307b4a7a3e91b4737b7cf3b6a8cdc500b886d4be",
       "semantic_relation_candidates": 25,
-      "disposition": "B09_PAIRS_REBOUND_TO_B10_EXACT_SENSE_REFS"
+      "disposition": "B09_PAIRS_REBOUND_TO_B10_EXACT_SENSE_REFS",
+      "content_sha256": "6ddef0132bc2b1bce0400607b590b4a1f2f308c1ec692905caff0fe193421d9f"
     },
     {
       "id": "B10-COLLOCATION",
       "path": "docs/implementation/v0.1.1/basic-b10/collocations.json",
-      "git_blob": "e4361e944af967667d72b9c39e4881ea71479842",
+      "git_blob": "bc89fbcf165f9115331d5b718a6b05b1895d496f",
       "collocation_candidates": 26,
       "added_collocations": 4,
       "project_example_attestations": 86,
-      "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
+      "disposition": "CANDIDATE_NOT_CANONICAL_RELATION",
+      "content_sha256": "3a075dabdc6c6afdbef113656fe7925120fa96012dca2edac9c47534b7185d94",
+      "pattern_counts": {
+        "VERB_OBJECT": 17,
+        "VERB_GOAL": 3,
+        "VERB_RECIPIENT_OR_OBJECT": 1,
+        "VERB_NOUN_COLLOCATION": 1,
+        "VERB_CONTENT_OBJECT": 1,
+        "VERB_CLASSIFIER_OBJECT": 1,
+        "VERB_RECIPIENT_CONTENT_FRAME": 2
+      }
     },
     {
       "id": "B11-INITIAL-MAP",
@@ -109,6 +120,29 @@
       "relation_auto_inverse_const": false,
       "relation_auto_transitive_const": false,
       "condition_spec_unknown_const": "HOLD"
+    },
+    {
+      "id": "B15-H03-PACKAGE-SHARD",
+      "path": "knowledge/v0.1.1/chinese-integrated-b15/H03.jsonl",
+      "git_blob": "7ca28d5e82b209a21bb41e5ce352d1c832d92435",
+      "records": 4326,
+      "lexemes": 1093,
+      "senses": 1098,
+      "claims": 1024,
+      "source_records": 0,
+      "locator_records": 0
+    },
+    {
+      "id": "B15-H04-PACKAGE-SHARD",
+      "path": "knowledge/v0.1.1/chinese-integrated-b15/H04.jsonl",
+      "git_blob": "1995fb474e40c240385789362efa370ed8741816",
+      "records": 841,
+      "relations": 245,
+      "relation_types": {
+        "scope_topic": 245
+      },
+      "locator_records": 14,
+      "source_records": 0
     }
   ],
   "relation_type_inventory": {
@@ -153,7 +187,7 @@
         "automatic_transitive": false
       }
     ],
-    "reuse_existing_type_for": "买/卖 converse roles may use existing converse_in_context if its bounded semantics match; do not duplicate a generic antonym edge."
+    "reuse_existing_type_for": "Do not map 买/卖 to converse_in_context based on its name alone; IF01 v1 defines endpoints but not semantics. Use usage_contrast with contrast_function=TRANSACTION_PARTICIPANT_ROLE_CONVERSE."
   },
   "findings": [
     "B09's 25 semantic pairs are still sidecar candidates; they were not imported as canonical Relation records.",
@@ -162,7 +196,9 @@
     "The 375 lexical occurrences prove only exact use in the listed project-authored examples; they do not create 375 semantic relations or unrestricted slot-substitution permissions.",
     "B15's two 了 research Claims are already linked to three existing constructions by six typed refs; preserve unresolved 了1/了2 acquisition order.",
     "The 245 existing B13 scope_topic relations must not be counted as HSK lexical semantic relations.",
-    "No HSK necessary-prerequisite or recommended-sequence edge is admitted by the inspected B09-B15 evidence; keep these types available but do not manufacture positive edges."
+    "No HSK necessary-prerequisite or recommended-sequence edge is admitted by the inspected B09-B15 evidence; keep these types available but do not manufacture positive edges.",
+    "IF01 v1 records converse_in_context only as an allowed Sense→Sense endpoint pair; it does not define the semantic meaning. Do not reuse it for 买/卖 based on the name alone.",
+    "H03 currently contains no Source or Locator records; H04's 14 Locators are B15 paper-page locators. B09/B10 project-example pointers are not typed Locator records. Preserve their exact file path, SHA-256 and JSON pointer directly in each new Claim/Relation provenance; do not invent locator refs."
   ],
   "constraints": [
     "HSK 1-3 only; no HSK 4-9 or other concrete subjects",

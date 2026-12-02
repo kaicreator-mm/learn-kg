@@ -43,13 +43,13 @@ The distinctions are usage- and context-bounded. They do not establish full equi
 
 Seven comparisons: 再/又、还是/或者、刚/刚才、因为/所以、来/去、听/听见、买/卖.
 
-These are not all antonyms or near-synonyms. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should reuse existing `converse_in_context` if its current contract semantics match.
+These are not all antonyms or near-synonyms. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should use `usage_contrast` with the explicit `CONVERSE_TRANSACTION_ROLE` subtype. IF01 v1 only defines the endpoint pair for `converse_in_context`; it does not define the semantic meaning, so do not reuse it based on its name alone.
 
 ### 4. Collocations
 
-The current B10 set contains 26 candidates: the 22 B09 patterns plus 坐车、坐地铁、看电视、看电影, made possible by bounded new senses in B10.
+The current B10 set contains 26 candidates: the 22 B09 patterns plus 坐车、坐地铁、看电视、看电影, made possible by bounded new senses in B10. Pattern distribution: 17 VERB_OBJECT, 3 VERB_GOAL, and one each VERB_RECIPIENT_OR_OBJECT, VERB_NOUN_COLLOCATION, VERB_CONTENT_OBJECT, VERB_CLASSIFIER_OBJECT, plus 2 VERB_RECIPIENT_CONTENT_FRAME.
 
-The 86 attestations are project-authored examples, not natural-corpus frequency. Collocation component order and role matter. Existing whole expressions 打电话、睡觉、上班、开车 must not be decomposed. 告诉我地址 remains HOLD because 地址 has no accepted Sense/POS. Temporal 起, potential-resultative 出来, level-7 进场 and proper names remain unmapped.
+The 86 attestations are project-authored examples, not natural-corpus frequency. The seven pattern categories are retained as explicit condition values; `VERB_RECIPIENT_CONTENT_FRAME` only links the listed verb/content-object pair and does not create a missing recipient sense. Collocation component order and role matter. Existing whole expressions 打电话、睡觉、上班、开车 must not be decomposed. 告诉我地址 remains HOLD because 地址 has no accepted Sense/POS. Temporal 起, potential-resultative 出来, level-7 进场 and proper names remain unmapped.
 
 ### 5. Construction-to-lexical links
 
