@@ -1,6 +1,6 @@
 # Learn-KG 0.1.x 版本路线（2026-12-02）
 
-状态：**正式规划基线 / v0.1.1 候选交付完成（REL01 ACCEPT_SCOPED_WITH_HOLDS），其余后续版本待实施**。依据 Owner 在 KG_learn 对话中明确将此前后续方向全部放入 0.1.x，并要求先检查合理性和缺口再固化。建设主线 [#1](https://github.com/kaicreator-mm/learn-kg/issues/1)；本文件为后续版本范围与依赖的唯一规划入口，实际版本任务在启动时单独拆分。不是实施收据或全部专业资格声明。
+状态：**正式规划基线 / v0.1.1 候选交付完成（REL01 ACCEPT_SCOPED_WITH_HOLDS）/ v0.1.2 实施中（#130）**。依据 Owner 在 KG_learn 对话中明确将此前后续方向全部放入 0.1.x，并要求先检查合理性和缺口再固化。建设主线 [#1](https://github.com/kaicreator-mm/learn-kg/issues/1)；本文件为后续版本范围与依赖的唯一规划入口，实际版本任务在启动时单独拆分。不是实施收据或全部专业资格声明。
 
 ## 1. 已交付基线及差距检查
 
@@ -19,7 +19,7 @@ v0.1.0 已按 Owner A 正式完成 78/78：[最终标签](https://github.com/kai
 | --- | --- | --- | --- |
 | v0.1.0 | 基础知识体系和有限 HSK 切片 | — | 已完成 OWNER_LOCAL_ONLY |
 | v0.1.1 | HSK 专业知识规模化与来源资格 | v0.1.0 | [CANDIDATE_DELIVERED_WITH_HOLDS #126](https://github.com/kaicreator-mm/learn-kg/issues/126) |
-| v0.1.2 | 语义关系、知识关联与有条件推理 | v0.1.1 | PLANNED |
+| v0.1.2 | 语义关系、知识关联与有条件推理 | v0.1.1 | IN_PROGRESS [#130](https://github.com/kaicreator-mm/learn-kg/issues/130) |
 | v0.1.3 | 课程、学习任务与评价知识 | v0.1.2 | PLANNED |
 | v0.1.4 | 个体学习状态与测量知识 | v0.1.3 | PLANNED |
 | v0.1.5 | 学习决策、反馈与自适应策略知识 | v0.1.2, v0.1.3, v0.1.4 | PLANNED |
