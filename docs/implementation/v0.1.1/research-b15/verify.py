@@ -74,10 +74,25 @@ def main():
     need(len(evidence_rows) == 5 and evmanifest["files"][0]["record_count"] == 5, "B15 source count")
     b15idx = {(r["kind"], r["stable_id"]): r for r in b15_rows}
     need(len(b15idx) == len(b15_rows), "B15 duplicate IDs")
+    link_map = {
+        "H04.B02.G14": ["H04.B15.CLAIM.P3.LE_ERROR_CATEGORIES", "H04.B15.CLAIM.P3.LE_ACQUISITION_ORDER_UNRESOLVED"],
+        "H04.B02.G19": ["H04.B15.CLAIM.P3.LE_ERROR_CATEGORIES", "H04.B15.CLAIM.P3.LE_ACQUISITION_ORDER_UNRESOLVED"],
+        "H04.CORE.G15": ["H04.B15.CLAIM.P3.LE_ERROR_CATEGORIES", "H04.B15.CLAIM.P3.LE_ACQUISITION_ORDER_UNRESOLVED"]
+    }
     for old in b14_rows:
         key = (old["kind"], old["stable_id"])
         need(key in b15idx, "B14 record missing " + old["stable_id"])
-        need(rewrite(old) == b15idx[key], "B14 semantic change " + old["stable_id"])
+        expected = rewrite(old)
+        if old["kind"] == "Construction" and old["stable_id"] in link_map:
+            expected["claim_refs"] = expected["claim_refs"] + [
+                {"package_id": "chinese", "version": V, "kind": "Claim", "owner": "H04", "stable_id": claim_id}
+                for claim_id in link_map[old["stable_id"]]
+            ]
+        need(expected == b15idx[key], "B14 semantic change outside approved 了 evidence links " + old["stable_id"])
+    for construction_id, claim_ids in link_map.items():
+        target = b15idx[("Construction", construction_id)]
+        linked = {r["stable_id"] for r in target["claim_refs"] if r["stable_id"] in claim_ids}
+        need(linked == set(claim_ids), "missing 了 evidence link " + construction_id)
 
     kinds = collections.Counter(r["kind"] for r in b15_rows)
     need(len(b15_rows) == 6919, "B15 total record count")
@@ -87,6 +102,7 @@ def main():
     new_locators = [r for r in b15_rows if r["stable_id"].startswith("E01.B15.LOCATOR.")]
     new_claims = [r for r in b15_rows if r["stable_id"].startswith("H04.B15.CLAIM.")]
     need(len(new_locators) == 5 and len(new_claims) == 5, "B15 locator/claim count")
+    need(sum(len([x for x in b15idx[("Construction", k)]["claim_refs"] if x["stable_id"].startswith("H04.B15.CLAIM.P3.")]) for k in link_map) == 6, "B15 了 evidence construction links")
     need(not any("P5" in r["stable_id"] for r in new_claims), "P5 must remain outside HSK package")
     need(all(r["status"] == "CANDIDATE" for r in new_claims), "B15 claims must remain candidates")
     need(not any(r["kind"] in {"TaskSpec", "Goal"} for r in b15_rows), "B15 must not create TaskSpec/Goal")

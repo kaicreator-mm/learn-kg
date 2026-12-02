@@ -297,6 +297,18 @@ def main():
     new_h04 = [topic, requirement, *locator_rows, *claims]
     need(len(new_h04) == 12, "B15 expected 12 H04 additions")
     out = [rewrite(r) for r in b14rows] + new_h04
+    # Evidence-to-content binding: the two bounded 了 review claims are relevant
+    # to the three existing 了 constructions. Reuse Construction.claim_refs;
+    # do not add a new Relation type or change the schema.
+    le_claims = [
+        "H04.B15.CLAIM.P3.LE_ERROR_CATEGORIES",
+        "H04.B15.CLAIM.P3.LE_ACQUISITION_ORDER_UNRESOLVED"
+    ]
+    linked_constructions = ["H04.B02.G14", "H04.B02.G19", "H04.CORE.G15"]
+    for record in out:
+        if record["kind"] == "Construction" and record["stable_id"] in linked_constructions:
+            for claim_id in le_claims:
+                record["claim_refs"].append(ref("Claim", "H04", claim_id))
     idx = {(r["kind"], r["stable_id"]): r for r in out}
     need(len(idx) == len(out), "B15 duplicate Chinese IDs")
     ev_idx = {(r["kind"], r["stable_id"]): r for r in evidence_rows}
@@ -351,7 +363,7 @@ def main():
 
     readme = """# Chinese HSK integrated candidate B15
 
-B15 is an exact successor to B14. It preserves all B14 records semantically and rebinds only the Chinese package version in typed references. It adds five research Source records in the separate evidence package and five H04 Locators, one bounded research-evidence Topic, one screening Requirement and five candidate research Claims.
+B15 is an exact successor to B14. It preserves all B14 records semantically and rebinds only the Chinese package version in typed references. It adds five research Source records in the separate evidence package and five H04 Locators, one bounded research-evidence Topic, one screening Requirement and five candidate research Claims. The two 了 research Claims are bound through the existing Construction.claim_refs field to three existing 了 constructions (six typed links); no new relation type or schema change is introduced.
 
 The five papers were actually downloaded and read. All five actual PDF byte hashes match the S01 Drive provider hashes; all 79 PDF pages have reproducible pypdf 5.9.0 text hashes. Exact Drive IDs/paths remain owner-local and are not published.
 
@@ -421,6 +433,8 @@ No official HSK membership, peer-review status beyond explicitly verified public
         provider_hashes_match=verification["provider_sha256_matches_actual_download_sha256"],
         repeated_extraction_identical=verification["repeat_extraction_identical"],
         p5_claims_in_hsk_package=0,
+        le_research_claims_linked_to_constructions=6,
+        linked_constructions=["H04.B02.G14", "H04.B02.G19", "H04.CORE.G15"],
         raw_pdf_or_fulltext_included=False,
         task_specs_created=0,
         goals_created=0,

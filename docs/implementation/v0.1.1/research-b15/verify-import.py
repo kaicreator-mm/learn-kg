@@ -8,7 +8,7 @@ from tools.knowledge_import.importer import Importer, ManifestPin
 catalog = {
     ("chinese", "0.1.1-hsk-integrated-b15"): ManifestPin(
         "knowledge/v0.1.1/chinese-integrated-b15/chinese.manifest.json",
-        "c5ed299f59518163f67dc968f23ff2d4688b8b2332aa3f5fb6c195c324d6e888"
+        "601d23c62d3023a7584cb1362988ae9070b58950808c302faaa8d707be26b8db"
     ),
     ("evidence", "0.1.1-hsk-task-topic-b13"): ManifestPin(
         "knowledge/v0.1.1/hsk-task-topic-b13-evidence/evidence.manifest.json",

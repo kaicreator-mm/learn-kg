@@ -1,6 +1,6 @@
 # Chinese HSK integrated candidate B15
 
-B15 is an exact successor to B14. It preserves all B14 records semantically and rebinds only the Chinese package version in typed references. It adds five research Source records in the separate evidence package and five H04 Locators, one bounded research-evidence Topic, one screening Requirement and five candidate research Claims.
+B15 is an exact successor to B14. It preserves all B14 records semantically and rebinds only the Chinese package version in typed references. It adds five research Source records in the separate evidence package and five H04 Locators, one bounded research-evidence Topic, one screening Requirement and five candidate research Claims. The two 了 research Claims are bound through the existing Construction.claim_refs field to three existing 了 constructions (six typed links); no new relation type or schema change is introduced.
 
 The five papers were actually downloaded and read. All five actual PDF byte hashes match the S01 Drive provider hashes; all 79 PDF pages have reproducible pypdf 5.9.0 text hashes. Exact Drive IDs/paths remain owner-local and are not published.
 

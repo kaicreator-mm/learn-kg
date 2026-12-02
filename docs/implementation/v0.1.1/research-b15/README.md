@@ -12,8 +12,9 @@ B15 实际下载并阅读五篇预选研究论文，完成文件字节哈希与 
 
 ## 交付与验证
 
-- B14 精确基线 6,907 条记录完整保留；B15 增加 12 条记录，合计 6,919 条 / 10,329 个 typed refs。
+- B14 精确基线 6,907 条记录完整保留；B15 增加 12 条记录，合计 6,919 条 / 10,335 个 typed refs。
 - 新增 5 个 Source、5 个 Locator、5 个候选研究 Claim、1 个 Topic 和 1 个 Requirement。
+- P3 的两个「了」研究 Claim 通过既有 `Construction.claim_refs` 关联到三个既有「了」构式，共 6 个 typed links；没有新增 Relation 类型。
 - 实际 importer + SQLite in-memory 消费验证：四个依赖包共 6,935 条记录；38 个记录表逐包计数；6,935 条 SQL 记录计数与 round-trip 检查；FK violation 0；integrity_check=ok；query_only 读回 true；连接关闭验证通过。
 - 构建与结构验证重复运行，输出字节一致。无持久 SQLite 文件。
 
