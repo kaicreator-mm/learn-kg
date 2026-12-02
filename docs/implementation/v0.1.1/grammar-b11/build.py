@@ -101,6 +101,7 @@ def main():
  forms=sorted(lex,key=lambda x:(-len(x),x))
  # Common reduplication is mapped to the base sense without pretending the surface is a separate lexeme.
  aabb={'干干净净':('干净','H03.B05.L0636.SENSE')}
+ bound_forms={'桌':('桌子','H03.B03.L0295','H03.B03.L0295.SENSE')}
  mappings=[];total_occ=total_unmapped=total_ambiguous=0
  for cid,c in sorted(cons.items()):
   p=next((x for x in c['provenance'] if isinstance(source(x),dict) and isinstance(source(x).get('example'),str)),None)
@@ -117,6 +118,11 @@ def main():
     unmapped.append(dict(surface='起',span=[i,i+1],reason='TEMPORAL_ONSET_FUNCTION_NOT_SEPARATELY_SENSED'));i+=1;continue
    if text.startswith('出来',i) and text[:i].endswith('得'):
     unmapped.append(dict(surface='出来',span=[i,i+2],reason='POTENTIAL_RESULTATIVE_COMPLEMENT_NOT_SUPPORTED_BY_DIRECTIONAL_SENSE'));i+=2;continue
+   bf=next((f for f in bound_forms if text.startswith(f+'上',i)),None)
+   if bf:
+    base,lid,sid=bound_forms[bf];l=next(x for x in lex[base] if x['stable_id']==lid);s=next(x for x in sense[lid] if x['stable_id']==sid)
+    occ.append(dict(surface=bf,span=[i,i+len(bf)],base_form=base,match_mode='BOUND_FORM',lexeme_ref=ref(l),sense_ref=ref(s),part_of_speech=s['part_of_speech'],sense_gloss=s['gloss'],resolution='CONTEXT_BOUNDED_SHORT_FORM_BEFORE_LOCATIVE'))
+    i+=len(bf);continue
    b=next((f for f in blocked_forms if text.startswith(f,i)),None)
    if b:
     sp=[i,i+len(b)];unmapped.append(dict(surface=b,span=sp,reason=blocked[b]));i+=len(b);continue
@@ -135,10 +141,3 @@ def main():
     chosen,why=select(f,text,i,options(f))
     if chosen:
      l,s=chosen;occ.append(dict(surface=f,span=[i,i+len(f)],match_mode='EXACT',lexeme_ref=ref(l),sense_ref=ref(s),part_of_speech=s['part_of_speech'],sense_gloss=s['gloss'],resolution=why))
-    else:
-     ambiguous.append(dict(surface=f,span=[i,i+len(f)],candidates=[dict(lexeme_ref=ref(l),sense_ref=ref(s),part_of_speech=s['part_of_speech'],sense_gloss=s['gloss']) for l,s in options(f)],reason=why))
-    i+=len(f);continue
-   # Preserve unknown spans as gaps; never split an unregistered compound into a guessed word.
-   j=i+1
-   while j<len(text) and not text[j].isspace() and text[j] not in '，。！？；：、“”‘’（）()《》' and not any(text.startswith(x,j) for x in blocked_forms+list(aabb)+forms):j+=1
-   unmapped.append(dict(surface=text[i:j],
