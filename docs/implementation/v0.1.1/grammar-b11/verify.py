@@ -41,6 +41,7 @@ def main():
     spans += o['span_parts']
    else:
     b=o['span'];need(a['example'][b[0]:b[1]]==o['surface'],'occurrence exact span');spans.append(b)
+    if o['match_mode']=='BOUND_FORM':need(l['lemma']=='桌子' and a['example'][b[1]:b[1]+1]=='上','bound short form context')
    occ_n+=1
   for o in a['unmapped_spans']:
    b=o['span'];need(a['example'][b[0]:b[1]]==o['surface'],'unmapped exact span');spans.append(b);gap_n+=1
@@ -50,7 +51,7 @@ def main():
     l=target(q['lexeme_ref'],'Lexeme');s=target(q['sense_ref'],'Sense');need(s['lexeme_ref']['stable_id']==l['stable_id'],'ambiguous sense belongs to lexeme')
    spans.append(b);amb_n+=1
   spans.sort();need(all(spans[i][1]<=spans[i+1][0] for i in range(len(spans)-1)),'overlapping spans '+c['stable_id'])
- need(occ_n==358 and gap_n==29 and amb_n==2,'expected B11 counts')
+ need(occ_n==360 and gap_n==27 and amb_n==2,'expected B11 counts')
  need(len(src_cache)==2,'source files verified')
  unresolved=[(a['construction_ref']['stable_id'],q['surface']) for a in maps for q in a['ambiguous_spans']]
  need(unresolved==[('H04.B02.G16','看'),('H04.B02.G16','看')],'only ambiguous 看一看 occurrences remain')
