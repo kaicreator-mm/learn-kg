@@ -4,7 +4,8 @@
 
 - [建设主线 #1](https://github.com/kaicreator-mm/learn-kg/issues/1)
 - [v0.1.0 研究与建设 #2](https://github.com/kaicreator-mm/learn-kg/issues/2)
-- [G01 当前研究任务 #3](https://github.com/kaicreator-mm/learn-kg/issues/3)
+- [0.1.x 正式版本路线与差距检查](ROADMAP.md)
+- [v0.1.0 已验收本地交付](https://github.com/kaicreator-mm/learn-kg/tree/v0.1.0-owner-a-local)
 - [v0.1.0 研究文档入口](https://github.com/kaicreator-mm/learn-kg/blob/version/v0.1.0/docs/README.md)
 
 首个具体学科知识域为 HSK（汉语学习），与通用学习科学知识分层维护；[HSK 范围与验证计划](https://github.com/kaicreator-mm/learn-kg/blob/version/v0.1.0/docs/product/hsk-domain-pilot.md)。
@@ -13,4 +14,4 @@
 
 公开仓库仅包含可公开的知识、引用元数据及原创综合，不包含私有产品实现、学习者个人数据或未获许可全文。
 
-当前状态：初始化；尚无冻结分类、已验收图谱、运行时或发布版本。
+当前状态：v0.1.0 按 Owner A 完成 78/78，已验收并本地交付；公开再分发、正式 HSK 成员资格及真实学习者/生产级资格未授予。v0.1.1–v0.1.9 规划已固化，尚未启动实施。
