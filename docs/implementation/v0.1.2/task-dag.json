@@ -35,7 +35,7 @@
         "Define only required HSK relation types and endpoint kind pairs",
         "Specify symmetric-pair representation, directed collocation roles, conditions, negative boundaries, conflicts and UNKNOWN/HOLD behavior",
         "Update IF01 fixtures/verifier only for the accepted narrow contract delta",
-        "Keep 买/卖 in usage_contrast with contrast_function=TRANSACTION_PARTICIPANT_ROLE_CONVERSE; IF01 v1 does not define converse_in_context semantics; add only four minimal endpoint categories"
+        "Keep 买/卖 in usage_contrast with contrast_function=CONVERSE_ACTION; IF01 v1 does not define converse_in_context semantics; add only four minimal endpoint categories"
       ],
       "acceptance": [
         "No ambiguous relation direction or accidental equivalence",
@@ -50,11 +50,11 @@
         "T01",
         "T02"
       ],
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED_SCOPED",
       "deliverables": [
         "Build a self-contained v0.1.2 Chinese successor package using exact v0.1.1 entities",
         "Convert only supported candidates into typed Relation/ConditionSpec records",
-        "Preserve Claim/Locator/Source traceability and unresolved boundaries"
+        "Preserve Claim and exact provenance path/SHA256/JSON pointer; do not synthesize Locator/Source records"
       ],
       "acceptance": [
         "Stable IDs and exact typed refs resolve against package manifests",
@@ -69,15 +69,15 @@
       "depends_on": [
         "T03"
       ],
-      "status": "PLANNED",
+      "status": "IN_PROGRESS",
       "deliverables": [
-        "Provide direct relation lookup and condition-aware SQLite-derived queries",
-        "Demonstrate satisfied, unsatisfied, missing, conflicting and unknown conditions",
-        "Return source/claim/condition references with each derived result"
+        "Implement bounded direct relation lookup over exact Sense endpoints and typed refs",
+        "Implement ConditionSpec EQ/ALL evaluation for satisfied, unsatisfied, missing and conflicting context",
+        "Return exact Relation/Claim/ConditionSpec and provenance refs with negative boundaries; fail closed"
       ],
       "acceptance": [
         "No general-purpose inference engine or unbounded closure",
-        "Wrong endpoint, unsupported context, missing evidence and conflicting evidence fail closed",
+        "Wrong endpoint, unsupported context, missing evidence and conflicting evidence fail closed; a context match never upgrades CANDIDATE",
         "Recommended sequence never becomes necessary prerequisite without distinct evidence"
       ]
     },

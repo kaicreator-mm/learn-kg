@@ -31,7 +31,7 @@
 |---|---|---|
 | T01 | 候选关系盘点、端点/证据/条件/排除边界对账 | v0.1.1 | COMPLETED_SCOPED |
 | T02 | 最小关系语义与 IF01 端点合同增量 | T01 | COMPLETED_SCOPED |
-| T03 | 可读 HSK 关系与条件 successor package | T01,T02 | IN_PROGRESS |
+| T03 | 可读 HSK 关系与条件 successor package | T01,T02 | COMPLETED_SCOPED |
 | T04 | 有界 SQLite 关系查询和条件解释 | T03 |
 | T05 | 现有 importer 实际消费、负例验证、重复构建 | T03,T04 |
 | T06 | 累计交付、权利/范围/HOLD 对账、路线更新 | T05 |

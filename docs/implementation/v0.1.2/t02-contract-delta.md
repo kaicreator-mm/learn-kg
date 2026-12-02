@@ -23,7 +23,7 @@ T01 已确认 25 组语义对比和 26 组搭配候选均为 HSK 1–3 的项目
 
 - scope_topic 继续只表示 SourceMembership→Topic 成员关系。
 - necessary_prerequisite 与 recommended_sequence 保留现有端点合同；本批 HSK 证据不支持新增正向边。
-- converse_in_context 在 IF01 v1 中只有 Sense→Sense 端点定义，没有语义定义。不能按名称推断其语义。买/卖保留为 usage_contrast，context field 为 TRANSACTION_PARTICIPANT_ROLE_CONVERSE。
+- converse_in_context 在 IF01 v1 中只有 Sense→Sense 端点定义，没有语义定义。不能按名称推断其语义。买/卖保留为 usage_contrast，context field 为 CONVERSE_ACTION。
 
 ## 有界条件查询
 
