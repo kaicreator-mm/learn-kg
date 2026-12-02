@@ -4,7 +4,7 @@
 
 ## 1. 已交付基线及差距检查
 
-v0.1.1（2026-12-03）已完成 REL01 候选交付裁决：6,919 条记录 / 10,335 个 typed refs，B14 的 6,907 条基线完整保留；1,000/1,000 词形来源行映射；四包 6,935 条记录完成实际 importer/SQLite 消费验证。精确分支 `version/v0.1.1` HEAD `8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1`；[REL01 累计交付审查](https://github.com/kaicreator-mm/learn-kg/blob/version/v0.1.1/docs/implementation/v0.1.1/REL01-cumulative-delivery-review.md)。此状态仅表示候选知识包交付；官方 HSK 成员资格仍 UNKNOWN_HOLD、来源权利仍 HOLD、独立外部专业验收未执行，不构成官方标准认证或公开再分发授权。
+v0.1.1（2026-12-03）已完成 REL01 候选交付裁决：6,919 条记录 / 10,335 个 typed refs，B14 的 6,907 条基线完整保留；1,000/1,000 词形来源行映射；四包 6,935 条记录完成实际 importer/SQLite 消费验证。精确分支 `version/v0.1.1` HEAD `1a46ca3595f01532a451b5dc580a6abceaa075e8`；[REL01 累计交付审查](https://github.com/kaicreator-mm/learn-kg/blob/version/v0.1.1/docs/implementation/v0.1.1/REL01-cumulative-delivery-review.md)。此状态仅表示候选知识包交付；后续已恢复 B09/B10 完整研究侧车文件（Drive 原始归档哈希逐文件复核，B10 verifier 通过），不改变 v0.1.1 canonical package。官方 HSK 成员资格仍 UNKNOWN_HOLD、来源权利仍 HOLD、独立外部专业验收未执行，不构成官方标准认证或公开再分发授权。
 
 v0.1.0 已按 Owner A 正式完成 78/78：[最终标签](https://github.com/kaicreator-mm/learn-kg/tree/v0.1.0-owner-a-local) / [最终提交](https://github.com/kaicreator-mm/learn-kg/commit/c88b85a4c5a76b685eac800e4ede926bb72e1e2b) / [发布清单](https://github.com/kaicreator-mm/learn-kg/blob/v0.1.0-owner-a-local/docs/implementation/final-gates/release-manifest.json)。实际本地 ZIP 642042 bytes / 41 files，SHA256 a1a4af105a6634dfbdcb28be5f1be7359eeed11ecd4a5a4e859e4e473c157eeb，Drive 现有 learn-kg 目录备份已读回验证；不公开发布受限 ZIP。
 
