@@ -1,0 +1,119 @@
+{
+  "schema": "learn-kg-task-dag-v1",
+  "version": "0.1.2",
+  "issue": 130,
+  "branch": "version/v0.1.2",
+  "base_head": "8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1",
+  "base_tree": "667071db01294929027c7099250994ecf71f11cb",
+  "goal": "HSK 1-3 semantic relations, knowledge associations and bounded conditional reasoning",
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "Baseline relation inventory and semantic boundary review",
+      "depends_on": [],
+      "status": "PLANNED",
+      "deliverables": [
+        "Reconcile B09/B10/B11/B15 and H04 relation candidates against exact v0.1.1 identities",
+        "Confirm endpoints, source claims, conditions, examples, exclusions and actual HSK 1-3 relevance",
+        "Set bounded coverage denominator and identify only material gaps"
+      ],
+      "acceptance": [
+        "All reused candidate inputs pinned by Git blob/manifest identity",
+        "No unsupported sense, frequency, equivalence, causal or official-membership claim",
+        "Existing 72 constructions and 375 lexical occurrences are not double-counted as 375 new semantic relations"
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "Minimal relation semantics and IF01 endpoint contract delta",
+      "depends_on": [
+        "T01"
+      ],
+      "status": "PLANNED",
+      "deliverables": [
+        "Define only required HSK relation types and endpoint kind pairs",
+        "Specify symmetric-pair representation, directed collocation roles, conditions, negative boundaries, conflicts and UNKNOWN/HOLD behavior",
+        "Update IF01 fixtures/verifier only for the accepted narrow contract delta"
+      ],
+      "acceptance": [
+        "No ambiguous relation direction or accidental equivalence",
+        "No automatic inverse or transitive closure",
+        "No schema change unless proven necessary; preserve current DB01 canonical shape"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "Build readable HSK relation and condition successor package",
+      "depends_on": [
+        "T01",
+        "T02"
+      ],
+      "status": "PLANNED",
+      "deliverables": [
+        "Build a self-contained v0.1.2 Chinese successor package using exact v0.1.1 entities",
+        "Convert only supported candidates into typed Relation/ConditionSpec records",
+        "Preserve Claim/Locator/Source traceability and unresolved boundaries"
+      ],
+      "acceptance": [
+        "Stable IDs and exact typed refs resolve against package manifests",
+        "No duplicate Lexeme/Sense/Construction or forced mappings",
+        "All new semantic content remains CANDIDATE/HOLD as supported"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "Bounded relation queries and conditional explanations",
+      "depends_on": [
+        "T03"
+      ],
+      "status": "PLANNED",
+      "deliverables": [
+        "Provide direct relation lookup and condition-aware SQLite-derived queries",
+        "Demonstrate satisfied, unsatisfied, missing, conflicting and unknown conditions",
+        "Return source/claim/condition references with each derived result"
+      ],
+      "acceptance": [
+        "No general-purpose inference engine or unbounded closure",
+        "Wrong endpoint, unsupported context, missing evidence and conflicting evidence fail closed",
+        "Recommended sequence never becomes necessary prerequisite without distinct evidence"
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "Actual importer, SQLite consumer and reproducibility verification",
+      "depends_on": [
+        "T03",
+        "T04"
+      ],
+      "status": "PLANNED",
+      "deliverables": [
+        "Import pinned v0.1.1 and v0.1.2 packages using the existing importer",
+        "Run targeted endpoint, relation, condition and negative-query checks in memory SQLite",
+        "Repeat build and structural verification byte-identically"
+      ],
+      "acceptance": [
+        "Integrity check ok; zero FK violations; query_only readback true; connections closed",
+        "Existing records and accepted v0.1.1 package remain unchanged",
+        "No persistent SQLite database; no importer/runtime/schema bypass"
+      ]
+    },
+    {
+      "id": "T06",
+      "title": "Cumulative v0.1.2 delivery and roadmap closeout",
+      "depends_on": [
+        "T05"
+      ],
+      "status": "PLANNED",
+      "deliverables": [
+        "Record exact HEAD/TREE, package manifests, counts and actual consumer receipts",
+        "Record remaining authority, rights, external-professional and learner-outcome holds",
+        "Update ROADMAP with truthful scoped completion state"
+      ],
+      "acceptance": [
+        "Readable candidate package and real consumer queries exist",
+        "Positive/negative/unknown/condition cases are reproducible",
+        "One necessary cumulative delivery decision; no duplicate audit gates or premature public release"
+      ]
+    }
+  ]
+}

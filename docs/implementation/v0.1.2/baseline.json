@@ -1,0 +1,82 @@
+{
+  "schema": "learn-kg-v0.1.2-baseline-v1",
+  "version": "0.1.2",
+  "issue": 130,
+  "branch": "version/v0.1.2",
+  "parent_branch": "version/v0.1.1",
+  "base_head": "8a6a6f5b55f58dbbcaa76a9a5d016da5e2d644a1",
+  "base_tree": "667071db01294929027c7099250994ecf71f11cb",
+  "inherited_delivery": {
+    "v011_records": 6919,
+    "v011_typed_refs": 10335,
+    "b14_records_preserved": 6907,
+    "b15_added_records": 12,
+    "b15_evidence_links": 6,
+    "rights": "HOLD",
+    "official_hsk_membership": "UNKNOWN_HOLD",
+    "independent_external_professional_acceptance": "NOT_PERFORMED",
+    "learner_outcome_validation": "NOT_TESTED"
+  },
+  "candidate_inputs": [
+    {
+      "id": "B09",
+      "path": "docs/implementation/v0.1.1/semantic-b09/semantic-relations.json",
+      "git_blob": "92a623dffe895d84e501e7ba54b60fbdefdd62df",
+      "antonym_pairs": 11,
+      "near_synonym_pairs": 7,
+      "usage_contrasts": 7,
+      "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
+    },
+    {
+      "id": "B09-COL",
+      "path": "docs/implementation/v0.1.1/semantic-b09/collocations.json",
+      "git_blob": "015e95aabfa579ad407322f61392aa0f4b0bfbbd",
+      "collocation_candidates": 22,
+      "project_example_attestations": 79,
+      "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
+    },
+    {
+      "id": "B10",
+      "path": "docs/implementation/v0.1.1/basic-b10/semantic-relations.json",
+      "git_blob": "1047dd9abfc34038112b8dee9392d8b158b5a60f",
+      "collocation_candidates_total": 26,
+      "added_collocations": 4,
+      "disposition": "CANDIDATE_NOT_CANONICAL_RELATION"
+    },
+    {
+      "id": "B11",
+      "path": "docs/implementation/v0.1.1/grammar-b11/construction-lexical-map.json",
+      "git_blob": "360329a5fdc340ffde4ca42fb4731e02b4508ab0",
+      "constructions": 72,
+      "exact_lexical_occurrences": 375,
+      "disposition": "EXACT_OCCURRENCE_MAP_NOT_GENERAL_RELATION"
+    },
+    {
+      "id": "B15",
+      "path": "docs/implementation/v0.1.1/research-b15/paper-screening.json",
+      "git_blob": "a037d2806900ec2d33afd99ed4da4dc04ab6179c",
+      "papers_screened": 5,
+      "p3_claims_linked": 2,
+      "typed_links": 6,
+      "disposition": "BOUNDED_CANDIDATE_RESEARCH_EVIDENCE"
+    },
+    {
+      "id": "IF01",
+      "path": "docs/implementation/if01/interface-contract.json",
+      "git_blob": "b6f79d89484ebe2fd93caab2336a0d2e0e21f823",
+      "interface_version": "learn-kg-if01-1",
+      "current_relation_endpoint_types": 12,
+      "disposition": "SHARED_CANDIDATE_NOT_G04_FREEZE"
+    }
+  ],
+  "constraints": [
+    "HSK 1-3 only; no HSK 4-9 or other concrete subjects",
+    "reuse v0.1.1 content and receipts; do not repeat accepted historical validation",
+    "all new relations and claims remain CANDIDATE unless separately qualified",
+    "automatic_inverse=false and automatic_transitive=false",
+    "no schema/importer/runtime change unless an actual blocker is demonstrated",
+    "no generic reasoning engine; use bounded SQLite-derived queries",
+    "rights HOLD; official HSK membership UNKNOWN_HOLD",
+    "no raw PDFs, full paper text, raw exam content or persistent SQLite in delivery"
+  ]
+}
