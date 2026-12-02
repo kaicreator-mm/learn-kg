@@ -12,6 +12,8 @@ Status: **COMPLETE_SCOPED**. This is a source-pinned inventory and design input,
 
 All source paths and Git blob pins are recorded in `baseline.json`.
 
+The 8 B09/B10 project-authored source files are not external Sources. B15 H03 currently has no Source or Locator records; H04's 14 Locators are B15 paper-page locators. For T03, preserve the project-authored example path, SHA256 and JSON pointer directly in each Claim/Relation provenance. Do not invent 131 typed Locator records merely to wrap internal JSON pointers.
+
 ## B09/B10 sidecar integrity repair
 
 During v0.1.2 preflight, six GitHub support files were found truncated. They were restored byte-for-byte from the original Owner Drive archives and committed into the v0.1.1 base lineage. B09 archive SHA256: `858e1a7a11e38b250933318352aac2220dfb7b8596addcc394df911beac168aa`; B10 archive SHA256: `40c3d7aef8bf54368e72ec78005e19d6cb675ce3a9ed7c60962c2731cf73a869`. All archive files match. B10 successor verifier passes; 8/8 source hashes match; all 25 semantic endpoints and 26 collocation component refs resolve to B15 with zero missing refs. B09 standalone verifier was not rerun because the B08 baseline package is not present in the Git tree; B10's successor verifier covers the B09 candidates after exact B10 rebinding.
@@ -47,13 +49,13 @@ The distinctions are usage- and context-bounded. They do not establish full equi
 
 Seven comparisons: 再/又、还是/或者、刚/刚才、因为/所以、来/去、听/听见、买/卖.
 
-These are not all antonyms or near-synonyms. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should reuse existing `converse_in_context` if its current contract semantics match.
+These are not all antonyms or near-synonyms. 因为/所以 are complementary cause/result discourse functions. 买/卖 is a converse participant-role relation and should use `usage_contrast` with the explicit `TRANSACTION_PARTICIPANT_ROLE_CONVERSE` subtype. IF01 v1 only defines the endpoint pair for `converse_in_context`; it does not define the semantic meaning, so do not reuse it based on its name alone.
 
 ### 4. Collocations
 
-The current B10 set contains 26 candidates: the 22 B09 patterns plus 坐车、坐地铁、看电视、看电影, made possible by bounded new senses in B10.
+The current B10 set contains 26 candidates: the 22 B09 patterns plus 坐车、坐地铁、看电视、看电影, made possible by bounded new senses in B10. Pattern distribution: 17 VERB_OBJECT, 3 VERB_GOAL, and one each VERB_RECIPIENT_OR_OBJECT, VERB_NOUN_COLLOCATION, VERB_CONTENT_OBJECT, VERB_CLASSIFIER_OBJECT, plus 2 VERB_RECIPIENT_CONTENT_FRAME.
 
-The 86 attestations are project-authored examples, not natural-corpus frequency. Collocation component order and role matter. Existing whole expressions 打电话、睡觉、上班、开车 must not be decomposed. 告诉我地址 remains HOLD because 地址 has no accepted Sense/POS. Temporal 起, potential-resultative 出来, level-7 进场 and proper names remain unmapped.
+The 86 attestations are project-authored examples, not natural-corpus frequency. The seven pattern categories are retained as explicit condition values; `VERB_RECIPIENT_CONTENT_FRAME` only links the listed verb/content-object pair and does not create a missing recipient sense. Collocation component order and role matter. Existing whole expressions 打电话、睡觉、上班、开车 must not be decomposed. 告诉我地址 remains HOLD because 地址 has no accepted Sense/POS. Temporal 起, potential-resultative 出来, level-7 进场 and proper names remain unmapped.
 
 ### 5. Construction-to-lexical links
 

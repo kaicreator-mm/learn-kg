@@ -222,7 +222,16 @@
         "proper names",
         "不建通用 Lexeme"
       ]
-    ]
+    ],
+    "pattern_counts": {
+      "VERB_OBJECT": 17,
+      "VERB_GOAL": 3,
+      "VERB_RECIPIENT_OR_OBJECT": 1,
+      "VERB_NOUN_COLLOCATION": 1,
+      "VERB_CONTENT_OBJECT": 1,
+      "VERB_CLASSIFIER_OBJECT": 1,
+      "VERB_RECIPIENT_CONTENT_FRAME": 2
+    }
   },
   "accepted_semantic_decisions": [
     "Antonym pair is limited to the named Sense and one explicit semantic dimension; no whole-lemma antonymy.",
@@ -231,14 +240,15 @@
     "买/卖 is a converse participant-role relation, not a generic adjective-style antonym.",
     "Collocation is an ordered, context-bounded component pattern; component co-occurrence is not unrestricted substitution or corpus frequency.",
     "Construction-to-lexical mapping is exact-example evidence, not a new semantic relation or grammar-slot permission.",
-    "No necessary-prerequisite or recommended-sequence edges are admitted from the inspected HSK evidence."
+    "No necessary-prerequisite or recommended-sequence edges are admitted from the inspected HSK evidence.",
+    "买/卖 remains a usage_contrast with contrast_function=TRANSACTION_PARTICIPANT_ROLE_CONVERSE; IF01 v1 provides only an endpoint pair for converse_in_context, not its semantic definition."
   ],
   "next_decisions_for_t02": [
-    "Add only the four minimal Sense-to-Sense relation endpoint categories listed in baseline.json; reuse converse_in_context for 买/卖 when its semantics match.",
     "Define deterministic canonical endpoint ordering for symmetric pair types; collocation_component remains ordered.",
     "Use ConditionSpec only for queryable context fields that are actually required; do not create one per edge by default.",
     "Keep ConditionSpec unknown behavior HOLD and never infer a missing field.",
-    "Keep automatic inverse/transitive false; no closure."
+    "Keep automatic inverse/transitive false; no closure.",
+    "Do not reuse converse_in_context from its name alone; keep 买/卖 in usage_contrast with an explicit contrast_function."
   ],
   "sidecar_integrity_repair": {
     "restored_files": 6,
