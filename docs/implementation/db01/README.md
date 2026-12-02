@@ -7,3 +7,8 @@
 - build_contract.py 生成两个候选合同；verify_contract.py 对299个准确源文件及13分片进行有限实际适配，保留原文provenance指针，未另写重复权威知识文件。实际验证455 Source、995 Locator、1743 Claim（含3历史）、2625 Case（648原四视角拆分与33数值设计）、33 Validation，13276 typed refs，12个schema负例拒绝。原案例及字段保留，未覆盖全部39种实体实例/专业字段语义；后续IF01提供共享端点/组合约束，DB02正式导入，专业模块形成具体规范记录。第一次25秒验证超时，调整后实际完成，未宣称失败尝试通过。
 
 本任务交付设计及有限结构见证，不是DB02运行验收、专业资格、CQ/LC或发布；不需要另做完整独立设计审核，随IF01和后续模块/G04审查实际合同。
+
+
+## v0.1.2 relation endpoint delta
+
+The candidate mapping contract adds four Sense-to-Sense endpoint types for HSK 1–3: antonym_in_dimension, near_synonym_comparison, usage_contrast, and collocation_component. This is an additive endpoint mapping only; canonical schema and importer remain unchanged. The IF01 v2 candidate contract carries the exact mapping digest. No new relation is qualified by this contract change.

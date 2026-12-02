@@ -1,0 +1,134 @@
+{
+  "explicitly_reused_types": {
+    "converse_in_context": "Not reused for 买/卖 based on its name; IF01 v1 defines endpoints only and no semantic definition. 买/卖 uses usage_contrast with TRANSACTION_PARTICIPANT_ROLE_CONVERSE.",
+    "necessary_prerequisite": "No new HSK edge admitted by B09-B15 evidence.",
+    "recommended_sequence": "No new HSK edge admitted by B09-B15 evidence.",
+    "scope_topic": "Retained for existing SourceMembership-to-Topic membership only."
+  },
+  "non_goals": [
+    "No same_as/equivalent_to relation.",
+    "No automatic inverse or transitive closure.",
+    "No whole-lemma relation propagation.",
+    "No inferred prerequisite from co-occurrence or recommended teaching order.",
+    "No generic ontology or inference engine."
+  ],
+  "record_contract": {
+    "automatic_inverse": false,
+    "automatic_transitive": false,
+    "claims": "One explicit H03 Claim per candidate relation; the Claim remains CANDIDATE and states the relation distinction and its negative boundary.",
+    "conditions": "A Relation may reference a shared ConditionSpec. Missing required context is HOLD; only exact EQ clauses are evaluated.",
+    "default_status": "CANDIDATE",
+    "provenance": "Each relation and supporting Claim retain exact source_path, source_sha256 and JSON pointer. B10 sidecar entries and their project-example pointers are provenance; do not fabricate typed Locator records.",
+    "relation_direction": "DIRECTED"
+  },
+  "relation_types": {
+    "antonym_in_dimension": {
+      "allowed_context_values": [
+        "SIZE",
+        "VERTICAL_HEIGHT",
+        "QUANTITY",
+        "SPEED",
+        "TIME_RELATIVE",
+        "DISTANCE",
+        "TEMPERATURE",
+        "NEWNESS_OR_USE",
+        "PRICE",
+        "LENGTH",
+        "DIFFICULTY"
+      ],
+      "canonical_storage_order": "Sort from_ref/to_ref by stable_id ascending; store one record.",
+      "endpoints": [
+        [
+          "Sense",
+          "Sense"
+        ]
+      ],
+      "meaning": "The two exact Sense refs have opposite values only on the named semantic dimension.",
+      "negative_boundary": "Not whole-lemma antonymy; does not transfer to other senses, parts of speech, dimensions or contexts.",
+      "pair_mode": "SYMMETRIC_CANONICAL_PAIR",
+      "query_lookup": "Match either endpoint order at read time; do not materialize an inverse Relation.",
+      "required_context_field": "semantic_dimension"
+    },
+    "collocation_component": {
+      "allowed_context_values": [
+        "VERB_OBJECT",
+        "VERB_GOAL",
+        "VERB_RECIPIENT_OR_OBJECT",
+        "VERB_NOUN_COLLOCATION",
+        "VERB_CONTENT_OBJECT",
+        "VERB_CLASSIFIER_OBJECT",
+        "VERB_RECIPIENT_CONTENT_FRAME"
+      ],
+      "canonical_storage_order": "Preserve the exact order of the two component Sense refs in the B10 sidecar.",
+      "endpoints": [
+        [
+          "Sense",
+          "Sense"
+        ]
+      ],
+      "meaning": "An ordered pair of exact Sense refs occurring as components of one listed collocation candidate.",
+      "negative_boundary": "Not a new Lexeme, corpus-frequency claim, free slot substitution or complete valency model. VERB_RECIPIENT_CONTENT_FRAME links only the two listed senses; the recipient role is not a Sense endpoint.",
+      "pair_mode": "ORDERED_COMPONENTS",
+      "query_lookup": "Forward endpoint order only; no reverse lookup or inverse edge.",
+      "required_context_field": "collocation_pattern"
+    },
+    "near_synonym_comparison": {
+      "allowed_context_values": [
+        "PERSONAL_FEELING_VS_EXPLICIT_OPINION",
+        "FAVOR_VS_DEEPER_AFFECTION_OR_COMMITMENT",
+        "CONCISE_COLLOQUIAL_VS_FULLER_FORMAL_ACTIVITY",
+        "GENERAL_SPEAKING_VS_EXPLAINING_OR_TEACHING",
+        "GENERAL_ACTIVITY_VS_COLLOQUIAL_WORK",
+        "REPEATED_FREQUENCY_OVERLAP_WITH_REGISTER_CONTEXT",
+        "NOUN_PHRASE_CONNECTIVE_ONLY"
+      ],
+      "canonical_storage_order": "Sort from_ref/to_ref by stable_id ascending; store one record.",
+      "endpoints": [
+        [
+          "Sense",
+          "Sense"
+        ]
+      ],
+      "meaning": "A bounded comparison between two Sense refs that share part of their use.",
+      "negative_boundary": "Near-synonymy is not equivalence, unrestricted substitution, Lexeme merging or transitive similarity.",
+      "pair_mode": "SYMMETRIC_CANONICAL_PAIR",
+      "query_lookup": "Match either endpoint order at read time; do not materialize an inverse Relation.",
+      "required_context_field": "comparison_context"
+    },
+    "usage_contrast": {
+      "allowed_context_values": [
+        "PLANNED_OR_FUTURE_REPETITION_VS_OCCURRED_REPETITION",
+        "CHOICE_QUESTION_VS_DECLARATIVE_ALTERNATIVES",
+        "RECENT_ACTION_MODIFIER_VS_RECENT_TIME_NOUN",
+        "CAUSE_VS_RESULT",
+        "DEICTIC_TOWARD_VS_AWAY_FROM_REFERENCE_POINT",
+        "HEARING_ACTIVITY_VS_PERCEIVED_RESULT",
+        "TRANSACTION_PARTICIPANT_ROLE_CONVERSE"
+      ],
+      "canonical_storage_order": "Sort from_ref/to_ref by stable_id ascending; store one record.",
+      "endpoints": [
+        [
+          "Sense",
+          "Sense"
+        ]
+      ],
+      "meaning": "A comparison of distinct usage, semantic, discourse or participant-role functions.",
+      "negative_boundary": "Does not imply synonymy, interchangeability, mutual exclusion or a general antonym relation. 因为/所以 are complementary functions.",
+      "pair_mode": "SYMMETRIC_CANONICAL_PAIR",
+      "query_lookup": "Match either endpoint order at read time; do not materialize an inverse Relation.",
+      "required_context_field": "contrast_function"
+    }
+  },
+  "schema": "learn-kg-hsk-relation-vocabulary-v1",
+  "scope": {
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "owner": "H03",
+    "subject": "HSK"
+  },
+  "status": "CANDIDATE",
+  "version": "0.1.2"
+}
