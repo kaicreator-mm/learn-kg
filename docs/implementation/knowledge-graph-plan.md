@@ -54,3 +54,9 @@ R2 independent comment 7214381381: K01/K02/K04 ACCEPT_SCOPED; K03 residual P1 R2
 ### KR01 closeout
 
 Independent ACCEPT_SCOPED #6 comment 7214923937 / #2 7214924825, exact HEAD 607a21b9133cdc1bbc1cd45cba5d8f7bf5b06c1b. K01–K04 local qualification receipts registered separately, current FORMAL-03 candidate consumption unchanged. KR01 QUALIFICATION_RECEIPTS (8/8 original, two residual closed, P0/P1/P2=0). Local scope only; K01 optional HOLD, rights, G03 closure, CQ/LC, release remain unapproved.
+
+## v0.1.2 HSK 1–3 语义关系交付状态（2026-12-03）
+
+当前执行以 Issue #130 的精确任务 DAG 为准：[v0.1.2 task DAG](v0.1.2/task-dag.md)、[机器可读 DAG](v0.1.2/task-dag.json)。T01–T05 已完成限定范围交付：候选盘点、四类关系合同、B16 可读候选包、25 项有界查询测试、现有 importer 的内存 SQLite 实际消费及字节一致重建。当前包为 `0.1.2-hsk-integrated-b16`（7,055 records / 10,591 typed refs；51 新 Relations、51 Claims、32 共享 ConditionSpecs）。
+
+此状态不表示 HSK 专业资格或发布授权：新增记录均为 CANDIDATE；rights=HOLD；official HSK membership=UNKNOWN_HOLD；independent external professional acceptance=NOT_PERFORMED；learner outcome validation=NOT_TESTED。未生成持久 SQLite 文件。后续首先进行一次绑定 exact HEAD/TREE 的累计独立增量复审；在来源/资格/权利有实际新证据前，不扩展到 HSK4–9 或其他具体学科，也不为填充数量增加关系。

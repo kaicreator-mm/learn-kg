@@ -1,0 +1,154 @@
+{
+  "invariants": {
+    "all_51_relations_queryable": true,
+    "all_clauses_required": true,
+    "candidate_status_never_upgraded": true,
+    "conflicting_source_claims_hold": true,
+    "conflicts_hold": true,
+    "exact_stable_id_lookup": true,
+    "inverse_materialization": false,
+    "missing_context_holds": true,
+    "negative_boundary_and_provenance_returned": true,
+    "one_held_candidate_blocks_found": true,
+    "ordered_collocation_reverse_not_matched": true,
+    "symmetric_types_match_reverse_query": true,
+    "transitive_closure": false,
+    "unknown_context_holds": true,
+    "unresolved_input_sense_rejected": true,
+    "unsupported_operator_and_combination_hold": true
+  },
+  "limits": [
+    "Pure in-memory query adapter only; SQLite consumer remains T05.",
+    "No fuzzy search, inference, ranking, LLM or general graph traversal.",
+    "No context match upgrades CANDIDATE to QUALIFIED."
+  ],
+  "status": "PASS_SCOPED",
+  "test_cases": [
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "antonym_exact_context",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "symmetric_reverse_lookup",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "NOT_APPLICABLE",
+      "name": "known_context_mismatch",
+      "query_status": "NOT_APPLICABLE"
+    },
+    {
+      "context_result": "HOLD_MISSING_CONTEXT",
+      "name": "missing_context",
+      "query_status": "HOLD_MISSING_CONTEXT"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "unknown_context_value",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "near_synonym_context",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "buy_sell_converse_action",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "collocation_forward",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "NOT_APPLICABLE",
+      "name": "collocation_reverse_rejected",
+      "query_status": "NO_MATCH"
+    },
+    {
+      "context_result": "REJECT_INVALID_ENDPOINT",
+      "name": "invalid_endpoint_kind",
+      "query_status": "REJECT_INVALID_ENDPOINT"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "unsupported_legacy_relation_type",
+      "query_status": "REJECT_UNSUPPORTED_RELATION_TYPE"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "missing_condition_spec",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "unsupported_operator",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "unsupported_combination",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "all_clauses_match",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "NOT_APPLICABLE",
+      "name": "all_clause_mismatch",
+      "query_status": "NOT_APPLICABLE"
+    },
+    {
+      "context_result": "HOLD_CONFLICT",
+      "name": "conflicting_candidates",
+      "query_status": "HOLD_CONFLICT"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "stored_invalid_endpoint",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "automatic_inverse_rejected",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "NOT_APPLICABLE",
+      "name": "valid_pair_without_relation",
+      "query_status": "NO_MATCH"
+    },
+    {
+      "context_result": "REJECT_INVALID_ENDPOINT",
+      "name": "unresolved_input_sense",
+      "query_status": "REJECT_INVALID_ENDPOINT"
+    },
+    {
+      "context_result": "HOLD",
+      "name": "matching_plus_held_candidate",
+      "query_status": "HOLD"
+    },
+    {
+      "context_result": "HOLD_CONFLICT",
+      "name": "conflicting_source_claims",
+      "query_status": "HOLD_CONFLICT"
+    },
+    {
+      "context_result": "CANDIDATE_CONTEXT_MATCH",
+      "name": "all_51_candidate_relations_queryable",
+      "query_status": "FOUND"
+    },
+    {
+      "context_result": "NOT_APPLICABLE",
+      "name": "all_26_ordered_collocations_reverse_rejected",
+      "query_status": "NO_MATCH"
+    }
+  ],
+  "tests": 25
+}

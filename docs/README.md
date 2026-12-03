@@ -1,6 +1,9 @@
 # Learn-KG v0.1.0 文档索引
 
 状态：正式规划ACCEPT_SCOPED，D014文本优先；分类未冻结。历史HSK私有staging已备份及可读归档，非正式发布。
+
+## 当前版本：v0.1.2 HSK 语义关系与有条件查询
+- [v0.1.2 任务 DAG](implementation/v0.1.2/task-dag.md) · [T03 候选包](implementation/v0.1.2/t03-package-build.md) · [T04 查询适配器](implementation/v0.1.2/t04-query-adapter.md) · [T05 SQLite 实际消费](implementation/v0.1.2/t05-sqlite-consumer.md)。T01–T05 为 COMPLETED_SCOPED；不代表官方 HSK 资格、来源权利许可或学习效果验证。
 - [领域范围及能力问题](product/knowledge-scope.md)
 - [知识证据与案例合同](product/knowledge-quality-contract.md)
 - [首批案例需求](product/case-pilot.md)

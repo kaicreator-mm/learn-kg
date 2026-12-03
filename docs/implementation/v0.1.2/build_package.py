@@ -467,7 +467,7 @@ All new Claims, Relations and ConditionSpecs remain CANDIDATE. The package does 
         "independent_external_professional_acceptance": "NOT_PERFORMED",
         "learner_outcome_validation": "NOT_TESTED",
     }
-    result_path = D / "t03-build-results.json"
+    result_path = D / "package-build-results.json"
     result_path.write_text(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
