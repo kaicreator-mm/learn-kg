@@ -1,0 +1,152 @@
+{
+  "issue": 134,
+  "status": "SOURCE_GRAPH_PILOT_ONLY",
+  "source": {
+    "id": "research:2024:e07d18b5",
+    "title": "“语素法”和“语境法”对汉语二语近义聚类词汇习得的适用性研究",
+    "authors": [
+      "王兴隆",
+      "亢世勇",
+      "王浩学"
+    ],
+    "doi": "10.16131/j.cnki.cn44-1669/g4.2024.03.006",
+    "year": 2024,
+    "locator": "https://drive.google.com/file/d/1L_LKOzKQZWOqNpZIPO1skM7tlVpwa7rc/view",
+    "sha256": "e07d18b55023d2232b174939e3f29a59dab69a832e10a2882126be18d98655cb",
+    "pages": 9,
+    "authority": "UNVERIFIED",
+    "rights": "HOLD"
+  },
+  "study": {
+    "sample_total": 73,
+    "formal_groups": {
+      "morpheme": 31,
+      "context": 32
+    },
+    "pilot": 10,
+    "learner_scope": "中级汉语二语学习者；来源称均通过当时的HSK四级，不能映射新版HSK四级",
+    "material": "8组近义词对，16个词",
+    "mode": "线上授课；即时测与三日后延时测",
+    "locators": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "limitations": [
+      "仅该中级样本与材料",
+      "无无教学对照组，不能推断相对于无教学的因果效应",
+      "线上教学不能直接推广线下",
+      "三日后测不代表长期保持",
+      "改良方案未验证"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "morpheme_instruction",
+      "type": "LearningMethod"
+    },
+    {
+      "id": "context_instruction",
+      "type": "LearningMethod"
+    },
+    {
+      "id": "relational_contrast",
+      "type": "LearningMethod"
+    },
+    {
+      "id": "association",
+      "type": "LearningObjective"
+    },
+    {
+      "id": "meaning_comprehension",
+      "type": "LearningObjective"
+    },
+    {
+      "id": "meaning_discrimination",
+      "type": "LearningObjective"
+    }
+  ],
+  "claims": [
+    {
+      "id": "R01",
+      "kind": "EMPIRICAL_REPORTED",
+      "from": "morpheme_instruction",
+      "to": "association",
+      "relation": "outperformed_comparator_in_study",
+      "comparator": "context_instruction",
+      "locator": {
+        "pdf_page": 5,
+        "printed_page": 31,
+        "section": "3.1"
+      },
+      "statement": "本研究语素组的近义联想即时和三日延时测试均优于语境组。"
+    },
+    {
+      "id": "R02",
+      "kind": "EMPIRICAL_REPORTED",
+      "from": "context_instruction",
+      "to": "meaning_comprehension",
+      "relation": "outperformed_comparator_in_study",
+      "comparator": "morpheme_instruction",
+      "locator": {
+        "pdf_page": 6,
+        "printed_page": 32,
+        "section": "3.2"
+      },
+      "statement": "本研究语境组的基本词义理解即时和延时测试均优于语素组。"
+    },
+    {
+      "id": "R03",
+      "kind": "EMPIRICAL_REPORTED",
+      "from": "morpheme_instruction",
+      "to": "meaning_discrimination",
+      "relation": "limited_performance_in_study",
+      "comparator": "context_instruction",
+      "locator": {
+        "pdf_page": 6,
+        "printed_page": 32,
+        "section": "3.3",
+        "table": 7
+      },
+      "statement": "两组辨析成绩均低，未报告显著组间差异。正文阶段汇总百分比与表7不一致，数值结论暂不纳入。"
+    },
+    {
+      "id": "R04",
+      "kind": "AUTHOR_HYPOTHESIS_UNTESTED",
+      "from": "relational_contrast",
+      "to": "meaning_discrimination",
+      "relation": "proposed_support",
+      "locator": {
+        "pdf_page": 8,
+        "printed_page": 34,
+        "section": "4.3,5"
+      },
+      "statement": "作者提出在单词教学基础上加入词际对比，包括构词差异与能区分近义词的语境；该改良方案没有实证验证。"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "locator": "PDF p6 §3.3 Table 7 and narrative",
+      "status": "HOLD",
+      "reason": "阶段汇总百分比与表7不一致；不将正文汇总数入规范知识"
+    }
+  ],
+  "transfer_candidate": {
+    "status": "DESIGN_CANDIDATE",
+    "method": "按学习目标分别选择形式分析、语境理解、显式对比；在语言特定结构与学习者条件下验证，不自动推广其他语言。",
+    "hsk_application": "对中级近义词建立义项区分维度、代表性语境和对比边界；例句原创，先核实具体词义。"
+  },
+  "verification": {
+    "source_bytes_match_S01": true,
+    "pdf_text_pages_read": 9,
+    "visual_check_pdf_pages": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "canonical_import": "NOT_RUN",
+    "professional_acceptance": "NOT_PERFORMED"
+  }
+}
