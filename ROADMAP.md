@@ -1,6 +1,14 @@
 # Learn-KG 0.1.x 版本路线（2026-12-02）
 
-状态：**正式规划基线 / v0.1.1 候选交付完成（REL01 ACCEPT_SCOPED_WITH_HOLDS）/ v0.1.2 实施中（#130）**。依据 Owner 在 KG_learn 对话中明确将此前后续方向全部放入 0.1.x，并要求先检查合理性和缺口再固化。建设主线 [#1](https://github.com/kaicreator-mm/learn-kg/issues/1)；本文件为后续版本范围与依赖的唯一规划入口，实际版本任务在启动时单独拆分。不是实施收据或全部专业资格声明。
+状态：**Owner 2026-12-03 调整：v0.1.1 扩展建设为唯一当前主线（#134）；v0.1.2 及以后暂停推进，已有成果和审核记录保留**。依据 Owner 在 KG_learn 对话中明确将此前后续方向全部放入 0.1.x，并要求先检查合理性和缺口再固化。建设主线 [#1](https://github.com/kaicreator-mm/learn-kg/issues/1)；本文件为后续版本范围与依赖的唯一规划入口，实际版本任务在启动时单独拆分。不是实施收据或全部专业资格声明。
+
+## 0. 当前优先级裁决（2026-12-03）
+
+- 当前唯一实施主线：[ #134 — v0.1.1 全部资料知识图谱化与 HSK 1–9 系统补全](https://github.com/kaicreator-mm/learn-kg/issues/134)。#126 的 REL01 是历史限定交付基线，不是完整 HSK 已完成的声明。
+- 现有 Drive learn-kg 资料全部纳入实质处理：每本书、标准、指南、研究文章逐章/段抽取知识、证据、条件和适用边界；包括历史考试和新版样题的版本化证据。不能以索引或摘要代替图谱化。资料去重但保留来源映射；通用学习知识和 HSK 隔离，其他具体学科不建设。
+- HSK 由原先 1–3 扩展至来源可支持的 1–9 全等级，7–9 联合等级保留原语义；先高频基础，再覆盖其余。建立按来源版本/等级/知识类别的覆盖分母，明确缺口，不将候选或来源记录误报为规范确认。
+- 复用已有 v0.1.0/v0.1.1 交付及 v0.1.2 可用知识表达经验；保留后继分支、#130/#132/#133 当前状态和证据。暂停 v0.1.2 及以后新增实施、版本发布和推进；Owner 明确允许前不恢复。知识内容所需的最小表达和真实消费验证可在 v0.1.1 完成，不提前实施后续版本的产品运行功能。
+- #134 批量实施、自动化确定性校验、集中必要审核。全部资料须有实际处理结论、可追溯知识产物或明确缺口；不要求额外长期私有保管。保留来源权利、官方资格和专业/实证边界。
 
 ## 1. 已交付基线及差距检查
 
@@ -18,9 +26,9 @@ v0.1.0 已按 Owner A 正式完成 78/78：[最终标签](https://github.com/kai
 | 版本 | 主题 | 主要依赖 | 状态 |
 | --- | --- | --- | --- |
 | v0.1.0 | 基础知识体系和有限 HSK 切片 | — | 已完成 OWNER_LOCAL_ONLY |
-| v0.1.1 | HSK 专业知识规模化与来源资格 | v0.1.0 | [CANDIDATE_DELIVERED_WITH_HOLDS #126](https://github.com/kaicreator-mm/learn-kg/issues/126) |
-| v0.1.2 | 语义关系、知识关联与有条件推理 | v0.1.1 | IN_PROGRESS [#130](https://github.com/kaicreator-mm/learn-kg/issues/130) |
-| v0.1.3 | 课程、学习任务与评价知识 | v0.1.2 | PLANNED |
+| v0.1.1 | HSK 专业知识规模化与来源资格 | v0.1.0 | EXTENSION_IN_PROGRESS [#134](https://github.com/kaicreator-mm/learn-kg/issues/134)；历史 [#126](https://github.com/kaicreator-mm/learn-kg/issues/126) 已限定交付 |
+| v0.1.2 | 语义关系、知识关联与有条件推理 | v0.1.1 | PAUSED [#130](https://github.com/kaicreator-mm/learn-kg/issues/130)，#132 单项复审未关闭 |
+| v0.1.3 | 课程、学习任务与评价知识 | v0.1.2 | PAUSED_PREPARATION [#133](https://github.com/kaicreator-mm/learn-kg/issues/133) |
 | v0.1.4 | 个体学习状态与测量知识 | v0.1.3 | PLANNED |
 | v0.1.5 | 学习决策、反馈与自适应策略知识 | v0.1.2, v0.1.3, v0.1.4 | PLANNED |
 | v0.1.6 | HSK 多模态与听说读写专业知识 | v0.1.1, v0.1.2, v0.1.3 | PLANNED |
