@@ -1,0 +1,275 @@
+{
+  "policies": [
+    {
+      "action": "SUGGEST",
+      "boundary": "不凭形似断定母语迁移或唯一错误原因。",
+      "example": "原创练习：区分清、请、晴、情的左部，选用与句意相符的字。",
+      "facts": {
+        "error_kind": "COMPONENT_MIX",
+        "observation_verified": true
+      },
+      "id": "CHAR_MIX",
+      "reason": "并排呈现目标字与形近部件，指出差别，再遮住示例重新辨认和书写。",
+      "sources": [
+        "H04.B19B.CHARERROR.C02",
+        "H04.B19B.CHARERROR.C04",
+        "H04.B19B.CHARERROR.C08"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "必须先确认确为部件缺失，区别笔画遗漏。",
+      "example": "原创练习：以休为目标，观察亻与木两部分，遮挡其中一部分后恢复整字。",
+      "facts": {
+        "error_kind": "COMPONENT_LOSS",
+        "observation_verified": true
+      },
+      "id": "CHAR_LOSS",
+      "reason": "指出缺少的部件，展示完整结构，再从记忆补全并独立写出目标字。",
+      "sources": [
+        "H04.B19B.CHARERROR.C02",
+        "H04.B19B.CHARERROR.C04"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "只有目标字、书写任务及观察明确时才建议；可能同时涉及整字选择，不将诊断标签自动确定。",
+      "example": "原创练习：目标为“禾”，模拟学习者写成“和”，先确认是在临摹禾而非选词，再指出多出的口并重新书写。",
+      "facts": {
+        "error_kind": "COMPONENT_EXTRA",
+        "observation_verified": true
+      },
+      "id": "CHAR_EXTRA",
+      "reason": "比较目标字和实际书写，圈出多余部件，再按目标字结构重新书写。",
+      "sources": [
+        "H04.B19B.CHARERROR.C02",
+        "H04.B19B.CHARERROR.C04"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "REQUEST_OBSERVATION",
+      "boundary": "不因模糊字迹直接扣减掌握度。",
+      "example": "原创情境：手写图像模糊，无法辨清清的左部，请重新写一次。",
+      "facts": {
+        "error_kind": "COMPONENT_BLUR",
+        "observation_verified": true
+      },
+      "id": "CHAR_BLUR",
+      "reason": "请学习者以清晰、正常速度重新书写目标字；再判断部件是否已掌握。",
+      "sources": [
+        "H04.B19B.CHARERROR.C07"
+      ],
+      "targets": [],
+      "type": "ASSESSMENT"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "仅针对确认的位置关系偏误，不由单字推断整体结构能力。",
+      "example": "原创练习：用上下结构框与左右结构框比较杏和呆的部件布局。",
+      "facts": {
+        "error_kind": "COMPONENT_DRIFT",
+        "observation_verified": true
+      },
+      "id": "CHAR_DRIFT",
+      "reason": "展示部件相对位置及整字占位，让学习者重组并书写。",
+      "sources": [
+        "H04.B19B.CHARERROR.C02",
+        "H04.B19B.CHARERROR.C07",
+        "H04.B19B.CHARERROR.C08"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "上下文可允许省略时不判错；原句不能被纠正稿覆盖。",
+      "example": "原创情境：在表达身份且上下文无省略条件时，学习者写“她一名教师”，提示检查判断谓语。",
+      "facts": {
+        "error_kind": "DEPENDENCY_MISSING",
+        "observation_verified": true
+      },
+      "id": "SYNTAX_MISSING",
+      "reason": "保留原句，先确认正确成分，再提示缺失成分及其关联位置，请学习者补全。",
+      "sources": [
+        "H04.B19B.DEPENDENCY.C02",
+        "H04.B19B.DEPENDENCY.C04",
+        "H04.B19B.DEPENDENCY.C09"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "不能一律禁止重复，也不把不同合法表达自动判为多余。",
+      "example": "原创情境：在单次程度描述中写“他非常非常很忙”，要求比较冗余程度标记与有意重复。",
+      "facts": {
+        "error_kind": "DEPENDENCY_EXTRA",
+        "observation_verified": true
+      },
+      "id": "SYNTAX_EXTRA",
+      "reason": "在具体语境中标出多余成分及其依存位置，让学习者尝试删除，再检查意义是否保留。",
+      "sources": [
+        "H04.B19B.DEPENDENCY.C02",
+        "H04.B19B.DEPENDENCY.C04"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "特殊话题、强调和口语补充结构应根据实际语境判断。",
+      "example": "原创情境：在普通陈述句中写“我学习每天汉语”，让学习者调整时间状语。",
+      "facts": {
+        "error_kind": "DEPENDENCY_ORDER",
+        "observation_verified": true
+      },
+      "id": "SYNTAX_ORDER",
+      "reason": "保留其他正确成分，提示需调整的成分和相对顺序，让学习者重新组句。",
+      "sources": [
+        "H04.B19B.DEPENDENCY.C04",
+        "H04.B19B.DEPENDENCY.C07"
+      ],
+      "targets": [],
+      "type": "REMEDIATION"
+    },
+    {
+      "action": "REQUEST_OBSERVATION",
+      "boundary": "未使用不等于回避或未掌握，不能自动降低熟练度。",
+      "example": "原创练习：根据整理桌面的图片，邀请学习者使用把字句描述处置结果。",
+      "facts": {
+        "target_opportunity_observed": true,
+        "target_structure_used": false
+      },
+      "id": "SYNTAX_AVOID",
+      "reason": "提供能自然引出目标构式的新任务，观察是否使用以及使用质量；同时记录其他正确表达。",
+      "sources": [
+        "H04.B19B.DEPENDENCY.C02",
+        "H04.B19B.DEPENDENCY.C08"
+      ],
+      "targets": [
+        "H04.CORE.G31"
+      ],
+      "type": "ASSESSMENT"
+    },
+    {
+      "action": "DEFER",
+      "boundary": "文字交互不能推定实时语音停顿；不设固定反馈频率。",
+      "example": "原创情境：学习者正在叙述周末经历，短暂停顿后仍准备继续。",
+      "facts": {
+        "learner_requests_help": false,
+        "turn_state": "IN_PROGRESS"
+      },
+      "id": "TURN_CONTINUE",
+      "reason": "给出简短接收信号或安静等待，保持学习者话轮，不抢先完成其句子。",
+      "sources": [
+        "H04.B19B.REACTIVE.C02",
+        "H04.B19B.REACTIVE.C05",
+        "H04.B19B.REACTIVE.C08"
+      ],
+      "targets": [],
+      "type": "FEEDBACK"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "不直接代答完整话轮；观察性研究不证明此策略的因果效果。",
+      "example": "原创情境：学习者说“昨天我去……”，明确请求地点词提示，提供词类或短语提示后让其完成。",
+      "facts": {
+        "learner_requests_help": true,
+        "turn_state": "STALLED"
+      },
+      "id": "TURN_PROMPT",
+      "reason": "重复已正确表达的一部分，并给出最小必要提示，邀请学习者接着表达。",
+      "sources": [
+        "H04.B19B.REACTIVE.C02",
+        "H04.B19B.REACTIVE.C06"
+      ],
+      "targets": [],
+      "type": "FEEDBACK"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "项目原创组合策略，不声称源论文验证纠正效果。",
+      "example": "原创情境：完整叙述后，确认一个语序问题，提示调整而非重写全部答案。",
+      "facts": {
+        "error_confirmed": true,
+        "turn_state": "COMPLETE"
+      },
+      "id": "TURN_REPAIR",
+      "reason": "先确认已表达成功的内容，再给出一项针对性纠正提示，请学习者自我修正。",
+      "sources": [
+        "H04.B19B.REACTIVE.C06",
+        "H04.B19B.REACTIVE.C08",
+        "H04.B19B.DEPENDENCY.C02"
+      ],
+      "targets": [],
+      "type": "FEEDBACK"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "语素不是所有词义的可组合公式；不推断跨义项关系。",
+      "example": "原创练习：比较补充、补偿、补课，分别解释补与对象的关系。",
+      "facts": {
+        "learning_goal": "WORD_ASSOCIATION",
+        "target_morpheme_meaning_verified": true
+      },
+      "id": "LEX_ASSOC",
+      "reason": "将目标词与共享语素的相关词联系起来，解释各词在当前义项中的语素贡献。",
+      "sources": [
+        "H04.B19B.MORPHCONTEXT.C02",
+        "H04.B19B.MORPHCONTEXT.C06"
+      ],
+      "targets": [
+        "H03.B21A.V2076.SENSE",
+        "H03.B21A.V3674.SENSE",
+        "H03.B21B.V3675.SENSE"
+      ],
+      "type": "PRACTICE"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "限定于已建义项和相应语境，不推断长时保持。",
+      "example": "原创练习：在调查报告场景中区分背景与表面，解释语境中具体指什么。",
+      "facts": {
+        "context_available": true,
+        "learning_goal": "SENSE_COMPREHENSION"
+      },
+      "id": "LEX_CONTEXT",
+      "reason": "给出有足够线索的语境，要求解释词义并指出支持解释的词句。",
+      "sources": [
+        "H04.B19B.MORPHCONTEXT.C03"
+      ],
+      "targets": [
+        "H03.B21B.V2038.SENSE",
+        "H03.B21B.V2063.SENSE"
+      ],
+      "type": "PRACTICE"
+    },
+    {
+      "action": "SUGGEST",
+      "boundary": "论文提出关系加工建议但未验证该项目活动效果；不声称两个词永远不能互换。",
+      "example": "原创练习：区分采取措施与采用方法；说明共同点及典型搭配差异。",
+      "facts": {
+        "both_senses_available": true,
+        "learning_goal": "NEAR_SYNONYM_DISCRIMINATION"
+      },
+      "id": "LEX_CONTRAST",
+      "reason": "先比较两个限定义项，再用差异性语境分别选择，最后解释不能互换的条件。",
+      "sources": [
+        "H04.B19B.MORPHCONTEXT.C04",
+        "H04.B19B.MORPHCONTEXT.C06"
+      ],
+      "targets": [
+        "H03.B21A.V2086.SENSE",
+        "H03.B21A.V2088.SENSE"
+      ],
+      "type": "PRACTICE"
+    }
+  ],
+  "scope": "Source-informed original HSK practice and feedback candidates; not validated learner outcomes"
+}
