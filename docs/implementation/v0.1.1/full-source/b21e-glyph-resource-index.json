@@ -1,0 +1,372 @@
+{
+  "batch": "B21E-R1",
+  "date": "2026-12-04",
+  "scope": "HSK sole concrete subject; expand professional evidence from L1 school literacy, Chinese linguistics, cognitive science, international Chinese education, glyph computing. No additional subject curricula.",
+  "repos": [
+    {
+      "repository": "skishore/makemeahanzi",
+      "url": "https://github.com/skishore/makemeahanzi",
+      "commit": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+      "readme_blob": "84ee26404bbfabd9b66f618020231ed891eadb39",
+      "priority": "P0",
+      "license": "dictionary.txt: LGPL-3.0-or-later; graphics.txt and animated SVG: Arphic Public License; COPYING blob 2ad3382323b3ab508c06da79fde586713ddfbc2a",
+      "inspection": "Full dictionary byte-verified and analyzed; glyph, pinyin, IDS, radical (Unicode primary), etymology candidates, stroke-to-component paths; graphics full coverage not measured",
+      "use": "Separate source assets; use IDS/matches; do not silently promote Unicode radical or etymology to Chinese normative truth."
+    },
+    {
+      "repository": "amake/cjk-decomp",
+      "url": "https://github.com/amake/cjk-decomp",
+      "commit": "c29b391fd6267e7a3541387e03a3dd60b1cd34d1",
+      "readme_blob": "8af6a4b77a95b2dff77dd07500340d25229c3d5f",
+      "priority": "P0",
+      "license": "README permits choice of six licenses including MIT and Apache-2.0; preserve attribution and chosen terms",
+      "inspection": "Full data byte-verified; visual decomposition including intermediate non-Unicode identities; unmaintained",
+      "use": "Use visual candidate graph and independent representation cross-check; no semantic analysis; retain source-scoped intermediate IDs."
+    },
+    {
+      "repository": "cjkvi/cjkvi-ids",
+      "url": "https://github.com/cjkvi/cjkvi-ids",
+      "commit": "86b4d16159f0079437870408f0ca186e529015db",
+      "readme_blob": "d64157e87bc307a09f6b62436ccff0f78046da00",
+      "priority": "P0",
+      "license": "ids.txt follows CHISE; other data GPLv2 except stated ext-cde exception; file-specific terms",
+      "inspection": "Full ids.txt byte-verified; region variants, multiple IDS and entity references",
+      "use": "Keep separate source/version/licensing; cross-check plain IDS first. CHISE-derived data not independent corroboration."
+    },
+    {
+      "repository": "chanind/hanzi-writer-data",
+      "url": "https://github.com/chanind/hanzi-writer-data",
+      "commit": "68d10a4b21150cae5e1ebbd223eed289cf32d90c",
+      "readme_blob": "3752b88143d7bf81ddf3b985b963ce82539ebf0e",
+      "priority": "P0",
+      "license": "Arphic Public License; ARPHICPL.TXT verified blob de7491ae3d4e485c9667d95bcde031dd54b42392",
+      "inspection": "Two actual data files inspected, stroke path/median counts and radStrokes verified; README offline loading",
+      "use": "Application asset pack, not canonical stroke norm; compare with GF0023-2020; do not assume full coverage."
+    },
+    {
+      "repository": "chanind/hanzi-writer",
+      "url": "https://github.com/chanind/hanzi-writer",
+      "commit": "83a762374e2344f2fb8cceca4a2ac5dfeca386f5",
+      "readme_blob": "68164769bd27e452038beb14ec4c2190faebdf13",
+      "priority": "P0",
+      "license": "MIT program; separate APL asset terms",
+      "inspection": "README inspected; animation and quiz library",
+      "use": "App consumer, not mandatory KG runtime dependency."
+    },
+    {
+      "repository": "chise/ids",
+      "url": "https://github.com/chise/ids",
+      "commit": "705448fa48702f98de8a23bd69349028270c9814",
+      "readme_blob": "b3353c6cfaaea248d1632b878de9c77e9c4e55b6",
+      "priority": "P1",
+      "license": "GPL-2.0-or-later per README",
+      "inspection": "README inspected; abstract character vs concrete glyph, apparent vs functional structure, source entities",
+      "use": "Reference model and ambiguity resolution, not independent of CJKVI."
+    },
+    {
+      "repository": "chise/isd",
+      "url": "https://github.com/chise/isd",
+      "commit": "c6f26d6886b70ad1d8f4857395709dd5c95dba7b",
+      "readme_blob": "8d122c75d8dbc8c09d4001b98b7342aa25a794e7",
+      "priority": "P1",
+      "license": "HOLD: specific RDF file terms not checked",
+      "inspection": "README inspected; RDF/Turtle of CHISE IDS",
+      "use": "Borrow data-model ideas; do not introduce graph database or copy RDF without review."
+    },
+    {
+      "repository": "parsimonhi/animCJK",
+      "url": "https://github.com/parsimonhi/animCJK",
+      "commit": "5bcfadee2ecdea8f87bea22fef6985017b116191",
+      "readme_blob": "9a11ac99dedf280bc4542550fd9460152a4cf558",
+      "priority": "P1",
+      "license": "Sample simplified SVG explicitly APL; per-file terms, root LICENSE path unavailable",
+      "inspection": "README and simplified 清 SVG inspected; 11 stroke outline paths; regional folders; README claims HSK2025 3088 coverage",
+      "use": "Separate zh-Hans and zh-Hant; no Japan/Korea course; verify full HSK coverage and regional stroke order before adoption."
+    },
+    {
+      "repository": "googlefonts/HanGlyphComposition",
+      "url": "https://github.com/googlefonts/HanGlyphComposition",
+      "commit": "680788f9c0e49e85c60b1372adc99271485d9785",
+      "readme_blob": "7e9d4ca1113ed6fad971b9e924cb1efadb50e379",
+      "priority": "P1",
+      "license": "Apache-2.0 LICENSE.txt blob 222acd36febb05d1c77c49289c520cc196ced351",
+      "inspection": "README inspected; glyph positions, deep components; archived 490 base glyphs/27572 character compositions as stated",
+      "use": "Font-oriented geometric data, not semantic components. Inspect actual file scope before import."
+    },
+    {
+      "repository": "peterolson/chinese-lexicon",
+      "url": "https://github.com/peterolson/chinese-lexicon",
+      "commit": "de64ca4c5d3fef6694a1270f943726c5f622bb03",
+      "readme_blob": "0b0e5b3a68cf9957f4baac725291964ec54b66cf",
+      "priority": "P1",
+      "license": "package.json declares ISC; root LICENSE fetch failed; underlying CC-CEDICT, corpora and images require file-specific rights review",
+      "inspection": "README/package.json inspected; roles meaning/sound/iconic/simplified/deleted/unknown, frequency and history; README etymologies 1000 common characters",
+      "use": "Etymology cross-check only after verifying underlying sources; old HSK labels not canonical."
+    }
+  ],
+  "research": [
+    {
+      "id": "R01",
+      "title": "面向国际中文教育的汉字部件信息库建设与应用研究",
+      "year": "2026",
+      "publication": "海南师范大学学报（社会科学版）39(04):127–135",
+      "url": "https://hlsy.cbpt.cnki.net/portal/journal/portal/client/paper/493091b0f82f41e753e24f895abd90e2",
+      "priority": "P0",
+      "inspection": "ABSTRACT_SEARCH_RESULT_FULLTEXT_BLOCKED",
+      "abstract_observation": "研究摘要报告按部件规范分析等级标准3000字、507基础部件，并提供双向检索、构字等级和形音义字族。",
+      "project_use": "优先获得全文及数据、核对部件单位和统计方法；2021等级标准不是2025 HSK字表。摘要统计不直接登记为已核验关系。"
+    },
+    {
+      "id": "R02",
+      "title": "Simplified Chinese lexicon project: A lexical decision database with 8105 characters and 4864 pseudocharacters",
+      "year": "2025",
+      "publication": "Wang, Wang, Chen, Keuleers; Behavior Research Methods; DOI 10.3758/s13428-025-02701-7",
+      "url": "https://link.springer.com/article/10.3758/s13428-025-02701-7",
+      "priority": "P0",
+      "inspection": "SELECTED_FULLTEXT_HTML",
+      "abstract_observation": "实际公开正文的方法/引言说明全8105规范字与4864假字及词汇判断测量；涉及复杂度、部件与字形加工。",
+      "project_use": "获取公开数据、验证许可及字段；本族语测验不能直接作为HSK掌握度。"
+    },
+    {
+      "id": "R03",
+      "title": "Properties of school Chinese: implications for learning to read",
+      "year": "2003",
+      "publication": "Shu, Chen, Anderson, Wu, Xuan; Child Development 74(1):27–47; DOI 10.1111/1467-8624.00519",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12625434/",
+      "priority": "P0",
+      "inspection": "PUBMED_ABSTRACT",
+      "abstract_observation": "分析小学教材2570字，包括空间结构、声旁规则性/一致性、形旁透明度、成字/非成字部件和字族；摘要发现低年级字形较简单，但未必更规则透明。",
+      "project_use": "作为选字与字族数据字段设计依据，不能把旧教材顺序直接映射HSK。"
+    },
+    {
+      "id": "R04",
+      "title": "部件特征和正字法意识在儿童汉字书写发展中的作用",
+      "year": "2011",
+      "publication": "石冰洁、李虹、张玉平、舒华；心理发展与教育",
+      "url": "https://devpsy.bnu.edu.cn/CN/abstract/abstract168.shtml",
+      "priority": "P0",
+      "inspection": "JOURNAL_ABSTRACT",
+      "abstract_observation": "262名北京儿童，一年追踪与延迟抄写实验；摘要描述复杂度、部件数量影响书写，正字法意识预测书写表现。",
+      "project_use": "提取部件复杂度、缺失/替换观测设计；不把儿童研究效应外推成人L2。"
+    },
+    {
+      "id": "R05",
+      "title": "小学低年级儿童元语言意识与阅读流畅性的关系：汉字识别和词汇知识的中介效应",
+      "year": "2023",
+      "publication": "心理学报 55(6):941起",
+      "url": "https://journal.psych.ac.cn/xlxb/article/2023/0439-755X/0439-755X-55-6-941.shtml",
+      "priority": "P0",
+      "inspection": "SELECTED_FULLTEXT_HTML",
+      "abstract_observation": "初始149名一年级儿童、三次追踪，结构位置/部件/笔画错形任务；研究讨论正字法意识与阅读流畅性的预测关联。",
+      "project_use": "借鉴分层任务，不把预测关联视为干预因果。"
+    },
+    {
+      "id": "R06",
+      "title": "Nontransparent Compound Character Learning in L2 Chinese: Does Radical Awareness Always Work?",
+      "year": "2020",
+      "publication": "Tianxu Chen, Yali Feng; DOI 10.1177/2158244020969669",
+      "url": "https://journals.sagepub.com/doi/10.1177/2158244020969669",
+      "priority": "P0",
+      "inspection": "SELECTED_FULLTEXT_HTML",
+      "abstract_observation": "39名英语母语美国大学生，16个不透明形声字，10天延时；控制汉字知识后，部首意识未显示正向保持作用，汉字知识存在调节作用。",
+      "project_use": "形旁教学必须保留透明度与不透明例外；不把形旁推测作为判分真值。"
+    },
+    {
+      "id": "R07",
+      "title": "What is Chinese orthographic learning via self-teaching? A systematic review and meta-analysis",
+      "year": "2025-12-04",
+      "publication": "Xintong Xu, Sihui Echo Ke; Reading and Writing; DOI 10.1007/s11145-025-10739-4",
+      "url": "https://link.springer.com/article/10.1007/s11145-025-10739-4",
+      "priority": "P0",
+      "inspection": "SELECTED_FULLTEXT_HTML",
+      "abstract_observation": "13项研究、26独立样本(N=1403)，研究摘要报告声旁和形旁与自主正字法学习相关，声旁效应量较大；方式及呈现材料存在调节。",
+      "project_use": "阅读全文核定样本语种、效果量与异质性后再转入策略。不能推定对所有成人HSK学习者有效。"
+    },
+    {
+      "id": "R08",
+      "title": "The Effects of Different Approaches to Teaching Chinese Orthography on Character Acquisition and Reading Performance in Learners of Chinese as a Foreign Language: A Systematic Review",
+      "year": "2026",
+      "publication": "Research Synthesis in Applied Linguistics; DOI 10.1080/29984475.2026.2716738",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A7ad6e96a-279b-4525-ac1a-9b5618f96efd",
+      "priority": "P0",
+      "inspection": "SEARCH_RESULT_EXCERPT_FULLTEXT_BLOCKED",
+      "abstract_observation": "综述评估学校及大学CFL学习者的正字法教学；检索片段警示部分部件分组与反复书写比较研究可信度有限。",
+      "project_use": "优先获取机构库全文，提取干预、比较组、结果、证据质量；不在未通读时设定最佳方法。"
+    },
+    {
+      "id": "R09",
+      "title": "Orthography-sound vs. orthography-meaning mapping in Chinese character learning: Evidence on typing and handwriting",
+      "year": "2026-03-05",
+      "publication": "Foreign Language Annals; DOI 10.1111/flan.70053",
+      "url": "https://doi.org/10.1111/flan.70053",
+      "priority": "P0",
+      "inspection": "SEARCH_ABSTRACT_FULLTEXT_BLOCKED",
+      "abstract_observation": "摘要记录28名缅甸初学者随机分两组各14人，40小时打字与手写教学。",
+      "project_use": "与非汉字圈及缅语学习者相关；全文及结果待核查，不推断哪种方法更好。"
+    },
+    {
+      "id": "R10",
+      "title": "字理与字理教学",
+      "year": "2005",
+      "publication": "李运富；吉首大学学报（社会科学版）26(2):129起",
+      "url": "https://skxb.jsu.edu.cn/CN/Y2005/V26/I2/129",
+      "priority": "P0",
+      "inspection": "JOURNAL_ABSTRACT",
+      "abstract_observation": "界定汉字理据及判断条件，提出讲解现代汉字理据的原则。",
+      "project_use": "区分构字历史、现代字形理据与创作助记；全文后提取。"
+    },
+    {
+      "id": "R11",
+      "title": "汉字的理据性与汉字教学",
+      "year": "1998",
+      "publication": "华东师范大学学报（哲学社会科学版）；DOI 10.16382/j.cnki.1000-5579.1998.06.017",
+      "url": "https://xbzs.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5579.1998.06.017",
+      "priority": "P1",
+      "inspection": "JOURNAL_ABSTRACT",
+      "abstract_observation": "摘要主张定性与定量描述理据，按理据度区分教学方法。",
+      "project_use": "供分级理据知识模型研究，不作为现成评分尺度。"
+    },
+    {
+      "id": "R12",
+      "title": "汉字部件信息数据库的建立──部件和部件组合频率的统计分析",
+      "year": "1994",
+      "publication": "韩布新；心理学报26(2):147–152",
+      "url": "https://journal.psych.ac.cn/xlxb/CN/abstract/abstract1618.shtml",
+      "priority": "P1",
+      "inspection": "JOURNAL_ABSTRACT_WITH_CONFLICT",
+      "abstract_observation": "摘要统计6763个字、7583种两部件组合，分布偏斜；中文摘要部件数567、英文576，保留冲突。",
+      "project_use": "研究部件构字能力及组配频率；数值冲突HOLD，不自行纠正。"
+    },
+    {
+      "id": "R13",
+      "title": "汉字结构特点和出现次数在儿童字形学习中的作用",
+      "year": "2016",
+      "publication": "心理科学39(5):1105起",
+      "url": "https://jps.ecnu.edu.cn/CN/Y2016/V39/I5/1105",
+      "priority": "P1",
+      "inspection": "SEARCH_ABSTRACT_FULLTEXT_BLOCKED",
+      "abstract_observation": "摘要指出故事朗读中熟悉部件及独体/合体结构影响再认及回忆。",
+      "project_use": "研究分组和重复暴露设计；全文后核定样本与测量。"
+    },
+    {
+      "id": "R14",
+      "title": "Implicit use of radicals in learning characters for nonnative learners of Chinese",
+      "year": "2015",
+      "publication": "Applied Psycholinguistics",
+      "url": "https://www.cambridge.org/core/journals/applied-psycholinguistics/article/abs/implicit-use-of-radicals-in-learning-characters-for-nonnative-learners-of-chinese/8A6A403C408E6DCF932ABA32E766C103",
+      "priority": "P1",
+      "inspection": "PUBLISHER_SEARCH_ABSTRACT",
+      "abstract_observation": "34名美国初中青少年、16个合体假字；摘要报告透明形旁对早期词义学习有促进。",
+      "project_use": "保留假字与真实字任务差别，不直接用实验词作HSK题库。"
+    },
+    {
+      "id": "R15",
+      "title": "The role of radical awareness in Chinese-as-a-second-language learners’ Chinese character reading development",
+      "year": "2018",
+      "publication": "Yu Ka Wong; DOI 10.1080/09658416.2017.1400039",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/09658416.2017.1400039",
+      "priority": "P1",
+      "inspection": "PUBLISHER_SEARCH_ABSTRACT",
+      "abstract_observation": "142名小学高年级CSL学习者，间隔一年评估合体字认读。",
+      "project_use": "区分早期认读与合体结构意识；全文获取后再提取结果。"
+    },
+    {
+      "id": "R16",
+      "title": "基于《国际中文教育中文水平等级标准》的字词关系资源库构建研究",
+      "year": "2023",
+      "publication": "期刊论文",
+      "url": "https://so08.tci-thaijo.org/index.php/cikkuhygj/article/view/1409",
+      "priority": "P1",
+      "inspection": "SEARCH_ABSTRACT",
+      "abstract_observation": "提出以汉字职用为指导，结合字形结构与记录词语职能构建字词关系库。",
+      "project_use": "启发字-词-义关联，不能把独立字义直接等同词义。"
+    },
+    {
+      "id": "R17",
+      "title": "Multimodal approaches to teaching Chinese as a foreign language: a systematic review of pedagogical practices and learning outcomes (2014–2024)",
+      "year": "2026-11-20",
+      "publication": "Frontiers in Education; DOI 10.3389/feduc.2026.1878142",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1878142/full",
+      "priority": "P1",
+      "inspection": "SEARCH_ABSTRACT_FULLTEXT_BLOCKED",
+      "abstract_observation": "关注国际中文读写多模态教学研究。",
+      "project_use": "全文后分离图片、动画、手写、文本等方式与实际结果，避免按多模态一概推荐。"
+    },
+    {
+      "id": "R18",
+      "title": "基于构形学理论的国际中文教育汉字入门教学研究",
+      "year": "2025",
+      "publication": "江西师范大学汉语国际教育硕士论文，2026年网络出版",
+      "url": "https://cnki.istiz.org.cn/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD2026&filename=1025517457.nh",
+      "priority": "P1",
+      "inspection": "DISSERTATION_SEARCH_ABSTRACT",
+      "abstract_observation": "围绕构形学与汉字入门教学系统性研究。",
+      "project_use": "优先获取论文全文、实际教学材料与实验方法。"
+    },
+    {
+      "id": "R19",
+      "title": "现代汉字的部件笔顺与部件序",
+      "year": "待核定",
+      "publication": "中文教学现代化学报第2卷第1期",
+      "url": "https://www.amcle.org/files/file/19-04-%E7%8E%B0%E4%BB%A3%E6%B1%89%E5%AD%97%E7%9A%84%E9%83%A8%E4%BB%B6%E7%AC%94%E9%A1%BA%E4%B8%8E%E9%83%A8%E4%BB%B6%E5%BA%8F/",
+      "priority": "P0",
+      "inspection": "INDEX_AND_ABSTRACT",
+      "abstract_observation": "页面描述比较两个部件规范并提供部件笔顺表。",
+      "project_use": "优先取得原文、核定对照表与许可；作为GF0014辅助而非规范替代。"
+    },
+    {
+      "id": "R20",
+      "title": "A psycholinguistic database for traditional Chinese character naming",
+      "year": "2016",
+      "publication": "Chang et al.; traditional Chinese psycholinguistic database",
+      "url": "https://ball.ling.sinica.edu.tw/brain/namingdatabase/index.html",
+      "priority": "P1",
+      "inspection": "DATABASE_AND_ABSTRACT_INDEX",
+      "abstract_observation": "数据库提供字频、声旁规则性/一致性、熟悉度、笔画及组合能力等参数。",
+      "project_use": "研究变量设计；繁体及样本条件单独保留，下载许可待核。"
+    }
+  ],
+  "additional_resources": [
+    {
+      "name": "Unicode UAX #38 Unihan",
+      "url": "https://www.unicode.org/reports/tr38/tr38-39.html",
+      "role": "Unicode 17 revision39 reference, radical/stroke and pronunciation fields; distinct from GF national standard; verify data release/license"
+    },
+    {
+      "name": "北京师范大学汉字全息资源应用系统",
+      "url": "https://qxk.bnu.edu.cn/",
+      "role": "形音义用码及整字/部件/部首检索; reference and permission inquiry, no bulk access or extraction yet"
+    },
+    {
+      "name": "北京师范大学《说文解字》研究与应用平台",
+      "url": "https://szsw.bnu.edu.cn/",
+      "role": "Historical source leads, modern teaching separate; access/rights to verify"
+    },
+    {
+      "name": "GF 0023—2020 通用规范汉字笔顺规范",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/202103/W020210318300204215237.pdf",
+      "role": "Official stroke-order norm lead; PDF not analyzed in this batch; compare against graphic data"
+    },
+    {
+      "name": "汉字笔顺规范资料索引",
+      "url": "https://github.com/hanzi-chai/strokes",
+      "role": "Additional public source lead only, provenance/rights/full contents not checked"
+    },
+    {
+      "name": "GF 0014—2009 / GF 0013—2009 发布公告",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/tnull_45766.html",
+      "role": "Actual scope includes school and international teaching; full normative body required for qualification"
+    },
+    {
+      "name": "GF 0011—2022 修订公告",
+      "url": "https://qspfw.moe.gov.cn/html/hotnews/20221118/19983.html",
+      "role": "current standard lead retained from B21D, full text required"
+    }
+  ],
+  "strategy": {
+    "P0": "Batch source graphs for all HSK1–6 1940 read/700 write, separate source-specific IDS trees and positions, crosswalk standards, preserve ambiguity and independent-character status. 7–9 auxiliary only. Derive frequency, component productivity and phonetic/semantic families after qualifying component role evidence. Prioritize 700 write glyph assets and 1940 reading structures. Build normalized examples only after license/source/semantic checks.",
+    "architecture": "Keep character identity, glyph form/version/region, indexing radical, graphical decomposition, standardized component decomposition, historical functional role, pronunciation and semantic transparency, pedagogical mnemonic, ordered strokes/medians/part mapping as distinct typed properties or source graph nodes; no new runtime dependencies or graphic model. Need a bounded successor data-contract for native component edges if current Case-based representation is insufficient; do not prematurely mutate stable importer. Raw sources and asset packs separated by license; Git only original analysis, pins, scripts, receipts, not wholesale source copy. Learner strategy based on target and observed error; use L1 children studies as transfer hypotheses not adult L2 proof.",
+    "next": "Acquire GF0014/GF0011 full normative text, R01/02/07/08/09/19 datasets/full text; batch source-specific decomposition all HSK and reconcile 207/177 comparison differences in common cases; explicit unknown rather than invented etymology; full graphics checks; only then canonical import and learning-policy witnesses.",
+    "qualification": "No new canonical record in R1. Source identity and field coverage verified, not normative truth. Research leads and selected HTML/abstract findings not full-literature extraction; rights review and professional acceptance pending."
+  }
+}
