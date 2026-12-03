@@ -84,4 +84,27 @@ for d in manifest['dependencies']:
  for p in (ROOT/'knowledge/v0.1.1').glob('*/evidence.manifest.json'):
   m=read(p)
   if (m['package_id'],m['version'])==(d['package_id'],d['version']):
-   assert sha(p)==d['manifest_sha256']
+   assert sha(p)==d['manifest_sha256'];cat[(m['package_id'],m['version'])]=ManifestPin(str(p.relative_to(ROOT)),sha(p))
+im=Importer(ROOT,mode='research',catalog=cat);conns=[]
+try:
+ run=im.run(('chinese',VER));conns=list(im.connections.values());conn=im.connections[('chinese',VER)]
+ assert len(im.packages[('chinese',VER)][3])==len(data)
+ for r in items:
+  id=f'H04.B20C.{r["group"]}.Q{r["item"]:03d}'
+  assert conn.execute('select statement from record_claim where stable_id=?',(id,)).fetchone()==(r['analysis'],)
+  for suffix in ('.QUESTION','.ANSWER')+(('.TRANSCRIPT',) if r['transcript_pdf_pages'] else ()):
+   assert conn.execute('select count(*) from record_locator where stable_id=?',(id+suffix,)).fetchone()==(1,)
+   assert conn.execute('select count(*) from record_relation where stable_id=?',(id+suffix+'.EVID',)).fetchone()==(1,)
+ assert conn.execute("select count(*) from local_registry where kind='Claim' and stable_id like 'H04.B20C.%' and status='HOLD'").fetchone()==(2,)
+ assert conn.execute("select count(*) from local_registry where kind='Claim' and (stable_id like 'H04.B20B.%' or stable_id like 'H04.B20C.%')").fetchone()==(301,)
+ for c in conns:
+  assert c.execute('pragma foreign_keys').fetchone()==(1,) and c.execute('pragma query_only').fetchone()==(1,) and c.execute('pragma integrity_check').fetchone()==('ok',) and not c.execute('pragma foreign_key_check').fetchall()
+finally:im.close()
+for c in conns:
+ try:c.execute('select 1');raise AssertionError('not closed')
+ except sqlite3.ProgrammingError:pass
+old_ids={r['stable_id'] for r in old}
+added=[r for r in data.values() if r['stable_id'] not in old_ids]
+delta=HERE/'b20c-canonical-delta.jsonl';delta.write_text(''.join(js(r)+'\n' for r in sorted(added,key=lambda r:r['stable_id'])))
+receipt={'status':'ACTUAL_CANDIDATE_IMPORT_VERIFIED','baseline_records_preserved_after_version_rebind':len(old),'added_records':len(added),'added_by_kind':dict(collections.Counter(r['kind'] for r in added)),'source_records_added':0,'claims_verified':213,'cumulative_item_coverage':301,'transcript_locators_verified':140,'hold_claims':sum(r['kind']=='Claim' and r['status']=='HOLD' for r in added),'source_delta_sha256':sha(delta),'manifest_sha256':sha(mp),'packages':run['packages'],'total_records':sum(r['records'] for r in run['packages']),'fk_violations':0,'integrity_check':'ok','query_only':True,'connections_closed':True,'persistent_sqlite':False,'authority':'UNKNOWN_HOLD','rights':'HOLD','professional_acceptance':'NOT_PERFORMED','derived_package_policy':'build from pinned B20B; commit source input, delta, builder and manifest receipt, not repeat full snapshot'}
+dump(HERE/'b20c-import-receipt.json',receipt);print(json.dumps(receipt,ensure_ascii=False))
