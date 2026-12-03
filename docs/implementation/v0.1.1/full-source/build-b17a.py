@@ -52,7 +52,8 @@ for i,c in enumerate(ability['claims']):
  level=int(c['id'].split(':')[-1]); assert 4<=level<=9
  p=prov(pilot,f'/claims/{i}','OWNER_SUPPLIED_ABILITY_PARAPHRASE_CANDIDATE')
  prefix=f'H04.B17A.L{level}'
- bands[level]=add(record('StandardBand',prefix+'.BAND','H04',p,['能力描述文件单独列出本等级；7–9词汇大纲仍为联合等级。'],boundary,standard_ref=standard,raw_band=f'HSK（{level}级）',band_scope='individual ability descriptor only; not a split of joint 7–9 syllabus members'))
+ band_prov=p+([*prov(inp,f'/entries/{next(j for j,e in enumerate(entries) if int(e["level"])==level)}','SUPPLIED_SYLLABUS_LEVEL_ROW_IDENTITY')] if level<=6 else [])
+ bands[level]=add(record('StandardBand',prefix+'.BAND','H04',band_prov,['能力描述文件单独列出本等级；4–6级另有独立词汇大纲来源标签，7–9词汇大纲仍为联合等级。'],boundary,standard_ref=standard,raw_band=f'HSK（{level}级）',band_scope='individual supplied syllabus and ability level label; no official qualification' if level<=6 else 'individual ability descriptor only; not a split of joint 7–9 syllabus members'))
  scope=c['context_domains'];qualities=c['communication_qualities']
  cr=claim(prefix+'.CLAIM','H04',p,['来源能力描述的项目转述。'],boundary,'HSK_LEVEL_ABILITY_DESCRIPTOR_CANDIDATE',f'HSK{level}：在'+ '、'.join(scope)+'等场景中体现'+'、'.join(qualities)+'。','SUPPLIED_ABILITY_PDF_PARAPHRASE_CANDIDATE')
  cp=add(record('Competency',prefix+'.COMPETENCY','H04',p,['仅将描述中的交际场景与质量作为候选能力描述。'],boundary,claim_refs=[cr],dimensions=qualities,evidence_refs=[cr]))
