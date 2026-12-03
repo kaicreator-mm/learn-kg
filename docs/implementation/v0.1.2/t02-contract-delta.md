@@ -1,6 +1,6 @@
 # T02 — 最小关系语义与 IF01 endpoint 合同增量
 
-状态：COMPLETED_SCOPED。IF01 v2 与 DB01-FORMAL-02 已完成候选验证；独立增量复审与实际关系包消费仍在后续任务中。
+状态：COMPLETED_SCOPED。IF01 v2 与 DB01-FORMAL-02 已完成候选验证；实际 B16 package 消费已由 T05 验收，累计独立增量复审留在 T06。
 
 ## 结论
 

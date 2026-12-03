@@ -10,4 +10,4 @@
 
 D014：人类可读UTF-8知识源文件优先（Markdown/JSON/JSONL候选），提供schema与SQLite导入能力，不直接生成SQLite文件。文本是唯一权威事实源；公开仓库不含私有原始数据或学习者记录。
 
-当前：Learn-KG v0.1.2 已形成 HSK 1–3 语义关系候选包，并完成有界查询与现有 importer 的内存 SQLite 实际消费（T01–T05 均为 COMPLETED_SCOPED）。这不是专业资格或发布授权：来源权利仍 HOLD，官方 HSK 成员资格 UNKNOWN_HOLD，独立专业复审与学习者效果验证未完成。保持文本为唯一权威事实源，不提交持久 SQLite 文件。
+当前：Learn-KG v0.1.2 已形成 HSK 1–3 语义关系候选包，并完成有界查询与现有 importer 的内存 SQLite 实际消费（T01–T06 均为 COMPLETED_SCOPED；独立累计复审见 Issue #132）。这不是专业资格或发布授权：来源权利仍 HOLD，官方 HSK 成员资格 UNKNOWN_HOLD，独立专业复审与学习者效果验证未完成。保持文本为唯一权威事实源，不提交持久 SQLite 文件。

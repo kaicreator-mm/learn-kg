@@ -42,3 +42,10 @@ The 72-construction B12 map remains separate: 375 exact lexical occurrences, 14 
 ## Boundaries
 
 All new Claims, Relations, ConditionSpecs, Topic and Requirement remain `CANDIDATE`; unknown condition is `HOLD`; inverse and transitive closure are disabled. Source/Locator records were not fabricated: project-authored examples retain exact path/SHA256/JSON-pointer provenance. Rights remain HOLD; official HSK membership remains UNKNOWN_HOLD; independent professional review and learner-outcome validation are not performed. SQLite consumption is T05.
+
+
+## Exact package pins
+
+- B16 manifest SHA256: a14eec8c73a8accf9a27b71b7b3a18255b295029d63121ccb0b06858ae55f451
+- B16 H02 / H03 / H04 SHA256: 94405023cfcc068826244796e09fc8a140957be8ec0b0982bae80cf6d2b6a874 / bd808f43d9a86f0f7fc76b451255e607a44f9bbc712b5fd65c06c46ad4cf500a / 50bc23e71b6a88fd4abcc945ece575380b8f06e839db2ba4641d0219e7f11a21
+- B16 README SHA256: 51e2a30c6ba4184a7b521221466c90f2656973803de3876151a9f57625cd0551

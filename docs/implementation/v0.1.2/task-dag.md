@@ -1,6 +1,6 @@
 # v0.1.2 — HSK 语义关系、知识关联与有条件推理
 
-状态：T01–T05 均为 COMPLETED_SCOPED；T06 正在完成累计交付与路线更新。本文件记录实际任务状态，不代表官方资格或发布授权。
+状态：T01–T05 均为 COMPLETED_SCOPED；T06 正在完成累计交付、路线更新，并等待一次绑定 exact HEAD/TREE 的独立累计增量复审。本文件记录实际任务状态，不代表官方资格或发布授权。
 
 ## 基线
 
@@ -22,7 +22,7 @@
 - B10：搭配候选扩充至 26 个；未获支持的用法继续排除。
 - B11：72 个构式的 375 个精确词汇出现位置；出现位置不是 375 个新关系。
 - B15：五篇研究论文的有限筛选结果；关于「了」的两个 Claim 已有六个 typed links，习得顺序仍未定。
-- IF01：当前 12 种关系端点类型；共享接口仍是 candidate，不是 G04 freeze。
+- IF01：v2 增量后共 16 种关系端点类型（原 12 + 4 个 Sense→Sense 类型）；共享接口仍是 candidate，不是 G04 freeze。
 - B09/B10 六个历史侧车文件已从 Owner Drive 原始归档恢复，逐文件匹配；B10 successor verifier 通过，8/8 来源文件 hash 与 25 个关系端点、26 个搭配组件均可解析到 B15。
 
 ## Task DAG
@@ -34,7 +34,7 @@
 | T03 | 可读 HSK 关系与条件 successor package | T01,T02 | COMPLETED_SCOPED |
 | T04 | 有界内存关系查询和条件解释 | T03 | COMPLETED_SCOPED |
 | T05 | 现有 importer 实际消费、负例验证、重复构建 | T03,T04 | COMPLETED_SCOPED |
-| T06 | 累计交付、权利/范围/HOLD 对账、路线更新 | T05 | IN_PROGRESS |
+| T06 | 累计交付、权利/范围/HOLD 对账、路线更新及一次独立累计增量复审 | T05 | IN_PROGRESS |
 
 ## 关键语义规则
 
