@@ -1,0 +1,268 @@
+{
+  "condition_evaluation": {
+    "combination": "ALL",
+    "conflicting_source_claims": "HOLD_CONFLICT",
+    "exact_value_match": "CANDIDATE_CONTEXT_MATCH",
+    "invalid_endpoint_kind": "REJECT_INVALID_ENDPOINT",
+    "missing_required_field": "HOLD_MISSING_CONTEXT",
+    "status_rule": "A context match never upgrades CANDIDATE to QUALIFIED.",
+    "supported_operator": [
+      "EQ"
+    ],
+    "unknown": "HOLD",
+    "value_mismatch": "NOT_APPLICABLE"
+  },
+  "context_fields": {
+    "collocation_pattern": {
+      "allowed_values": [
+        "VERB_OBJECT",
+        "VERB_GOAL",
+        "VERB_RECIPIENT_OR_OBJECT",
+        "VERB_NOUN_COLLOCATION",
+        "VERB_CONTENT_OBJECT",
+        "VERB_CLASSIFIER_OBJECT",
+        "VERB_RECIPIENT_CONTENT_FRAME"
+      ],
+      "type": "string",
+      "used_by": "collocation_component"
+    },
+    "comparison_context": {
+      "allowed_values": [
+        "PERSONAL_FEELING_VS_EXPLICIT_OPINION",
+        "FAVOR_VS_DEEPER_AFFECTION_OR_COMMITMENT",
+        "CONCISE_COLLOQUIAL_VS_FULLER_FORMAL_ACTIVITY",
+        "GENERAL_SPEAKING_VS_EXPLAINING_OR_TEACHING",
+        "GENERAL_ACTIVITY_VS_COLLOQUIAL_WORK",
+        "REPEATED_FREQUENCY_OVERLAP_WITH_REGISTER_CONTEXT",
+        "NOUN_PHRASE_CONNECTIVE_ONLY"
+      ],
+      "type": "string",
+      "used_by": "near_synonym_comparison"
+    },
+    "contrast_function": {
+      "allowed_values": [
+        "REPETITION_TIME",
+        "CHOICE_SCOPE",
+        "RECENT_TIME_FORM",
+        "CAUSE_RESULT",
+        "DEICTIC_DIRECTION",
+        "PROCESS_RESULT",
+        "CONVERSE_ACTION"
+      ],
+      "type": "string",
+      "used_by": "usage_contrast"
+    },
+    "semantic_dimension": {
+      "allowed_values": [
+        "SIZE",
+        "VERTICAL_HEIGHT",
+        "QUANTITY",
+        "SPEED",
+        "TIME_RELATIVE",
+        "DISTANCE",
+        "TEMPERATURE",
+        "NEWNESS_OR_USE",
+        "PRICE",
+        "LENGTH",
+        "DIFFICULTY"
+      ],
+      "type": "string",
+      "used_by": "antonym_in_dimension"
+    }
+  },
+  "lookup": {
+    "inverse_materialization": false,
+    "ordered_lookup": "Match from_ref to to_ref only.",
+    "ordered_types": [
+      "collocation_component"
+    ],
+    "symmetric_lookup": "Match the canonical stored pair in either query endpoint order; no inverse row is created.",
+    "symmetric_types": [
+      "antonym_in_dimension",
+      "near_synonym_comparison",
+      "usage_contrast"
+    ],
+    "transitive_closure": false
+  },
+  "output": {
+    "common_required_fields": [
+      "query_status",
+      "context_result",
+      "status"
+    ],
+    "context_result_values": [
+      "CANDIDATE_CONTEXT_MATCH",
+      "NOT_APPLICABLE",
+      "HOLD_MISSING_CONTEXT",
+      "HOLD",
+      "HOLD_CONFLICT",
+      "REJECT_INVALID_ENDPOINT"
+    ],
+    "discriminator": "query_status",
+    "found_invariants": {
+      "inverse_materialized": false,
+      "nonempty_arrays": [
+        "claim_refs",
+        "condition_refs",
+        "claims",
+        "condition_specs",
+        "provenance"
+      ],
+      "qualification": "Return stored relation and Claim status unchanged; B16 records are CANDIDATE.",
+      "relation_direction": "DIRECTED",
+      "transitive_closure": false
+    },
+    "found_nested_required_fields": {
+      "claims[]": [
+        "stable_id",
+        "statement",
+        "status",
+        "source_status",
+        "conditions",
+        "negative_boundary",
+        "provenance"
+      ],
+      "condition_specs[]": [
+        "stable_id",
+        "combination",
+        "clauses",
+        "unknown",
+        "claim_refs",
+        "negative_boundary",
+        "provenance"
+      ],
+      "relation": [
+        "stable_id",
+        "direction",
+        "from_ref",
+        "to_ref",
+        "conditions",
+        "negative_boundary",
+        "provenance"
+      ]
+    },
+    "query_status_values": [
+      "FOUND",
+      "NO_MATCH",
+      "NOT_APPLICABLE",
+      "HOLD_MISSING_CONTEXT",
+      "HOLD",
+      "HOLD_CONFLICT",
+      "REJECT_INVALID_ENDPOINT",
+      "REJECT_UNSUPPORTED_RELATION_TYPE"
+    ],
+    "response_shapes": {
+      "FOUND": {
+        "context_result": "CANDIDATE_CONTEXT_MATCH",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status",
+          "relation_type",
+          "relation",
+          "claim_refs",
+          "condition_refs",
+          "claims",
+          "condition_specs",
+          "provenance",
+          "inverse_materialized",
+          "transitive_closure"
+        ],
+        "status_values": [
+          "CANDIDATE",
+          "QUALIFIED"
+        ]
+      },
+      "HOLD": {
+        "context_result": "HOLD",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "HOLD_CONFLICT": {
+        "context_result": "HOLD_CONFLICT",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "HOLD_MISSING_CONTEXT": {
+        "context_result": "HOLD_MISSING_CONTEXT",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "NOT_APPLICABLE": {
+        "context_result": "NOT_APPLICABLE",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "NO_MATCH": {
+        "context_result": "NOT_APPLICABLE",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "REJECT_INVALID_ENDPOINT": {
+        "context_result": "REJECT_INVALID_ENDPOINT",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      },
+      "REJECT_UNSUPPORTED_RELATION_TYPE": {
+        "context_result": "HOLD",
+        "optional_fields": [],
+        "required_fields": [
+          "query_status",
+          "context_result",
+          "status"
+        ],
+        "status_values": [
+          null
+        ]
+      }
+    },
+    "traceability": "FOUND returns exact nested Relation, Claim and ConditionSpec data and typed refs, provenance pointers and negative boundaries. Non-FOUND returns only the three common fields, with status=null. No optional fields in either shape."
+  },
+  "schema": "learn-kg-hsk-relation-query-contract-v1",
+  "scope": "HSK 1-3 relation lookup only",
+  "status": "CANDIDATE",
+  "version": "0.1.2"
+}
