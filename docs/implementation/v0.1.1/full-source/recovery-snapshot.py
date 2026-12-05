@@ -76,6 +76,10 @@ def pack(a):
     inputs = (batch+'-source-claims.json',) if (ds/(batch+'-source-claims.json')).is_file() else (batch+'-lexical-content.tsv',batch+'-relations.tsv',batch+'-content-candidates.json')
     for name in ('build-'+batch+'.py',*inputs,batch+'-import-receipt.json','recovery-snapshot.py'):
         put(ds/name)
+    if 'source_registry_sha256' in rc:
+        registry=ds/(batch+'-source-registry.json')
+        need(sha(registry.read_bytes())==rc['source_registry_sha256'], 'source registry')
+        put(registry)
     for name in ('tools/knowledge_import/importer.py','docs/implementation/db01/canonical.schema.json','docs/implementation/db01/mapping-contract.json','docs/implementation/if01/interface-contract.json','b17-source.zip'):
         put(root/name)
     need(sha((root/'b17-source.zip').read_bytes())==rc['pins']['archive'], 'source archive')
