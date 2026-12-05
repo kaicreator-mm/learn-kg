@@ -32,11 +32,20 @@
         "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
       ],
       "id": "KCE-003",
-      "limits": "常用义补齐仍待实施；不能假定所有同形义项都共享读音",
+      "limits": "名词候选义已补齐，连词义仍待处理；不能假定所有同形义项共享读音，也不能将所有读音变体机械拆为不同实体。",
+      "observed_reuse": {
+        "batch": "B21AM",
+        "boundary": "两个来源成员的读音和义项分别核对；未补齐连词结果义。",
+        "manifest_sha256": "14b4b9e7fc575e512f245b1df5b816eece0f6efc05ea9fc091ef3072ffb776b0",
+        "noun": "H03.B21AM.V01382.SENSE",
+        "receipt_path": "docs/implementation/v0.1.1/full-source/b21am-import-receipt.json",
+        "result": "PASS_ACTUAL_QUERY_AND_DISTINCT_READING_MEMBERSHIP",
+        "verb": "H03.B21AB.V04282.SENSE"
+      },
       "problem": "输出结果关系无法使用已存在的结果词项",
       "reason": "当前候选是植物结果的动词义，而需要名词结果义",
       "scope": "LANGUAGE_GENERAL",
-      "verification": "实际查询正确义项，错误读音/义项不应命中"
+      "verification": "B21AM补齐L4 jiéguǒ 名词义，并保持L6 jiēguǒ 植物义，输出结果实际查询及错误端点NO_MATCH通过。"
     },
     {
       "action": "先按关系角色过滤词性，再明确核对剩余义项；多义仍不确定则暂缓",
@@ -137,6 +146,28 @@
       "reason": "验证目标与真实学习任务分离",
       "scope": "GENERAL",
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
+    },
+    {
+      "action": "对未映射且同形的不同读音语义身份建立独立记录；对同一身份及读音的缺失常用义复用原有Lexeme/Reading，新增Sense与主张并链接既有来源成员。分别统计新增成员映射与既有成员义项深化。",
+      "evidence": [
+        "docs/implementation/v0.1.1/full-source/b21am-import-receipt.json",
+        "docs/implementation/v0.1.1/full-source/build-b21am.py",
+        "docs/implementation/v0.1.1/full-source/b21am-content-candidates.json"
+      ],
+      "id": "KCE-011",
+      "limits": "HSK实践验证，其他语言及学科待验证；独立身份依据具体领域规则，不能单凭不同读音或同形决定；未完成全部常用义或专业核定。",
+      "observed_reuse": {
+        "batch": "B21AM",
+        "distinct_reading_homograph_resolved": 1,
+        "homograph_membership_isolation": 2,
+        "manifest_sha256": "14b4b9e7fc575e512f245b1df5b816eece0f6efc05ea9fc091ef3072ffb776b0",
+        "same_reading_sense_enrichment": 1,
+        "wrong_endpoint_no_match": 2
+      },
+      "problem": "已映射的来源成员可能仍缺少核心语义，简单补全词形流程无法处理",
+      "reason": "来源成员覆盖与语义身份/义项完整度是不同维度",
+      "scope": "GENERAL",
+      "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
     }
   ],
   "status": "PRACTICE_GUIDANCE_NOT_RUNTIME_SCHEMA"
