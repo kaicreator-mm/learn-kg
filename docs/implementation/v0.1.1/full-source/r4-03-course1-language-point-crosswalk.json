@@ -420,10 +420,12 @@
           "level": "1"
         }
       ],
-      "construction_ids": [],
+      "construction_ids": [
+        "H04.R4L101.G16"
+      ],
       "original_example": "你怎么去学校？",
-      "status": "GAP",
-      "boundary": "方式/原因等不同问法；不复用人物疑问或为什么。",
+      "status": "PROPOSED_DELTA",
+      "boundary": "方式问句候选；其他用法和实际章文仍待核。",
       "chapter_evidence": "CONTENTS_ONLY",
       "target_candidates": [
         "H04.B13.MEMBERSHIP.TASK.L1.02",
@@ -915,9 +917,9 @@
       "construction_ids": [
         "H04.B21P.P387R18"
       ],
-      "original_example": "小心！",
+      "original_example": "一杯水！（点单语境）",
       "status": "PARTIAL",
-      "boundary": "现有名词性提示仅代表一种；此例为待核的非名词性形式，不能由该构式解释。",
+      "boundary": "名词性提示仅代表一种；其他非主谓形式待核。",
       "chapter_evidence": "CONTENTS_ONLY",
       "target_candidates": [
         "H04.B13.MEMBERSHIP.TASK.L1.04"
@@ -1019,10 +1021,12 @@
           "level": "1"
         }
       ],
-      "construction_ids": [],
+      "construction_ids": [
+        "H04.R4L101.G17"
+      ],
       "original_example": "等一下。",
-      "status": "GAP",
-      "boundary": "一下的短时、尝试等语义及与动量关系待实际章文；不将V一V等同。",
+      "status": "PROPOSED_DELTA",
+      "boundary": "原创新增短时/缓和请求义；大纲动量行只是相关类别，实际章文范围待核。",
       "chapter_evidence": "CONTENTS_ONLY",
       "target_candidates": [
         "H04.B13.MEMBERSHIP.TASK.L1.06",
@@ -1285,6 +1289,95 @@
         }
       ],
       "lesson": 8
+    },
+    {
+      "id": "G16",
+      "pattern": "主语+怎么+动作？（方式询问）",
+      "meaning": "询问实施某一动作的方式",
+      "condition": "语境明确询问如何实现动作而不是为什么发生；回答给可行的方法、交通方式等。",
+      "example": "你怎么去学校？——我坐车去。",
+      "negative": "怎么也可表达原因、惊讶或其他语用含义；本条不覆盖。不能与怎么样的属性评价混同。",
+      "target": 2,
+      "descriptors": [
+        1,
+        2
+      ],
+      "additional_targets": [
+        {
+          "target": 8,
+          "descriptors": [
+            1,
+            2
+          ]
+        }
+      ],
+      "syllabus_row_locators": [
+        {
+          "page": 386,
+          "row": 8,
+          "level": "1"
+        },
+        {
+          "page": 387,
+          "row": 21,
+          "level": "1"
+        }
+      ],
+      "lesson": 6
+    },
+    {
+      "id": "G17",
+      "pattern": "动词+一下（短时动作或缓和请求）",
+      "meaning": "在自然搭配中表示短暂实施或试做动作，也可缓和请求的语气",
+      "condition": "限可短暂进行、试做或用于轻量请求的动作；具体解释由语境决定。",
+      "example": "请看一下这本书。",
+      "negative": "不等同所有动作发生恰好一次；不与V一V的所有用法自动等价；不能保证请求必然礼貌。",
+      "target": 6,
+      "descriptors": [
+        2
+      ],
+      "syllabus_row_locators": [
+        {
+          "page": 387,
+          "row": 14,
+          "level": "1",
+          "relation": "RELATED_CATEGORY_NOT_EXACT_FORM"
+        }
+      ],
+      "lesson": 13
+    },
+    {
+      "id": "P06",
+      "pattern": "",
+      "meaning": "询问、报告和确认联系方式时，应将号码作为保持原顺序的标识符逐位理解和读出",
+      "condition": "限定电话、分机等号码；听者可复述或请求重复确认。零及开头的零不可因数值归一化而丢失。",
+      "example": "分机号是二零八六。——二、零、八、六，对吗？",
+      "negative": "不将号码读作普通整数；不强制一在所有场景读幺；不从号码推断所有者身份。",
+      "target": 2,
+      "descriptors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "additional_targets": [
+        {
+          "target": 6,
+          "descriptors": [
+            2
+          ]
+        }
+      ],
+      "syllabus_row_locators": [
+        {
+          "page": 386,
+          "row": 11,
+          "level": "1",
+          "relation": "RELATED_DIGIT_INVENTORY_ONLY"
+        }
+      ],
+      "lesson": 6,
+      "task_evidence": "Full syllabus p5 task L1.02 explicitly includes contact number; p6 L1.06 includes telephone interaction. Textbook L6 topic only; no chapter content claim."
     }
   ],
   "boundary": "Only L2 source sample semantic evidence; other entries are original syllabus-driven support proposals motivated by actual textbook catalog; row anchors corroborate category/form, not numbered sense or exact textbook contents. GAP and PARTIAL are not coverage. Never infer textbook prerequisite from chapter order."
