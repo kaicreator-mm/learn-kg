@@ -83,6 +83,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
           "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
           "validation": "简版考纲与完整版11000词汇及4288汉字逐行一致；教育部GF0025下载与Drive三份异名文件字节一致；教材一级正式目录存在但未取得全文。"
+        },
+        {
+          "batch": "B19L",
+          "limits": "不重复计算独立证据；592语法行沿用历史证据，本轮重验HOLD。",
+          "manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+          "parent_manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19l-import-receipt.json",
+          "recovery_sha256": "2716b0deecc677acb6335dc8989e020794b54377f8f13f7640653864d18aa701",
+          "validation": "不同字节的简版、完整版实际复验11000词汇/4288汉字表行一致，8040主成员精确页码对照；复用B19K来源，标准增加该来源引用。"
         }
       ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
@@ -121,6 +130,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
           "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
           "validation": "考纲136个任务标题与活动知识包原63项对账，73个缺口已登记为UNMAPPED；589条能力描述定位已取得。实际SQLite读回136/136，不能计为589条语义完成。"
+        },
+        {
+          "batch": "B19L",
+          "limits": "未完成细分能力全文语义、教材章节或任务实现与真实效果。",
+          "manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+          "parent_manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19l-import-receipt.json",
+          "recovery_sha256": "2716b0deecc677acb6335dc8989e020794b54377f8f13f7640653864d18aa701",
+          "validation": "136个主任务标题由63增至136后，B19L复用73已登记成员并补齐限定专项能力；源层、成员、能力语义分别结账。"
         }
       ],
       "verification": "按等级和来源类别对账，抽查真实任务消费"
@@ -224,6 +242,15 @@
           "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
           "status": "VERIFIED_DELIVERED",
           "validation": "首导入FK0、完整性ok、连接关闭；原始文件SHA256独立核验为本条source_raw_sha256，首收据该字段为bc0bca4e19b77b68b663b957169c19af84dbea9763a0fd69dccd8e533bb24ae1；修正后的重建与恢复尚未执行。"
+        },
+        {
+          "batch": "B19L",
+          "manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+          "method": "按会话/批次独立临时工作区，精确父清单和非强制提交；碰撞后只补真实差异，不覆盖其他会话。",
+          "parent_manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19l-import-receipt.json",
+          "recovery_sha256": "2716b0deecc677acb6335dc8989e020794b54377f8f13f7640653864d18aa701",
+          "validation": "共享临时目录发生同名构建覆盖；停止写入，独立恢复B19J、核定并行B19K清单并复用成员；B19L两次实际构建收据日志一致，152文件/94来源证据完整Drive回读恢复通过。"
         }
       ],
       "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取"
@@ -352,6 +379,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
           "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
           "validation": "实际任务矩阵基于考纲5–47页，与并行R3提交合并后，21个主DAG建设节点依赖校验通过，六个等级工作包复用既有节点；尚未取得新版教材全文，不宣称已完成单元映射。"
+        },
+        {
+          "batch": "B19L",
+          "limits": "不是实际学习任务或能力达成验证。",
+          "manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+          "parent_manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19l-import-receipt.json",
+          "recovery_sha256": "2716b0deecc677acb6335dc8989e020794b54377f8f13f7640653864d18aa701",
+          "validation": "实际SQLite读取136任务成员及候选关联，73专项能力维度、主张、来源定位、证据关系；8040页码对照的现有成员实际存在，原5400词汇账本及408专项关系不变。"
         }
       ],
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
@@ -566,6 +602,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
           "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
           "validation": "完整考纲实际能力条目按动作词形成候选模态，保留定位及哈希；新73条不强建语义引用；短版新解析器语法表重提取失败，保留B17证据。"
+        },
+        {
+          "batch": "B19L",
+          "limits": "保留原始任务标题和原有成员ID；完整能力细则和评价仍待补齐。",
+          "manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+          "parent_manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19l-import-receipt.json",
+          "recovery_sha256": "2716b0deecc677acb6335dc8989e020794b54377f8f13f7640653864d18aa701",
+          "validation": "实际读取82任务345能力描述，按源内明确听说读写类别投影，7个任务未列书面表达；73专项候选能力不从等级名称自动推导。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
