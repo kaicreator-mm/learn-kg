@@ -46,13 +46,13 @@ try:
    seen=set()
    for a in d['senses']:
     sid=a['id'];assert sid not in seen;seen.add(sid)
-    row=c.execute('select gloss,lexeme_ref,status from record_sense where stable_id=?',(sid,)).fetchone()
+    row=c.execute('select s.gloss,s.lexeme_ref,r.status from record_sense s join local_registry r using(package_id,version,stable_id) where s.stable_id=?',(sid,)).fetchone()
     assert row and row[0] and row[2]=='CANDIDATE',(sid,row)
     lid=json.loads(row[1])['stable_id']
     assert c.execute('select lemma from record_lexeme where stable_id=?',(lid,)).fetchone()==(a['label'],),(a,row)
     unique_s.add(sid);counts['sense_refs']+=1
    for gid in d['constructions']:
-    row=c.execute('select pattern,meaning,status from record_construction where stable_id=?',(gid,)).fetchone()
+    row=c.execute('select s.pattern,s.meaning,r.status from record_construction s join local_registry r using(package_id,version,stable_id) where s.stable_id=?',(gid,)).fetchone()
     assert row and row[0] and row[1] and row[2]=='CANDIDATE',(gid,row)
     unique_g.add(gid);counts['construction_refs']+=1
    support[(t['target_id'],d['ordinal'])]=seen
