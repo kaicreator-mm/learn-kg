@@ -221,6 +221,13 @@
           "manifest_sha256": "b2c07b550f15a3edfed280f36f2093febfacecc648112c5ab6fc437bb615bb8d",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21av-import-receipt.json",
           "validation": "露lòu/lù、吐tǔ/tù、炸zhá/zhà及支量词/支承动作分别关联限定候选；实际SQL读回验证读音、语义引用和分类，旧成员语义ID不变。"
+        },
+        {
+          "batch": "B21AW",
+          "limits": "不是完整词义消歧或用户学习效果验证。",
+          "manifest_sha256": "0fd5e0568c34fc6a049fa92ecc1fbc176c88e615555b18cf7a3f0ff476960e74",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aw-import-receipt.json",
+          "validation": "装备仪器从前序暂缓转入实际可查询搭配；三条关系正确条件FOUND，缺失条件HOLD、错误条件NOT_APPLICABLE、错端点NO_MATCH。"
         }
       ],
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
@@ -303,6 +310,16 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21av-import-receipt.json",
           "usage_frame_fragments": 16,
           "validation": "一系列按数量修饰框架登记，九条搭配实际关系查询通过；装备仪器暂缓，因动词端点尚未准入。"
+        },
+        {
+          "batch": "B21AW",
+          "collocation_examples": 44,
+          "functional_sense_candidates": 9,
+          "limits": "其中若干沿用原标签，词性及构式待专业核定；文本片段非正式可执行构式。",
+          "manifest_sha256": "0fd5e0568c34fc6a049fa92ecc1fbc176c88e615555b18cf7a3f0ff476960e74",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aw-import-receipt.json",
+          "usage_frame_fragments": 18,
+          "validation": "不成、得了、算了、哇、为止、为此、一身、则、专用按限定用法片段处理，避免强加普通动宾关系。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
@@ -586,6 +603,21 @@
             ]
           },
           "validation": "六条来源词性差异保留原标签；35个剩余未映射成员明列，不以覆盖率目标强行猜测。"
+        },
+        {
+          "batch": "B21AW",
+          "limits": "不以追求100%为由猜测来源释义；未映射成员登记为有限补证任务，不阻塞其他建设。",
+          "manifest_sha256": "0fd5e0568c34fc6a049fa92ecc1fbc176c88e615555b18cf7a3f0ff476960e74",
+          "numbered_source_members": [
+            5253
+          ],
+          "raw_field_equality": 31,
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aw-import-receipt.json",
+          "source_pos_disagreement_candidates": [
+            4044,
+            5287
+          ],
+          "validation": "保留4条证据不足成员的原始字段及空语义引用；5396/5400为来源成员候选覆盖，不等于完整多义、专业核定或全部资料图谱化。"
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
