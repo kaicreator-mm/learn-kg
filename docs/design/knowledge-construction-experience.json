@@ -167,6 +167,19 @@
       "problem": "已映射的来源成员可能仍缺少核心语义，简单补全词形流程无法处理",
       "reason": "来源成员覆盖与语义身份/义项完整度是不同维度",
       "scope": "GENERAL",
+      "successor_validations": [
+        {
+          "batch": "B21AQ",
+          "case": "投入时间",
+          "decision": "DEFER_DURATION_SENSE_MISSING",
+          "existing_gloss": "某个时刻",
+          "existing_sense": "H03.CORE.L058.SENSE",
+          "limits": "词性和词形一致只是初筛，需判断语义角色是否与具体任务匹配。",
+          "manifest_sha256": "d51c2070771d95993c783e74e224444700708ffe27bbae7804a8bc68968ac6cb",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aq-import-receipt.json",
+          "validation": "候选关系在预检中明确排除，实际整合知识包不存在该错误关系；尚未补建时长义或验证实际错义查询。"
+        }
+      ],
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
     },
     {
@@ -189,6 +202,18 @@
       "problem": "单一词汇补全流程把不同语义角色的知识当作同一种内容，功能词的句法条件容易遗漏；把用法片段全部统计为词汇搭配也会产生口径混淆",
       "reason": "知识表达和验证应由实际语义类型及学习消费决定，而非沿用最先实施的知识类型的模板",
       "scope": "GENERAL",
+      "successor_validations": [
+        {
+          "actual_sql_conditions_readback": 109,
+          "batch": "B21AQ",
+          "collocation_examples": 158,
+          "functional_sense_candidates": 30,
+          "limits": "文本用法片段非正式构式。",
+          "manifest_sha256": "d51c2070771d95993c783e74e224444700708ffe27bbae7804a8bc68968ac6cb",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aq-import-receipt.json",
+          "usage_frame_fragments": 60
+        }
+      ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
     },
     {
@@ -261,6 +286,34 @@
             1531
           ],
           "validation": "实际SQL回读分类差异标记及候选词性，原始来源字段保持一致；HSK1–4全部来源成员关联限定候选义项。"
+        },
+        {
+          "batch": "B21AQ",
+          "limits": "分类仍为项目候选，原标签和空值未改动。",
+          "manifest_sha256": "d51c2070771d95993c783e74e224444700708ffe27bbae7804a8bc68968ac6cb",
+          "numbered_source_members": [
+            3499
+          ],
+          "raw_field_equality": 109,
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21aq-import-receipt.json",
+          "source_pos_disagreement_candidates": {
+            "3210": [
+              "动",
+              "形容词"
+            ],
+            "3235": [
+              "形",
+              "副词"
+            ]
+          },
+          "source_pos_missing_members": [
+            3214,
+            3358,
+            3402,
+            3430,
+            5313,
+            5334
+          ]
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
