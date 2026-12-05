@@ -1,0 +1,230 @@
+{
+  "actual_import_receipt_sha256": "2c4962a8536055d0dffe30db8cdc6967a14aea95ed840cc308e6a53017e5693c",
+  "checks": [
+    {
+      "actual": "CORRECT",
+      "expected": "CORRECT",
+      "response": "A",
+      "task_id": "G01"
+    },
+    {
+      "actual": "INCORRECT",
+      "expected": "INCORRECT",
+      "response": "B",
+      "task_id": "G01"
+    },
+    {
+      "actual": "NO_RESPONSE",
+      "expected": "NO_RESPONSE",
+      "response": null,
+      "task_id": "G01"
+    },
+    {
+      "actual": "UNSUPPORTED_RESPONSE",
+      "expected": "UNSUPPORTED_RESPONSE",
+      "response": "任意开放回答",
+      "task_id": "G01"
+    },
+    {
+      "actual": "CORRECT",
+      "expected": "CORRECT",
+      "response": "B",
+      "task_id": "G02"
+    },
+    {
+      "actual": "INCORRECT",
+      "expected": "INCORRECT",
+      "response": "A",
+      "task_id": "G02"
+    },
+    {
+      "actual": "NO_RESPONSE",
+      "expected": "NO_RESPONSE",
+      "response": null,
+      "task_id": "G02"
+    },
+    {
+      "actual": "UNSUPPORTED_RESPONSE",
+      "expected": "UNSUPPORTED_RESPONSE",
+      "response": "任意开放回答",
+      "task_id": "G02"
+    },
+    {
+      "actual": "CORRECT",
+      "expected": "CORRECT",
+      "response": "C",
+      "task_id": "G03"
+    },
+    {
+      "actual": "INCORRECT",
+      "expected": "INCORRECT",
+      "response": "A",
+      "task_id": "G03"
+    },
+    {
+      "actual": "NO_RESPONSE",
+      "expected": "NO_RESPONSE",
+      "response": null,
+      "task_id": "G03"
+    },
+    {
+      "actual": "UNSUPPORTED_RESPONSE",
+      "expected": "UNSUPPORTED_RESPONSE",
+      "response": "任意开放回答",
+      "task_id": "G03"
+    },
+    {
+      "actual": "CORRECT",
+      "expected": "CORRECT",
+      "response": "B",
+      "task_id": "C01"
+    },
+    {
+      "actual": "INCORRECT",
+      "expected": "INCORRECT",
+      "response": "A",
+      "task_id": "C01"
+    },
+    {
+      "actual": "NO_RESPONSE",
+      "expected": "NO_RESPONSE",
+      "response": null,
+      "task_id": "C01"
+    },
+    {
+      "actual": "UNSUPPORTED_RESPONSE",
+      "expected": "UNSUPPORTED_RESPONSE",
+      "response": "任意开放回答",
+      "task_id": "C01"
+    },
+    {
+      "actual": "CORRECT",
+      "expected": "CORRECT",
+      "response": "C",
+      "task_id": "C02"
+    },
+    {
+      "actual": "INCORRECT",
+      "expected": "INCORRECT",
+      "response": "A",
+      "task_id": "C02"
+    },
+    {
+      "actual": "NO_RESPONSE",
+      "expected": "NO_RESPONSE",
+      "response": null,
+      "task_id": "C02"
+    },
+    {
+      "actual": "UNSUPPORTED_RESPONSE",
+      "expected": "UNSUPPORTED_RESPONSE",
+      "response": "任意开放回答",
+      "task_id": "C02"
+    }
+  ],
+  "limitations": [
+    "hand-authored prompts, options and answer keys",
+    "actual knowledge was read from SQLite during build; this script consumes that exact receipt",
+    "synthetic responses only; no general grammar checker or free-output evaluator",
+    "recognition here is prompted glyph matching, not independent reading, writing, component analysis or mastery",
+    "distinct retest examples do not prove learner improvement"
+  ],
+  "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
+  "status": "CONTROLLED_TASK_PROTOTYPE_PASS",
+  "targets": {
+    "character_identity": [
+      {
+        "character": "河",
+        "id": "H02.B08.U6CB3"
+      },
+      {
+        "character": "海",
+        "id": "H02.B08.U6D77"
+      },
+      {
+        "character": "湖",
+        "id": "H02.B21G.U6E56"
+      }
+    ],
+    "comparison": [
+      {
+        "id": "H04.B02.G33",
+        "meaning": "否认A在该尺度上超过B",
+        "pattern": "A+不比+B+形容词"
+      },
+      {
+        "id": "H04.CORE.G18",
+        "meaning": "比较两对象的程度",
+        "pattern": "A比B+形容词"
+      }
+    ],
+    "scope": "EXACT_RECORD_READBACK_ONLY; no general grammar judgment, component inference or learner outcome"
+  },
+  "tasks": [
+    {
+      "answer": "A",
+      "feedback": "不比……长只否定超过；相等也是可能的。",
+      "id": "G01",
+      "options": {
+        "A": "这条路的长度不超过那条路",
+        "B": "这条路一定更短",
+        "C": "这条路一定更长"
+      },
+      "phase": "INITIAL",
+      "prompt": "这条路不比那条路长。仅根据这句话，哪项判断成立？",
+      "target": "H04.B02.G33"
+    },
+    {
+      "answer": "B",
+      "feedback": "不比……高不表示一定更低；也可能相等。",
+      "id": "G02",
+      "options": {
+        "A": "今天一定更冷",
+        "B": "今天的气温不高于昨天",
+        "C": "今天一定更热"
+      },
+      "phase": "DISTINCT_RETEST",
+      "prompt": "今天的气温不比昨天高。仅根据这句话，哪项判断成立？",
+      "target": "H04.B02.G33"
+    },
+    {
+      "answer": "C",
+      "feedback": "比较句中的A在所说尺度上超过B；此处比较长度。",
+      "id": "G03",
+      "options": {
+        "A": "那张",
+        "B": "两张必定一样长",
+        "C": "这张"
+      },
+      "phase": "CONTRAST",
+      "prompt": "这张桌子比那张桌子长。哪张桌子较长？",
+      "target": "H04.CORE.G18"
+    },
+    {
+      "answer": "B",
+      "feedback": "目标是字形河；本题不判断部件、读音或词义掌握。",
+      "id": "C01",
+      "options": {
+        "A": "湖",
+        "B": "河",
+        "C": "海"
+      },
+      "phase": "INITIAL",
+      "prompt": "从以下三个字中选择与句中加粗目标字“河”相同的字形：小河从村边流过。",
+      "target": "H02.B08.U6CB3"
+    },
+    {
+      "answer": "C",
+      "feedback": "目标仍是字形河；换用新句子，只验证有提示的字形匹配。",
+      "id": "C02",
+      "options": {
+        "A": "海",
+        "B": "湖",
+        "C": "河"
+      },
+      "phase": "DISTINCT_RETEST",
+      "prompt": "从以下三个字中选择与句中目标字“河”相同的字形：我们沿河散步。",
+      "target": "H02.B08.U6CB3"
+    }
+  ]
+}

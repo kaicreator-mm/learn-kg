@@ -48,6 +48,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19h-import-receipt.json",
           "source_documents": 2,
           "validation": "两份原PDF字节匹配Drive；教材改编论文末页包含其他文章摘要，排除无关内容。"
+        },
+        {
+          "batch": "B19I",
+          "downloaded_raw_sha256_matches": 2,
+          "limits": "未目视核定表格、来源权威或再发布资格。",
+          "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
+          "source_documents": 2,
+          "validation": "两份原PDF字节与Drive一致；汉字研究末页的无关论文摘要排除，原文期号差异保留。"
         }
       ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
@@ -192,6 +201,15 @@
           "manifest_sha256": "c6d73abc8ad76c9bcc06f9b1d0a2f518f44d6fe108b29bd27a5f01781df49fd4",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19h-import-receipt.json",
           "validation": "区分动态语音的理论描述、所引研究、教学建议和教材改编样本统计；不直接生成普适语音评分阈值或文本改编规则。"
+        },
+        {
+          "batch": "B19I",
+          "claims_verified": 20,
+          "hold_claims": 1,
+          "limits": "不将教材覆盖比例转为个人能力或新版HSK资格。",
+          "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
+          "validation": "区分教材结构观察、统计口径、作者建议；语法教材正文与表2句子类型覆盖差异保留HOLD。"
         }
       ],
       "verification": "逐条对照原始页段及数据表，消费时保留条件"
@@ -247,6 +265,13 @@
           "manifest_sha256": "c6d73abc8ad76c9bcc06f9b1d0a2f518f44d6fe108b29bd27a5f01781df49fd4",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19h-import-receipt.json",
           "validation": "24条证据链实际SQL读回；408既有词义关系及5400成员账本保持；提出真实语流和改编材料的独立学习任务验证。"
+        },
+        {
+          "batch": "B19I",
+          "limits": "不是通用语法判定、开放作答评分、汉字独立认读、真实学员诊断或学习效果验证。",
+          "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
+          "validation": "实际SQLite读取两条比较构式和三个汉字身份，五个原创受控任务样例及20个合成响应检查通过；使用明确任务答案键。"
         }
       ],
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
@@ -445,6 +470,13 @@
           "manifest_sha256": "c6d73abc8ad76c9bcc06f9b1d0a2f518f44d6fe108b29bd27a5f01781df49fd4",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19h-import-receipt.json",
           "validation": "区分规范读音、上下文实现、实际发音证据及声学评分；区分原材料、按目标改编后的派生材料及原义保持验证。"
+        },
+        {
+          "batch": "B19I",
+          "limits": "不新增强制先修或统一教学流程，不从字符共现推导部件语义。",
+          "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
+          "validation": "区分知识颗粒度、教学阶段组织与材料中的聚类；受控题及开放运用按各自证据与评价方式处理。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
