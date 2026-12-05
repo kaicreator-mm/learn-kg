@@ -196,6 +196,15 @@
           "manifest_sha256": "c3ecb93c76b7bed712b0841d136d369d7171e80561cdc84358fc71fa968050c5",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21as-import-receipt.json",
           "validation": "11组已有词项读音与新来源读音逐项核对，另建处chǔ/chù；所有90个新成员的指定语义端点SQL读回通过，旧成员语义引用不变。"
+        },
+        {
+          "batch": "B21AT",
+          "distinct_reading_homographs": 1,
+          "distinct_role_numbered_pairs": 7,
+          "limits": "编号和词性仅支持候选区分，不能证明官方完整义项或必须采用独立词项建模；称1/称2同音同词性缺少对应证据，继续暂缓。",
+          "manifest_sha256": "5ad15ab8be90c0435e7d1c8d6eb5ce0fa86a42f6d59c5d17b349df3b9f579f59",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21at-import-receipt.json",
+          "validation": "同音编号词批、局、料、省、副、升、所的不同限定语义角色已分别关联；卷的不同读音义项独立登记。新成员语义引用及旧成员原语义引用保持检查通过。"
         }
       ],
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
@@ -249,6 +258,16 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21as-import-receipt.json",
           "usage_frame_fragments": 24,
           "validation": "提高一级因量词端点并非名词宾语而未建立VERB_OBJECT关系。"
+        },
+        {
+          "batch": "B21AT",
+          "collocation_examples": 242,
+          "functional_sense_candidates": 10,
+          "limits": "文本用法片段不是正式构式或可执行跨学科知识。",
+          "manifest_sha256": "5ad15ab8be90c0435e7d1c8d6eb5ce0fa86a42f6d59c5d17b349df3b9f579f59",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21at-import-receipt.json",
+          "usage_frame_fragments": 20,
+          "validation": "数量短语首次与普通搭配分开统计；语义角色明确的吸取经验、吸取教训等十条关系实际查询验证。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
@@ -436,6 +455,43 @@
             3521,
             3936,
             4694
+          ]
+        },
+        {
+          "batch": "B21AT",
+          "limits": "原编号、原分类及空值保留；不同词性或语义角色可提供候选区分依据，但同音同词性编号不凭顺序推断。",
+          "manifest_sha256": "5ad15ab8be90c0435e7d1c8d6eb5ce0fa86a42f6d59c5d17b349df3b9f579f59",
+          "numbered_source_members": [
+            2825,
+            2826,
+            2859,
+            2998,
+            4007,
+            4341,
+            4342,
+            4450,
+            4451,
+            4769,
+            4854
+          ],
+          "raw_field_equality": 131,
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21at-import-receipt.json",
+          "source_pos_disagreement_candidates": {
+            "2586": [
+              "动",
+              "名词"
+            ],
+            "2761": [
+              "动",
+              "名词"
+            ],
+            "3496": [
+              "动",
+              "连词"
+            ]
+          },
+          "source_pos_missing_members": [
+            5014
           ]
         }
       ],
