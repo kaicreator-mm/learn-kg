@@ -1,0 +1,292 @@
+{
+  "b19k_actual_result": {
+    "ability_descriptor_locator_count": 589,
+    "import_receipt": "b19k-import-receipt.json",
+    "manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+    "new_title_semantic_mappings": 0,
+    "title_registration": "136/136"
+  },
+  "base": "1e386bd5cff18cae41641a337abf51c650e02cfc",
+  "initial_execution": [
+    "73 missing title registrations completed in B19K; 136 exact SQL title readbacks and 589 descriptor locators verified. Task-specific semantic and textbook mappings pending.",
+    "Acquire and read actual textbook volumes starting with verified HSK3.0 level 1 catalog; no waiting on unavailable volumes.",
+    "Read GF0025 scanned source using reliable page-level visual/text verification; do not infer content from watermarks.",
+    "Complete HSK task and topic coverage and targeted semantic gaps; select research by those gaps, while retaining all-source scope."
+  ],
+  "issue": 134,
+  "limits": "Plan based on actual syllabus and publisher catalog, not yet actual textbook chapters; no new runtime, schema, other discipline, or version bump.",
+  "nodes": [
+    {
+      "acceptance": "官方发布与用户副本分别核对；不可读/未取得标记；已验证源可立即使用",
+      "deliverable": "核心源基线：考纲、GF0025、字音形规范、教材及配套资源；每源版次、实际字节、内容可读性、章节、权利",
+      "deps": [],
+      "id": "R3-S01",
+      "inherited_work": [
+        "B16A",
+        "B16B",
+        "B16C",
+        "B18",
+        "B21E-N1",
+        "B21E-N2",
+        "B21E-N3A",
+        "B21E-N3B",
+        "B21E-N4"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_READY_SLICES"
+    },
+    {
+      "acceptance": "按出版社实际出版和合法访问，固定ISBN/版次/实物章节或电子文件；缺册不虚构，不阻塞无关等级",
+      "deliverable": "逐册取得新版贯通中文课本及可取得的练习册、教师资源、音频；旧HSK标准教程作为版本明确的补充",
+      "deps": [],
+      "id": "R3-S02",
+      "inherited_work": [
+        "B18"
+      ],
+      "priority": "P0",
+      "status": "CATALOG_CONFIRMED_FULL_TEXT_PENDING"
+    },
+    {
+      "acceptance": "逐项列原始成员、适用级别、源定位、实际规范映射及缺口；无凭据不迁移标准",
+      "deliverable": "考纲1–6五维目标矩阵及GF0025跨标准对照，7–9辅助；全136任务标题/589能力条目定位已取得",
+      "deps": [
+        "R3-S01"
+      ],
+      "id": "R3-C01",
+      "inherited_work": [
+        "B17",
+        "B21"
+      ],
+      "priority": "P0",
+      "status": "TASK_MATRIX_VERIFIED_OTHER_DIMENSIONS_PARTIAL"
+    },
+    {
+      "acceptance": "仅实际取得章节生成单元DAG；识别教材遗漏、重复和额外内容；出版社宣传不作实际覆盖验证",
+      "deliverable": "每册真实单元、课文场景、字词语法、目标交际任务、练习与技能证据映射",
+      "deps": [
+        "R3-S02",
+        "R3-C01"
+      ],
+      "id": "R3-C02",
+      "inherited_work": [
+        "B18",
+        "B21"
+      ],
+      "priority": "P0",
+      "status": "BLOCKED_TEXTBOOK_FULL_TEXT"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK1：15任务标题、59能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L1",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK2：17任务标题、76能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L2",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK3：22任务标题、109能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L3",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK4：30任务标题、139能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L4",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK5：28任务标题、109能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L5",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "每个学习单元固定来源、目标任务、实际知识/条件/反例、独立输出与评价样例；保留已验成果。教材缺失仅阻塞教材覆盖签收，不能把考纲标题当完成任务",
+      "deliverable": "HSK6：24任务标题、97能力条目及各知识维度按实际缺口完善。并行接收C02对应教材章节",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-L6",
+      "inherited_work": [
+        "B17",
+        "B21",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "不按教材重复知识实体，不由教材次序推导硬性依赖；仅必要共享关系；词义与来源覆盖分别计量",
+      "deliverable": "共享汉字、读音、词义、语法、语用关系复用，针对六级学习单元提出的实际知识缺口补充",
+      "deps": [
+        "R3-S01"
+      ],
+      "id": "R3-K",
+      "inherited_work": [
+        "B21",
+        "B21E-R",
+        "B21E-I"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "各等级消费实际知识；区分原题版本、原创练习、任务完成与真实学习效果；按对应已完成单元增量执行",
+      "deliverable": "新版样题、真实场景学习任务及代表性历史题逐题映射；输入/输出/评价/纠错样例",
+      "deps": [
+        "R3-C01"
+      ],
+      "id": "R3-V",
+      "inherited_work": [
+        "B20",
+        "B23"
+      ],
+      "priority": "P0",
+      "status": "READY_INCREMENTAL"
+    },
+    {
+      "acceptance": "保留原Drive总处理范围；已处理资料复用，缺口驱动选材，每份实际阅读和提取结论",
+      "deliverable": "按核心任务缺口和原始库存，继续全部书籍/标准/研究/真题内容图谱化；优先补充课本不足",
+      "deps": [
+        "R3-S01"
+      ],
+      "id": "R3-R",
+      "inherited_work": [
+        "B16A",
+        "B18",
+        "B19",
+        "B20"
+      ],
+      "priority": "P1",
+      "status": "ACTIVE_PARALLEL"
+    },
+    {
+      "acceptance": "来源研究与项目方法、实际任务效果分开；轻量；不新增其他具体学科",
+      "deliverable": "通用学习方法、教学策略、反馈与激励的证据及适用边界",
+      "deps": [
+        "R3-R"
+      ],
+      "id": "R3-M",
+      "inherited_work": [
+        "B22"
+      ],
+      "priority": "P1",
+      "status": "ACTIVE_INCREMENTAL"
+    },
+    {
+      "acceptance": "阶段成果滚动交付；最终完整核定必须列明未出版/缺源与未映射目标；不把暂缺教材或规范虚报通过；范围变化须Owner明确",
+      "deliverable": "累计交付：来源账本、目标矩阵、各级实际知识、教材单元映射、任务样例、SQLite消费、恢复及经验",
+      "deps": [
+        "R3-C02",
+        "R3-K",
+        "R3-V",
+        "R3-R",
+        "R3-M",
+        "R3-L1",
+        "R3-L2",
+        "R3-L3",
+        "R3-L4",
+        "R3-L5",
+        "R3-L6"
+      ],
+      "id": "R3-D",
+      "inherited_work": [
+        "B23",
+        "REL01B"
+      ],
+      "priority": "P0",
+      "status": "PENDING_INCREMENTAL"
+    }
+  ],
+  "prior_dag": "https://github.com/kaicreator-mm/learn-kg/blob/74b3af1d182401dc8810981f946a0977c0bafcbf/docs/implementation/v0.1.1/full-source/task-dag-r2.json",
+  "prior_scope_retained": true,
+  "revision": "SOURCE_CURRICULUM_FIRST_R3",
+  "scheduling": "Ready slices of source and unit evidence run immediately. C02 textbook-specific mapping blocked until actual books acquired; L1–L6 syllabus-based delta, K and V run concurrently; all original materials remain mandatory processing scope. R3 reorganizes scheduling and acceptance; existing R2 source/standard-specific limits and review receipts remain effective, not cancelled.",
+  "scope": "v0.1.1 HSK1–6 primary, 7–9 auxiliary; all original Drive sources remain in scope",
+  "source_receipt": "b19k-source-claims.json",
+  "target_matrix": "b19k-task-matrix.json",
+  "target_matrix_sha256": "39e9a5bdb5b1709418b26af5ebb3639b0f39c11c2d33f0913bcb91631ca64f7c",
+  "topological_order": [
+    "R3-S01",
+    "R3-S02",
+    "R3-C01",
+    "R3-C02",
+    "R3-L1",
+    "R3-L2",
+    "R3-L3",
+    "R3-L4",
+    "R3-L5",
+    "R3-L6",
+    "R3-K",
+    "R3-V",
+    "R3-R",
+    "R3-M",
+    "R3-D"
+  ],
+  "unit_task_generation": {
+    "inputs": [
+      "fixed syllabus level and actual ability descriptor locators",
+      "actual textbook chapter and edition where acquired",
+      "existing graph coverage and source conflicts",
+      "representative real or original task evidence"
+    ],
+    "outputs": [
+      "target and source references",
+      "knowledge gap and necessary dependencies",
+      "bounded knowledge and relation delta",
+      "controlled exercise and independent application evidence",
+      "feedback and validation plan"
+    ],
+    "rule": "Generate actual chapter tasks only after content available; not a fake chapter list. Keep target, teaching sequence, knowledge prerequisites and assessment distinct. Each task must have an actual deliverable and verifiable acceptance."
+  }
+}

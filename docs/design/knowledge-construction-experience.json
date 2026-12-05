@@ -59,21 +59,30 @@
           "validation": "两份原PDF字节与Drive一致；汉字研究末页的无关论文摘要排除，原文期号差异保留。"
         },
         {
-          "batch": "B19J",
-          "status": "VERIFIED_DELIVERED",
           "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
-          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "batch": "B19J",
           "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
-          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
-          "problem": "B19I语法教材论文与B15 P4实际为同一PDF；单批检查未发现跨批重复。",
-          "validation": "全量核对62条既有Source记录，61个SHA256身份；唯一重复为E01.B15.SOURCE.P4/E01.B19I.GRAMTEACH，SHA256 15e19b52dc17a9dd2b9cd0f68aec06a702377b499eadff25e2bdf037149df7fd。新增word.json为不同字节身份；首导入63记录/62字节身份。",
-          "method": "新来源入库前对全部活动依赖包的来源身份进行对账；已有同一字节来源的后继知识按深化计量，历史ID保留且不增加独立证据权重；不同字节身份也不证明不同研究。",
+          "followup": "S01历史库存两文件固定哈希复验；1443原始文件身份中62个活动Source身份全匹配，根目录14/18、研究26/570、真题22/855。未匹配不能推断未读取，匹配不能推断全部知识已提取。",
           "knowledge_commit": "c25e31297a5503d43d672350a80f6f0eb891bcd5",
-          "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
-          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
-          "recovery_files": 146,
+          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
+          "method": "新来源入库前对全部活动依赖包的来源身份进行对账；已有同一字节来源的后继知识按深化计量，历史ID保留且不增加独立证据权重；不同字节身份也不证明不同研究。",
+          "problem": "B19I语法教材论文与B15 P4实际为同一PDF；单批检查未发现跨批重复。",
           "provenance_files": 90,
-          "followup": "S01历史库存两文件固定哈希复验；1443原始文件身份中62个活动Source身份全匹配，根目录14/18、研究26/570、真题22/855。未匹配不能推断未读取，匹配不能推断全部知识已提取。"
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
+          "recovery_files": 146,
+          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "status": "VERIFIED_DELIVERED",
+          "validation": "全量核对62条既有Source记录，61个SHA256身份；唯一重复为E01.B15.SOURCE.P4/E01.B19I.GRAMTEACH，SHA256 15e19b52dc17a9dd2b9cd0f68aec06a702377b499eadff25e2bdf037149df7fd。新增word.json为不同字节身份；首导入63记录/62字节身份。"
+        },
+        {
+          "batch": "B19K",
+          "limits": "教材全文、GF0025正文及简版语法重新解析未完成；实际能力语义、学习者效果及专业核定待完成。",
+          "manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "method": "学科启动先取得核心考纲、标准、体系化教材和评价材料，核对版次及实际内容；不同文件身份不等于独立知识内容。",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
+          "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
+          "validation": "简版考纲与完整版11000词汇及4288汉字逐行一致；教育部GF0025下载与Drive三份异名文件字节一致；教材一级正式目录存在但未取得全文。"
         }
       ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
@@ -88,24 +97,33 @@
       "problem": "来源行完成映射被误读为知识完整",
       "reason": "覆盖账本记录至少一个义项，不覆盖全部意义",
       "scope": "GENERAL",
-      "verification": "按等级和来源类别对账，抽查真实任务消费",
       "successor_validations": [
         {
-          "batch": "B19J",
-          "status": "VERIFIED_DELIVERED",
           "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
-          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "batch": "B19J",
           "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
-          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
-          "validation": "首次实际导入11094个辅助来源成员及22个其他中文记录；辅助成员语义映射0，原5400主词表账本字节不变（5396映射），词义5489及408专项词义关系保持。",
-          "method": "主词表映射率、辅助来源登记率、词义深度与不同来源字节身份分别计量；不能将11094条来源成员当作新增词义。",
           "knowledge_commit": "c25e31297a5503d43d672350a80f6f0eb891bcd5",
+          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
+          "method": "主词表映射率、辅助来源登记率、词义深度与不同来源字节身份分别计量；不能将11094条来源成员当作新增词义。",
+          "provenance_files": 90,
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
-          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
           "recovery_files": 146,
-          "provenance_files": 90
+          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "status": "VERIFIED_DELIVERED",
+          "validation": "首次实际导入11094个辅助来源成员及22个其他中文记录；辅助成员语义映射0，原5400主词表账本字节不变（5396映射），词义5489及408专项词义关系保持。"
+        },
+        {
+          "batch": "B19K",
+          "limits": "教材全文、GF0025正文及简版语法重新解析未完成；实际能力语义、学习者效果及专业核定待完成。",
+          "manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "method": "先建立目标与教材章节覆盖矩阵再生成建设DAG，独立计量标题登记、细分能力语义、知识、实际练习和掌握。",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
+          "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
+          "validation": "考纲136个任务标题与活动知识包原63项对账，73个缺口已登记为UNMAPPED；589条能力描述定位已取得。实际SQLite读回136/136，不能计为589条语义完成。"
         }
-      ]
+      ],
+      "verification": "按等级和来源类别对账，抽查真实任务消费"
     },
     {
       "action": "先匹配端点类型、义项和上下文；真实名词义缺失时补建独立义项，不复用错误端点",
@@ -189,26 +207,26 @@
       "problem": "临时目录清理后历史整合包丢失，恢复下载中断",
       "reason": "增量构建依赖临时物化状态，缺少最新可恢复产物",
       "scope": "GENERAL",
-      "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取",
       "successor_validations": [
         {
-          "batch": "B19J",
-          "status": "VERIFIED_DELIVERED",
           "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
-          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "batch": "B19J",
           "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
-          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
-          "problem": "首导入收据的source_raw_sha256误引用配置哈希，知识记录中的实际源身份正确。",
-          "validation": "首导入FK0、完整性ok、连接关闭；原始文件SHA256独立核验为本条source_raw_sha256，首收据该字段为bc0bca4e19b77b68b663b957169c19af84dbea9763a0fd69dccd8e533bb24ae1；修正后的重建与恢复尚未执行。",
-          "method": "收据按字段核对实际输入、配置和派生对象哈希，使用明确变量名；完整性通过不自动证明收据身份正确。",
+          "followup": "明确profile_hash变量及实际raw SHA断言，修正前后仅收据字段不同；两次修正后导入完全一致。Drive上传和回读字节一致，第一次解压被传输任务超时中断，检查发现缺文件；从已回读完整包重新解压新目录并校验146个文件全部通过。",
           "knowledge_commit": "c25e31297a5503d43d672350a80f6f0eb891bcd5",
-          "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
-          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
-          "recovery_files": 146,
+          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
+          "method": "收据按字段核对实际输入、配置和派生对象哈希，使用明确变量名；完整性通过不自动证明收据身份正确。",
+          "problem": "首导入收据的source_raw_sha256误引用配置哈希，知识记录中的实际源身份正确。",
           "provenance_files": 90,
-          "followup": "明确profile_hash变量及实际raw SHA断言，修正前后仅收据字段不同；两次修正后导入完全一致。Drive上传和回读字节一致，第一次解压被传输任务超时中断，检查发现缺文件；从已回读完整包重新解压新目录并校验146个文件全部通过。"
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
+          "recovery_files": 146,
+          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "status": "VERIFIED_DELIVERED",
+          "validation": "首导入FK0、完整性ok、连接关闭；原始文件SHA256独立核验为本条source_raw_sha256，首收据该字段为bc0bca4e19b77b68b663b957169c19af84dbea9763a0fd69dccd8e533bb24ae1；修正后的重建与恢复尚未执行。"
         }
-      ]
+      ],
+      "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取"
     },
     {
       "action": "记录研究样本、任务、观察指标、结果、作者解释与限制；矛盾项标HOLD，原文定位可追溯",
@@ -325,6 +343,15 @@
           "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
           "validation": "实际SQLite读取两条比较构式和三个汉字身份，五个原创受控任务样例及20个合成响应检查通过；使用明确任务答案键。"
+        },
+        {
+          "batch": "B19K",
+          "limits": "教材全文、GF0025正文及简版语法重新解析未完成；实际能力语义、学习者效果及专业核定待完成。",
+          "manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "method": "目标—教材真实单元—知识缺口—典型任务—评价证据驱动交付，已验证独立切片立即推进；区分建设Task DAG与学习路径。",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
+          "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
+          "validation": "实际任务矩阵基于考纲5–47页，15个R3建设节点依赖校验通过；尚未取得新版教材全文，不宣称已完成单元映射。"
         }
       ],
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
@@ -530,6 +557,15 @@
           "manifest_sha256": "373b23d947b16882b4102010bc0ac5bbe9df966a5359676c188ecff22bf09fe8",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
           "validation": "区分知识颗粒度、教学阶段组织与材料中的聚类；受控题及开放运用按各自证据与评价方式处理。"
+        },
+        {
+          "batch": "B19K",
+          "limits": "教材全文、GF0025正文及简版语法重新解析未完成；实际能力语义、学习者效果及专业核定待完成。",
+          "manifest_sha256": "a6fdc4ff2dd536348292e8287970d0acfa589fbb4d6516cbad366db5135a241a",
+          "method": "源层内容、解析器差异、能力语义及任务证据分别验证；不由标题、动作词或教材顺序推断正式能力、评分及硬性先修。",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19k-import-receipt.json",
+          "status": "ACTUAL_IMPORT_AND_RECOVERY_VERIFIED",
+          "validation": "完整考纲实际能力条目按动作词形成候选模态，保留定位及哈希；新73条不强建语义引用；短版新解析器语法表重提取失败，保留B17证据。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
@@ -830,19 +866,19 @@
           "validation": "保留4条证据不足成员的原始字段及空语义引用；5396/5400为来源成员候选覆盖，不等于完整多义、专业核定或全部资料图谱化。"
         },
         {
-          "batch": "B19J",
-          "status": "VERIFIED_DELIVERED",
           "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
-          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "batch": "B19J",
           "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
-          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
-          "validation": "实际SQLite读回11094个原始JSON对象，精确保留空格词性及数值级别；10953条undefined、1条空格标记均未推断具体词性。5400主成员对照4709形式及NFC/空白规范化拼音匹配、403仅形式、288无精确形式；4709中3355仅不同等级。",
-          "method": "来源版本和原字段独立，形式/读音匹配仅为候选检索，不证明语义等价或等级迁移；级别7不直接解释为新版7–9。",
           "knowledge_commit": "c25e31297a5503d43d672350a80f6f0eb891bcd5",
+          "limits": "两次修正后实际导入及收据日志一致，原始文件及配置哈希分别核对，完整Drive回读及新目录逐文件恢复通过；不证明专业核定、辅助词表语义、官方等级或学习效果。",
+          "method": "来源版本和原字段独立，形式/读音匹配仅为候选检索，不证明语义等价或等级迁移；级别7不直接解释为新版7–9。",
+          "provenance_files": 90,
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19j-import-receipt.json",
-          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
           "recovery_files": 146,
-          "provenance_files": 90
+          "recovery_sha256": "8266e3a3702c5e7ca45adc7ef56e36e3ea044cf0752870b669aa8cc412831832",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "status": "VERIFIED_DELIVERED",
+          "validation": "实际SQLite读回11094个原始JSON对象，精确保留空格词性及数值级别；10953条undefined、1条空格标记均未推断具体词性。5400主成员对照4709形式及NFC/空白规范化拼音匹配、403仅形式、288无精确形式；4709中3355仅不同等级。"
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
