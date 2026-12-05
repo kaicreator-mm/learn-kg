@@ -40,3 +40,9 @@
 
 ## B21AP 方法复用
 [KCE-013 后继验证](https://github.com/kaicreator-mm/learn-kg/blob/630f280cf6044964d290f5bc3c42f5fbd30faede/docs/design/knowledge-construction-experience.json)：141条原始来源记录不变；四项来源词性与项目候选分类差异及一项原词性缺失分别标注并实际回读。HSK1–4来源成员映射完成，但分类争议和专业核定仍未结束。补充M01边界，不重复新增经验编号。
+
+## B19E–B19G 方法增量
+
+来源证据及候选方法：[B19E](https://github.com/kaicreator-mm/learn-kg/blob/763cd02c7e014f1a40950a40d2905ceea026688e/docs/implementation/v0.1.1/full-source/b19e-learning-method-candidates.md)、[B19F](https://github.com/kaicreator-mm/learn-kg/blob/31077d5eaee60346cd3b391d40e57ceb4bb49c1d/docs/implementation/v0.1.1/full-source/b19f-learning-method-candidates.md)、[B19G](https://github.com/kaicreator-mm/learn-kg/blob/e86d2b294b87f0964c4534f8599c00e996af628f/docs/implementation/v0.1.1/full-source/b19g-learning-method-candidates.md)；[累计经验](https://github.com/kaicreator-mm/learn-kg/blob/e86d2b294b87f0964c4534f8599c00e996af628f/docs/design/knowledge-construction-experience.json)。
+
+六份研究原PDF实际下载字节与Drive SHA256一致，70条有界研究主张及对应来源链实际导入并读回；其中4条统计描述或口径差异保持HOLD。提炼并补足 M04/M05/L04：必备要求与个人目标分离，分类、先修、关联与任务能力映射分离，参与、输出、掌握证据分离，失败归因与针对性反馈复测。复用 KCE-001/008/010/012，不增加重复经验编号。已验证的是来源知识及实际导入，不是实际学习任务或干预效果；图表未独立目视核验，不能将候选方法、样本相关性或模型估计直接定为确定性学习规则。保留现有通用方法结构和实施边界。
