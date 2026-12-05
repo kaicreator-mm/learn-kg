@@ -37,3 +37,6 @@
 
 ## B21AO 方法增量
 [KCE-013](https://github.com/kaicreator-mm/learn-kg/blob/a0f3f8a9d49597348bd859474a588577416b43bd/docs/design/knowledge-construction-experience.json)：区分来源身份、原始表示、规范表示与项目解释；117个来源成员原始字段与前序一致，7个编号、6个缺失原词性、4个同形异音成员关联实际通过。更新M01/L01；不以编号或词形机械决定语义身份，不声称专业或跨学科验证。
+
+## B21AP 方法复用
+[KCE-013 后继验证](https://github.com/kaicreator-mm/learn-kg/blob/630f280cf6044964d290f5bc3c42f5fbd30faede/docs/design/knowledge-construction-experience.json)：141条原始来源记录不变；四项来源词性与项目候选分类差异及一项原词性缺失分别标注并实际回读。HSK1–4来源成员映射完成，但分类争议和专业核定仍未结束。补充M01边界，不重复新增经验编号。
