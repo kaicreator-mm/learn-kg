@@ -73,7 +73,8 @@ def pack(a):
     for f in (ds/'b21t-reuse').rglob('*'):
         if f.is_file() and '__pycache__' not in f.parts:
             put(f)
-    for name in ('build-'+batch+'.py',batch+'-lexical-content.tsv',batch+'-relations.tsv',batch+'-content-candidates.json',batch+'-import-receipt.json','recovery-snapshot.py'):
+    inputs = (batch+'-source-claims.json',) if (ds/(batch+'-source-claims.json')).is_file() else (batch+'-lexical-content.tsv',batch+'-relations.tsv',batch+'-content-candidates.json')
+    for name in ('build-'+batch+'.py',*inputs,batch+'-import-receipt.json','recovery-snapshot.py'):
         put(ds/name)
     for name in ('tools/knowledge_import/importer.py','docs/implementation/db01/canonical.schema.json','docs/implementation/db01/mapping-contract.json','docs/implementation/if01/interface-contract.json','b17-source.zip'):
         put(root/name)

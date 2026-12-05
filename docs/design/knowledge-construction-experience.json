@@ -12,6 +12,17 @@
       "problem": "相同资料重复或版本混淆导致覆盖量与证据量虚高",
       "reason": "文件实例与唯一内容未分离",
       "scope": "GENERAL",
+      "successor_validations": [
+        {
+          "batch": "B19E",
+          "downloaded_raw_sha256_matches": 2,
+          "limits": "哈希不代表来源权威、版权资格或事实正确。",
+          "manifest_sha256": "24226b8b01c4e353d566d1cd45c65fd820e630bd1fb5db50280d53520b463b78",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
+          "source_documents": 2,
+          "validation": "原PDF字节与Drive SHA256一致；来源文献独立登记。"
+        }
+      ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
     },
     {
@@ -120,6 +131,17 @@
       "problem": "研究论文观察、解释与因果结论易混淆",
       "reason": "单一研究的证据强度与适用人群有限",
       "scope": "GENERAL",
+      "successor_validations": [
+        {
+          "batch": "B19E",
+          "claims_verified": 22,
+          "hold_claims": 2,
+          "limits": "两人个案与单校自报调查均非干预实验；逐页文本已读取，视觉表格未独立核验。",
+          "manifest_sha256": "24226b8b01c4e353d566d1cd45c65fd820e630bd1fb5db50280d53520b463b78",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
+          "validation": "两篇研究区分样本、测量方式、观察结果、作者建议及限制；假性熟词与猜测策略/结果分别记录，正文与表格差异、阈值差异保留HOLD。"
+        }
+      ],
       "verification": "逐条对照原始页段及数据表，消费时保留条件"
     },
     {
@@ -145,6 +167,15 @@
       "problem": "统计与结构测试可能代替真实交付",
       "reason": "验证目标与真实学习任务分离",
       "scope": "GENERAL",
+      "successor_validations": [
+        {
+          "batch": "B19E",
+          "limits": "实际学习行为、任务消费及教学效果尚未验证。",
+          "manifest_sha256": "24226b8b01c4e353d566d1cd45c65fd820e630bd1fb5db50280d53520b463b78",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
+          "validation": "22条Claim→Locator→Source及evidence_for关系SQL读回通过；408条既有专项关系数保持，原5400成员账本哈希不变。"
+        }
+      ],
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
     },
     {
