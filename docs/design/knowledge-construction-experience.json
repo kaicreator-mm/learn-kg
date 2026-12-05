@@ -1,0 +1,143 @@
+{
+  "base_commit": "e7f4aafec1c2ed1b91af6f65224039fc8abccc8b",
+  "format": "learn-kg-construction-experience-v1",
+  "items": [
+    {
+      "action": "内容哈希去重，保留来源实例及定位；区分内容版本",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134"
+      ],
+      "id": "KCE-001",
+      "limits": "哈希相同只证明字节一致，不证明专业正确性",
+      "problem": "相同资料重复或版本混淆导致覆盖量与证据量虚高",
+      "reason": "文件实例与唯一内容未分离",
+      "scope": "GENERAL",
+      "verification": "核对唯一哈希、来源归属、重复组与来源清单"
+    },
+    {
+      "action": "分别统计来源登记、限定语义映射、常用义完整、专业核定、实际学习消费；保持分母明确",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-002",
+      "limits": "不把候选或导入通过视为专业验收",
+      "problem": "来源行完成映射被误读为知识完整",
+      "reason": "覆盖账本记录至少一个义项，不覆盖全部意义",
+      "scope": "GENERAL",
+      "verification": "按等级和来源类别对账，抽查真实任务消费"
+    },
+    {
+      "action": "先匹配端点类型、义项和上下文；真实名词义缺失时补建独立义项，不复用错误端点",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-003",
+      "limits": "常用义补齐仍待实施；不能假定所有同形义项都共享读音",
+      "problem": "输出结果关系无法使用已存在的结果词项",
+      "reason": "当前候选是植物结果的动词义，而需要名词结果义",
+      "scope": "LANGUAGE_GENERAL",
+      "verification": "实际查询正确义项，错误读音/义项不应命中"
+    },
+    {
+      "action": "先按关系角色过滤词性，再明确核对剩余义项；多义仍不确定则暂缓",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-004",
+      "limits": "应按具体语言的语法分类调整",
+      "observed_reuse": {
+        "batch": "B21AL",
+        "boundary": "本轮以词性筛选消除该处歧义；多个同词性义项仍需核对语义。",
+        "manifest_sha256": "eb6bc27d84484da042bbc9f49f577ec90f7a89b491982ccbbfb6dd7fae52d36c",
+        "receipt_path": "docs/implementation/v0.1.1/full-source/b21al-import-receipt.json",
+        "relation_query_checks": {
+          "FOUND": 16,
+          "HOLD_MISSING_CONTEXT": 15,
+          "NOT_APPLICABLE": 15,
+          "NO_MATCH": 14
+        },
+        "result": "PASS_ACTUAL_QUERY_BATCH",
+        "selected_nominal_sense": "H03.B06.L0885.SENSE"
+      },
+      "problem": "形成习惯原预检因两个候选义项暂缓",
+      "reason": "按词形唯一性判定过于粗糙，名词和动词均存在",
+      "scope": "LANGUAGE_GENERAL",
+      "verification": "B21AL已选定名词习惯义并通过实际关系查询；不将这一例推广至所有同形词。"
+    },
+    {
+      "action": "按当前关系规范对称端点排序，保持主张语义，不修改查询器来迁就错误数据",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432057318"
+      ],
+      "id": "KCE-005",
+      "limits": "仅对规范定义为对称的关系使用，不改变有向关系",
+      "problem": "应聘/录用实际查询返回HOLD",
+      "reason": "对称辨析关系存储端点没有按稳定ID排序",
+      "scope": "GENERAL",
+      "verification": "实际查询正反方向、缺上下文、不适用与无匹配"
+    },
+    {
+      "action": "优先从来源大纲补齐必要端点后再建关系；维护待办而非强行链接",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-006",
+      "limits": "新增节点仍是限定候选",
+      "problem": "缺少资料、秩序、规则的名词端点造成三条常用搭配暂缓",
+      "reason": "现有词项不足以支撑真实消费查询",
+      "scope": "GENERAL",
+      "verification": "B21AK实际导入与64项关系查询验证"
+    },
+    {
+      "action": "保存最新人类可读整合包、来源依赖、版本哈希和覆盖账本；Git索引Drive快照，实际回读恢复",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7430593050",
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-007",
+      "limits": "不要求长期存放SQLite或全部历史重复包",
+      "problem": "临时目录清理后历史整合包丢失，恢复下载中断",
+      "reason": "增量构建依赖临时物化状态，缺少最新可恢复产物",
+      "scope": "GENERAL",
+      "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取"
+    },
+    {
+      "action": "记录研究样本、任务、观察指标、结果、作者解释与限制；矛盾项标HOLD，原文定位可追溯",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7417156559"
+      ],
+      "id": "KCE-008",
+      "limits": "B19D原PDF视觉/原始字节未独立核验，不宣称因果或普遍性",
+      "problem": "研究论文观察、解释与因果结论易混淆",
+      "reason": "单一研究的证据强度与适用人群有限",
+      "scope": "GENERAL",
+      "verification": "逐条对照原始页段及数据表，消费时保留条件"
+    },
+    {
+      "action": "保留原始字段并写明实际候选义项，词性/读音与示例一致才关联；疑义暂缓",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432335456",
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-009",
+      "limits": "尚未全面专业核定，不假定已有候选全部正确",
+      "problem": "来源词性或拼音与候选用法可能不匹配",
+      "reason": "标签保留不等于语义核定，词形包含检查不足",
+      "scope": "HSK_SPECIFIC",
+      "verification": "来源行对账、人工语义审阅、实际查询；独立专业核定另行登记"
+    },
+    {
+      "action": "数据正确性、导入和关系查询、教学消费、专业核定及学习效果分别报告",
+      "evidence": [
+        "https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7432644806"
+      ],
+      "id": "KCE-010",
+      "limits": "目前主要验证导入/关系查询；学习效果未验证",
+      "problem": "统计与结构测试可能代替真实交付",
+      "reason": "验证目标与真实学习任务分离",
+      "scope": "GENERAL",
+      "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
+    }
+  ],
+  "status": "PRACTICE_GUIDANCE_NOT_RUNTIME_SCHEMA"
+}
