@@ -1,0 +1,10 @@
+# B21AD recovery snapshot and continuation (#134)
+
+Frozen source commit a524e9f2f4213b37266022119ef3c4af44389adf, tree 588a23830f90664f65f5a582d9c7b0eb46623697. Previous temporary worktree was removed; two whole-repository downloads failed due to interrupted transport. Restored 194 Git files by exact blob hash and 21 missing provenance files by pinned SHA256, then reconstructed the 39-stage lineage from B17B. Historical stages checked against published bytes without falsely claiming fresh imports. B21J and B21AD completed real SQLite imports. B21AD receipt byte-identical to original, 31646 Chinese records, 73781 typed refs, 3132/5400 bounded sense mappings; FK0/integrity ok/query_only/closed. No additional knowledge or professional acceptance.
+
+## Recovery snapshot
+Drive file: https://drive.google.com/file/d/1r6Q8tNkFco5wLiAgGrS5z-u1sj8yzt82/view
+ZIP SHA256 30e7796a89b69b73c859c72051f76ae5e2190eef2ec37ac4e564473d19d81a25; 3944287 bytes; 108 payload files, including 63 provenance files, latest package, pinned evidence/dependency contracts, importer, B17 source archive and B21AD inputs. Internal manifest and full Drive byte readback verified. Fresh extraction verified. No persistent SQLite or duplicated historical integrated packages. Existing owner Drive folder used; no permission changes.
+
+## Continue
+Download snapshot, run python3 restore-snapshot.py ARCHIVE NEW_DIRECTORY, then use extracted root to build the successor of B21AD. Check the current Git branch head before publishing any successor. Keep the frozen package and coverage ledger pins; apply only new bounded source-aligned knowledge and verify actual import. For new durable milestones, archive the latest human-readable package, dependency/provenance closure and source archive, with exact manifest/ledger/ZIP SHA256 and verified Drive readback. Keep Git as authoritative index and do not depend on aliyun-sg temporary files. The one-time historical replay script is retained for reproducibility, not the ordinary incremental build path. Continue v0.1.1, HSK4-6 remaining 2268 vocabulary members and other source graph construction; no version advancement.
