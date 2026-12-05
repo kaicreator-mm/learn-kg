@@ -4,4 +4,6 @@ Base b241a61bada593ede36d6cf6195b673cbb54c32d; prior method 16e84c1907ee70abb8da
 
 Actual SQLite readback of all 24 claims and evidence links; 41390 baseline records preserved after rebind,408 scoped lexical relations retained,5400-member ledger byte-identical. 41466 Chinese records/97551 typed refs,60 Source records,41526 total. Two actual imports byte-identical logs/receipts; FK0/integrity ok/query_only/closed. KCE-001/008/010/012 updated. Five method candidates documented, with project-level refinements proposed for M02/M05/L01/L04; no new schema, automatic material generator, audio evaluation or real learner outcome validation. HSK remains sole concrete discipline. All source graphification remains incomplete.
 
-Snapshot SHA256 23d98b61ae17e78d377d7dffd3a44f00f5db188e6a46de520772d75ab998b9d1; 4888217 bytes; 137 files, 86 provenance files. Full Drive readback and extraction verified: False. If not verified, B19G remains the verified recovery baseline. Continue v0.1.1.
+Snapshot SHA256 23d98b61ae17e78d377d7dffd3a44f00f5db188e6a46de520772d75ab998b9d1; 4888217 bytes; 137 files, 86 provenance files. Full Drive readback and extraction verified: True. B19H is the verified successor recovery baseline. Continue v0.1.1.
+
+Project-level methodology synchronized: e272a4d5bef634549dcd75c1ca0804761676719a; M02/M05/L01/L04 and experience trace. Subsequent work pins this revision.
