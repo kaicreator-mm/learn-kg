@@ -168,6 +168,28 @@
       "reason": "来源成员覆盖与语义身份/义项完整度是不同维度",
       "scope": "GENERAL",
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
+    },
+    {
+      "action": "先按来源及真实用法确定知识语义类型，再选择内容表达和验证方式；HSK中本批对量词、连词、介词、副词、代词、数词的候选优先写计量对象、句间关系、修饰/指代范围、前后文约束等用法框架片段，普通词汇保留语义搭配。用法片段不自动晋升为类型化搭配或正式语法构式。分别统计两类。",
+      "evidence": [
+        "docs/implementation/v0.1.1/full-source/b21an-import-receipt.json",
+        "docs/implementation/v0.1.1/full-source/build-b21an.py",
+        "docs/implementation/v0.1.1/full-source/b21an-content-candidates.json"
+      ],
+      "id": "KCE-012",
+      "limits": "此为当前批次的语义类型处理策略，非将这些词类绝对排除于词汇搭配之外；片段仍为文本候选，未建立新的可执行构式或完成真实语法任务/学习效果验证；其他语言与学科的适用性待验证。",
+      "observed_reuse": {
+        "actual_sql_conditions_readback": 141,
+        "batch": "B21AN",
+        "collocation_examples": 128,
+        "functional_sense_candidates": 77,
+        "manifest_sha256": "58566a8c864d936efff091b08b442573a36ffac6c34c5a5e19dc27b28254f45c",
+        "usage_frame_fragments": 154
+      },
+      "problem": "单一词汇补全流程把不同语义角色的知识当作同一种内容，功能词的句法条件容易遗漏；把用法片段全部统计为词汇搭配也会产生口径混淆",
+      "reason": "知识表达和验证应由实际语义类型及学习消费决定，而非沿用最先实施的知识类型的模板",
+      "scope": "GENERAL",
+      "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
     }
   ],
   "status": "PRACTICE_GUIDANCE_NOT_RUNTIME_SCHEMA"

@@ -1,0 +1,7 @@
+# B21AN — lexical and usage-frame candidates
+
+Base 8e85b0a7f876b67dc2144d5f8a48a39f8cda1168; methodology baseline 8dfa831eaa225f120239faa1949d8ba691f00885. Add 141 source-aligned bounded candidates (L4 79/L5 36/L6 26), 154 usage-frame fragments for 77 candidates, 128 lexical-context examples for 64 candidates, 141 original sentences and 9 typed collocations. 586 new records; cumulative 37006 Chinese records, 86953 typed refs, 4483 Lexeme, 4490 Sense, 8490 Claim, 1899 Relation (339 scoped lexical relations). 4401/5400 mapped, 999 unmapped (L4 52/L5 319/L6 628).
+
+Two actual import receipts and logs identical; 36 relation queries, 141 condition-label SQL reads, FK0, integrity ok, query_only and closed. Defer 指导学习: no matching nominal endpoint. Eleven proposed rows excluded before source validation: 1439,1988,3576,5379,5384,5394,5352,1148,1747,1867,1173. KCE-012: choose expression and validation by semantic type; usage fragments are textual candidates, not formal executable constructions. This classification is a batch strategy, not a universal POS rule. No schema change, professional acceptance, learning-effect validation or complete source/semantic coverage.
+
+Snapshot: https://drive.google.com/file/d/1PCVXQ04CwiMXuKXxketCjYlboq91uRAx/view ; SHA256 49d392d285cfb287678bcae4cd403ff309db33a1cdd6f2149cb4f8a9853222e0; 4448819 bytes, 118 files, 73 provenance files. Provider hash verified; full readback and extraction verified: False. If not verified, B21AM remains the prior verified recovery baseline. Continue v0.1.1 only.
