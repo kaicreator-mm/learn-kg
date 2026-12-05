@@ -1,0 +1,374 @@
+{
+  "revision": "B16–REL01B-R3",
+  "issue": 134,
+  "scope": "v0.1.1 only; HSK1–6 primary, 7–9 auxiliary",
+  "baseline": {
+    "version_head": "5001c8a9ddee60349ab44b4cb70f64024b98f119",
+    "version_tree": "f3641b6af9385f92935419d670532b96c4d8e261",
+    "canonical_records": 10981,
+    "review_comment": 7404840677,
+    "review": "NEEDS_CHANGES_SCOPED P0=0 P1=1 P2=1; GF0023 numeric ACCEPT_SCOPED; GF0014 rules/structure ACCEPT_SCOPED, examples HOLD",
+    "research_head": "e268b809423e4d8f103c5bbbc2af78285f753796",
+    "source_comment": 7404939948
+  },
+  "sources": {
+    "root": "https://github.com/zispace/hanzi-docs",
+    "core_repositories": [
+      "docrealm/docs-standard-gf",
+      "docrealm/docs-standard-chinese-languages",
+      "docrealm/docs-gb-hanyu",
+      "docrealm/docs-gb-pinyin"
+    ],
+    "mandatory_original_drive": true,
+    "external_policy": "explicit bounded HSK relevance; do not expand to all archive documents"
+  },
+  "dependency_semantics": "Dependencies are final input requirements; ready slices of upstream outputs enable incremental execution. No global barrier for ongoing parallel flows; blocked external source B21E-N3B is not a dependency of unrelated nodes. P0 means delivery priority, not a finding severity. R3 adds planning inputs as slice dependencies; missing commercial books never stop verified syllabus slices, but incomplete mandatory coverage cannot be called complete. Existing deliveries and R2 independent results retained.",
+  "parallel_lanes": [
+    [
+      "B16D-A",
+      "B16D-B",
+      "B16D-C"
+    ],
+    [
+      "B21E-R"
+    ],
+    [
+      "B16C",
+      "B21E-N1",
+      "B21E-N2",
+      "B21E-N3A",
+      "B21E-N4"
+    ],
+    [
+      "B17",
+      "B21"
+    ],
+    [
+      "B16A",
+      "B18",
+      "B19",
+      "B20",
+      "B22"
+    ],
+    [
+      "B21E-N3B",
+      "B21E-I",
+      "B23"
+    ]
+  ],
+  "nodes": [
+    {
+      "id": "B16A",
+      "deps": [],
+      "priority": "P0",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "原Drive全部来源覆盖账本、去重及实际内容资格；保留18根PDF、570研究、195试题目录等原始分母",
+      "acceptance": "按原来源逐项结账；不以元数据替代内容"
+    },
+    {
+      "id": "B16B",
+      "deps": [
+        "B16A"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_INCREMENTAL",
+      "deliverable": "复用源内图谱及最小提取/来源定位合同，已有试点和实际消费",
+      "acceptance": "每批可用输入即可执行；不要求全库存完成"
+    },
+    {
+      "id": "B16C",
+      "deps": [],
+      "priority": "P0",
+      "status": "READY_PARTIAL",
+      "deliverable": "新增zispace/docrealm核心规范来源清单、固定版次、哈希、适用范围及权利边界",
+      "acceptance": "只纳入HSK直接相关规范，不把整个外部档案库变成强制分母"
+    },
+    {
+      "id": "B16D-A",
+      "deps": [
+        "B16A"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_SOURCE_CATALOG_ONLY",
+      "deliverable": "优先核对官方考纲/能力描述/等级标准及合法教材来源；记录版本、页目录、哈希、获取及权限；核查4个根库存未匹配身份和旧直接指针",
+      "acceptance": "各原始文件实际获取与完整读取独立登记；官方入口确认不是下载；商业教材缺本明确列出，不阻塞无关切片"
+    },
+    {
+      "id": "B16D-B",
+      "deps": [
+        "B16D-A",
+        "B16B"
+      ],
+      "priority": "P0",
+      "status": "PENDING_INCREMENTAL",
+      "deliverable": "按实际考纲建立等级×任务/话题/词汇/语法/汉字要求矩阵和能力矩阵；教材章课、语言点、练习及先修另表",
+      "acceptance": "每一成员有版次、原始定位、分母与来源；不得将旧版等同新版；缺源切片不造数据，先可用考纲切片"
+    },
+    {
+      "id": "B16D-C",
+      "deps": [
+        "B16D-B"
+      ],
+      "priority": "P0",
+      "status": "PENDING_INCREMENTAL",
+      "deliverable": "现有知识双向映射与缺口账本；生成按等级×类别×典型任务细化的交付批次和依赖",
+      "acceptance": "区分词形/语义/专业核定/实际消费；已有效证据复用；基础高频优先；缺教材不阻塞已有正式考纲切片；逐批验证"
+    },
+    {
+      "id": "B17",
+      "deps": [
+        "B16B",
+        "B16D-B"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "HSK字词语法话题能力来源覆盖及等级对账；主1–6，7–9辅助",
+      "acceptance": "复用B17真实来源图谱；保留旧/新标准版本及精确分母"
+    },
+    {
+      "id": "B18",
+      "deps": [
+        "B16B"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "原Drive标准/书籍/指南逐章实际知识提取（含附录）",
+      "acceptance": "与新规范并行；已处理内容复用，全部原资料状态明确"
+    },
+    {
+      "id": "B19",
+      "deps": [
+        "B16B"
+      ],
+      "priority": "P1",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "570篇研究按主题分批提取实际主张、方法、边界、局限",
+      "acceptance": "优先直接服务HSK/通用学习方法，最终原始570全处理对账"
+    },
+    {
+      "id": "B20",
+      "deps": [
+        "B16B"
+      ],
+      "priority": "P1",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "195试题目录及新版样题，版本/音频/逐题证据分批覆盖",
+      "acceptance": "复用三套301题；不以目录等于有效试卷，不复发题文"
+    },
+    {
+      "id": "B21E-R",
+      "deps": [],
+      "priority": "P0",
+      "status": "READY_REMEDIATION",
+      "deliverable": "GF0014五处误读及357待核；GF0023 P2三种笔顺表示；受影响源图、HSK关系及消费收据增量重建",
+      "acceptance": "继承评论7404840677限定裁决；例字未核实保持候选，不重复全矩阵"
+    },
+    {
+      "id": "B21E-N1",
+      "deps": [
+        "B16C"
+      ],
+      "priority": "P0",
+      "status": "READY_SOURCE_PINNED",
+      "deliverable": "GF0013独体字、GF2001折笔、2013通用规范汉字表；规则/成员/形态与HSK关联",
+      "acceptance": "各规范可独立提取，原表分母、HSK覆盖及来源语义不混合"
+    },
+    {
+      "id": "B21E-N2",
+      "deps": [
+        "B16C"
+      ],
+      "priority": "P0",
+      "status": "READY_PARTIAL",
+      "deliverable": "1958汉语拼音方案、GB/T16159正词法、音节及声调教学知识",
+      "acceptance": "继承64规则、3术语、4引用、6关系；补源例、规则适用和实际消费"
+    },
+    {
+      "id": "B21E-N3A",
+      "deps": [
+        "B16C"
+      ],
+      "priority": "P0",
+      "status": "READY_SOURCE_DISCOVERY",
+      "deliverable": "GF0012归部、GF0011-2009历史部首表；源级归部/检索关系",
+      "acceptance": "按版次保留；2009历史表不替代2022，归部不等于构字"
+    },
+    {
+      "id": "B21E-N3B",
+      "deps": [
+        "B16C"
+      ],
+      "priority": "P0",
+      "status": "BLOCKED_SOURCE",
+      "deliverable": "GF0011-2022正式全文、版次差异及现行部首层",
+      "acceptance": "仅该节点阻塞，获取原文后独立完成，不伪造新版、不阻塞其他交付"
+    },
+    {
+      "id": "B21E-N4",
+      "deps": [
+        "B16C"
+      ],
+      "priority": "P1",
+      "status": "READY_SOURCE_DISCOVERY",
+      "deliverable": "GF1001异形词、GB/T20532词类、GB/T13715分词、普通话审音等直接教学相关规范",
+      "acceptance": "先核验版本有效性；词类/词法/教学用法分开，历史草案不作现行规则"
+    },
+    {
+      "id": "B21E-I",
+      "deps": [
+        "B21E-R",
+        "B21E-N1",
+        "B21E-N2",
+        "B21E-N3A"
+      ],
+      "priority": "P0",
+      "status": "PENDING_INCREMENTAL",
+      "deliverable": "汉字字形、部件、部首、笔画/笔顺、音节/拼音跨源关联与HSK认写消费",
+      "acceptance": "分层滚动集成；N3B缺失明确标记，N4按相关性增量；不以字符串相同判定规范等价"
+    },
+    {
+      "id": "B21",
+      "deps": [
+        "B17",
+        "B16D-C"
+      ],
+      "priority": "P0",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "主线词义/词性/搭配/语法/语用/错误对比/听说读写深化，按等级与类别并行",
+      "acceptance": "不等B21E结束；增量接收B18–B20与B21E-I；精确词形不等全义项，辅助7–9不阻塞"
+    },
+    {
+      "id": "B22",
+      "deps": [
+        "B16B"
+      ],
+      "priority": "P1",
+      "status": "ACTIVE_PARTIAL",
+      "deliverable": "通用学习科学、方法模型、教学与反馈建议；GB/T37975/37998按教学价值补充",
+      "acceptance": "滚动接收B18/B19；轻量跨语言方法，不建设其他具体学科或运行时"
+    },
+    {
+      "id": "B23",
+      "deps": [
+        "B17",
+        "B18",
+        "B19",
+        "B20",
+        "B21",
+        "B21E-I",
+        "B22",
+        "B21E-N4",
+        "B16D-C"
+      ],
+      "priority": "P0",
+      "status": "PENDING_INCREMENTAL",
+      "deliverable": "可读交付、现有schema/importer实际消费、覆盖/来源/资格/冲突报告与累积回归",
+      "acceptance": "每批滚动验证；最终按原Drive范围结账；N3B外部缺口显式登记且不虚报规范全完成"
+    },
+    {
+      "id": "REL01B",
+      "deps": [
+        "B23"
+      ],
+      "priority": "P0",
+      "status": "PENDING",
+      "deliverable": "累计独立交付裁决、可重建归档、剩余缺口和权限边界",
+      "acceptance": "实质整改后集中核定；未完成核心范围不得标全完成，Owner决定版本收束；不启动后续版本"
+    }
+  ],
+  "topological_order": [
+    "B16A",
+    "B16B",
+    "B16C",
+    "B16D-A",
+    "B16D-B",
+    "B16D-C",
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "B21E-R",
+    "B21E-N1",
+    "B21E-N2",
+    "B21E-N3A",
+    "B21E-N3B",
+    "B21E-N4",
+    "B21E-I",
+    "B21",
+    "B22",
+    "B23",
+    "REL01B"
+  ],
+  "execution": [
+    "R3 immediate: official syllabus/level standards + aligned textbooks first; resolve root missing identities and prior provenance, build requirement and curriculum matrices, prioritize gaps before expanding research. Research/exams continue in parallel against bounded needs; all original sources remain mandatory for final accounting.",
+    "Immediate: exact review delta first; keep accepted evidence unchanged and verify affected dependencies only.",
+    "Run N1/N2 in parallel with B21 lexical/grammar expansion; do not starve B18/B19/B20. Batch by actual deliverables, not audit count.",
+    "N3B external source acquisition may run independently; no speculative 2022 membership claims.",
+    "Candidate qualification, independent acceptance, canonical registration, and release permission separate; only promote accepted scope after actual existing importer consumption.",
+    "Use existing monorepo and branch lease; corrections on version line, new standards on research line; integrate via verified successor only, never invalidate previous exact review receipt.",
+    "Human readable files; deterministic SQLite regeneration and query; no new runtime or unrelated concrete subjects.",
+    "Keep all original Drive items in coverage ledger; external sources added by relevance and fixed version. Persist deliverables/receipts; /tmp not durable."
+  ],
+  "limitations": "R3 is planning and verified public landing-page discovery only; no new actual PDF download, member extraction, semantic acceptance, or SQLite verification in this revision. R2 historical statuses retained for traceability, not asserted current. No new subject or runtime.",
+  "predecessor": "74b3af1d182401dc8810981f946a0977c0bafcbf",
+  "methodology_commit": "7822a194094c2d3a7eca63e11d252f979c103acf",
+  "latest_delivery": {
+    "knowledge_head": "c25e31297a5503d43d672350a80f6f0eb891bcd5",
+    "experience_head": "1e386bd5cff18cae41641a337abf51c650e02cfc",
+    "issue_comment": 7437603526,
+    "records": 52646,
+    "typed_refs": 130964,
+    "source_records": 63,
+    "distinct_source_bytes": 62,
+    "scope": "Historical verified receipt, not re-tested in this revision"
+  },
+  "core_source_candidates": [
+    {
+      "id": "HSK3-SYLLABUS",
+      "role": "exam_requirement",
+      "publisher": "汉考国际",
+      "url": "https://www.chinesetest.cn/hsk?lang=cn",
+      "download_candidate": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+      "status": "OFFICIAL_LANDING_VERIFIED_BYTES_UNVERIFIED",
+      "note": "官方主页提供考纲、能力描述、样题入口；当前下载版须与官网入口逐字节核对。Drive 历史考纲 SHA256 a4544ceb385349a0ea078cccecb9319c7338a0cbd8308fa08d47d6d4d3bba023 未匹配活动 Source，须查旧指针。"
+    },
+    {
+      "id": "GF0025-2021",
+      "role": "proficiency_standard",
+      "publisher": "教育部、国家语委",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/202111/t20211118_580755.html",
+      "status": "OFFICIAL_LANDING_VERIFIED_BYTES_UNVERIFIED",
+      "note": "Drive历史标准SHA256 e451fdf0899d9267bbd122db66e7e75bdd2851ad1e6732e47b6e960290d73a63，含多个异名（含阅读分级），先核字节及实际内容"
+    },
+    {
+      "id": "HSK3-COURSE",
+      "role": "teaching_sequence",
+      "publisher": "北京语言大学出版社",
+      "url": "https://www.blcup.com/SeriesBook/index/1739",
+      "status": "PUBLISHER_CATALOG_VERIFIED_FULLTEXT_NOT_ACQUIRED",
+      "note": "《贯通中文 综合教程》规划对标HSK3.0 1–9，系列页2026-12-05仅列2本；覆盖声明为出版社描述，不是项目验证；核实可购版次与合法获取。"
+    },
+    {
+      "id": "HSK2-COURSE",
+      "role": "historical_teaching_reference",
+      "publisher": "北京语言大学出版社",
+      "url": "https://www.blcup.com/SeriesBook/index/8",
+      "status": "PUBLISHER_CATALOG_VERIFIED_FULLTEXT_NOT_ACQUIRED",
+      "note": "《HSK标准教程》六级九册主教材；教师用书/练习册按教学缺口补充；不得自动等同新版等级。"
+    },
+    {
+      "id": "HSK3-SAMPLES",
+      "role": "assessment_evidence",
+      "url": "https://www.chinesetest.cn/hsk?lang=cn",
+      "status": "OFFICIAL_LANDING_VERIFIED_BYTES_UNVERIFIED",
+      "note": "Drive ZIP历史SHA256 15ed8c898878878da37df501abaa1194c801cd2aef33896cb1d04ca1a6ee1102；先查已有301题及直接证据，再核ZIP成员。"
+    },
+    {
+      "id": "HSK3-LAUNCH",
+      "role": "version_context",
+      "url": "https://old.chinesetest.cn/gonewcontent.do?flag=kdnew&id=51336883",
+      "status": "OFFICIAL_ANNOUNCEMENT_VERIFIED",
+      "note": "官方宣布2026-12-13全球正式开考；与考纲印刷实施日期分开记录。"
+    }
+  ]
+}
