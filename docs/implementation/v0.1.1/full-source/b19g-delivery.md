@@ -4,4 +4,6 @@ Base 31077d5eaee60346cd3b391d40e57ceb4bb49c1d; methodology prior e3fa530c01c8778
 
 Actual SQLite readback verifies all 22 claims, locators, source links and evidence relationships; 41320 baseline records preserved after version rebind,408 existing scoped lexical relationships preserved,5400-member ledger byte-identical (5396 mapped). 41390 Chinese records/97429 typed refs,58 Source records,41448 total. Two actual import receipts/logs identical; FK0/integrity ok/query_only/closed. KCE-001/008/010/012 successor evidence; five task-oriented method candidates in b19g-learning-method-candidates.md. Project methodology changes proposed for M04/M05/L04 using B19E/F/G source-backed evidence, with no actual learner intervention, no new schema or model. No additional concrete disciplines. All source graphification remains incomplete.
 
-Snapshot SHA256 f62586acddc8cb7087d85470ed2b63378cbf879e71d421d8bbe3a800f1885e00; 4876490 bytes, 134 files, 85 provenance files. Full Drive readback and extraction verified: False. If not verified, B19F remains the verified recovery baseline. Continue v0.1.1.
+Snapshot SHA256 f62586acddc8cb7087d85470ed2b63378cbf879e71d421d8bbe3a800f1885e00; 4876490 bytes, 134 files, 85 provenance files. Full Drive readback and extraction verified: True. B19G is the verified successor recovery baseline. Continue v0.1.1.
+
+Project-level methodology synchronized: 16e84c1907ee70abb8da4421ea858c521c3fdfcb; M04/M05/L04 and experience trace. Use exact method revision for subsequent tasks.
