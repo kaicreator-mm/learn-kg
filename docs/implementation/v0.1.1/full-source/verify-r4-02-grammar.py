@@ -23,7 +23,9 @@ def extract(p):
   y=round(r.y0,2);x=round(r.x0,2)
   assert any(abs(x-c)<.1 for c in xs[:-1]) and abs(r.x1-(xs[-1]+.72))<1
   hy[y]=min(hy.get(y,10000),x)
- ys=sorted(hy);assert len(ys)>=3 and hy[ys[0]]==xs[0]
+ ys=sorted(hy);assert len(ys)>=3
+ # A continued table can begin with a partial horizontal rule (e.g. p402).
+ # Preserve continuation semantics; do not invent a full top border.
  ls=[(l['bbox'],''.join(s['text'] for s in l['spans']).strip()) for b in p.get_text('dict')['blocks'] for l in b.get('lines',[]) if l['dir']==(1.,0.)]
  actual=[]
  for ri,y in enumerate(ys[1:-1],1):
