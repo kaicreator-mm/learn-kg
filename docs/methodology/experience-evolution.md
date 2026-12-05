@@ -50,3 +50,9 @@
 ## B19H 方法增量
 
 [来源研究及学习方法候选](https://github.com/kaicreator-mm/learn-kg/blob/edb57d8f5cfd2330f0a7f88c31bca0cb79e3f646/docs/implementation/v0.1.1/full-source/b19h-learning-method-candidates.md)；[经验库](https://github.com/kaicreator-mm/learn-kg/blob/edb57d8f5cfd2330f0a7f88c31bca0cb79e3f646/docs/design/knowledge-construction-experience.json)；[实际导入收据](https://github.com/kaicreator-mm/learn-kg/blob/edb57d8f5cfd2330f0a7f88c31bca0cb79e3f646/docs/implementation/v0.1.1/full-source/b19h-import-receipt.json)。两份PDF字节与Drive哈希一致，24条有界研究主张及证据链实际导入读回，5400成员账本不变。复用KCE-001/008/010/012，完善M02/M05/L01/L04：区分规范知识、情境实现与实际证据；保留原始材料身份与核心语义，按真实学习目标派生表达及适度调整难度。验证层次和方法不强制新增数据模式。研究理论、教学建议与专业语音规则、真实语音评分、材料改编效果分别评价；尚无学员实际任务或跨学科验证。排除同文件中无关论文摘要；未独立目视核对图表。
+
+## B19I、B19J 后继方法及经验
+
+[B19I 正式版本交付](https://github.com/kaicreator-mm/learn-kg/commit/8c821b341d69511f6af44b529197f596c0d445ba)：两条构式及三个汉字的实际 SQLite 读回，五个受控任务和20项合成响应验证通过；实际学习效果尚未验证。前次发布阻塞已解决。
+
+[B19J 实际观察及经验](https://github.com/kaicreator-mm/learn-kg/blob/1b79f8b5ced5685cb62714696cb08243ae7d9bf0/docs/design/knowledge-construction-experience.json)：全活动包来源对账发现B15/P4与B19I的语法教材论文为同一字节身份；已有62条来源记录实为61种文件身份。新辅助词表word.json的SHA256独立核验，11094条原始来源成员首次SQLite全量读回，5400主词表账本保持不变；跨表匹配仅是形式与规范化拼音对照，未建立语义等价或等级迁移。KCE-001/002/013/007补充经验，完善M01/M06/M07/L01。首导入收据的原始源哈希字段错误复用配置哈希，知识及来源记录实际身份正确；修正后重复构建和恢复尚未通过，版本知识交付未完成，不将此经验提交误作B19J正式基线。后续以实际交付证据补齐状态，不重做已验证的来源分析。保持13项经验，不新增重复编号。
