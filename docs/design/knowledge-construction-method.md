@@ -36,3 +36,7 @@
 
 ## 6. 经验积累
 经验按可迁移性分为通用、语言类、具体语言、具体学科。先以本目录的 knowledge-construction-experience.json 记录真实经验，后续各批次追加新发现或实质修订；没有新发现不制造经验。记录应包含实际证据链接、失败现象、原因、可执行措施、验证方式、适用边界。暂不新增数据库表或自动进化引擎；待跨学科真实复用后再确定最小必要结构。
+
+
+## 项目级方法论入口（后继提炼）
+本文件保留 B21AL 的历史实践指导，不作为跨版本方法论的重复维护入口。项目级方法已提炼至 [main/docs/methodology](https://github.com/kaicreator-mm/learn-kg/blob/56fee97363dde772cbd01fef9219803a16a31bc6/docs/methodology/README.md)（采用基线 56fee97363dde772cbd01fef9219803a16a31bc6）。后续知识建设读取适用方法，记录实际经验与验证；跨版本方法修订集中在 main，本分支保留原始证据。

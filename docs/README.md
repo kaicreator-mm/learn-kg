@@ -86,3 +86,7 @@
 - [IF01共享语义接口](implementation/if01/README.md)；首批8个通用专业模块可正式建设。
 
 - [K01–K04 首批专业候选](../knowledge/v0.1.0/foundation/README.md)；KR01逐模块独立资格待审。
+
+## 项目级方法论与经验
+- [通用方法论及语言适配](https://github.com/kaicreator-mm/learn-kg/blob/56fee97363dde772cbd01fef9219803a16a31bc6/docs/methodology/README.md)（固定采用基线）
+- [本版本原始处理经验](design/knowledge-construction-experience.json)
