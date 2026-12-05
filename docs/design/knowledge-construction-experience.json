@@ -21,6 +21,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
           "source_documents": 2,
           "validation": "原PDF字节与Drive SHA256一致；来源文献独立登记。"
+        },
+        {
+          "batch": "B19F",
+          "downloaded_raw_sha256_matches": 2,
+          "limits": "不证明权威或专业正确性。",
+          "manifest_sha256": "4726a90d824e62af9b43a169bcb119f7d90dcfd0edd01acbd5342a73a5552833",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19f-import-receipt.json",
+          "source_documents": 2,
+          "validation": "两份新研究原PDF字节SHA256与Drive记录一致，保留来源定位。"
         }
       ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
@@ -140,6 +149,14 @@
           "manifest_sha256": "24226b8b01c4e353d566d1cd45c65fd820e630bd1fb5db50280d53520b463b78",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
           "validation": "两篇研究区分样本、测量方式、观察结果、作者建议及限制；假性熟词与猜测策略/结果分别记录，正文与表格差异、阈值差异保留HOLD。"
+        },
+        {
+          "batch": "B19F",
+          "claims_verified": 26,
+          "limits": "不把横断面需求关联作为个人预测或课程效果；不把模型诊断当真实测量；旧题Q矩阵不直接迁移新版。",
+          "manifest_sha256": "4726a90d824e62af9b43a169bcb119f7d90dcfd0edd01acbd5342a73a5552833",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19f-import-receipt.json",
+          "validation": "分别记录写作课程设计、150人自报需求调查、2016年HSK4历史阅读测验2002人数据、8人出声思维、模型推断与作者建议。"
         }
       ],
       "verification": "逐条对照原始页段及数据表，消费时保留条件"
@@ -174,6 +191,13 @@
           "manifest_sha256": "24226b8b01c4e353d566d1cd45c65fd820e630bd1fb5db50280d53520b463b78",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19e-import-receipt.json",
           "validation": "22条Claim→Locator→Source及evidence_for关系SQL读回通过；408条既有专项关系数保持，原5400成员账本哈希不变。"
+        },
+        {
+          "batch": "B19F",
+          "limits": "仅实际导入及来源关系验证，尚非实际学员补救训练及复测。",
+          "manifest_sha256": "4726a90d824e62af9b43a169bcb119f7d90dcfd0edd01acbd5342a73a5552833",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19f-import-receipt.json",
+          "validation": "26条Claim、Locator、Source、evidence_for关系实际读回；408条原词义关系保留、来源账本字节一致。"
         }
       ],
       "verification": "真实SQLite导入、真实任务查询及学习者反馈分别形成证据"
@@ -351,6 +375,13 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21aw-import-receipt.json",
           "usage_frame_fragments": 18,
           "validation": "不成、得了、算了、哇、为止、为此、一身、则、专用按限定用法片段处理，避免强加普通动宾关系。"
+        },
+        {
+          "batch": "B19F",
+          "limits": "尚未实现动态推荐、认知诊断或新增学科知识；以真实任务消费证据决定后续必要实现。",
+          "manifest_sha256": "4726a90d824e62af9b43a169bcb119f7d90dcfd0edd01acbd5342a73a5552833",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b19f-import-receipt.json",
+          "validation": "课程必学内容与个人需求、知识分类与先修及一般关联、题目考查技能与学习者实际掌握证据分别处理；研究主张采用来源证据关系表达，不强行新增课程依赖或诊断模型。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
