@@ -31,3 +31,6 @@
 
 ## B21AM 方法增量
 [KCE-003 后继验证与 KCE-011](https://github.com/kaicreator-mm/learn-kg/blob/3014345f67d460ad20e9eb5f2f3f38c725943bdc/docs/design/knowledge-construction-experience.json)：区分成员覆盖和已有语义深化；通过不同读音来源成员隔离以及同读音复用既有身份的真实导入验证。新增90个来源成员但91个义项，错误义项两次NO_MATCH。更新 M03、L02，其他方法不重写；专业及跨学科验证仍待完成。
+
+## B21AN 方法增量
+[KCE-012](https://github.com/kaicreator-mm/learn-kg/blob/f5de3c55dc205bf7cf2c19236f48f883c6b07f5e/docs/design/knowledge-construction-experience.json)：按知识语义类型选择表达及验证方式，区分文本用法框架、普通搭配和正式关系。77个框架类义项的154个片段与64个其他义项的128个搭配示例实际SQL读回验证。更新M02/L03；不声称已验证新构式、语法执行或跨学科消费。
