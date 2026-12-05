@@ -1,0 +1,129 @@
+{
+  "status": "PROJECT_AUTHORED_NEW_SCENARIO_FIXTURE_NOT_INDEPENDENT",
+  "scope": "Text-only candidate task prompts, response exemplars and contrast explanations. No automated natural-language scoring, audio or learner performance. Original examples not official examination items.",
+  "tasks": [
+    {
+      "target": 1,
+      "descriptor": 2,
+      "scenario": "新同学问：你叫什么名字？你几岁？",
+      "response": "我叫李明，九岁。",
+      "fields": {
+        "name": "李明",
+        "age": 9
+      },
+      "knowledge": [
+        "H04.R4L101.G01",
+        "H04.R4L101.G02"
+      ],
+      "reject": "我叫九岁。",
+      "reason": "姓名与年龄字段混淆"
+    },
+    {
+      "target": 2,
+      "descriptor": 2,
+      "scenario": "同学问：我们几点见？在哪儿见？",
+      "response": "下午四点，在学校见。",
+      "fields": {
+        "time": "下午四点",
+        "place": "学校"
+      },
+      "knowledge": [
+        "H04.R4L101.G03",
+        "H04.R4L101.G04"
+      ],
+      "reject": "星期四，在学校见。",
+      "reason": "日期不是钟点"
+    },
+    {
+      "target": 3,
+      "descriptor": 2,
+      "scenario": "这是谁的书？有几本？",
+      "response": "是我的，有两本。",
+      "fields": {
+        "owner": "我",
+        "quantity": 2
+      },
+      "knowledge": [
+        "H04.R4L101.G05",
+        "H04.R4L101.G06"
+      ],
+      "reject": "很大，有两本。",
+      "reason": "大小不是领属"
+    },
+    {
+      "target": 4,
+      "descriptor": 3,
+      "scenario": "今天下雨，很冷。你喜欢这样的天气吗？",
+      "response": "我不喜欢下雨。",
+      "fields": {
+        "preference": "不喜欢下雨"
+      },
+      "knowledge": [
+        "H04.B02.G10",
+        "H04.CORE.G06"
+      ],
+      "reject": "今天很冷，所以一定下雪。",
+      "reason": "冷不推出雪"
+    },
+    {
+      "target": 5,
+      "descriptor": 2,
+      "scenario": "商店在哪儿？",
+      "response": "在学校前面。",
+      "fields": {
+        "place": "商店",
+        "reference": "学校",
+        "direction": "前"
+      },
+      "knowledge": [
+        "H04.R4L101.G04",
+        "H04.B21O.P386R03"
+      ],
+      "reject": "商店很大。",
+      "reason": "属性不是方位"
+    },
+    {
+      "target": 6,
+      "descriptor": 1,
+      "scenario": "朋友说：谢谢你！",
+      "response": "不客气。",
+      "fields": {
+        "speech_act": "感谢回应"
+      },
+      "knowledge": [
+        "H04.R4L101.P01.CLAIM"
+      ],
+      "reject": "我九岁。",
+      "reason": "与当前言语行为无关"
+    },
+    {
+      "target": 6,
+      "descriptor": 2,
+      "scenario": "有人说：请打开门。",
+      "response": "好。",
+      "fields": {
+        "speech_act": "接受请求",
+        "action": "开门"
+      },
+      "knowledge": [
+        "H04.R4L101.P02.CLAIM"
+      ],
+      "reject": "他已经打开门了。",
+      "reason": "接受请求不证明完成"
+    },
+    {
+      "target": 6,
+      "descriptor": 3,
+      "scenario": "你想喝什么？",
+      "response": "我要水。",
+      "fields": {
+        "need": "水"
+      },
+      "knowledge": [
+        "H04.R4L101.G07"
+      ],
+      "reject": "我已经喝水了。",
+      "reason": "需求与完成不同"
+    }
+  ]
+}
