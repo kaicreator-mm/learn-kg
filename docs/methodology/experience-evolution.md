@@ -34,3 +34,6 @@
 
 ## B21AN 方法增量
 [KCE-012](https://github.com/kaicreator-mm/learn-kg/blob/f5de3c55dc205bf7cf2c19236f48f883c6b07f5e/docs/design/knowledge-construction-experience.json)：按知识语义类型选择表达及验证方式，区分文本用法框架、普通搭配和正式关系。77个框架类义项的154个片段与64个其他义项的128个搭配示例实际SQL读回验证。更新M02/L03；不声称已验证新构式、语法执行或跨学科消费。
+
+## B21AO 方法增量
+[KCE-013](https://github.com/kaicreator-mm/learn-kg/blob/a0f3f8a9d49597348bd859474a588577416b43bd/docs/design/knowledge-construction-experience.json)：区分来源身份、原始表示、规范表示与项目解释；117个来源成员原始字段与前序一致，7个编号、6个缺失原词性、4个同形异音成员关联实际通过。更新M01/L01；不以编号或词形机械决定语义身份，不声称专业或跨学科验证。
