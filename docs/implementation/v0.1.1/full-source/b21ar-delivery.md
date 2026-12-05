@@ -4,4 +4,4 @@ Base 0b8778abf5f5d12446727eeb8e1e918d842c5944; methodology baseline e3fa530c01c8
 
 39042 Chinese records, 91897 typed refs, 4970 Lexeme, 4981 Sense, 9013 Claim, 1931 Relation (371 scoped lexical relations). 4888/5400 mapped (90.52%); L5 1525/1600, L6 1363/1800; 512 unmapped (L5 75/L6 437). Defer 保守秘密 because the verb endpoint is absent. Candidate exclusions recorded in source preflight; not all remaining source members are covered. KCE-011/012/013 successor evidence updated, no new method ID or main revision. No new schema, professional acceptance, complete polysemy, full source coverage, learning-effect or cross-subject validation.
 
-Snapshot SHA256 0413fc91be1223bae322f3883a9b4ba0a0ee1f9595862f41536e22911bbb20d9; 4647700 bytes, 122 files, 77 provenance files. Full Drive readback and extraction verified: False. If not verified, B21AQ remains the verified recovery baseline. Continue v0.1.1.
+Snapshot SHA256 0413fc91be1223bae322f3883a9b4ba0a0ee1f9595862f41536e22911bbb20d9; 4647700 bytes, 122 files, 77 provenance files. Full Drive readback and extraction verified: True. B21AR is the verified successor recovery baseline. Continue v0.1.1.
