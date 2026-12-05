@@ -212,6 +212,15 @@
           "manifest_sha256": "8e7c715be3f6f45f5ec311a1173121c8e280f2d235fae8f1bf09cd82f2816ec6",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21au-import-receipt.json",
           "validation": "协助某人完成任务不等于协助任务，候选直接宾语关系被排除；实际新增十条限定搭配通过查询。"
+        },
+        {
+          "batch": "B21AV",
+          "distinct_reading_homographs": 3,
+          "distinct_role_numbered_pairs": 1,
+          "limits": "同形异音不意味着必须使用独立词项；这里只登记有边界的候选身份。编号的完整正式释义仍待核定。",
+          "manifest_sha256": "b2c07b550f15a3edfed280f36f2093febfacecc648112c5ab6fc437bb615bb8d",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21av-import-receipt.json",
+          "validation": "露lòu/lù、吐tǔ/tù、炸zhá/zhà及支量词/支承动作分别关联限定候选；实际SQL读回验证读音、语义引用和分类，旧成员语义ID不变。"
         }
       ],
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
@@ -284,6 +293,16 @@
           "manifest_sha256": "8e7c715be3f6f45f5ec311a1173121c8e280f2d235fae8f1bf09cd82f2816ec6",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21au-import-receipt.json",
           "usage_frame_fragments": 56
+        },
+        {
+          "batch": "B21AV",
+          "collocation_examples": 182,
+          "functional_sense_candidates": 8,
+          "limits": "用法片段并非正式构式或可执行规则。",
+          "manifest_sha256": "b2c07b550f15a3edfed280f36f2093febfacecc648112c5ab6fc437bb615bb8d",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21av-import-receipt.json",
+          "usage_frame_fragments": 16,
+          "validation": "一系列按数量修饰框架登记，九条搭配实际关系查询通过；装备仪器暂缓，因动词端点尚未准入。"
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
@@ -529,6 +548,44 @@
             5167
           ],
           "validation": "实际回读word.json的561与3345零基索引，称1/称2词形、拼音、原词性吻合，但称1等级字段为2而大纲为5，且两条均无释义字段。实际图谱仍保留两条未映射成员。"
+        },
+        {
+          "batch": "B21AV",
+          "limits": "项目候选分类未专业核定；未映射不等于不存在词义。",
+          "manifest_sha256": "b2c07b550f15a3edfed280f36f2093febfacecc648112c5ab6fc437bb615bb8d",
+          "numbered_source_members": [
+            4463,
+            5294
+          ],
+          "raw_field_equality": 99,
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21av-import-receipt.json",
+          "source_pos_disagreement_candidates": {
+            "4134": [
+              "形",
+              "副词"
+            ],
+            "4696": [
+              "动",
+              "副词"
+            ],
+            "4997": [
+              "动",
+              "副词"
+            ],
+            "5040": [
+              "动",
+              "形容词"
+            ],
+            "5047": [
+              "动",
+              "名词"
+            ],
+            "5155": [
+              "形",
+              "数量短语"
+            ]
+          },
+          "validation": "六条来源词性差异保留原标签；35个剩余未映射成员明列，不以覆盖率目标强行猜测。"
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
