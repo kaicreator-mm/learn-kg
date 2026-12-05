@@ -5,6 +5,7 @@
 - [建设主线 #1](https://github.com/kaicreator-mm/learn-kg/issues/1)
 - [v0.1.0 研究与建设 #2](https://github.com/kaicreator-mm/learn-kg/issues/2)
 - [0.1.x 正式版本路线与差距检查](ROADMAP.md)
+- [项目级知识建设方法论与经验维护](docs/methodology/README.md)
 - [v0.1.0 已验收本地交付](https://github.com/kaicreator-mm/learn-kg/tree/v0.1.0-owner-a-local)
 - [v0.1.0 研究文档入口](https://github.com/kaicreator-mm/learn-kg/blob/version/v0.1.0/docs/README.md)
 
