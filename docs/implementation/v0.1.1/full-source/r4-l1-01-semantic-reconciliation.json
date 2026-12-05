@@ -1,0 +1,457 @@
+{
+  "work_package": "R4-L1-01",
+  "status": "SOURCE_AND_BASELINE_RECONCILIATION_PARTIAL",
+  "base_head": "1eb903996140adb870f71cd3f1d8edace2b21724",
+  "baseline_manifest_sha256": "a8796bd12b5a8c575e331a75042e17ff96e4050eb4d06e4b96df353f8c4e8028",
+  "source_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+  "source_pdf_pages": [
+    5,
+    6
+  ],
+  "baseline_records_verified": 53019,
+  "target_members_verified": 6,
+  "descriptor_hashes_verified": 24,
+  "verification_job": "job_01M934K6K000RM471DH83E1BAY",
+  "record_note": "This durable receipt is reconstructed from the successful reconciliation job summary and R4 pinned matrix after the remote receipt readback timed out; semantic wording is condensed, not a byte-identical copy of temporary output.",
+  "targets": [
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+      "title": "个人信息",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "97b407bc29ebc671b05295f224f4f660766f2251f6cc78dc29fe8d121283930a",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN"
+          ],
+          "semantic_requirement": "辨认个人资料的询问与介绍",
+          "original_example": "听到“我叫小林，今年十八岁”，定位姓名和年龄。",
+          "negative_boundary": "年龄不是姓名",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "d28046247d886ad52eccf07bfcef55e725459368eb00bc8f644185ccdced7f5a",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "问答个人资料",
+          "original_example": "你是哪国人？我是中国人。",
+          "negative_boundary": "国籍问题不以年龄回答",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "7d9aade22ce6246aaee456a28cfeb9cb2d2e5a4e5b05a3e29d6d0470917e44a1",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "介绍个人资料、关系、习惯及能力",
+          "original_example": "我叫小林。我喜欢看书。",
+          "negative_boundary": "喜好不能推出能力",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "aa6cc90e6d4f6968b254903f23d6c3d10668fa8d4ef36fc8328eb88316c1623c",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "从简短身份资料提取对应字段",
+          "original_example": "学生卡：姓名 小林；学校 南山小学。",
+          "negative_boundary": "学校字段不是姓名",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.B21P.P386R09",
+        "H04.B02.G08",
+        "H04.B21P.P386R14"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    },
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.02",
+      "title": "事件信息",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "40ea6148b7197d40ec33acd7cede1d03c254d0d12445f7b3373c7f9ee6046c36",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN"
+          ],
+          "semantic_requirement": "识别事件日期、时刻、地点、人物及联系方式",
+          "original_example": "星期六三点在学校见。",
+          "negative_boundary": "日期不是钟点",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "4270e2b994a270e53d99681bdd2d24dd23c654975a49e8d6ea3bd8dfdd61e4c0",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "问答缺失的事件字段",
+          "original_example": "我们几点见？下午三点。",
+          "negative_boundary": "时刻问句不回答地点",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "8fe7ecce5e338cabfcfea32cf8a538070943c6ced073df68fd04b9830de21fb0",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "简述事件时地及相关人员",
+          "original_example": "明天上午我和小林去图书馆。",
+          "negative_boundary": "参与者不是地点",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "36491426fe59e811aeded531649e9c2eb3ae668480268319756fe19e73a052f7",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "从公共场所短信息提取事件安排",
+          "original_example": "电影院：周六下午两点开门。",
+          "negative_boundary": "开门时间不等于电影开始时间",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.B02.G11",
+        "H04.CORE.G05",
+        "H04.B02.G07"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    },
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.03",
+      "title": "物品信息",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "2258548dec7d818162e136d5ea04cffbcc472a30487248c6631af5d7b4003283",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN"
+          ],
+          "semantic_requirement": "理解物品名称及可观察属性",
+          "original_example": "桌上有两本新书。",
+          "negative_boundary": "数量不是尺寸",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "951ad1480d28f6ba7d3fbda168c2d2837cbb2376896885e18c393227a8799814",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "问答名称、数量、属性、归属",
+          "original_example": "这是谁的书？是我的。",
+          "negative_boundary": "归属不能用大小回答",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "008118185eb49d66111094b90139498521259dbaab9fe5c198b49982b3730d2c",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "描述物品名称和特征",
+          "original_example": "这个杯子很小。",
+          "negative_boundary": "小不推出价格",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "589b9b6c855d41adac006b2eaab7d411b94c27d73c834f75ec15b7bdd3801b01",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "识别短标签中的名称、数量、归属及尺寸",
+          "original_example": "小林的书：三本。",
+          "negative_boundary": "所有者不是物品名称",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.CORE.G11",
+        "H04.B02.G08",
+        "H04.B02.G10",
+        "H04.B21P.P386R10"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    },
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.04",
+      "title": "天气",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "41fe4d906212c137098be02439dc7714f9784396f4ef3da6cd6228b0748af20b",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN"
+          ],
+          "semantic_requirement": "听辨指定地点天气状态及询问",
+          "original_example": "北京今天很冷。",
+          "negative_boundary": "冷不推出下雪",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 5,
+          "end_page": 5,
+          "text_sha256": "302c9f58598edec402d4a01ee6fd60404f2a0b52d9ed996e52c6fdb622bf6e60",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "问答指定地点天气冷热和好坏",
+          "original_example": "今天冷吗？不冷。",
+          "negative_boundary": "好坏不等于冷热",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "3d9a92a161bc1799fe2e8b76678d5d615469b89724927f25eac5b6a3bb735065",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "介绍天气并表达偏好",
+          "original_example": "今天下雨，我不喜欢下雨。",
+          "negative_boundary": "个人喜好不是天气事实",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "49a60796a603c48fa1816d80761f419c7cf910a80e3e635af8bb0ef485afc79b",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "读懂地点对应的天气信息",
+          "original_example": "北京：明天有雨；上海：晴。",
+          "negative_boundary": "地点不可互换",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.B02.G10",
+        "H04.B21P.P390R06"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    },
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.05",
+      "title": "环境信息",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "2bb64196ad42637d75cef83a5e0cc5223681d4d419de8c41688cc25a6c933de1",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN"
+          ],
+          "semantic_requirement": "理解常见场所介绍或评价询问",
+          "original_example": "学校很大。",
+          "negative_boundary": "大不等于好",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "fa7c9489e7aa26731aea72eeaf3bc86bcafc5dfaa59e0974e596670efbbda3b0",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "问答场所大小、评价、方位及偏好",
+          "original_example": "超市在哪儿？在学校旁边。",
+          "negative_boundary": "位置与偏好不同",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "da9009336495cc0866c586c35cb32d1f4292b7c4fb3a57c55b517a4c3681de5d",
+          "candidate_modality": "SPEAK_CANDIDATE",
+          "semantic_modalities": [
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "介绍场所特征、位置或评价",
+          "original_example": "图书馆在学校里，我喜欢这里。",
+          "negative_boundary": "这里需要语境",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "e04713e8165e5a12db1f2a3d9e59ef5806802c26c83601cca936f680a021679e",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "识别标识中的场所名及方位",
+          "original_example": "图书馆 →；电影院 ←。",
+          "negative_boundary": "箭头不表示距离",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.B21O.P386R03",
+        "H04.B02.G10",
+        "H04.B21O.P387R27"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    },
+    {
+      "target_id": "H04.B13.MEMBERSHIP.TASK.L1.06",
+      "title": "日常言语交往",
+      "descriptors": [
+        {
+          "ordinal": 1,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "38af74513d939dcff38d37118273a5a1091a7834e785b10d66fddfb1872b3a74",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN",
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "听懂并回应问候、感谢、道歉和告别",
+          "original_example": "谢谢！不客气。",
+          "negative_boundary": "谢谢不是告别语",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 2,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "9b7078a9a26bb56cdd8cb2a4de0cb7b725c7e5eedca84b0b8f75c3bfcdfbb08b",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN",
+            "SPEAK_INTERACT"
+          ],
+          "semantic_requirement": "理解和发出简单询问或请求，包括电话、选择、求助",
+          "original_example": "请帮我拿一下书。",
+          "negative_boundary": "听懂请求不等于已经完成行动",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 3,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "ea50b72c2dca8a79d5af0035f66bb5e69b021719072729de1c2159b69947b80a",
+          "candidate_modality": "LISTEN",
+          "semantic_modalities": [
+            "LISTEN",
+            "SPEAK_PRODUCE"
+          ],
+          "semantic_requirement": "理解对方需求或情绪并表达自己的需求或情绪",
+          "original_example": "我想喝水。你呢？",
+          "negative_boundary": "需求不是既成事实",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        },
+        {
+          "ordinal": 4,
+          "start_page": 6,
+          "end_page": 6,
+          "text_sha256": "0862f6031d914abdc0524bd936e2ba6b4d5a8c08c80ed5fe66472c129b8fc68d",
+          "candidate_modality": "READ",
+          "semantic_modalities": [
+            "READ"
+          ],
+          "semantic_requirement": "识别短消息中的礼貌及意愿",
+          "original_example": "短信：谢谢！我想明天见。",
+          "negative_boundary": "意愿不是已确认安排",
+          "status": "CANDIDATE_SEMANTIC_DECOMPOSITION"
+        }
+      ],
+      "reuse_anchors": [
+        "H04.B02.G26",
+        "H04.B21P.P386R27",
+        "H04.B02.G09"
+      ],
+      "reuse_boundary": "Target-level supporting construction IDs verified to exist; candidate semantic relevance, not exhaustive descriptor-level knowledge or HSK level membership.",
+      "textbook": "UNACQUIRED"
+    }
+  ],
+  "mixed_modality_corrections": {
+    "target": "H04.B13.MEMBERSHIP.TASK.L1.06",
+    "ordinals": [
+      1,
+      2,
+      3
+    ]
+  },
+  "remaining": [
+    "逐描述词义与语法成员、能力字段及必要知识映射",
+    "正式图谱增量、现有导入器实际读回",
+    "独立新题及专业核定"
+  ],
+  "actual_import": "NOT_RUN_THIS_STEP",
+  "independent_application": "NOT_PERFORMED",
+  "professional_acceptance": "NOT_PERFORMED",
+  "rights": "HOLD",
+  "experience": [
+    "按描述子句识别多模态能力，保留原始定位与候选投影分离",
+    "任务级构式复用不等于逐描述必备知识覆盖",
+    "原创新例不是独立测试"
+  ]
+}
