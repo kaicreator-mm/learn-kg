@@ -57,6 +57,17 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b19i-import-receipt.json",
           "source_documents": 2,
           "validation": "两份原PDF字节与Drive一致；汉字研究末页的无关论文摘要排除，原文期号差异保留。"
+        },
+        {
+          "batch": "B19J",
+          "status": "FIRST_IMPORT_VERIFIED_DELIVERY_PENDING",
+          "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
+          "limits": "首次实际导入与全量读回通过；收据source_raw_sha256字段被配置哈希覆盖，修正与重复构建、恢复包和版本知识交付未完成。此条是实际观察记录，不是正式B19J版本基线。",
+          "problem": "B19I语法教材论文与B15 P4实际为同一PDF；单批检查未发现跨批重复。",
+          "validation": "全量核对62条既有Source记录，61个SHA256身份；唯一重复为E01.B15.SOURCE.P4/E01.B19I.GRAMTEACH，SHA256 15e19b52dc17a9dd2b9cd0f68aec06a702377b499eadff25e2bdf037149df7fd。新增word.json为不同字节身份；首导入63记录/62字节身份。",
+          "method": "新来源入库前对全部活动依赖包的来源身份进行对账；已有同一字节来源的后继知识按深化计量，历史ID保留且不增加独立证据权重；不同字节身份也不证明不同研究。"
         }
       ],
       "verification": "核对唯一哈希、来源归属、重复组与来源清单"
@@ -71,7 +82,19 @@
       "problem": "来源行完成映射被误读为知识完整",
       "reason": "覆盖账本记录至少一个义项，不覆盖全部意义",
       "scope": "GENERAL",
-      "verification": "按等级和来源类别对账，抽查真实任务消费"
+      "verification": "按等级和来源类别对账，抽查真实任务消费",
+      "successor_validations": [
+        {
+          "batch": "B19J",
+          "status": "FIRST_IMPORT_VERIFIED_DELIVERY_PENDING",
+          "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
+          "limits": "首次实际导入与全量读回通过；收据source_raw_sha256字段被配置哈希覆盖，修正与重复构建、恢复包和版本知识交付未完成。此条是实际观察记录，不是正式B19J版本基线。",
+          "validation": "首次实际导入11094个辅助来源成员及22个其他中文记录；辅助成员语义映射0，原5400主词表账本字节不变（5396映射），词义5489及408专项词义关系保持。",
+          "method": "主词表映射率、辅助来源登记率、词义深度与不同来源字节身份分别计量；不能将11094条来源成员当作新增词义。"
+        }
+      ]
     },
     {
       "action": "先匹配端点类型、义项和上下文；真实名词义缺失时补建独立义项，不复用错误端点",
@@ -155,7 +178,20 @@
       "problem": "临时目录清理后历史整合包丢失，恢复下载中断",
       "reason": "增量构建依赖临时物化状态，缺少最新可恢复产物",
       "scope": "GENERAL",
-      "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取"
+      "verification": "B21AD恢复39阶段并与原收据一致，后续每批快照回读与新目录提取",
+      "successor_validations": [
+        {
+          "batch": "B19J",
+          "status": "FIRST_IMPORT_VERIFIED_DELIVERY_PENDING",
+          "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
+          "limits": "首次实际导入与全量读回通过；收据source_raw_sha256字段被配置哈希覆盖，修正与重复构建、恢复包和版本知识交付未完成。此条是实际观察记录，不是正式B19J版本基线。",
+          "problem": "首导入收据的source_raw_sha256误引用配置哈希，知识记录中的实际源身份正确。",
+          "validation": "首导入FK0、完整性ok、连接关闭；原始文件SHA256独立核验为本条source_raw_sha256，首收据该字段为bc0bca4e19b77b68b663b957169c19af84dbea9763a0fd69dccd8e533bb24ae1；修正后的重建与恢复尚未执行。",
+          "method": "收据按字段核对实际输入、配置和派生对象哈希，使用明确变量名；完整性通过不自动证明收据身份正确。"
+        }
+      ]
     },
     {
       "action": "记录研究样本、任务、观察指标、结果、作者解释与限制；矛盾项标HOLD，原文定位可追溯",
@@ -775,6 +811,16 @@
             5287
           ],
           "validation": "保留4条证据不足成员的原始字段及空语义引用；5396/5400为来源成员候选覆盖，不等于完整多义、专业核定或全部资料图谱化。"
+        },
+        {
+          "batch": "B19J",
+          "status": "FIRST_IMPORT_VERIFIED_DELIVERY_PENDING",
+          "base_commit": "8c821b341d69511f6af44b529197f596c0d445ba",
+          "source_raw_sha256": "d192c9cf3c4009334863e9cd2c2c76f2c29e3e80e79224669d85b727d5624f7d",
+          "first_import_manifest_sha256": "9074388029fbe2bc011bc3f0b758c74b2c406d9827c8d9c9ca23c7ee484c2180",
+          "limits": "首次实际导入与全量读回通过；收据source_raw_sha256字段被配置哈希覆盖，修正与重复构建、恢复包和版本知识交付未完成。此条是实际观察记录，不是正式B19J版本基线。",
+          "validation": "实际SQLite读回11094个原始JSON对象，精确保留空格词性及数值级别；10953条undefined、1条空格标记均未推断具体词性。5400主成员对照4709形式及NFC/空白规范化拼音匹配、403仅形式、288无精确形式；4709中3355仅不同等级。",
+          "method": "来源版本和原字段独立，形式/读音匹配仅为候选检索，不证明语义等价或等级迁移；级别7不直接解释为新版7–9。"
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
