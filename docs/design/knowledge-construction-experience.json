@@ -205,6 +205,13 @@
           "manifest_sha256": "5ad15ab8be90c0435e7d1c8d6eb5ce0fa86a42f6d59c5d17b349df3b9f579f59",
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21at-import-receipt.json",
           "validation": "同音编号词批、局、料、省、副、升、所的不同限定语义角色已分别关联；卷的不同读音义项独立登记。新成员语义引用及旧成员原语义引用保持检查通过。"
+        },
+        {
+          "batch": "B21AU",
+          "limits": "不因动词和名词同现于一句话中就推断其为直接语义关系。",
+          "manifest_sha256": "8e7c715be3f6f45f5ec311a1173121c8e280f2d235fae8f1bf09cd82f2816ec6",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21au-import-receipt.json",
+          "validation": "协助某人完成任务不等于协助任务，候选直接宾语关系被排除；实际新增十条限定搭配通过查询。"
         }
       ],
       "verification": "B21AM真实SQLite导入：90个新成员映射、91个新Sense，记录名词义复用已有词项读音；两个正确搭配查询FOUND、两个错误义项NO_MATCH、两个结果来源成员身份隔离检查通过。"
@@ -268,6 +275,15 @@
           "receipt_path": "docs/implementation/v0.1.1/full-source/b21at-import-receipt.json",
           "usage_frame_fragments": 20,
           "validation": "数量短语首次与普通搭配分开统计；语义角色明确的吸取经验、吸取教训等十条关系实际查询验证。"
+        },
+        {
+          "batch": "B21AU",
+          "collocation_examples": 258,
+          "functional_sense_candidates": 28,
+          "limits": "数量短语、连接词、程度及时间修饰等框架为文本候选，不宣称可执行构式。",
+          "manifest_sha256": "8e7c715be3f6f45f5ec311a1173121c8e280f2d235fae8f1bf09cd82f2816ec6",
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21au-import-receipt.json",
+          "usage_frame_fragments": 56
         }
       ],
       "verification": "B21AN真实导入141个限定候选义项；其中77个框架类义项的154个用法片段、64个其他义项的128个搭配示例均按标签从SQLite实际读回；9条类型化搭配的36项查询通过。"
@@ -493,6 +509,26 @@
           "source_pos_missing_members": [
             5014
           ]
+        },
+        {
+          "batch": "B21AU",
+          "evidence_path": "docs/implementation/v0.1.1/full-source/b21au-numbered-source-evidence.json",
+          "limits": "来源行匹配和等级对齐不等于语义身份对应；两份资料的等级语义或适用标准可能不同，不认定其一错误；未获得官方义项证据。",
+          "manifest_sha256": "8e7c715be3f6f45f5ec311a1173121c8e280f2d235fae8f1bf09cd82f2816ec6",
+          "raw_field_equality": 157,
+          "receipt_path": "docs/implementation/v0.1.1/full-source/b21au-import-receipt.json",
+          "source_pos_disagreement_candidates": {
+            "3822": [
+              "形",
+              "副词"
+            ]
+          },
+          "source_pos_missing_members": [
+            5139,
+            5164,
+            5167
+          ],
+          "validation": "实际回读word.json的561与3345零基索引，称1/称2词形、拼音、原词性吻合，但称1等级字段为2而大纲为5，且两条均无释义字段。实际图谱仍保留两条未映射成员。"
         }
       ],
       "verification": "B21AO实际导入117个来源成员；7个带编号成员、6个原词性缺失成员、4个同形异音成员均通过指定来源成员关联与导入读取检查；生1/生2保留不同语义身份。32项关系查询通过。 117个受影响来源成员的原始字段和行序与前序包逐项一致。"
