@@ -40,7 +40,7 @@ assert len(data)==53221
 baseline={k:js(v) for k,v in data.items()};added=[];enriched=set();links=[]
 for i,e in enumerate(spec['claims']):
  k='H04.R4TB.L2C01.'+e['id'];assert k not in data
- data[k]=dict(kind='Claim',stable_id=k,owner='H04',status='CANDIDATE',conditions=[e['condition'],'项目原创例：'+e['example']],negative_boundary=e['boundary'],provenance=[dict(source_path=str(inp.relative_to(root)),source_sha256=sha(inp),json_pointer='/claims/'+str(i),source_status='OWNER_SOURCE_PAGE_OBSERVATION')],claim_type='BOUNDED_TEXTBOOK_OBSERVATION',statement=e['statement'],locator_refs=[],case_refs=[],refinement_of=ref(e['refines']) if 'refines' in e else None,supersedes_refs=[],validation_refs=[],requirement_id='H04.B13.REQ.L2',topic_id='H04.B13.TOPIC.L2.'+e['topic'],source_status='OWNER_SOURCE_PENDING_INDEPENDENT_REVIEW')
+ data[k]=dict(kind='Claim',stable_id=k,owner='H04',status='CANDIDATE',conditions=[e['condition'],'项目原创例：'+e['example']],negative_boundary=e['boundary'],provenance=[dict(source_path=str(inp.relative_to(root)),source_sha256=sha(inp),json_pointer='/claims/'+str(i),source_status='OWNER_SOURCE_PAGE_OBSERVATION')],claim_type='BOUNDED_TEXTBOOK_OBSERVATION',statement=e['statement'],locator_refs=[],case_refs=[],refinement_of=ref(e['refines']) if 'refines' in e else None,supersedes_refs=[],validation_refs=[],requirement_id='H04.B13.REQ.L2',topic_id='H04.B13.TOPIC.L2.001',source_status='OWNER_SOURCE_PENDING_INDEPENDENT_REVIEW')
  if 'refines' in e:assert data[e['refines']]['kind']=='Claim'
  added.append(k)
  for g in e['attach']:
