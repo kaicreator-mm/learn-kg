@@ -1,0 +1,446 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-02",
+  "status": "CANDIDATE_CROSSCHECK_PASS_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "recovery_runner_commit": "09b6aaf07ec8d12a971f62f8c6a565ab7af3c45a",
+  "candidate_sha256": "dfd56087bdf04ffe5008255bc73e24f6ef77a66a77b206ff4cd0cfebde2ab164",
+  "recovery_sha256": "acb33ba5ad5e318a60ce9176f1a832077e2a5d34d91fc482522c3b1df08beef3",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "e4d6aab2d506e45525f0574e3417092d2b87bfe6d9b11f649b36cd0bcf29ef36",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 652.0946875,
+    "duration_after_vad": 428.0466875,
+    "elapsed": 80.398,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "recovery_receipt": {
+    "source_sha256": "e4d6aab2d506e45525f0574e3417092d2b87bfe6d9b11f649b36cd0bcf29ef36",
+    "interval": [
+      218,
+      272
+    ],
+    "vad_filter": false,
+    "beam_size": 5,
+    "elapsed_seconds": 7.105361794121563
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 18,
+      "source_key": "A",
+      "initial_candidate_option": "A",
+      "candidate_option": "A",
+      "summary": "仅会做方便面，谈论自己做饭的能力。",
+      "refs": [
+        "H03.B05.L0620.SENSE"
+      ],
+      "boundary": "候选场景与图片对应，非精确时间边界。",
+      "segment_ids": [
+        15,
+        18
+      ],
+      "candidate_interval_seconds": [
+        80.42,
+        108.71
+      ],
+      "segment_text_sha256": [
+        "f46d4614dee2718a22f58d9eb12b1b4c5312a52588929a3f5d84f0c5bf8475aa",
+        "c3c9789651cf11c99bd71851e305e51de5c50be3706d34ff12d4ae4c7f2a3d0a",
+        "fcb7bce5141ad815a7e593ad4cde55ffde2a991661325a9d0df637de8c995cda",
+        "c3c9789651cf11c99bd71851e305e51de5c50be3706d34ff12d4ae4c7f2a3d0a"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 18,
+      "source_key": "C",
+      "initial_candidate_option": "C",
+      "candidate_option": "C",
+      "summary": "请服务员提供筷子和碗。",
+      "refs": [
+        "H03.B06.L0845.SENSE",
+        "H03.B06.L0741.SENSE",
+        "H03.B06.L0869.SENSE",
+        "H03.B06.L0766.SENSE"
+      ],
+      "boundary": "筷子、碗出现同音误识别，复播一致但需听音确认。",
+      "segment_ids": [
+        19,
+        22
+      ],
+      "candidate_interval_seconds": [
+        108.71,
+        127.25
+      ],
+      "segment_text_sha256": [
+        "a8a76cb76ef02f526aedaeab773cf7d5dbd004a8d3baa7f7047107e714110b88",
+        "b46d6b9c9a6f57630039a6a51d5768b52f0e8f5bec4181a470242da2e7afb531",
+        "a8a76cb76ef02f526aedaeab773cf7d5dbd004a8d3baa7f7047107e714110b88",
+        "b46d6b9c9a6f57630039a6a51d5768b52f0e8f5bec4181a470242da2e7afb531"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 18,
+      "source_key": "B",
+      "initial_candidate_option": "B",
+      "candidate_option": "B",
+      "summary": "晚饭高峰导致外卖送达较慢。",
+      "refs": [
+        "H03.B06.L0866.SENSE"
+      ],
+      "boundary": "原因与结果按叙述区分。",
+      "segment_ids": [
+        23,
+        29
+      ],
+      "candidate_interval_seconds": [
+        127.25,
+        158.34
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "3841dd14518923387a7a88b81dd76af69a3d1cd74c8d04fb17c658ef795e4812",
+        "11df38e40a4b572ffae551d7f95d981f30cabf185c2d23f3e2bd0eb54d7b2972",
+        "b217d030cf9c8d49c06115a6d4d7de92832bd69cc4b86a7be0a561c127136391",
+        "f8c3fa553f4bce776b6de85088aa8dfb5a30cb003814e0d48403288f652a9bee",
+        "bf08aaea6d48e33b5e0afb1ef093f41b52ff155bb5d08b0fe00897d964ec5832",
+        "854eae2deaf08ee7fd38951088d983a1cdd8284a5450420bea622f1a42ac38bb"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 19,
+      "source_key": "B",
+      "initial_candidate_option": null,
+      "candidate_option": "B",
+      "summary": "男子喜欢吃鸡肉，做菜者邀请他以后来家吃饭；邀请方向不能反转。",
+      "refs": [
+        "H03.R4TB.L3C02.JI.FOOD.SENSE"
+      ],
+      "boundary": "初次识别缺失关键内容；局部关闭VAD且增加beam后恢复。鸡肉/肌肉同音异字仍保留不确定；不可归因于单一参数，不能将事后校对当盲评分。",
+      "segment_ids": [
+        37,
+        39
+      ],
+      "candidate_interval_seconds": [
+        218.63,
+        270.94
+      ],
+      "segment_text_sha256": [
+        "8fc5439a5273a3e401f63d5e72c348d50a786ab5d408739dbea49e7b988b0788",
+        "786112d4602c7b03e77b4da58d078bc9d5a22b92f1252940cfc00a2b27f16f7f",
+        "9b6945a5326f1c1a69c8e952b55df93d2cd81ba333db30403cf7982f242c6f85"
+      ],
+      "recovery_segment_ids": [
+        0,
+        10
+      ],
+      "recovery_evidence_window": [
+        218.0,
+        259.0
+      ],
+      "recovery_segment_text_sha256": [
+        "07ac6af8916d02f5b0db22b9830b9d46b7f8d9673c7517a1e8d9c34f5f60d994",
+        "6c8b27919e2a498cdfb5fa3e907a60ee88df9bd232123538e0ca1908e521f13d",
+        "ca916562573a8014b0670a439f37ef944b07640d6160614f4f06c7646abd2401",
+        "49a692ebcb699d4fff0043aa56c1eec55c1af0eddd99033844fb22c9b994391f",
+        "786112d4602c7b03e77b4da58d078bc9d5a22b92f1252940cfc00a2b27f16f7f",
+        "9b6945a5326f1c1a69c8e952b55df93d2cd81ba333db30403cf7982f242c6f85",
+        "6c8b27919e2a498cdfb5fa3e907a60ee88df9bd232123538e0ca1908e521f13d",
+        "7159cce0ed5add7b8c8ca8afaaf199a2d116314706a94ad1963acc606ea6a395",
+        "a693ad2527aba1081c0a9946b61f320bb05e0e1f117ee4aab4a7927fc8692674",
+        "65cb698c91e632da2349703d9af95b5f1ba746383ad821480be47d2ebc8e870c",
+        "538d7c53a306fad88bcefe9e58d551fee65117497786c84e9d4e8d6dd81c3a97"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 19,
+      "source_key": "C",
+      "initial_candidate_option": "C",
+      "candidate_option": "C",
+      "summary": "选择饭馆因为菜好吃且便宜，并非距离近或人少。",
+      "refs": [
+        "H03.R4TB.L3C02.YOU.COORD.SENSE"
+      ],
+      "boundary": "保留并列属性和因果关系。",
+      "segment_ids": [
+        40,
+        52
+      ],
+      "candidate_interval_seconds": [
+        270.94,
+        323.77
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "aabc7d2d6aaf5e4b3bf432d077a33e95bd7df1474674bae0935dc1703ca6f219",
+        "ceee1b60138247d27a570aac1b1c7ced1e44b88114d9ba4896c291331f619812",
+        "9ec0e46946b4b0b7d440e118573f80c7aa2c224892da0eda51e485ecea4a4b04",
+        "f20f9f3cfd987f1dbf9fa568e32e12ad4cd1a9be6e2a750acc7b569c4c87cdfc",
+        "f8231401cffdc6dbe53796dd3988d352f792c5455531e07b61faed69e62757b6",
+        "909167b6f736feb16df54b093c86e559b70c4c7a6c05308a124b5a415689c543",
+        "aabc7d2d6aaf5e4b3bf432d077a33e95bd7df1474674bae0935dc1703ca6f219",
+        "ceee1b60138247d27a570aac1b1c7ced1e44b88114d9ba4896c291331f619812",
+        "93f372a117e6a2a8e6bdc13fa735272289a436bf1b9f07e873f2121e9a278e7f",
+        "f20f9f3cfd987f1dbf9fa568e32e12ad4cd1a9be6e2a750acc7b569c4c87cdfc",
+        "f8231401cffdc6dbe53796dd3988d352f792c5455531e07b61faed69e62757b6",
+        "7368f172dfbc3396e0cbc59579058087787219b3647a00f2697ca6430c05f41e"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 19,
+      "source_key": "A",
+      "initial_candidate_option": "A",
+      "candidate_option": "A",
+      "summary": "女子不太饿，让对方按自己的意愿点餐。",
+      "refs": [
+        "H03.B01.Lce2c407c45615d94.SENSE",
+        "H03.B06.L0866.SENSE"
+      ],
+      "boundary": "区分说话者及点餐意愿。",
+      "segment_ids": [
+        53,
+        68
+      ],
+      "candidate_interval_seconds": [
+        323.77,
+        372.14
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "491a6a5f06f17fd5ac46907bcdaa68413bd4714ce40bb381c74891b593b8e54a",
+        "872e80c46bd6cfcbb8cfec3eda9e25b8a0bc47f3247cca9ed540df1c5f2b0892",
+        "8d0b42d02b311774d9a83ace6caf8f44041f0c2182186484ba430a18ec083417",
+        "6797e83d520131a34b710f238bec78453266f0a8a3ea793dbac1087d6caa550e",
+        "f78560e6d8e40ccadda272c86c120cc2da5654bc0c2d2231ad2e2531861aeeac",
+        "653d0b065b67dc9d9ffded4ec89a03d3db5a1743bf6064f198c864aaea40313c",
+        "f3a7244afdcab6b158b908fbb150dce2e4e0585a4f57f959210c823ad0fcf9a1",
+        "c4992aac3c84d027fe5c660d113f633f642a744db72739070f3c75448df4506b",
+        "29264c7788360b9b21aef00b373c9c7f73c3e5a2f8c7d22bdcd1f29abd5f06a4",
+        "9b9b9475340d254e411494a0d3a1e801a3056f192d5a16e78420c8781f5c963e",
+        "39059d38f78e2cbafe98bac187b693707780ff03b7ed570232a1a0fb64c7890b",
+        "36e1c55ba192e0c86b5cb04f572bd4a4da1e65059c64ba918abd782e96abe1ae",
+        "6797e83d520131a34b710f238bec78453266f0a8a3ea793dbac1087d6caa550e",
+        "f78560e6d8e40ccadda272c86c120cc2da5654bc0c2d2231ad2e2531861aeeac",
+        "653d0b065b67dc9d9ffded4ec89a03d3db5a1743bf6064f198c864aaea40313c"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 19,
+      "source_key": "C",
+      "initial_candidate_option": "C",
+      "candidate_option": "C",
+      "summary": "该饭馆晚上指定时段不能送外卖。",
+      "refs": [
+        "H03.B06.L0866.SENSE"
+      ],
+      "boundary": "否定、时间范围和次日计划区分。",
+      "segment_ids": [
+        75,
+        82
+      ],
+      "candidate_interval_seconds": [
+        422.73,
+        468.96
+      ],
+      "segment_text_sha256": [
+        "7e4ffda7ee4749783940f5d4024ba4addb52e80918f969f7802e69a8c03f274d",
+        "1b0542878c67f6cdf30e23c175cdcfc8c341b835e66bbf1596a823812397b2a3",
+        "8551cc8970ea5490fc087d9d96ed108b84afa10990d6e1d1b64deba4c00a8f9e",
+        "db119f63d05fe6b67c507969b9dbcbe56cdd018b392371886a4d3692fcdc740e",
+        "7810c934bc53556a802d2b7c9705ae60f0807751aaf7d30f7f86284e7b73b8f4",
+        "8551cc8970ea5490fc087d9d96ed108b84afa10990d6e1d1b64deba4c00a8f9e",
+        "db119f63d05fe6b67c507969b9dbcbe56cdd018b392371886a4d3692fcdc740e",
+        "1b5ec42497a570e710ca26c95d2aa2fc9faf98e0def2ef9204883095b53ec5b1"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 19,
+      "source_key": "B",
+      "initial_candidate_option": "B",
+      "candidate_option": "B",
+      "summary": "服务员热情，餐后还送水果。",
+      "refs": [
+        "H03.B05.L0632.SENSE",
+        "H03.B06.L0814.SENSE"
+      ],
+      "boundary": "题号缺失，按内容和顺序形成候选。",
+      "segment_ids": [
+        83,
+        88
+      ],
+      "candidate_interval_seconds": [
+        468.96,
+        507.24
+      ],
+      "segment_text_sha256": [
+        "5bd8358646fa5e99d306deabe74fc2ca2c3ed7c7bd0831aad85b5cbea5ef3dfb",
+        "4985bae053a65ccae881d3aa7e443b3fa9d690d1ffe61e0c0cc7ab9b22d489cd",
+        "c9bed545b588b5da7b695d91eb3b1a8f143cb7bbb18414c302f81e47fbbc111f",
+        "5bd8358646fa5e99d306deabe74fc2ca2c3ed7c7bd0831aad85b5cbea5ef3dfb",
+        "4985bae053a65ccae881d3aa7e443b3fa9d690d1ffe61e0c0cc7ab9b22d489cd",
+        "c9bed545b588b5da7b695d91eb3b1a8f143cb7bbb18414c302f81e47fbbc111f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 19,
+      "source_key": "C",
+      "initial_candidate_option": "C",
+      "candidate_option": "C",
+      "summary": "第一次到饭馆，想品尝多种食物。",
+      "refs": [
+        "H03.B05.L0553.SENSE",
+        "H03.B01.Lce2c407c45615d94.SENSE",
+        "H03.B06.L0732.SENSE",
+        "H03.R4TB.L3C02.YOU.COORD.SENSE"
+      ],
+      "boundary": "与第10题共享材料；复播中同音错字较多。",
+      "segment_ids": [
+        89,
+        114
+      ],
+      "candidate_interval_seconds": [
+        507.24,
+        651.75
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "b9abe9f8e7a5c4e5eb7e88c8b6d519f31bbe1e609cd77f89348179c77163f866",
+        "49913c8f8f09d88fe88940d92ed8557720530c96e0b80a6f17330f6d16936703",
+        "4e1ccb6c049356df01a2f5e30a85f9fc900075e92cbd74af5f66e99e33b9f795",
+        "903af38c98cf3d3858a4c507328e00254af966673c956b6e979d7e221b72181f",
+        "617d5dc3060597b1fc8f7ff011275a6e9c92359b965e2e032970dc7401d3e994",
+        "a14a63049889fdf45289003317b9bfc850f9fb1fa0ab060ddbfbacc79bd5a0ef",
+        "70f67fc25cc32582196c2eed89058445987615c38a3e2800bd9cdd77919e91da",
+        "b2fa082aacfb2b74bff57a9ad8a0dd8e7f6834410a8184a2d02537b3a0adc74a",
+        "23386e0424cffe6d558a956cf3487933023f2e00b744161b0d5deb39770a846e",
+        "571dc666dfb44125a6713497a61dfe86e3485df2e6991a3203962b0d26ecda71",
+        "aaeac8e4d55810edd9c2ea75aa5492510cea10a36f38c642f05792476e186ee4",
+        "fc49cc4bf4011a00fedac60510112ed40299ee0bd7c4a3622594c4d7138f2f9d",
+        "f20175f463284e052373f7308452c67254d192ba4115c248121c801ebfed45af",
+        "8e0a9e64104d59fe99e7f4f016ede8a50dd46607b99204fe0997da4ae858f118",
+        "04f201fe90ee4c92353d51d54305c40f6a99eef89c9933c0c708d514232999f0",
+        "94d1eabcf34a579dcd3b29647ca38ed4ed7caa59d6093cc65be753bd4dd243d9",
+        "4b56300c916f250614b69d41f69f5e6876e3e689f28266c04e673fe4dd27009b",
+        "e37c82423c3c971a6ac5a1c82ab004ffbcb4bad565df5f87b5eedf9c81f77331",
+        "cdb831036e80451ad2cf0b92747c96285f96e0e414548c10b2a1a27f5a47b7d4",
+        "6a5fbad1a842ba0b1ca69f4828fa7ae7203a10e8e568835144819a5900936db0",
+        "a1d879e10549d918f8526d8aa8ddcc48a9a7c4c32f3d719d42051da38366b3e8",
+        "26409a216fa0eb73b4e0f745930834860d32ef4e3871bcfafb46c509d67480bf",
+        "086ea653362c10d6e894a50efda03a84d9b0ea32ebef91617270c3a1f3037b81",
+        "9b69a699bfa3faec5a14fd36e8f73326aa54d0044a901872b5c1bd15c1e64567",
+        "504de022f26a50e083f8cae39e59957fa1722ed2d52a7e5ac55cb0c9ff23e80f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 19,
+      "source_key": "A",
+      "initial_candidate_option": "A",
+      "candidate_option": "A",
+      "summary": "服务员拿来两双筷子及两个碗。",
+      "refs": [
+        "H03.B06.L0845.SENSE",
+        "H03.B06.L0741.SENSE",
+        "H03.B06.L0869.SENSE"
+      ],
+      "boundary": "数量与单位配对，不混同包子和面条。",
+      "segment_ids": [
+        89,
+        114
+      ],
+      "candidate_interval_seconds": [
+        507.24,
+        651.75
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "b9abe9f8e7a5c4e5eb7e88c8b6d519f31bbe1e609cd77f89348179c77163f866",
+        "49913c8f8f09d88fe88940d92ed8557720530c96e0b80a6f17330f6d16936703",
+        "4e1ccb6c049356df01a2f5e30a85f9fc900075e92cbd74af5f66e99e33b9f795",
+        "903af38c98cf3d3858a4c507328e00254af966673c956b6e979d7e221b72181f",
+        "617d5dc3060597b1fc8f7ff011275a6e9c92359b965e2e032970dc7401d3e994",
+        "a14a63049889fdf45289003317b9bfc850f9fb1fa0ab060ddbfbacc79bd5a0ef",
+        "70f67fc25cc32582196c2eed89058445987615c38a3e2800bd9cdd77919e91da",
+        "b2fa082aacfb2b74bff57a9ad8a0dd8e7f6834410a8184a2d02537b3a0adc74a",
+        "23386e0424cffe6d558a956cf3487933023f2e00b744161b0d5deb39770a846e",
+        "571dc666dfb44125a6713497a61dfe86e3485df2e6991a3203962b0d26ecda71",
+        "aaeac8e4d55810edd9c2ea75aa5492510cea10a36f38c642f05792476e186ee4",
+        "fc49cc4bf4011a00fedac60510112ed40299ee0bd7c4a3622594c4d7138f2f9d",
+        "f20175f463284e052373f7308452c67254d192ba4115c248121c801ebfed45af",
+        "8e0a9e64104d59fe99e7f4f016ede8a50dd46607b99204fe0997da4ae858f118",
+        "04f201fe90ee4c92353d51d54305c40f6a99eef89c9933c0c708d514232999f0",
+        "94d1eabcf34a579dcd3b29647ca38ed4ed7caa59d6093cc65be753bd4dd243d9",
+        "4b56300c916f250614b69d41f69f5e6876e3e689f28266c04e673fe4dd27009b",
+        "e37c82423c3c971a6ac5a1c82ab004ffbcb4bad565df5f87b5eedf9c81f77331",
+        "cdb831036e80451ad2cf0b92747c96285f96e0e414548c10b2a1a27f5a47b7d4",
+        "6a5fbad1a842ba0b1ca69f4828fa7ae7203a10e8e568835144819a5900936db0",
+        "a1d879e10549d918f8526d8aa8ddcc48a9a7c4c32f3d719d42051da38366b3e8",
+        "26409a216fa0eb73b4e0f745930834860d32ef4e3871bcfafb46c509d67480bf",
+        "086ea653362c10d6e894a50efda03a84d9b0ea32ebef91617270c3a1f3037b81",
+        "9b69a699bfa3faec5a14fd36e8f73326aa54d0044a901872b5c1bd15c1e64567",
+        "504de022f26a50e083f8cae39e59957fa1722ed2d52a7e5ac55cb0c9ff23e80f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 115,
+    "recovery_segments": 11,
+    "initial_posthoc_consistent": 9,
+    "initial_hold": 1,
+    "posthoc_consistent": 10,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "No raw transcript published. Audio-only recognition; subsequent implementer crosscheck and targeted recovery are not independent blind evaluation. No canonical graph count increment."
+}
