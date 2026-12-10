@@ -1,0 +1,578 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-03",
+  "status": "CANDIDATE_CROSSCHECK_WITH_HOLD_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "recovery_runner_commit": "5bd9b516a942393d5966f66e8f781da1e7cb683f",
+  "candidate_sha256": "6e94575169fa1fc0473ed4ecc3da2ec653a4e60aa2f2622d0ee5cc5b182b69b5",
+  "recovery_sha256": "bb986ab348ac0cd2d09328c2f5067fe26a76b06e243c8e4c7999ba02bb6eaaa1",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "542f9f81671e6ef23e5e4cfd8cf7971a6d7e1c76dda77c9b7de963b1bf812229",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 648.7249375,
+    "duration_after_vad": 425.9249375,
+    "elapsed": 137.53,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "recovery_receipt": {
+    "source_sha256": "542f9f81671e6ef23e5e4cfd8cf7971a6d7e1c76dda77c9b7de963b1bf812229",
+    "vad_filter": false,
+    "beam_size": 5
+  },
+  "recovery_windows": [
+    {
+      "interval": [
+        420,
+        452
+      ],
+      "elapsed_seconds": 21.127,
+      "segments": [
+        {
+          "start": 420.0,
+          "end": 423.0,
+          "text_sha256": "c8924edb644230f6828930ce3f0070c97a9e2447356e1105ecb5c947cdb66c18",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 425.5,
+          "end": 426.8,
+          "text_sha256": "1b0542878c67f6cdf30e23c175cdcfc8c341b835e66bbf1596a823812397b2a3",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 426.8,
+          "end": 429.5,
+          "text_sha256": "dfa1ad53e5ea5c364208d6a1e938c8c3fbb253cd9bca828e9af5ac8edc170915",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 429.5,
+          "end": 432.0,
+          "text_sha256": "b1f9f866464b1957591db3b02dbee2a68d25f31613022af73e9fc80fb04402de",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 432.0,
+          "end": 436.0,
+          "text_sha256": "1f62b9fba27f4508f6fd9a1da8eb0e0fae3cd46e3f44657ac3f27e9ab9e4f879",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 437.0,
+          "end": 441.0,
+          "text_sha256": "2b54d7e2ff6b97f9682cba6a8763767ecf4422d958ff6e176bcc19021b5ed06c",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 441.0,
+          "end": 444.0,
+          "text_sha256": "dfa1ad53e5ea5c364208d6a1e938c8c3fbb253cd9bca828e9af5ac8edc170915",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 444.0,
+          "end": 447.0,
+          "text_sha256": "b1f9f866464b1957591db3b02dbee2a68d25f31613022af73e9fc80fb04402de",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 447.0,
+          "end": 449.0,
+          "text_sha256": "1f62b9fba27f4508f6fd9a1da8eb0e0fae3cd46e3f44657ac3f27e9ab9e4f879",
+          "avg_logprob": -0.30217996324811663,
+          "no_speech_prob": 0.06377637386322021
+        },
+        {
+          "start": 450.0,
+          "end": 452.0,
+          "text_sha256": "cc15a864e245efd80b0fc69c6397f2ef4a7e4da1971b16d1131f0bbdea370f41",
+          "avg_logprob": -0.1029416455162896,
+          "no_speech_prob": 0.8525532484054565
+        }
+      ]
+    },
+    {
+      "interval": [
+        515,
+        578
+      ],
+      "elapsed_seconds": 12.595,
+      "segments": [
+        {
+          "start": 515.0,
+          "end": 528.0,
+          "text_sha256": "7d752fa8bb2fabf3818881bad7417a2eb5b8f014671f08641d6fcf162fe27287",
+          "avg_logprob": -0.22881082114246157,
+          "no_speech_prob": 0.25264009833335876
+        },
+        {
+          "start": 528.0,
+          "end": 537.0,
+          "text_sha256": "76a0676fff7727797a4b2e5201228fcea4f3b984d091af4f74745888ead68c98",
+          "avg_logprob": -0.22881082114246157,
+          "no_speech_prob": 0.25264009833335876
+        },
+        {
+          "start": 537.0,
+          "end": 541.68,
+          "text_sha256": "a8302b2843dc7cca7cf8c912415e38cadd21b9fbbbdcb4cac65dbaf4378cbef7",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 541.68,
+          "end": 544.52,
+          "text_sha256": "1f63749ea3f89b317026c1b647379f13557efdbb47a3537a11e4f4fffa190315",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 544.52,
+          "end": 547.36,
+          "text_sha256": "81e0ae96f2bb5aa1e24913bbba3f0f527611010c8c42560d7c441cb70604eb03",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 547.36,
+          "end": 549.0,
+          "text_sha256": "ef3d3892160e40cac16c8b54fe59c4b51a2c22e6759926050b8e1fae4ca355c7",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 549.0,
+          "end": 552.6,
+          "text_sha256": "e522ca4a7fc36d45375fe80d250f3ee65b2f564cdd7e73e104122d2e17a2c957",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 553.88,
+          "end": 555.24,
+          "text_sha256": "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 555.24,
+          "end": 558.76,
+          "text_sha256": "202478a5b7180f73b3eb5888db7476c276dac36fb9961d2377de67589e89a17f",
+          "avg_logprob": -0.43092413200065494,
+          "no_speech_prob": 0.004577450454235077
+        },
+        {
+          "start": 567.0,
+          "end": 577.0,
+          "text_sha256": "497d7766b8ee26a46a16d10f7a682c478e65f4606fbd39bfb7c8366568b26cd7",
+          "avg_logprob": -0.6078578724580652,
+          "no_speech_prob": 0.19154906272888184
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 27,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "冰箱门没有关好，取饮料后忘记关门。",
+      "refs": [
+        "H03.B05.L0536.SENSE",
+        "H03.B05.L0652.SENSE",
+        "H03.R4TB.L3C03.JIU.EARLY.SENSE"
+      ],
+      "boundary": "饮料存在同音误字；图片匹配依据冰箱和开关状态。",
+      "segment_ids": [
+        4,
+        8
+      ],
+      "candidate_interval_seconds": [
+        71.9,
+        99.34
+      ],
+      "segment_text_sha256": [
+        "f2737c69a43123598c8501ddf42bcd2fdf4cf73389749f4687d76707f82c3778",
+        "1d8114f124f00bf8a789cdbe5192c52f451f66f7e7da386683be6146a8475d3e",
+        "36c21eff2370b783164b1a5a269c2be32dc954153ea743f1447b14dd25f55d42",
+        "1d8114f124f00bf8a789cdbe5192c52f451f66f7e7da386683be6146a8475d3e",
+        "36c21eff2370b783164b1a5a269c2be32dc954153ea743f1447b14dd25f55d42"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 27,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "房间较热，商量开空调并关门。",
+      "refs": [
+        "H03.B06.L0858.SENSE",
+        "H03.B06.L0739.SENSE",
+        "H03.B05.L0652.SENSE"
+      ],
+      "boundary": "题号未单独识别，依据两次复播与前后顺序定位。",
+      "segment_ids": [
+        9,
+        18
+      ],
+      "candidate_interval_seconds": [
+        99.34,
+        125.75
+      ],
+      "segment_text_sha256": [
+        "3a0d178734c596eef978bbb0bf72cbabe5cce837a5b36e2586fabf912139c593",
+        "aabb564fc4285f94d3605bc50d5ce7d361e0e6f4fc3c3eabd9341f634b4ae784",
+        "f867f34178594f891eb70a4260f62b1d9289cfa60394f9fee1cbbe4a8b4bf436",
+        "dd0ba3ace63400345525b70337f382bbb4d6e20caa30a14edbb8688f708dc382",
+        "f84f925aaf30541b18c8051baf7437c182228fbd0d10fa21cf2bf0cd02ec9061",
+        "3a0d178734c596eef978bbb0bf72cbabe5cce837a5b36e2586fabf912139c593",
+        "aabb564fc4285f94d3605bc50d5ce7d361e0e6f4fc3c3eabd9341f634b4ae784",
+        "f867f34178594f891eb70a4260f62b1d9289cfa60394f9fee1cbbe4a8b4bf436",
+        "dd0ba3ace63400345525b70337f382bbb4d6e20caa30a14edbb8688f708dc382",
+        "f84f925aaf30541b18c8051baf7437c182228fbd0d10fa21cf2bf0cd02ec9061"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 27,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "书太多，请人帮忙搬一部分。",
+      "refs": [
+        "H03.B05.L0507.SENSE"
+      ],
+      "boundary": "复播修正部分同音误字；不推断已经搬完。",
+      "segment_ids": [
+        19,
+        26
+      ],
+      "candidate_interval_seconds": [
+        125.75,
+        149.76
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "f1b0413dd87860aa388c356d73557bb59648854dfdf338bef9fcef07680548ae",
+        "65971151cade09e3f3eeb949b63f9d0c37f16748973adc8b995572c47d4560eb",
+        "909009a4821ef09eba5b9f3bb5a56ca1e7c1167b84a39443891cc744488c3117",
+        "45bede2949328a6d095fc292d5be44bf894e6f851bc7e4480071d9cc40f87d37",
+        "f1b0413dd87860aa388c356d73557bb59648854dfdf338bef9fcef07680548ae",
+        "21d7ff096b83b15e11f4866890b8f9c64978e4480c2a0be5777344d2fa852ec9",
+        "66ebc893bb9e4aad005ddee988e3a4ed346d80a0b57c157246d5391a83c54849"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 28,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "男子想办理信用卡，可以使用手机办理。",
+      "refs": [
+        "H03.B05.L0510.SENSE",
+        "H03.B06.L0907.SENSE",
+        "H03.B06.L0936.SENSE"
+      ],
+      "boundary": "区分办理目的、渠道与银行营业时间。",
+      "segment_ids": [
+        42,
+        52
+      ],
+      "candidate_interval_seconds": [
+        197.98,
+        257.33
+      ],
+      "segment_text_sha256": [
+        "92506a082f0f7c252fab3ebd241c6f4aa70df7443f0ded040abcd38b2ce0bdd7",
+        "754a9d5828d502f19ae91df8f089811d9affe9e0a487b20528975700f7c90f75",
+        "c483c48fd4e6702c2ed16e92628ea0d8e8716306e921160185773d9e85061a7e",
+        "078b849d9aea0dbdc9a97da42fbac0c01df93b862ee66ab57b12ba58d0f3d3d4",
+        "5eba31877f3be69d245e075093bcf9657ff4c109e8a8d9ef66a19260c06bf2a6",
+        "86981ede5567cd6bba3866d851a11b2c006dfbda5b9bfec7f068c125d98bdbf0",
+        "d45a38350900d5b5d8ed7b168d20c21f9e8a0713c00cd60825578480ef73c17d",
+        "cf5c9506cba5b32984b9a87b893806dfe8165304ba3a2df17300be2967b399e8",
+        "f10b15d15b8dfb7427f376f88ac358b93873947760d74826b4e7ecbc66deade4",
+        "7ef8a158f5135e05556f2d4444001da5862f07c946ff5e3950d254ae618f221c",
+        "d45a38350900d5b5d8ed7b168d20c21f9e8a0713c00cd60825578480ef73c17d"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 28,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "洗衣机已经无法使用，商量购买新的。",
+      "refs": [
+        "H03.B06.L0887.SENSE",
+        "H03.R4TB.L3C03.JIU.EARLY.SENSE"
+      ],
+      "boundary": "区分现有故障和未来购买计划，不把坏的程度义误配为故障义。",
+      "segment_ids": [
+        53,
+        61
+      ],
+      "candidate_interval_seconds": [
+        257.33,
+        305.44
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "d550401ff0633cd2faeb0e2105389630198a1fbc1b3ad0cc7e3064963123e9bc",
+        "0101d3b84175561f51c6c5997064fcb4ea712c510e17aa7b2a129993484d8385",
+        "063f8137f8ec7085ba4263594971bdda79d5c42c2fbc3283ce399fe514db5e24",
+        "74440a12335fae92d1e89602c06bef2e5fa9fcaf2940786ae3702fdf88cf06bf",
+        "c6b19b7a3512aa2cb8c5f7dd382071efb287cd5a782e0f011d403b9fa423893b",
+        "4b31b0ccbd3a29357fd634558b4689b910c6c81422ddd87036839623f3037f32",
+        "f8dc22010d278e90727e0840c595439a4a982a61eabfddbd44e6525036f21772",
+        "c6b19b7a3512aa2cb8c5f7dd382071efb287cd5a782e0f011d403b9fa423893b"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 28,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "两人喜欢带花园的房子，但目前仍有人住，须等到下个月才能搬家。",
+      "refs": [
+        "H03.B01.Ld4df1804b803c663.SENSE",
+        "H03.B05.L0675.SENSE",
+        "H03.B05.L0509.SENSE",
+        "H03.B05.L0544.SENSE"
+      ],
+      "boundary": "不将房屋偏好、当前占用和未来入住混同。",
+      "segment_ids": [
+        62,
+        77
+      ],
+      "candidate_interval_seconds": [
+        305.44,
+        369.15
+      ],
+      "segment_text_sha256": [
+        "fb9c4575af350d361e5c568747a6d6c8acda4fefa150786acfa479de62f797cd",
+        "c0622fb6c68c3d49c05234f697e0ad5e41a2019044afc5b83ce5ec1b55767968",
+        "6089ca2820c4906cf2dec614cd4dfdc903962e180886828cce9ca1d2636c7fa7",
+        "3d6ebfcf29a379586fd377312b6f38f860690cb56d90decdb3ba7bdebe1f3ce3",
+        "25969307290d7c89783e282f183ed125ee39342dd5360bb8e48220d2bb163f90",
+        "e8b44a5169b8ab96ae155165170dbed7b3f9a92c998d84d44717d7bc3006262d",
+        "8a1d1ed4449d0224f81e3403a83bbb81c434a54fd09eb8994f2d91fed2c58796",
+        "894972fd978d7389dd33fbda2832d246ca0461fd8a731587d3345cf62ce35712",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f",
+        "eb33891375867ac3fd0fbdd5aca8777323ee76227011c6e62b77b9985a4bec24",
+        "a8e0dec3af29505ead58f540e17e409c60ac52a210e5cdb721a621c8416781e0",
+        "c0622fb6c68c3d49c05234f697e0ad5e41a2019044afc5b83ce5ec1b55767968",
+        "6089ca2820c4906cf2dec614cd4dfdc903962e180886828cce9ca1d2636c7fa7",
+        "42164c452b21358acb210944115b32bd6eef8beeeeb5d43ce66c215ffa47bac9",
+        "93b68347fc4cb13a9c751311666c561918d7c944dc1805d80acc2bab40a101af",
+        "e38c795c1a65b5d267c6c0a3eab25e5228d090412aa3f7087cf7c7524717b0e5"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 28,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "孩子快上初中，家庭考虑搬到更靠近学校的小区。",
+      "refs": [
+        "H03.B05.L0565.SENSE",
+        "H03.B06.L0897.SENSE",
+        "H03.B05.L0509.SENSE"
+      ],
+      "boundary": "原始及局部复识别均存在关键距离词同音误字；A为上下文推断候选，保留语义HOLD，不计已核验。",
+      "segment_ids": [
+        88,
+        96
+      ],
+      "candidate_interval_seconds": [
+        408.28,
+        468.04
+      ],
+      "segment_text_sha256": [
+        "abe9568738f41233a46b3aa445345c0c0488ed7610246942ba3565a562b8ee44",
+        "513eef4a2182e204d4fbb38c3f62fba6cd6d219489ec8c602ba2d60540bf0746",
+        "313adb8a28fdf3de258263369d70441b7591255ef8b28625e332b259f5d699ab",
+        "709dc56d73a905af11a76239e323767ee37b5df4b6ad8fba8a8e4be969a01766",
+        "60ff43149c0417906ba393b70388cf41db1f734cfb0c537f4eaf905e23595691",
+        "513eef4a2182e204d4fbb38c3f62fba6cd6d219489ec8c602ba2d60540bf0746",
+        "313adb8a28fdf3de258263369d70441b7591255ef8b28625e332b259f5d699ab",
+        "709dc56d73a905af11a76239e323767ee37b5df4b6ad8fba8a8e4be969a01766",
+        "60ff43149c0417906ba393b70388cf41db1f734cfb0c537f4eaf905e23595691"
+      ],
+      "key_consistency": true,
+      "semantic_status": "HOLD_HOMOPHONE_UNRESOLVED",
+      "recovery_window": 0
+    },
+    {
+      "q": 8,
+      "source_page": 28,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "准备搬家让人疲惫，明天计划休息。",
+      "refs": [
+        "H03.B05.L0509.SENSE",
+        "H03.R4TB.L3C03.HUAI.DEGREE.SENSE"
+      ],
+      "boundary": "累坏了是程度补语，区别器物损坏；区分明天与下周行动。",
+      "segment_ids": [
+        97,
+        106
+      ],
+      "candidate_interval_seconds": [
+        468.04,
+        499.76
+      ],
+      "segment_text_sha256": [
+        "041bebd943b1fb284ff96886bd92826af5b0f1024fdff48e1ffbd2762af51615",
+        "eadd1777a58ce563f1efdb6d560fed2eabf824095642d4e7032632e0e1db5e0c",
+        "d94cf07bef5e9150a8c5abade5485c91644732c7dd8231ec7357690f1cb87fc3",
+        "eee1a9fc374deceda8cee6ff2bf1bebb465ad45aa378b1e0316ee4466455fd89",
+        "ee3f7ba4b5619d2f55613516291a966ce6b18c2659a0ecc38e245eb63fe58a68",
+        "718ee3f33fd0314cb4e05bb79bf95b27b922ce14f98568ad383e466ea144daf3",
+        "eadd1777a58ce563f1efdb6d560fed2eabf824095642d4e7032632e0e1db5e0c",
+        "d94cf07bef5e9150a8c5abade5485c91644732c7dd8231ec7357690f1cb87fc3",
+        "eee1a9fc374deceda8cee6ff2bf1bebb465ad45aa378b1e0316ee4466455fd89",
+        "ee3f7ba4b5619d2f55613516291a966ce6b18c2659a0ecc38e245eb63fe58a68"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 28,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "希望使用手机购物，因此想办理银行卡。",
+      "refs": [
+        "H03.B06.L0936.SENSE",
+        "H03.B05.L0510.SENSE",
+        "H03.B06.L0907.SENSE",
+        "H03.B06.L0857.SENSE"
+      ],
+      "boundary": "共享材料；重复异常片段不作为单独可靠证据，使用复播及局部恢复。",
+      "segment_ids": [
+        107,
+        122
+      ],
+      "candidate_interval_seconds": [
+        499.76,
+        647.74
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "3339134bb641217b5c45c636b9fd99a03a1b625ca2314c8fd93fc75d2024cf24",
+        "12b9271631caba45c45cbf0628693f572ed9b130ea7e7302147e5aba54c3eee1",
+        "8eb003b59169650c9bac1bc7fd25bbcd8f8c6c598a72d35af23b8eec08d03620",
+        "f0d16443d39b088b2a7d051492bf11e670765ba3957edab8b8138887bd904a15",
+        "035b098a14b64586f564ff5805ac0f56e38aa43dae6e5efdcae58fdcb4bd8f13",
+        "7feb8a72c3677c7f81ac2ba733477918379d4d10368c6feae2a911b3f4af0a5b",
+        "cd025b18a32034370b67cc9cc9e811827ae02168e2e7a23eaebabfea89ef1b2b",
+        "04fcf6d52552faa837f83c45edcd85c3e117b46e31ce7ce8e17fe91710b8e4e5",
+        "e302fe714b6fe79e593ba065ffdc67829d8fc374a24b48faf1debaee9773a060",
+        "ea52bd8c987184a9fd12276b0024eebbd74b38914f34c87b543eeaba95072b18",
+        "0e25be396944c7145e9d8f30cdf958cfa43f31f3a1356df129d46504b3d3e011",
+        "4de42dc7189c9b93ab5cdfc57e81e7d3f9ff876094e3e94531e30b696e3dc710",
+        "9d2dbf74bd305879b12c3150b183aea6a5e4760ef815633c627526ef1b4bc55c",
+        "08fb81f6ddb463b2c2ba6d0e56e806957e920c8669fedf88af698e2666e1de42",
+        "f1abf73b0c0f25568a992934937426cf7a51cbbe99865a39a52cef2b64f1c516"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "recovery_window": 1
+    },
+    {
+      "q": 10,
+      "source_page": 28,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "因消费太多，计划下个月不再使用信用卡。",
+      "refs": [
+        "H03.B06.L0907.SENSE",
+        "H03.B07.L0678.63.SENSE",
+        "H03.B06.L0858.SENSE"
+      ],
+      "boundary": "共享材料；不把每月还款与停止使用原因混同。",
+      "segment_ids": [
+        107,
+        122
+      ],
+      "candidate_interval_seconds": [
+        499.76,
+        647.74
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "3339134bb641217b5c45c636b9fd99a03a1b625ca2314c8fd93fc75d2024cf24",
+        "12b9271631caba45c45cbf0628693f572ed9b130ea7e7302147e5aba54c3eee1",
+        "8eb003b59169650c9bac1bc7fd25bbcd8f8c6c598a72d35af23b8eec08d03620",
+        "f0d16443d39b088b2a7d051492bf11e670765ba3957edab8b8138887bd904a15",
+        "035b098a14b64586f564ff5805ac0f56e38aa43dae6e5efdcae58fdcb4bd8f13",
+        "7feb8a72c3677c7f81ac2ba733477918379d4d10368c6feae2a911b3f4af0a5b",
+        "cd025b18a32034370b67cc9cc9e811827ae02168e2e7a23eaebabfea89ef1b2b",
+        "04fcf6d52552faa837f83c45edcd85c3e117b46e31ce7ce8e17fe91710b8e4e5",
+        "e302fe714b6fe79e593ba065ffdc67829d8fc374a24b48faf1debaee9773a060",
+        "ea52bd8c987184a9fd12276b0024eebbd74b38914f34c87b543eeaba95072b18",
+        "0e25be396944c7145e9d8f30cdf958cfa43f31f3a1356df129d46504b3d3e011",
+        "4de42dc7189c9b93ab5cdfc57e81e7d3f9ff876094e3e94531e30b696e3dc710",
+        "9d2dbf74bd305879b12c3150b183aea6a5e4760ef815633c627526ef1b4bc55c",
+        "08fb81f6ddb463b2c2ba6d0e56e806957e920c8669fedf88af698e2666e1de42",
+        "f1abf73b0c0f25568a992934937426cf7a51cbbe99865a39a52cef2b64f1c516"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "recovery_window": 1
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 123,
+    "recovery_segments": 20,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 9,
+    "semantic_hold": 1,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "No raw transcript published; posthoc source-key agreement is not blind accuracy. Q7 retained as HOLD. Q9/Q10 share source. No canonical graph increment."
+}
