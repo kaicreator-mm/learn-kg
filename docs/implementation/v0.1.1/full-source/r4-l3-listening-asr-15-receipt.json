@@ -1,0 +1,448 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-15",
+  "status": "SOURCE_CANDIDATE_CROSSCHECK_PASS_PARENT_RECHECK_PENDING",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "850a2da1eb4e9bf44ca216a284dd2fc42c03146e9a17b38b689493509ebed15a",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "1ff939f26bab632fab92b3cf382232d6744ccf06aea81bda00fea8738c9ea64a",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 670.929,
+    "duration_after_vad": 444.513,
+    "elapsed": 83.737,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 137,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "孩子在房间里做游戏，家人准备叫他们来吃饭。",
+      "refs": [
+        "H03.B06.L0944.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分正在进行的活动和接下来安排，复播末尾与下一题合段。",
+      "segment_ids": [
+        4,
+        8
+      ],
+      "candidate_interval_seconds": [
+        71.81,
+        110.25
+      ],
+      "segment_text_sha256": [
+        "35a8ff6cd44dd0609948b81169e1cfd335554136e5710aa35e57479f90a8e865",
+        "bb796c6379bfa414b8869712a6a9ac9afa03b24fbf5d41c1a7bb01d63310fbca",
+        "2b0a03309f953bb8d49537dcb599437a8bce8029906c36b055df1f8ce2d691bd",
+        "bb796c6379bfa414b8869712a6a9ac9afa03b24fbf5d41c1a7bb01d63310fbca",
+        "2173b53426395f500f85c62aaa48358526aff948c70131cbe4b92153e98374e9"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 2,
+      "source_page": 137,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "说话者游览知名景点，认为景色漂亮并准备拍照。",
+      "refs": [
+        "H03.B21W.V01401.SENSE",
+        "H03.B06.L0947.SENSE",
+        "H03.B06.L0865.SENSE",
+        "H03.B06.L0943.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "题号未单独识别；景点评价及拍照计划分离，不当实时旅游事实。",
+      "segment_ids": [
+        8,
+        15
+      ],
+      "candidate_interval_seconds": [
+        96.76,
+        126.88
+      ],
+      "segment_text_sha256": [
+        "2173b53426395f500f85c62aaa48358526aff948c70131cbe4b92153e98374e9",
+        "d46382cc0d5286187fd2e8d407a061f1f59ee3f32829700de04aaf96d10cd4c4",
+        "fe3d6f312bf26024adcf5bba928b147c61c677bfa0dc65fcbf338097112ce016",
+        "c18bb226750a582067a6398da16aa0206bbf9a00ca15239d175dacdf1d3991ee",
+        "b80c3b9c05ddf98f73c71b1c35be7c65822a5ce544c6dc351e53f61cb325381e",
+        "d46382cc0d5286187fd2e8d407a061f1f59ee3f32829700de04aaf96d10cd4c4",
+        "fe3d6f312bf26024adcf5bba928b147c61c677bfa0dc65fcbf338097112ce016",
+        "c18bb226750a582067a6398da16aa0206bbf9a00ca15239d175dacdf1d3991ee"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 3,
+      "source_page": 137,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "下午在公园草地上教孩子画画，一起玩了一个下午。",
+      "refs": [
+        "H03.B05.L0548.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "公园名称有同音误字，不影响活动类型；时长为教材叙述。",
+      "segment_ids": [
+        16,
+        23
+      ],
+      "candidate_interval_seconds": [
+        126.88,
+        159.37
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "fc5910e8d03da55f8dd3d5d03b53f4631c8c7463d9102e6ea84dc147d407fe1b",
+        "79ff7f717bbd1db3a6f922e195f94bd8be308097abd90fd6bb98bce7054fe69c",
+        "a1fb540bcc5b85d948ac84a2f56a721b8cfc29713d19f87b9e600631dbcb9844",
+        "500cdb674830462c9e246d3579ee4d52eb99253cae86e140e357f036314176a8",
+        "470b280a555a1fdd18d34d120ce6c81b4ac1b6d5478566e258c8178e889099e2",
+        "a8f070505ebb6b73ee84fb90d13d9636cf21e2a754b8b67114f524719db1600b",
+        "3b2d6cb4e3e213a0b9abc267dd0d6f1e5f0d19c07db33d63d58db4f285f6e3bf"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 4,
+      "source_page": 138,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "餐馆有名的是鸡蛋面，另有已经点的鱼和鸡肉。",
+      "refs": [
+        "H03.B06.L0947.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "点菜内容与餐馆特色分开，两遍有同一关键食物。",
+      "segment_ids": [
+        35,
+        41
+      ],
+      "candidate_interval_seconds": [
+        219.6,
+        259.34
+      ],
+      "segment_text_sha256": [
+        "92506a082f0f7c252fab3ebd241c6f4aa70df7443f0ded040abcd38b2ce0bdd7",
+        "b6df031fa3bfa1c535b463331c58c21c1d5c02b2dab80e256bcec9887012b1a3",
+        "da8476ca9a3c56cb76c9c5856e39ff16e1e7d54bdf52d9714510b850b73c6b11",
+        "033c930294db2d3e644a0d4d727dcbd20a20f26ee88b7c73d82600def8ed2344",
+        "b6df031fa3bfa1c535b463331c58c21c1d5c02b2dab80e256bcec9887012b1a3",
+        "da8476ca9a3c56cb76c9c5856e39ff16e1e7d54bdf52d9714510b850b73c6b11",
+        "67bdc83d4be865eea63d86ba3957208634605b0b4f5856dfde014641bcc74707"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 5,
+      "source_page": 138,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "西北来的说话者以前在南方上大学，因此较快适应当地天气。",
+      "refs": [
+        "H03.B06.L0881.SENSE",
+        "H03.B05.L0654.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "曾就读地点与来源、现在居住地分开；男方归属待独立听音。",
+      "segment_ids": [
+        42,
+        50
+      ],
+      "candidate_interval_seconds": [
+        259.34,
+        307.25
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "7715fb3edd66b0005652428e3c3e170b8641ec8e1b9b9078dbffa68a185ade63",
+        "6cbadcc6ab03f9c4e2bb67b35b6ff16fd43f501e41fb763fdd440313ef048c51",
+        "f1148610c1d462b4e90a6f21fd945c2a8bfa2eaf5330e01f68fedb1cf8c3bfac",
+        "ed7f498d6fc55c8b00a38d73652b5511bcaf8ab0df163173e8612953b7af173f",
+        "7715fb3edd66b0005652428e3c3e170b8641ec8e1b9b9078dbffa68a185ade63",
+        "6cbadcc6ab03f9c4e2bb67b35b6ff16fd43f501e41fb763fdd440313ef048c51",
+        "f1148610c1d462b4e90a6f21fd945c2a8bfa2eaf5330e01f68fedb1cf8c3bfac",
+        "6fccadd5e3b88d258ce495abf77f2ab6d4e468bcd81a65dff6dec72a0bcad33a"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 6,
+      "source_page": 138,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "一方因当天工作忙而感觉有点累，建议另一方接孩子放学，自己休息。",
+      "refs": [
+        "H03.B01.L9caa73ffb5e4b9e2.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "问句指定角色，唯一明确疲劳陈述可作候选，仍须独立听音；不作医学诊断。",
+      "segment_ids": [
+        51,
+        66
+      ],
+      "candidate_interval_seconds": [
+        307.25,
+        358.41
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "60571df20fef34487c388759e986e58a89a9bd6d9f1001ede4bd8923c290db96",
+        "4cc7b00050cb1c211acf0c51c02e8de829712f8a1b19d2a5a37cfb874a200024",
+        "c0a0fc69a20c61e2f0156496d2c33f0e975075faa8becc3f1d318abea4893ed9",
+        "cb03950e8d70f95f074ebc28ab71fec64c9ad8a6488f0cdb3fa42574a558f580",
+        "52e1ae4481e9ea867c9da7f7cb68478593cf555debd48d11bb85990e5f3f12e2",
+        "bdde1b499b0d908a14ee6feadebdff4b24e68327d389ba5646451b500cfa8eeb",
+        "c67b94bbcee975b0a7c47e4278779efa834dc12dc1d91c3a68a81d727c3255f8",
+        "8a77a5827d7f5d237eebbfc9c50e6a619c1e61a8a410713c0aa72dc588e3eed5",
+        "4cc7b00050cb1c211acf0c51c02e8de829712f8a1b19d2a5a37cfb874a200024",
+        "abf3ec386cb03111652fd99ffb18d37ba93cee91c28820fde58e52b76f4c58f1",
+        "1d58764affe8a871f53a3f31d672517eeb78a5c23397495aa6993c3cc5affff6",
+        "cb03950e8d70f95f074ebc28ab71fec64c9ad8a6488f0cdb3fa42574a558f580",
+        "b44470e8cd3523976ae3998cfa3f73814d02c4b713f7d4ad55ddc62a6e855ded",
+        "55ebd5469e778c20d8dd71e1ac86114fb56195987cd5719c041a0f6871ae21bb",
+        "e351037e8c8cec350219c2fe1cb11083d97427377f27d03f80d736bffa8e320c"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 7,
+      "source_page": 138,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "材料中长者认为夏天适合喝绿茶，季节变化是选择茶类的依据。",
+      "refs": [
+        "H03.B06.L0746.SENSE",
+        "H03.B05.L0645.SENSE",
+        "H04.B21P.P392R28"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "记录材料观点而非营养建议，季节与茶类关联不外推为客观必然。",
+      "segment_ids": [
+        77,
+        90
+      ],
+      "candidate_interval_seconds": [
+        409.5,
+        471.44
+      ],
+      "segment_text_sha256": [
+        "c8924edb644230f6828930ce3f0070c97a9e2447356e1105ecb5c947cdb66c18",
+        "1b0542878c67f6cdf30e23c175cdcfc8c341b835e66bbf1596a823812397b2a3",
+        "21fffb61dfa3572defeec83791693d87333c54f0e0c5ce03ce5a95fbbb29cd3b",
+        "5713ccc7371107dca92e4ca9c6391b66123fb66eae675f3b050bfe264bdf3da8",
+        "d99e70093f601935da7880ad4a396fabf69923c9b41a8b6e9d5b56c55204a4ad",
+        "dae9c12222dd62386faab7bc52ca04a76a1d460103a57b011a3891e2251efae3",
+        "af85410066ac64557369aebb3d50d0bf2e77c30cda1cfc4e01fe4e5dadcb84a7",
+        "f444bd8afc416ff4cfb435fd96cdf060e641083300a0d0af8acaf120767e81c4",
+        "21fffb61dfa3572defeec83791693d87333c54f0e0c5ce03ce5a95fbbb29cd3b",
+        "5713ccc7371107dca92e4ca9c6391b66123fb66eae675f3b050bfe264bdf3da8",
+        "d99e70093f601935da7880ad4a396fabf69923c9b41a8b6e9d5b56c55204a4ad",
+        "dae9c12222dd62386faab7bc52ca04a76a1d460103a57b011a3891e2251efae3",
+        "af85410066ac64557369aebb3d50d0bf2e77c30cda1cfc4e01fe4e5dadcb84a7",
+        "f444bd8afc416ff4cfb435fd96cdf060e641083300a0d0af8acaf120767e81c4"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 8,
+      "source_page": 138,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "材料描述一处有河流和绿草的知名地点，许多游客前往游览。",
+      "refs": [
+        "H03.B06.L0744.SENSE",
+        "H03.B05.L0667.SENSE",
+        "H03.B06.L0947.SENSE",
+        "H03.B06.L0943.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "河、游客等有同音误字；两遍支持游客多，排除无证据的山及鱼颜色选项。",
+      "segment_ids": [
+        91,
+        103
+      ],
+      "candidate_interval_seconds": [
+        471.44,
+        541.2
+      ],
+      "segment_text_sha256": [
+        "c180026462a18dc993eb47e645cf3be86c3438ff96b1b266ccf84ee01f16461e",
+        "5a06c149968de7d671cc10590cc3236d19ebff56aeee124f870540b96d995181",
+        "50d5776dbee6b21d285614e54954fdc92ee03e7c7ae9fc3f45f6ef689851999c",
+        "fa4e29563e29072d8a303ea2cce3ce3cd4ffbd29ede5853471e9f6ece8387db2",
+        "0041e01c94c321203aaab8f1310e4e47640ca602128964133a3610a9b267034b",
+        "255f1c91d86430ccf9161971814f4649ea8f4f2dc2c8714b19cfa0abd9de841b",
+        "3b130bd9a562991a17be75a625d7c36384c33e46a8727223a38d6ad5d88ba47e",
+        "83c3b2d8653b2381f9736ac63a47fa35f7ebcf0a2ef400b5b51a02523fbb080b",
+        "d1f7e846a9d48f82ba531b081e882a8bf6d785c89d0f59252960dcf5fd7de184",
+        "fa4e29563e29072d8a303ea2cce3ce3cd4ffbd29ede5853471e9f6ece8387db2",
+        "0041e01c94c321203aaab8f1310e4e47640ca602128964133a3610a9b267034b",
+        "7d5fd5b274eae6dea80a3fddae1e14ea58ee219fe317366a5614dbc0df423c3c",
+        "b03bd15ee2cde2223fbd6b42fe49c807bdbf7349560b58094e4e85c499c7eba0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 9,
+      "source_page": 138,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "材料认为孩子喜欢电脑游戏是因为能获得快乐。",
+      "refs": [
+        "H03.B06.L0944.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；区分喜爱原因及长时间活动可能产生的影响。",
+      "segment_ids": [
+        104,
+        124
+      ],
+      "candidate_interval_seconds": [
+        541.2,
+        669.96
+      ],
+      "segment_text_sha256": [
+        "db6b50e7141d3f9a900d60f5f9fdd1d1d937cfa1b0f46b764a2822951eeb4d4b",
+        "9e450ed6fccf0f9988745df033c6a13d2644515da658cd462daaca36f2988882",
+        "0681e2b39457ccb8d3aca452eb4bc2686794eccd9d28155146566b457e5cb4c9",
+        "738997f7495bb47e8c96a4057501f19e49fc39057cba58a7d199dc9e21d2b5c4",
+        "af3768239b1e8d79b9d085ec3f3258a3d68e4452d46d7b7263971630f6a11cb0",
+        "5333c429f76daff401570b7c25df1f0c3ad0aec4e281ea3767d386ac983ba7bd",
+        "3ce8c16f54386a3ed1d3139e74f71a119e4fc327a4c12e3bd01661b15ca2b109",
+        "aae7549113d535e436fe6e1775ef6f00ac830846ed0752c04f3a7ed1a069ec8c",
+        "5c18aa6b16bdb0d65e448991518c8251fdf3b336cc5be558091917b95a4d5ce6",
+        "9e93d87e06022eb6512664b5ae1c056f85641491fede2a840557eb27e5177615",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "ecc9dd9eb4c0dd4b482908841e6e6df68249fe30ab5ebf015b9fe3725e2216dd",
+        "7d58b6422cacedbcdf5e255d0357c07a63cd50bde4f17efaf24b0458c0987499",
+        "e2593f182133cdfdcfb6a503d6b7cc862d2ce93e8efccf1373e0199b19fec817",
+        "51ce9e96b9200f28c0ebe380b5f671ae87947098fed99816d841cc824961c5a5",
+        "971be0e00c2233711430d866add7883938d1c89611fba1784570e89f3398d819",
+        "44f5e3563c88ff1d39e2adf61c9a6190d72ff6c7d5e72b74109d07142a0f7330",
+        "e2fcfb3cc5961e95b6539ed36c0497983e80e626d6eb31f8d12ec9d7758c768c",
+        "94b10106331094d3ef175ba347596f3b46c93d0909f8260f3a85fd1ac738c9ef",
+        "e2749f3a51c42dcf3fe9239597c438fe1274c7c17ce4bdfccbe17df887ea1b97",
+        "4f0205528e79e31e937e8dcab1639a4416ea133de1a880304c560ce9623f1b3a"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 10,
+      "source_page": 138,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "说话者认为与其他孩子在户外玩等活动比长时间坐在电脑或电视前更好。",
+      "refs": [
+        "H03.B06.L0944.SENSE",
+        "H04.B21P.P393R07"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；观点绑定主体，不把材料评价升级为学习效果实证。",
+      "segment_ids": [
+        104,
+        124
+      ],
+      "candidate_interval_seconds": [
+        541.2,
+        669.96
+      ],
+      "segment_text_sha256": [
+        "db6b50e7141d3f9a900d60f5f9fdd1d1d937cfa1b0f46b764a2822951eeb4d4b",
+        "9e450ed6fccf0f9988745df033c6a13d2644515da658cd462daaca36f2988882",
+        "0681e2b39457ccb8d3aca452eb4bc2686794eccd9d28155146566b457e5cb4c9",
+        "738997f7495bb47e8c96a4057501f19e49fc39057cba58a7d199dc9e21d2b5c4",
+        "af3768239b1e8d79b9d085ec3f3258a3d68e4452d46d7b7263971630f6a11cb0",
+        "5333c429f76daff401570b7c25df1f0c3ad0aec4e281ea3767d386ac983ba7bd",
+        "3ce8c16f54386a3ed1d3139e74f71a119e4fc327a4c12e3bd01661b15ca2b109",
+        "aae7549113d535e436fe6e1775ef6f00ac830846ed0752c04f3a7ed1a069ec8c",
+        "5c18aa6b16bdb0d65e448991518c8251fdf3b336cc5be558091917b95a4d5ce6",
+        "9e93d87e06022eb6512664b5ae1c056f85641491fede2a840557eb27e5177615",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "ecc9dd9eb4c0dd4b482908841e6e6df68249fe30ab5ebf015b9fe3725e2216dd",
+        "7d58b6422cacedbcdf5e255d0357c07a63cd50bde4f17efaf24b0458c0987499",
+        "e2593f182133cdfdcfb6a503d6b7cc862d2ce93e8efccf1373e0199b19fec817",
+        "51ce9e96b9200f28c0ebe380b5f671ae87947098fed99816d841cc824961c5a5",
+        "971be0e00c2233711430d866add7883938d1c89611fba1784570e89f3398d819",
+        "44f5e3563c88ff1d39e2adf61c9a6190d72ff6c7d5e72b74109d07142a0f7330",
+        "e2fcfb3cc5961e95b6539ed36c0497983e80e626d6eb31f8d12ec9d7758c768c",
+        "94b10106331094d3ef175ba347596f3b46c93d0909f8260f3a85fd1ac738c9ef",
+        "e2749f3a51c42dcf3fe9239597c438fe1274c7c17ce4bdfccbe17df887ea1b97",
+        "4f0205528e79e31e937e8dcab1639a4416ea133de1a880304c560ce9623f1b3a"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 125,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 10,
+    "semantic_hold": 0,
+    "parent_graph_rechecked_questions": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "environment_recovery": {
+    "initial_job": "job_01M9J7HGGY00VYE867ZBXTVD9B",
+    "cause": "temporary working directory missing",
+    "recovered_job": "job_01M9J7PV4100HD5BMYB6N9CBQZ",
+    "restored": [
+      "versioned runner",
+      "chapter source mapping",
+      "listening source index subset",
+      "hash-pinned source audio and workbook",
+      "matching model files",
+      "CPU runtime"
+    ],
+    "parent_manifest_expected_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+    "parent_manifest_rechecked": false
+  },
+  "boundary": "Audio-only recognition and posthoc answer agreement are not independent semantic acceptance. Chapter source references checked, exact parent graph not reconstructed or rechecked after temporary workspace expiry. Q5/Q6 speaker attribution pending; Q9/Q10 shared material. No graph increment or exact boundary claim."
+}
