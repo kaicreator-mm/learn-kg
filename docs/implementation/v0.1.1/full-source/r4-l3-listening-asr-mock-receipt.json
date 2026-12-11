@@ -1,0 +1,737 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-MOCK",
+  "status": "SOURCE_CANDIDATE_CROSSCHECK_PASS_PARENT_RECHECK_PENDING",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "recovery_runner_commit": "e899a7af65b075ff105fc4075ce692a870d6194a",
+  "candidate_sha256": "b85aec9525be0da1dff06c1909c74f4d763799b648dff3a1e212b64b2a055610",
+  "recovery_sha256": "19bf7e05f9a41416a0dc2993c4b59688c322552ec719a08b7cdd5261900cd37d",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "92bcbede3d9c004c889247d56bd0af92e96391bbf4181392bdbccd4c4df4992c",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 1581.92325,
+    "duration_after_vad": 1064.192,
+    "elapsed": 199.566,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "recovery_receipt": {
+    "source_sha256": "92bcbede3d9c004c889247d56bd0af92e96391bbf4181392bdbccd4c4df4992c",
+    "interval": [
+      245,
+      281
+    ],
+    "vad_filter": false,
+    "beam_size": 5,
+    "elapsed_seconds": 6.516
+  },
+  "questions": [
+    {
+      "q": 1,
+      "part": 1,
+      "source_page": 172,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "寻找不见的词典，可能放在桌上。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "可能位置不等于已找到。",
+      "segment_ids": [
+        21,
+        27
+      ],
+      "candidate_interval_seconds": [
+        109.8,
+        127.24
+      ],
+      "segment_sequence_sha256": "d2463e9d3548ea91aa1c5ff4ec9415b65dddfa628c7c94765cd7e2cabccf9740",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 2,
+      "part": 1,
+      "source_page": 172,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "讨论长发与短发，认为短发更便于清洗。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "个人偏好和便利性分开。",
+      "segment_ids": [
+        28,
+        35
+      ],
+      "candidate_interval_seconds": [
+        127.24,
+        156.47
+      ],
+      "segment_sequence_sha256": "0be709d287050396fcadf6a701902b373a27d537ef7a63ca3ee395999189dacc",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 3,
+      "part": 1,
+      "source_page": 172,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "两人回顾约四十年前大学时期的照片。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "近似年代不作精确日期。",
+      "segment_ids": [
+        36,
+        43
+      ],
+      "candidate_interval_seconds": [
+        156.47,
+        183.48
+      ],
+      "segment_sequence_sha256": "e7df2166edfe1207033a4f6820a8cf95c1ff7efac94427286f8c2c4dcc43e2cb",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 4,
+      "part": 1,
+      "source_page": 172,
+      "source_key": "F",
+      "candidate_option": "F",
+      "summary": "女儿又长高了，目前约一米五，比哥哥高。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "复播补足身高数值，比较对象分开。",
+      "segment_ids": [
+        44,
+        54
+      ],
+      "candidate_interval_seconds": [
+        183.48,
+        211.1
+      ],
+      "segment_sequence_sha256": "ec174fcd03ca89d8a0525f47a497811abf12145dcd604f73e010864d93d6ab45",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 5,
+      "part": 1,
+      "source_page": 172,
+      "source_key": "E",
+      "candidate_option": "E",
+      "summary": "讨论假期去海边或草原，尚未决定。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "备选目的地不等于已出行。",
+      "segment_ids": [
+        55,
+        60
+      ],
+      "candidate_interval_seconds": [
+        211.1,
+        235.06
+      ],
+      "segment_sequence_sha256": "cfc32312484f1c810e9c212b1933d693d1d44922146120e55453f7675db924af",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 6,
+      "part": 1,
+      "source_page": 173,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "评价菜肴好吃，做菜者表示新学了几道菜。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "初次缺失主要内容，限定复识别补齐两遍关键情景。",
+      "segment_ids": [
+        62,
+        63
+      ],
+      "candidate_interval_seconds": [
+        243.96,
+        286.2
+      ],
+      "segment_sequence_sha256": "583c4b98b9c39182c6144f3a690e033b1e51c4794e5617f823559992625b1c96",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING",
+      "initial_status": "HOLD_MISSING_CONTENT",
+      "recovery_segment_ids": [
+        0,
+        7
+      ],
+      "recovery_evidence_window": [
+        245.0,
+        275.5
+      ],
+      "recovery_segment_sequence_sha256": "60590f70e87344fe3bd4c227c983caf8f275d3b4d42ae8d1459658afc1677cad"
+    },
+    {
+      "q": 7,
+      "part": 1,
+      "source_page": 173,
+      "source_key": "E",
+      "candidate_option": "E",
+      "summary": "试穿衣服，大小尚可但颜色不喜欢。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "衣物名称有同音误字，评价维度分开。",
+      "segment_ids": [
+        63,
+        66
+      ],
+      "candidate_interval_seconds": [
+        274.56,
+        306.96
+      ],
+      "segment_sequence_sha256": "751d7e49f37ad847387191d9185fd2f39d3404cc0341a8054742870fbaec69da",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 8,
+      "part": 1,
+      "source_page": 173,
+      "source_key": "D",
+      "candidate_option": "D",
+      "summary": "正在超市购物，周末关门时间比平时晚一小时。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "下一题开头合段；教材营业时间不作现实事实。",
+      "segment_ids": [
+        67,
+        68
+      ],
+      "candidate_interval_seconds": [
+        306.96,
+        341.48
+      ],
+      "segment_sequence_sha256": "e5f275f8ff7a40593e7b16d677f7696655767b6d875c9c8066643a8b09b4ee2f",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 9,
+      "part": 1,
+      "source_page": 173,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "作业已经写完并检查过一遍。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与上一题共段，检查不证明全部正确。",
+      "segment_ids": [
+        68,
+        73
+      ],
+      "candidate_interval_seconds": [
+        311.96,
+        360.34
+      ],
+      "segment_sequence_sha256": "eb95b57555d3005ca1beb06592ce8654b0ab40a2d74e9cd93e1d689653f1cf53",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 10,
+      "part": 1,
+      "source_page": 173,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "拿了雨伞，因为阴天且可能下雨。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "雨伞词形有同音误字，预测和实际天气分开。",
+      "segment_ids": [
+        74,
+        82
+      ],
+      "candidate_interval_seconds": [
+        360.34,
+        380.08
+      ],
+      "segment_sequence_sha256": "2846e9b4d0f25a8672e212f578af64eff477ba3c9bea4a99109d7edfe9ac7e7e",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 11,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "两人准备去图书馆借还书。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "先打电话后出发，目的地不等于已到达。",
+      "segment_ids": [
+        93,
+        102
+      ],
+      "candidate_interval_seconds": [
+        428.19,
+        482.74
+      ],
+      "segment_sequence_sha256": "15aa64dc9a7005542d83c83f1084daba98291b1f4f02845a1c3025bb04c7d86a",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 12,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "为下月羽毛球比赛准备，最近每天去体育馆练习。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "羽毛球有同音误字；区分比赛计划及练习。",
+      "segment_ids": [
+        103,
+        114
+      ],
+      "candidate_interval_seconds": [
+        482.74,
+        549.37
+      ],
+      "segment_sequence_sha256": "762293c9cf3250670fd4f66abf36a81d0cca32ff15a3d974cc56ca357f78e70a",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 13,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "一人说现在有点发烧。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "唯一明确症状支持候选，角色待独立听音；不作诊断。",
+      "segment_ids": [
+        115,
+        125
+      ],
+      "candidate_interval_seconds": [
+        549.37,
+        581.02
+      ],
+      "segment_sequence_sha256": "4a6d64aa525c3f7588f1acddaed9ee466f2b2ee5ea3191a022834bc14c865e38",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 14,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "因行李较多，建议打车去火车站。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "原因与出发时刻分离，男方归属待独立听音。",
+      "segment_ids": [
+        126,
+        138
+      ],
+      "candidate_interval_seconds": [
+        581.02,
+        630.76
+      ],
+      "segment_sequence_sha256": "f0742703756f0262f5fed2f249d6ff6638a8b51cb9b958db967f8b5f9cf325d9",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 15,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "不想喝咖啡，想喝奶茶。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "明确否定与偏好，女方归属待独立听音。",
+      "segment_ids": [
+        139,
+        149
+      ],
+      "candidate_interval_seconds": [
+        630.76,
+        671.16
+      ],
+      "segment_sequence_sha256": "6c709fb13d8e7fde010cabb5dd5af5300631becf473495758f30cdb088e8126e",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 16,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "对话涉及出院后休息及用药说明。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "医院是选项约束场景推断，非明示地点；仅教材情境。",
+      "segment_ids": [
+        150,
+        162
+      ],
+      "candidate_interval_seconds": [
+        671.16,
+        737.6
+      ],
+      "segment_sequence_sha256": "c740784ab1573ef2a5b52d762c145f4d9ae33ab56871e3f73c24ee1757a73307",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 17,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "计划周末去水上公园，随后可能去看熊猫。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与上题题头共段，未来安排不等于完成。",
+      "segment_ids": [
+        162,
+        177
+      ],
+      "candidate_interval_seconds": [
+        719.64,
+        801.46
+      ],
+      "segment_sequence_sha256": "117c414e7c4826d3d6b0e12f8c0914786947211e5e752f04ea9d04630741fc97",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 18,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "同意借书，要求下周归还。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "借出和归还方向分开，角色待独立听音。",
+      "segment_ids": [
+        178,
+        193
+      ],
+      "candidate_interval_seconds": [
+        801.46,
+        843.46
+      ],
+      "segment_sequence_sha256": "ea3dfeaa81d7c1398c0ce952bc9a0cde5d6a696648a9c80e83d8ae78b071cad4",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 19,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "一人认为北京秋天最漂亮，推荐秋天去。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "偏好不是实时旅行建议，角色待独立听音。",
+      "segment_ids": [
+        194,
+        212
+      ],
+      "candidate_interval_seconds": [
+        843.46,
+        913.42
+      ],
+      "segment_sequence_sha256": "43c7d8bc0a5c1c149d480d7e509800042d9acddaca2bdbb4d84d65e01b87774d",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 20,
+      "part": 2,
+      "source_page": 174,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "一人高度评价另一人的歌唱表演。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "评价属于教材人物，角色待独立听音。",
+      "segment_ids": [
+        213,
+        230
+      ],
+      "candidate_interval_seconds": [
+        913.42,
+        975.52
+      ],
+      "segment_sequence_sha256": "6022dda55cc794b18e09a1418a81887a25542ea41e64573a4407baa01065863f",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 21,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "哥哥下周从国外回来，计划去机场接他。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "接人不是送人，未来行动不等于完成。",
+      "segment_ids": [
+        237,
+        244
+      ],
+      "candidate_interval_seconds": [
+        1037.98,
+        1084.56
+      ],
+      "segment_sequence_sha256": "73348ef49306ad00fa514166e7f27384b5e9f9d9cb8ae487f84e42dace49ef6c",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 22,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "材料讨论读故事书帮助提高中文水平。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "首次复播缺失，保留第二遍有效内容；学习效果是材料观点。",
+      "segment_ids": [
+        244,
+        249
+      ],
+      "candidate_interval_seconds": [
+        1067.14,
+        1139.34
+      ],
+      "segment_sequence_sha256": "de343a5b003249e6ca0dcbd1b84006f617f023cacf1d582400213cd05f4a8e9f",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 23,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "下周一会议从下午三点改到上午十点，地点不变。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "原定和修改后时间分开。",
+      "segment_ids": [
+        250,
+        260
+      ],
+      "candidate_interval_seconds": [
+        1139.34,
+        1186.91
+      ],
+      "segment_sequence_sha256": "ac97c6a8d6997717461041d4d2c8843e2167b1b52f06046978baeae52cf04ce7",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 24,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "准备送朋友白色上衣作生日礼物。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "颜色、物品和赠送计划分开。",
+      "segment_ids": [
+        260,
+        268
+      ],
+      "candidate_interval_seconds": [
+        1169.47,
+        1219.82
+      ],
+      "segment_sequence_sha256": "6821294bbac557f137e15b62ba0904d7e9b05480fa6b8231edfa86eeca738c13",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 25,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "服务员按要求同时上菜，速度快，因此客人满意。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "服务速度与菜品评价分离。",
+      "segment_ids": [
+        269,
+        279
+      ],
+      "candidate_interval_seconds": [
+        1219.82,
+        1269.82
+      ],
+      "segment_sequence_sha256": "e35df437e07fe6b8d467d1da72d2545d049e651bc02241864b1e19482ab47d57",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 26,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "考试前先复习错题，再看笔记，有时间才做新练习。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "先后顺序与条件分离，不作普遍成效证明。",
+      "segment_ids": [
+        280,
+        289
+      ],
+      "candidate_interval_seconds": [
+        1269.82,
+        1363.58
+      ],
+      "segment_sequence_sha256": "9ca11221444aa0bc682d2e7ba4b0948888300978fc08719a715b996a0ba057d9",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 27,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "材料称儿子锻炼后看起来比以前健康。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两遍合段，主观评价不等于医学测量。",
+      "segment_ids": [
+        289,
+        290
+      ],
+      "candidate_interval_seconds": [
+        1317.3,
+        1383.43
+      ],
+      "segment_sequence_sha256": "98064531dd5c8c04d04283504743288bb4878b19eb8e3d94366b63cba486f44d",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 28,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "说话者认为超市水果新鲜且便宜。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "评价和购买金额、重量分开。",
+      "segment_ids": [
+        290,
+        296
+      ],
+      "candidate_interval_seconds": [
+        1363.62,
+        1421.71
+      ],
+      "segment_sequence_sha256": "c03b1963fa056832a2c672cab259e7184c065a63485d1b25ce0ba48f623e2188",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 29,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "材料认为手机方便，因为可以用来观看电影等。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第30题共享材料；不把例子推广为学习效果。",
+      "segment_ids": [
+        297,
+        315
+      ],
+      "candidate_interval_seconds": [
+        1421.71,
+        1561.87
+      ],
+      "segment_sequence_sha256": "12aa4d42de908068465a5d3e023a310d2d3b5f7907597ec0648b6b84d29e3c16",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    },
+    {
+      "q": 30,
+      "part": 3,
+      "source_page": 175,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "说话者通常在乘车或其他活动时用手机看一会儿电影。",
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料，坐车有同音误字；不把备选时间合并。",
+      "segment_ids": [
+        297,
+        315
+      ],
+      "candidate_interval_seconds": [
+        1421.71,
+        1561.87
+      ],
+      "segment_sequence_sha256": "12aa4d42de908068465a5d3e023a310d2d3b5f7907597ec0648b6b84d29e3c16",
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "SOURCE_COMPETENCY_MAPPING_PARENT_RECHECK_PENDING"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 316,
+    "recovery_segments": 8,
+    "initial_candidate_associations": 29,
+    "initial_hold": 1,
+    "posthoc_key_consistent": 30,
+    "candidate_associations": 30,
+    "semantic_hold": 0,
+    "parent_graph_rechecked_questions": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "parent_manifest_expected_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+  "parent_manifest_rechecked": false,
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not independent semantic acceptance. Q6 recovered by bounded re-recognition. Q22 missing first replay; overlapping segments and shared passages retained. Source-level competency mapping only; fine-grained sense and construction links require parent reconstruction. No exact boundaries, raw transcript publication or canonical graph increment."
+}
