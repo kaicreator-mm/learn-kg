@@ -1,0 +1,422 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-09",
+  "status": "CANDIDATE_CROSSCHECK_WITH_HOLD_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "63be88c7de64ff4f57dad40afa71b49a3a193da4c1c15aa4566d7f291b9c40e3",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "e95f4ca7c30c29cccee9262ce0e82ec50ebe1c539f5d5c6150db4b89c106548e",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 636.8914375,
+    "duration_after_vad": 412.6834375,
+    "elapsed": 91.441,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 83,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "询问考试成绩，答者对结果满意。",
+      "refs": [],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "考试成绩不强配体育比赛成绩子义；仅关联听力能力。",
+      "segment_ids": [
+        5,
+        9
+      ],
+      "candidate_interval_seconds": [
+        79.53,
+        104.67
+      ],
+      "segment_text_sha256": [
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "8466870c05b47137d114aaf850a5626d436012d5ab23e432e54e361d4e33155b",
+        "fbdd6383253aae9ced30e9d09fda67d43048f79823c14d84d404c86a8be9489f",
+        "8466870c05b47137d114aaf850a5626d436012d5ab23e432e54e361d4e33155b",
+        "fbdd6383253aae9ced30e9d09fda67d43048f79823c14d84d404c86a8be9489f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 83,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "班里男生不在教室，正在球场踢球。",
+      "refs": [
+        "H03.B06.L0780.SENSE",
+        "H03.B06.L0811.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "教室与球场位置对照；题号缺失，按复播及顺序定位。",
+      "segment_ids": [
+        10,
+        13
+      ],
+      "candidate_interval_seconds": [
+        104.67,
+        118.42
+      ],
+      "segment_text_sha256": [
+        "e7b057ec0befec40cb2436f9d77bc23bc9349dc4e046b5adbbd53a241d8b314a",
+        "99813cb4f652279d8326611d5d8e1374425237db0cca5912093c2f1b7a2824c8",
+        "75f2f2eeed327914f341358af3523e4bb46eb0e093f6917a6e97f894501895a0",
+        "99813cb4f652279d8326611d5d8e1374425237db0cca5912093c2f1b7a2824c8"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 83,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "看见喜欢的运动员，计划比赛结束后合影。",
+      "refs": [
+        "H03.B06.L0961.SENSE",
+        "H03.B05.L0524.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "计划不等于已合影；拍照同音误字保留。",
+      "segment_ids": [
+        14,
+        22
+      ],
+      "candidate_interval_seconds": [
+        118.42,
+        143.76
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "3fa2ad7cdb4ee09c46313fd8a1f446ec0c674f6e2b8b8dcb33470cd6d800571f",
+        "75499e6f8f745cc5b0b5f3a1c699100de9629f41235ff252d331e62e071a547e",
+        "d87f43fb3a1973e6bf8cd475710ed377853f63309adf5b1cfe1547a7932c409a",
+        "149256c43cf1c3cbc2ed6e3c2bb3236f66fb1891c67d32560117ec5321c88395",
+        "3fa2ad7cdb4ee09c46313fd8a1f446ec0c674f6e2b8b8dcb33470cd6d800571f",
+        "75499e6f8f745cc5b0b5f3a1c699100de9629f41235ff252d331e62e071a547e",
+        "d87f43fb3a1973e6bf8cd475710ed377853f63309adf5b1cfe1547a7932c409a",
+        "149256c43cf1c3cbc2ed6e3c2bb3236f66fb1891c67d32560117ec5321c88395"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 84,
+      "source_key": "B",
+      "candidate_option": null,
+      "summary": "观看比赛时因球未踢进而着急，中途停止观看。",
+      "refs": [
+        "H03.B05.L0585.SENSE",
+        "H03.B05.L0524.SENSE",
+        "H04.B02.G30",
+        "H04.CORE.G34"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "问句指定女方；识别无说话者标签，保留归属HOLD，不把过去着急当当前状态。",
+      "segment_ids": [
+        30,
+        40
+      ],
+      "candidate_interval_seconds": [
+        210.24,
+        262.14
+      ],
+      "segment_text_sha256": [
+        "c0874eed3355aefa9273319339b359d0032e23a5d4ee10128126f59c36eefad7",
+        "3586228007da301504bce7bdeea006bf537fc4d56e108912a1608d37b9b2e725",
+        "c3a482a9d2da431b500f2bc4303876e745fe9f82df7ef43cba384f1d31be7901",
+        "b6a4b9fc74378473527a78dfe51f98d850dea14dcca2320ceaeced10752dc196",
+        "cdbc25650c1854e0d0b7cc7cc6a151df54f83e1865135ea46a162f40ca8b03de",
+        "47cbc1373827e93ad370e541685523dbfb1ff25cd24032d72cf8ea3f524387ce",
+        "8ee0bf1ed8880b9950198df23ce975af2f7c54b4eb355d68e7fd493d8f2065e7",
+        "00d749c25e61b5bb4db95d99ce4225f267041c91efe93a86fd593f52465b4b01",
+        "65d440d5983db65e91561c19ff967b98b4a24bd203f5007dba46680d2620ee24",
+        "7b5fde62ee88779fc3ea6a9fa9b87c6c6670cd6f351a8da1af77289515621706",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f"
+      ],
+      "key_consistency": null,
+      "semantic_status": "HOLD_SPEAKER_ATTRIBUTION"
+    },
+    {
+      "q": 5,
+      "source_page": 84,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "此前出国参加比赛，昨晚回家，并非旅游。",
+      "refs": [
+        "H03.B05.L0524.SENSE",
+        "H03.B05.L0663.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "否定旅游与实际出国目的区分，复播支持。",
+      "segment_ids": [
+        41,
+        52
+      ],
+      "candidate_interval_seconds": [
+        262.14,
+        296.29
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "c3f6013e94bd3d35af96f873f7687b34c22b21981dc834ed084dd9d1809c7335",
+        "0cdaee52747234940d2974435a68285cdad73120147f6b89d88e7b9830502bf0",
+        "f127804b9227e152766662c76e1946d5272c70f34d5013261c524bab98b40c91",
+        "5a44d49333b7ff3aa428d93913df559efebe7a4b25f719bf7ccf68f578cdd8d2",
+        "2a0ab6d63cde56d5ebcdf6c636eee14bdd3563eab3adb77dac1b4c9e7c41d497",
+        "e4d461e4a435eb97450ff27bb20677e33d0d64bd98dd9149f5259c74e202e3ad",
+        "c3f6013e94bd3d35af96f873f7687b34c22b21981dc834ed084dd9d1809c7335",
+        "0cdaee52747234940d2974435a68285cdad73120147f6b89d88e7b9830502bf0",
+        "80d79941e5f7adb58db777e6f759fc51105a420f26d137e0aabaae753e0531bf",
+        "2a0ab6d63cde56d5ebcdf6c636eee14bdd3563eab3adb77dac1b4c9e7c41d497",
+        "e4d461e4a435eb97450ff27bb20677e33d0d64bd98dd9149f5259c74e202e3ad"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 84,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "赛前紧张，对方建议专注打好每个球。",
+      "refs": [
+        "H03.B06.L0960.SENSE",
+        "H03.B05.L0546.SENSE",
+        "H03.B06.L0872.SENSE",
+        "H03.B21W.V01391.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "建议与紧张者意图区分；良好成绩是预期，不保证结果。",
+      "segment_ids": [
+        53,
+        66
+      ],
+      "candidate_interval_seconds": [
+        296.29,
+        360.34
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "4ef93bafd8e54cc6b7f6c16b88754c3496222302bc552877e8ceb3ef43dc6bf3",
+        "8e09d0b18b101107b12e0e053d50b57ebffa57191c9a261c9b7042545f887543",
+        "1439bc083b2a551ad27053a00344ad975d87c8357c43aada8eaf77c36260a9e5",
+        "537ad4a7924c482889c307f079ef55e76f1ed3d9b501a8315d1444c77c8f4ab0",
+        "8e9a85f80ee6ea409b876597b8f6c543b4fd607d10f02cbb53fc33270ef4b691",
+        "064ec343f1147baec2bb5a7d605bd20f61a4f7e1943c586b3ec5fbfe2a20683b",
+        "bd43ac0c52b00ce8bb6a9752c22e23b58d902d424166cbfae263bc35d420c9c2",
+        "858241f06c6a1baf6561db069047e384acc7b31fec9404ced52bb7149f5adb7d",
+        "988ab8f21905884a28e306583b74185d3b4a44c25504809954f5803e5cde705a",
+        "8e9a85f80ee6ea409b876597b8f6c543b4fd607d10f02cbb53fc33270ef4b691",
+        "e64b20732af4bf9d74c125c273c5ba03552c9d330e66557fc192d9de6575bca6",
+        "094cc172594179f6241d5f239388686af95b2d43bfdd94329ce53521f2a1f24b",
+        "c272c05f2f6595a81eef0247152eeaba746c53c4c95732622a8b794ed3c38726"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 84,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "昨天观看百米短跑比赛，感叹运动员跑得快。",
+      "refs": [
+        "H03.B06.L0961.SENSE",
+        "H03.B05.L0524.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "观看不等于参加比赛，短跑有同音误字。",
+      "segment_ids": [
+        79,
+        87
+      ],
+      "candidate_interval_seconds": [
+        425.84,
+        461.39
+      ],
+      "segment_text_sha256": [
+        "1b0542878c67f6cdf30e23c175cdcfc8c341b835e66bbf1596a823812397b2a3",
+        "a03f36bb59d996f87eaf33e1c8d7e84927c62a328996f1ec0d42a63a81d933e0",
+        "624016ed153473df2930d2e735c78d7e117c138b1b5ca5394af9a7084db2c3b6",
+        "75bf86789167e309c23d86888021a9976e05fdeaa7755a616d820e5d08c3f30c",
+        "4327c65c00b68440f93808f30a1075f3c082fc8c00b75d5b5d7786bb96105653",
+        "b9f4e5301c0942fcf624f6f21546630cb30c407b067086cc67590ed893ef8a7a",
+        "624016ed153473df2930d2e735c78d7e117c138b1b5ca5394af9a7084db2c3b6",
+        "75bf86789167e309c23d86888021a9976e05fdeaa7755a616d820e5d08c3f30c",
+        "4327c65c00b68440f93808f30a1075f3c082fc8c00b75d5b5d7786bb96105653"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 84,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "周六不能一起打网球，准备歌唱比赛并计划练习。",
+      "refs": [
+        "H03.B06.L0872.SENSE",
+        "H03.B05.L0546.SENSE",
+        "H03.B05.L0524.SENSE",
+        "H03.B06.L0752.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "比赛准备与周六练习区分，不将计划当完成。",
+      "segment_ids": [
+        88,
+        96
+      ],
+      "candidate_interval_seconds": [
+        461.39,
+        507.2
+      ],
+      "segment_text_sha256": [
+        "b29d65ea3be0db0e53103f2df83023be65c68ab3993135d4b75147c18d875bd2",
+        "cc0012081a8e41ca46050e5383ae3955459baaac3218f1175e1103aa60a099c2",
+        "48bf392d1eea1e000e8214dfe1f6a883f3749f47e6cdc876a5361f88412f2464",
+        "e80783132927b0a58d4fa23efc22bb8ae2a96ff16f459097bcde25df12d43148",
+        "c01e75b8d0889eea2aad8425a50a278372016127e2693fc92eb21698a8dc74b3",
+        "daa18dd77158d59838abf99cc1f6670b8df8cd69810dbc204bcc28ca619f59e6",
+        "cc0012081a8e41ca46050e5383ae3955459baaac3218f1175e1103aa60a099c2",
+        "48bf392d1eea1e000e8214dfe1f6a883f3749f47e6cdc876a5361f88412f2464",
+        "e80783132927b0a58d4fa23efc22bb8ae2a96ff16f459097bcde25df12d43148"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 84,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "女儿每天课后去体育馆运动。",
+      "refs": [
+        "H03.B06.L0853.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；频率与地点、活动分离。",
+      "segment_ids": [
+        97,
+        118
+      ],
+      "candidate_interval_seconds": [
+        507.2,
+        635.81
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "38f5992ee5e3c3ac3929ca0f7ad5509a200f61aec4ab294c5ad8f3ed3d74dded",
+        "95828b35685a070564aa934bf43a9c8d85ee0210fac7a7c6337d3a2ba05274a3",
+        "768b5bdcb9fbcc435c309acd7baf0423866382c2d67cf64bc9d7772a1af7545c",
+        "6b1e40723190723e261ca471c15d06fef78123bd2388512d33cb16fd0a3f6fe9",
+        "ec17fb65d321b486227a621974d98d094d4c4e82a9ff447076a1eeaf56e77f1b",
+        "82e9a5ace04afad27a1bf49c534c216dadfa10b1ca56b3c2c4b4e0a3708c83a7",
+        "26409a216fa0eb73b4e0f745930834860d32ef4e3871bcfafb46c509d67480bf",
+        "7ee98ad7129e3bda714542bf2aa619d5699352a553e366f17cfe5fdf6e9137f2",
+        "d7e742eaa06f9774d60aa9413329909e4ab0b271580f843c8da1eb287ef0117e",
+        "dad70af48ab7cf35932f263e1fcc11956713f1a8028eddd3051d49806cda618c",
+        "e9f3225df1b06f3ce34f93bcf8c98de4f9dc9ae022ca33e45209a70f9a45c193",
+        "4b3f534185e65b6533d33ba55522d8cdc567a8227ee6cda37cc031ae844acbd4",
+        "68c53bfe77ec77fbdbf7c718a301a09eef90294230a6e17633042e910db4a36d",
+        "dc3e5c218ffe1c5de4bbe8dfd59a8388c302bc944068a990d1757b037005280f",
+        "973ec36209fb16eda7acdcae266db8ba173849dc8a52985f2a0ba0e09cce6af1",
+        "8b7c6d87472d8688d4b011deebf2475296cbb5e05aa83c6b8b83b36a2ace4cf3",
+        "6b4bfe51156afa544cb44a8df2eef1cdccab2861750528b4c23c435ad038b240",
+        "e6f5719afdf136e5558b1e39eecd5972ad47f31bab1d1339d34d22a4f5577049",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "741ed24838b15c76606d55370e3725cd287fe31bd10209eb6f477538afcb05da",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 84,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "女儿喜欢参加比赛，几乎每次能取得好成绩。",
+      "refs": [
+        "H03.B05.L0546.SENSE",
+        "H03.B05.L0524.SENSE",
+        "H03.B06.L0688.SENSE",
+        "H03.B05.L0584.SENSE",
+        "H03.R4TB.L3C09.CHENGJI.SPORT_RESULT.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "几乎不等于全部；体育成绩按具体义项关联。",
+      "segment_ids": [
+        97,
+        118
+      ],
+      "candidate_interval_seconds": [
+        507.2,
+        635.81
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "38f5992ee5e3c3ac3929ca0f7ad5509a200f61aec4ab294c5ad8f3ed3d74dded",
+        "95828b35685a070564aa934bf43a9c8d85ee0210fac7a7c6337d3a2ba05274a3",
+        "768b5bdcb9fbcc435c309acd7baf0423866382c2d67cf64bc9d7772a1af7545c",
+        "6b1e40723190723e261ca471c15d06fef78123bd2388512d33cb16fd0a3f6fe9",
+        "ec17fb65d321b486227a621974d98d094d4c4e82a9ff447076a1eeaf56e77f1b",
+        "82e9a5ace04afad27a1bf49c534c216dadfa10b1ca56b3c2c4b4e0a3708c83a7",
+        "26409a216fa0eb73b4e0f745930834860d32ef4e3871bcfafb46c509d67480bf",
+        "7ee98ad7129e3bda714542bf2aa619d5699352a553e366f17cfe5fdf6e9137f2",
+        "d7e742eaa06f9774d60aa9413329909e4ab0b271580f843c8da1eb287ef0117e",
+        "dad70af48ab7cf35932f263e1fcc11956713f1a8028eddd3051d49806cda618c",
+        "e9f3225df1b06f3ce34f93bcf8c98de4f9dc9ae022ca33e45209a70f9a45c193",
+        "4b3f534185e65b6533d33ba55522d8cdc567a8227ee6cda37cc031ae844acbd4",
+        "68c53bfe77ec77fbdbf7c718a301a09eef90294230a6e17633042e910db4a36d",
+        "dc3e5c218ffe1c5de4bbe8dfd59a8388c302bc944068a990d1757b037005280f",
+        "973ec36209fb16eda7acdcae266db8ba173849dc8a52985f2a0ba0e09cce6af1",
+        "8b7c6d87472d8688d4b011deebf2475296cbb5e05aa83c6b8b83b36a2ace4cf3",
+        "6b4bfe51156afa544cb44a8df2eef1cdccab2861750528b4c23c435ad038b240",
+        "e6f5719afdf136e5558b1e39eecd5972ad47f31bab1d1339d34d22a4f5577049",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "741ed24838b15c76606d55370e3725cd287fe31bd10209eb6f477538afcb05da",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 119,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 9,
+    "candidate_associations": 9,
+    "semantic_hold": 1,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison. Q4 speaker attribution HOLD. Q9/Q10 share material. No exact question boundaries, raw transcript publication or canonical graph increment."
+}
