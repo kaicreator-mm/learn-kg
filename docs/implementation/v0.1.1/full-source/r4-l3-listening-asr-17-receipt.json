@@ -1,0 +1,414 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-17",
+  "status": "SOURCE_CANDIDATE_CROSSCHECK_WITH_HOLD_PARENT_RECHECK_PENDING",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "a5da8babc7e41e9e0172890d79101e3bffd9a0c7f5b5b68b68dc451437afa84a",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "05171c02ae87502c91624d549914ba4381159506f3d19c6fde1f91b9e8286f90",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 639.3208125,
+    "duration_after_vad": 413.8648125,
+    "elapsed": 82.19,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 155,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "手机因电量耗尽而关机，对方询问联系目的。",
+      "refs": [
+        "H03.B05.L0653.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分设备状态和联系原因；并非主动关机的证据。",
+      "segment_ids": [
+        17,
+        24
+      ],
+      "candidate_interval_seconds": [
+        72.83,
+        107.98
+      ],
+      "segment_text_sha256": [
+        "64ce2b0336d92e7ced06d5ee3b9089088b67163aa02357ca35a9799fb1fed6e2",
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "df3a6f80a0331d17ac9f9bb04728bd56bde12e9cc0506daa25bfd6d70c994c5c",
+        "cea838369ddebfb6345327688bab8a689c0af59918b5e35e6333c672412fea77",
+        "e67e6839476da81dc3ab35d654a2f137d1542086a36c10332afc3df569603065",
+        "df3a6f80a0331d17ac9f9bb04728bd56bde12e9cc0506daa25bfd6d70c994c5c",
+        "cea838369ddebfb6345327688bab8a689c0af59918b5e35e6333c672412fea77",
+        "e67e6839476da81dc3ab35d654a2f137d1542086a36c10332afc3df569603065"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 2,
+      "source_page": 155,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "尚未搬进新家，因为屋子还没有打扫好。",
+      "refs": [
+        "H03.B06.L0879.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "屋子有同音误字，复播和图片支持候选；否定完成状态与将来搬家分开。",
+      "segment_ids": [
+        25,
+        30
+      ],
+      "candidate_interval_seconds": [
+        107.98,
+        124.43
+      ],
+      "segment_text_sha256": [
+        "ed36a985e01de2b7715056749e5ce32c0490f49af20996987c0437b890cb25a8",
+        "e12ea66ed8044ad097f589d6be8926a79d41ab1532eb838042a27428dd1cd488",
+        "f89bef81191788715940911f3849b1e29e12f3eaf894e64fd6335002ecf9f811",
+        "ed36a985e01de2b7715056749e5ce32c0490f49af20996987c0437b890cb25a8",
+        "e12ea66ed8044ad097f589d6be8926a79d41ab1532eb838042a27428dd1cd488",
+        "f89bef81191788715940911f3849b1e29e12f3eaf894e64fd6335002ecf9f811"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 3,
+      "source_page": 155,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "看电影时感到害怕，提出换一部电影。",
+      "refs": [
+        "H03.B05.L0662.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "情绪与备选行动分离，不推断已换片。",
+      "segment_ids": [
+        31,
+        35
+      ],
+      "candidate_interval_seconds": [
+        130.06,
+        145.81
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "b4e9612573f6a40b6fb49b7c46d5548479cd95d444d3240859297ce2a61bba22",
+        "28e2e25f01a67995beff1a1ed80353805f5bb0736d07f32353952091783ef055",
+        "b4e9612573f6a40b6fb49b7c46d5548479cd95d444d3240859297ce2a61bba22",
+        "28e2e25f01a67995beff1a1ed80353805f5bb0736d07f32353952091783ef055"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 4,
+      "source_page": 156,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "一方认为当前办法不能令客人满意，另一方询问是否有更好的解决办法。",
+      "refs": [
+        "H03.B06.L0816.SENSE",
+        "H03.B06.L0731.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "唯一明确评价支持候选，问句指定男方，角色归属仍需独立听音。",
+      "segment_ids": [
+        51,
+        59
+      ],
+      "candidate_interval_seconds": [
+        205.87,
+        242.41
+      ],
+      "segment_text_sha256": [
+        "92506a082f0f7c252fab3ebd241c6f4aa70df7443f0ded040abcd38b2ce0bdd7",
+        "754a9d5828d502f19ae91df8f089811d9affe9e0a487b20528975700f7c90f75",
+        "e61ae5c4f596e8f45146b97e8809d6a6cc21d48cf41f2dd6767432f2f46f7f2a",
+        "107d1b0dcdb35b7da670e81b32922cc1f557f204fed3ae9aad8f7f106a162e1c",
+        "5c18a60515d62e0e53ee5c94539a83ccbebb0d446472deed574bcd6779be7074",
+        "2ed547736ecd34a526836f99b968e4344cb91e9022ae737929535caaf3113d43",
+        "3c61d69cb0ae0bfcb83287a448eddecb48a1bf68bf01555ef24af35ff837d168",
+        "76afd6444aafad0c4b5a04aee23eaf69e8e06c3690695d07ca1fc7af77e7ff25",
+        "de52aa8ce04d61782fdad43916dbd0cb02f5850f5e59222ff55d7a31b1438c94"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 5,
+      "source_page": 156,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "会议中提出的要求均获经理同意。",
+      "refs": [
+        "H03.B06.L0830.SENSE",
+        "H03.B06.L0860.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "首遍同意识别为同音词，第二遍补足；同意要求不等于已经落实。",
+      "segment_ids": [
+        60,
+        68
+      ],
+      "candidate_interval_seconds": [
+        242.41,
+        291.14
+      ],
+      "segment_text_sha256": [
+        "70b013cc2a9a9dec76d0cc267d7aa2a42e61a63a0224ea8a85e9408ff3fb56dd",
+        "79824b403344b03a9752e93a4b529661d202f2076709a9f42b2e7345c1e8319d",
+        "af8d94463ac5d8a913d38a53e624a436d554297a939c057742bbc1cca6f5fe06",
+        "2483455c3f130f3431844d51d0aa6305f61f0d75b1e4faf4c3fdab1f212baadf",
+        "d91c8ac26a3a705f7ec043fe27b1498d8ec06baabaaa286e3898de436d80714e",
+        "2ee4421ec4cfedb03f7c6d00f1a65d3e5e3a9324c7516e9d52c81f0a33d48baf",
+        "f127804b9227e152766662c76e1946d5272c70f34d5013261c524bab98b40c91",
+        "79c6d48245db22505e73aa3f551b3da26e34bd902a0069aa12c53bd8e9b9df9c",
+        "412502da84c55537021a5aabfdd108cb3e99c80b2519d3477902c16cc8550bf0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 6,
+      "source_page": 156,
+      "source_key": "A",
+      "candidate_option": null,
+      "summary": "经理没有生气，对工作表示满意；另有一个疼痛部位的陈述。",
+      "refs": [
+        "H03.B06.L0830.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "HOLD：两遍关键身体部位转录均不清楚，不凭参考答案补全。",
+      "segment_ids": [
+        69,
+        88
+      ],
+      "candidate_interval_seconds": [
+        291.14,
+        349.18
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "ac70d7c135fe3f69edc59f27df4c267696458bd1e689983337067419d556ede7",
+        "bdd98b7637b93bd55d8036844ce0ead8a22081495a4c2d76fcf1b8bd70c3a2b4",
+        "39b983b73a8e69e0a9779f6845a269912dca713a0ba33db0d7420d8905ec329b",
+        "6ee1a88c2df078da24f4cec374f231d632d59dc3b3ab836233fb4096ff8d6d71",
+        "2c47e3d05be8373183262f55b1e6b566bd28480cbd3815171d9b25d8f60d4097",
+        "65593e8990774559e5289ae1b83006850067e91a4a71a2559658845b3baebb85",
+        "f66de6c4cd41cdff6c5d8ba092129d5c3f6d3c0418b1b084518163f6ea1738d1",
+        "22d071fc6be17302b4d6461236f3027247c62e4fd3b6b746520679760a066c59",
+        "f6d210c95aea6ad20db147a731a1bc4d3b05c5ff17cb7233fbc0013263a43dfd",
+        "4b3bef183ba3731d8ffad7af76673ce6d7531dceec8458aa45139d8f4bab7af8",
+        "f127804b9227e152766662c76e1946d5272c70f34d5013261c524bab98b40c91",
+        "cea840cf3ea54a82e62d9a7ace860ddb78fccc49d87c225a616058bdd8e0f395",
+        "39b983b73a8e69e0a9779f6845a269912dca713a0ba33db0d7420d8905ec329b",
+        "4dc354501fe2708329905493d0f54d7ce08783e0e869214477d69dfbd5fc8eee",
+        "2c47e3d05be8373183262f55b1e6b566bd28480cbd3815171d9b25d8f60d4097",
+        "65593e8990774559e5289ae1b83006850067e91a4a71a2559658845b3baebb85",
+        "f66de6c4cd41cdff6c5d8ba092129d5c3f6d3c0418b1b084518163f6ea1738d1",
+        "22d071fc6be17302b4d6461236f3027247c62e4fd3b6b746520679760a066c59",
+        "f6d210c95aea6ad20db147a731a1bc4d3b05c5ff17cb7233fbc0013263a43dfd"
+      ],
+      "key_consistency": null,
+      "semantic_status": "HOLD_HOMOPHONE_UNRESOLVED",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 7,
+      "source_page": 156,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "说话者让小明不要害怕，认真听题并慢慢回答。",
+      "refs": [
+        "H03.B05.L0662.SENSE",
+        "H03.B05.L0682.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "建议与实际考试表现分离。",
+      "segment_ids": [
+        92,
+        99
+      ],
+      "candidate_interval_seconds": [
+        400.35,
+        452.2
+      ],
+      "segment_text_sha256": [
+        "9b6fafc697d193bbfc6991bfe6f4376a8b4eed024481b0e1b2205e5799504f5a",
+        "827b4e2270ffdecb249d81d58f6e6f91ed177c4e5fa0ee74e8eb1e2dab6f9d2c",
+        "4bcab4c0cb255546d718c94c666b8c3247c848846a48583f059fee9b62f53fb0",
+        "1b88a55f64f73d2db10020f333b672f2d2370938be7ed69049929ec18d5ebc9e",
+        "341e2b0ad0dcb0b415a8f82812ebf259135f440a4d13f93ab73830f913a796d2",
+        "bec5c668d1ae4c1fe75962d8fc1fb0cfcbe9105b40a8bf22ed231d224ea34586",
+        "1824d8db4211fe9eb9be5c92a51a5c19d9e32f1877679cecbdbcd2399feff88d",
+        "c009c99d8262b46c745ff6f070e7ffbb64cb05216bc4930c49aa4442f30c708e"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 8,
+      "source_page": 156,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "父亲只有拿很多东西时才乘电梯，平时认为走楼梯有助锻炼。",
+      "refs": [
+        "H03.B06.L0980.SENSE",
+        "H03.B06.L0761.SENSE",
+        "H03.B06.L0816.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "限定条件不颠倒必要和充分关系；教材中的个人观点不作实测结论。",
+      "segment_ids": [
+        100,
+        106
+      ],
+      "candidate_interval_seconds": [
+        452.2,
+        500.53
+      ],
+      "segment_text_sha256": [
+        "6dcd6d7ea2a4e6a15f113f52e9d3e4c7301175e20aaea4f5ed8e7ca7b0f6a07c",
+        "c5b59503f3f6addc4adf82788e04c6b8bbbb04fd5130c7355481e4a5ad4a5e04",
+        "dca0d1fed2104e09d68518a5549dfed88a28ba7da92d0fc8efd6d05e9165926d",
+        "4c610736a21b96e382c154da71c93f2101c6c4896e197b022d0efb555ea99618",
+        "6dcd6d7ea2a4e6a15f113f52e9d3e4c7301175e20aaea4f5ed8e7ca7b0f6a07c",
+        "89cd36664a6df24e0639080d0825c95f4cb922e702f8ce75a206f590c7824c8e",
+        "dfa08e7fcda76bb65a30846304751481174c05ee14db652662caceb2031f0705"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 9,
+      "source_page": 156,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "球馆为客人准备面包、饮料和其他食品。",
+      "refs": [],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料，食品列表与服务评价分开；仅关联听力能力，不强配本课词表。",
+      "segment_ids": [
+        107,
+        124
+      ],
+      "candidate_interval_seconds": [
+        500.53,
+        637.8
+      ],
+      "segment_text_sha256": [
+        "6621cdce31401cb617edcb662f3c286ad600ee7fc00eab3be2c45f866ca7dd54",
+        "2e5e87eb7c46ed68e6acaa5b211109388685820d889cd654d1c6e4c7059c19a9",
+        "5cb00352398afbab04f5bb94f9a9004adc49d7c229a4065da75b09e7007d6e4e",
+        "ef4f1c27bd4b1c255404923a9ba9ae437e21230f3c2ff3eb366446d469f9d4c3",
+        "129e2a62c296f09484402e08840b3062608b2cf147cba16d5ce1ce59f9c0fc15",
+        "33e77f16ee3e5f83f488e2a17c8dbe58d8f3cdf3841b536fb5fce5a3e6acf7f8",
+        "4ebdd8c215d3a77d9248cbb5b87982bc93aa5e816d405c4135bc3786c8820e51",
+        "eaae6b1cf463aefcedee73007af1bbee3aa15309f5331b59e1e5b660e0fbf0aa",
+        "625848eb9c4410020e87a0d142cfa1a7ff32591e9d3b06da20d9a2586d33f829",
+        "3a4ef10ab65aac6b8a39c59542293efb0e23381be6ae720079f2c4455cf325c9",
+        "f4320ecc93495e0fd9a73575374a83eb40da27c360647fad4949aaa666273074",
+        "baf0b587ae4e49a3dc3fd0fb6d2e67c9790c5e314206f844f44262d23622a932",
+        "70e167ccc29fba5f51e8481b7a27e4952db22c1399b22e3245b215868b30718f",
+        "4486eec9d3db90875895e9e00483b8f96f99703e9acc1d87cbe85ba838028792",
+        "8b7c6d87472d8688d4b011deebf2475296cbb5e05aa83c6b8b83b36a2ace4cf3",
+        "a0d9c4e5df49eb8b65b15ac49c1c87d4572097e53cfcc4df9afd90da6dd7570e",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "f851750f27cb81b166df298006d449d85bf0f96579c13dbdb1e8655b4c082e62"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 10,
+      "source_page": 156,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "材料中的说话者打球累时会吃冰激凌、喝饮料休息。",
+      "refs": [
+        "H03.B05.L0523.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；冰激凌有同音误字，结合两遍食物及活动语境作候选，不作营养建议。",
+      "segment_ids": [
+        107,
+        124
+      ],
+      "candidate_interval_seconds": [
+        500.53,
+        637.8
+      ],
+      "segment_text_sha256": [
+        "6621cdce31401cb617edcb662f3c286ad600ee7fc00eab3be2c45f866ca7dd54",
+        "2e5e87eb7c46ed68e6acaa5b211109388685820d889cd654d1c6e4c7059c19a9",
+        "5cb00352398afbab04f5bb94f9a9004adc49d7c229a4065da75b09e7007d6e4e",
+        "ef4f1c27bd4b1c255404923a9ba9ae437e21230f3c2ff3eb366446d469f9d4c3",
+        "129e2a62c296f09484402e08840b3062608b2cf147cba16d5ce1ce59f9c0fc15",
+        "33e77f16ee3e5f83f488e2a17c8dbe58d8f3cdf3841b536fb5fce5a3e6acf7f8",
+        "4ebdd8c215d3a77d9248cbb5b87982bc93aa5e816d405c4135bc3786c8820e51",
+        "eaae6b1cf463aefcedee73007af1bbee3aa15309f5331b59e1e5b660e0fbf0aa",
+        "625848eb9c4410020e87a0d142cfa1a7ff32591e9d3b06da20d9a2586d33f829",
+        "3a4ef10ab65aac6b8a39c59542293efb0e23381be6ae720079f2c4455cf325c9",
+        "f4320ecc93495e0fd9a73575374a83eb40da27c360647fad4949aaa666273074",
+        "baf0b587ae4e49a3dc3fd0fb6d2e67c9790c5e314206f844f44262d23622a932",
+        "70e167ccc29fba5f51e8481b7a27e4952db22c1399b22e3245b215868b30718f",
+        "4486eec9d3db90875895e9e00483b8f96f99703e9acc1d87cbe85ba838028792",
+        "8b7c6d87472d8688d4b011deebf2475296cbb5e05aa83c6b8b83b36a2ace4cf3",
+        "a0d9c4e5df49eb8b65b15ac49c1c87d4572097e53cfcc4df9afd90da6dd7570e",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "f851750f27cb81b166df298006d449d85bf0f96579c13dbdb1e8655b4c082e62"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 125,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 9,
+    "candidate_associations": 9,
+    "semantic_hold": 1,
+    "parent_graph_rechecked_questions": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "parent_manifest_expected_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+  "parent_manifest_rechecked": false,
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not independent semantic acceptance. Q6 homophone HOLD. Q4 speaker attribution pending. Q9/Q10 share material. Chapter source mapping checked; exact parent graph reconstruction pending. No exact boundaries or canonical graph increment."
+}
