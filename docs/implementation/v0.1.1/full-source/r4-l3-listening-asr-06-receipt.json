@@ -1,0 +1,428 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-06",
+  "status": "CANDIDATE_CROSSCHECK_WITH_HOLD_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "40a3a36175fbf40667929cee55ce8a91c7d8170f781e72f9ca0729be5553ab3e",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "2ceff928198156450e972f85e30555d2766b10a6ff23f9fa3c5f1777460b5110",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 694.178,
+    "duration_after_vad": 473.362,
+    "elapsed": 89.649,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 55,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "两人讨论上楼方式，一人建议走楼梯，另一人认为太累而倾向乘电梯。",
+      "refs": [
+        "H03.B05.L0594.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "比较行动方案，不把建议当已发生的行动。",
+      "segment_ids": [
+        6,
+        14
+      ],
+      "candidate_interval_seconds": [
+        83.03,
+        101.44
+      ],
+      "segment_text_sha256": [
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "ab4b099722e5248137430bead2160e7fe0f228131c21bd1b31017ba85b6ed23e",
+        "0fb2dac94d0c0dafd52d5e31eee661d7594ad321789fdc49fc0a3fb5ff111d51",
+        "0f7cc2960b3668643622edce2f8a200d789a1287e41ff8df8d7efac1025919f6",
+        "ceb1024e6fb528a2dbefb06c226d0f09c517c36e4086e953cfdcecb9bd8f66cb",
+        "ab4b099722e5248137430bead2160e7fe0f228131c21bd1b31017ba85b6ed23e",
+        "0fb2dac94d0c0dafd52d5e31eee661d7594ad321789fdc49fc0a3fb5ff111d51",
+        "0f7cc2960b3668643622edce2f8a200d789a1287e41ff8df8d7efac1025919f6",
+        "ceb1024e6fb528a2dbefb06c226d0f09c517c36e4086e953cfdcecb9bd8f66cb"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 55,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "假期没有外出，在家看了几部电影。",
+      "refs": [
+        "H03.B01.La2630f743fafc31c.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "复播均支持在家观影，题号及在家词形识别不准确。",
+      "segment_ids": [
+        15,
+        18
+      ],
+      "candidate_interval_seconds": [
+        101.44,
+        131.46
+      ],
+      "segment_text_sha256": [
+        "2303b746df5339c224bf10fee2d8804ad63c8da055372a73d1072ad9a96f6cca",
+        "bd038975e297dd1214b522235c1e08e57ab90ed6c1bea71927aac9f6ed981359",
+        "3da069ec2f74a93b53deee28ab90ae66ae95ba89965996f88bb0e496eca96bbc",
+        "bd038975e297dd1214b522235c1e08e57ab90ed6c1bea71927aac9f6ed981359"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 55,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "桌上的耳机属于小明，他已经带走常用的耳机。",
+      "refs": [
+        "H03.B05.L0613.SENSE",
+        "H03.B05.L0556.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分当前物品与已带走物品，保留姓名同音误字。",
+      "segment_ids": [
+        19,
+        24
+      ],
+      "candidate_interval_seconds": [
+        131.46,
+        153.88
+      ],
+      "segment_text_sha256": [
+        "92f527563ca2a97787cec2286d9ae6fb062303a02fe19e32a88e9b4adcf3da19",
+        "9fa72597f90d6f8657bfb2be0e2796eb5d285f92b47ddf479149073745af65dc",
+        "dad25d05564d3d5dbc71e50718da780ede7f23540c95642d2fb60c9005cedfa3",
+        "d0c231de3ff2257f4453e4ba1fba8f596fde92ae3afd5ff1d857487ae042a9eb",
+        "3f957967e21fb2ad4771eb5b25fce6658880e4ce532a0124bd9a41d025cb6d5d",
+        "dcc7d542d2dbe540b4b81c94b87cb6ab29d1b94379c863ec57da9b2c13c13aba"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 56,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "乘客购买地铁票，随后可刷票进站。",
+      "refs": [
+        "H03.R4TB.L3C06.SHUA.SCAN.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "购买票和刷票进站分属不同事件；不将刷票指令视为已检票。",
+      "segment_ids": [
+        38,
+        46
+      ],
+      "candidate_interval_seconds": [
+        197.28,
+        263.94
+      ],
+      "segment_text_sha256": [
+        "f7ae1f515f1944d787b6131bde7bbf937d5c7d6cd156f00c65ef6e574845d713",
+        "1a3c4bcb56d065139c66a61b8150b687fd2054d9e352bba6b7720d08b8ad0f34",
+        "535d721182f67e55c2de536d78ff38cedf99d777466d510c8ab49678c6471697",
+        "aba8ce93b63e59e4141576ecae918caf6640db8310f84a9adc3ef38e33e126ec",
+        "81311a7ff81690d7f44db82920cf015e0422e33792f08abf30ac33eebda637ca",
+        "1a3c4bcb56d065139c66a61b8150b687fd2054d9e352bba6b7720d08b8ad0f34",
+        "535d721182f67e55c2de536d78ff38cedf99d777466d510c8ab49678c6471697",
+        "aba8ce93b63e59e4141576ecae918caf6640db8310f84a9adc3ef38e33e126ec",
+        "81311a7ff81690d7f44db82920cf015e0422e33792f08abf30ac33eebda637ca"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 56,
+      "source_key": "A",
+      "candidate_option": null,
+      "summary": "一人认为时间已晚应该回家，另一人想再玩一会儿。",
+      "refs": [
+        "H03.B05.L0635.SENSE",
+        "H04.B21O.P393R21"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "HOLD：两种意图均被识别，但ASR无说话者标签，不能仅凭参考键确认女方对应回家意图。",
+      "segment_ids": [
+        47,
+        51
+      ],
+      "candidate_interval_seconds": [
+        263.94,
+        307.1
+      ],
+      "segment_text_sha256": [
+        "67c1a4d51390640b3e88024e4a90a6bd6788706c2605a26ff8be29777887936d",
+        "98af4a09732247d94001a7de0716248784c4b8a122986d7e8c8c4c916e7e24c5",
+        "f9af00becad859c20bcd67d2ee6bbc9ee054d7d4b65701d38f4f80c2e360396e",
+        "98af4a09732247d94001a7de0716248784c4b8a122986d7e8c8c4c916e7e24c5",
+        "89e17e27b05df2f4524e4e08b711c168c9448d316bb6b9404b1d1dd0a665401f"
+      ],
+      "key_consistency": null,
+      "semantic_status": "HOLD_SPEAKER_ATTRIBUTION"
+    },
+    {
+      "q": 6,
+      "source_page": 56,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "因当前机票价格过高，决定不买机票；原本希望乘飞机节省时间。",
+      "refs": [
+        "H03.B05.L0644.SENSE",
+        "H03.CORE.L040.SENSE",
+        "H03.B06.L0927.SENSE",
+        "H04.CORE.G27"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "条件偏好、价格原因及最终决策分离；机票存在同音误字。",
+      "segment_ids": [
+        52,
+        67
+      ],
+      "candidate_interval_seconds": [
+        307.1,
+        374.19
+      ],
+      "segment_text_sha256": [
+        "40242debd57da2cc0dad45490d26dc571e24cae2de2cc427fee4d1642f7f5145",
+        "ecd54824057f2eb164ce93cab854c01ee3dfea83ce9adc45549cf846d2f9f598",
+        "10ef445bc4b1487b6bd64ef943af352ca1d7e49a1126bd9b477b8abdea6c7211",
+        "5b9528e499e9e99da3b22dd93b089baa130165ebd3f1e169497fb07af545269d",
+        "4d9c0041b19d7ea4b70a468ab9ef45a3d6f7d57eac6fcd6378aaae021491f26b",
+        "7474a161e2e335dddc6b219042b2cc2b0827f6cf7166baf78a1dcc29dd289206",
+        "6209921b15e0aab7c3be0c8f1c55c62f01cf115933570444c85be4d40c5d8c62",
+        "ddac014acddaaa13ec13e8e3525f41a47963f982e1ba3ca775e34122712eefe0",
+        "565a62e416bac8bd8bec28d44860a9e9bf09ea5933a511fa690ea200d2378ab0",
+        "e0d2d294ccd4548f9a117e6b2455092df0f9c23ab9a934f708f14b163c5bbc67",
+        "c3414a752c59c617c6e03807dbbe78a932157887a7d983be20649e792d271ee3",
+        "e9ff68292dad63e405edc0377b6a956aadb223a9d8ef7d3414ffa15b2dadf128",
+        "c6cf28084f0ceb5ba7edadd18f67963fd966b67e5780501a379919b7ddb4449d",
+        "a55ada25bcf38ba32bbd312bca67dfae96cb481359eb085e9e87bc13bb907476",
+        "e903fdb3626adb25e9c5f1573a689f8c7ac8069a686ba288617e36e937794f18",
+        "9f89e6d3858da5aabaf619fdcca217aab8fa79354e0211b9b0f994b373c2c6cc"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 56,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "从前方路口向西走约一百米，到白色大楼即可找到银行。",
+      "refs": [
+        "H03.B06.L0763.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "首次复播缺失，剩余一遍含明确向西参照及目标；不把教材场景当真实地图。",
+      "segment_ids": [
+        80,
+        85
+      ],
+      "candidate_interval_seconds": [
+        459.61,
+        479.65
+      ],
+      "segment_text_sha256": [
+        "bb2fb83a76b3a6d216b6c0fe9996ce9f18e55ad0f1e9b7c46539140b6b85ec88",
+        "33582c9ba9dc3f0f02900c8fc419eb03537731698ea10a7741324fb9e9f1fce0",
+        "1f6e6e2f6bf9e4cdd49fd9b43273d3a93caf8c586edb69409d6879fd420a35c9",
+        "ac68cb8f1c2d4409694c66690de9199b1884c9cf2e6972b813ac00afcfbdbe93",
+        "76b19d759c87230f456618bbcc33e086e15fcdcd479175b2d0f7dac2a882bbbe",
+        "d7da8a4b120bc7278928f2d2c9bbb549830de27c11b9dd0c188b7072027c111c"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 56,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "说话人和好友从小相识，今年好友计划出国上学。",
+      "refs": [
+        "H03.B05.L0671.SENSE",
+        "H03.B05.L0628.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "认识时间与出国计划分离；不推断已经出国或仅初中相识。",
+      "segment_ids": [
+        86,
+        97
+      ],
+      "candidate_interval_seconds": [
+        479.65,
+        538.98
+      ],
+      "segment_text_sha256": [
+        "e18beddcd6e23b507f879ee4e480555a63f45038f600f01a9cf2029d48352e83",
+        "97a01c25abad627b68dcaf6945e8ff099b3ed14cde3e0a14aa43fdc00aeb9569",
+        "0b82f731c972bac63db8a0917d7980a4a1bde5a2729ec58243422f7606160802",
+        "f1193bc55976ed93d7b6ef32ea836ca8bc7df8fa87b0cf599107abd237a4e0d1",
+        "f41b2b3e7b3eec815d2f0297564c43049b1656609317cbc4bb5f8cd0adf4e190",
+        "58ca93fc7400251e37f20713108e8fde127a62ba4860ecde86e3a84f0a594523",
+        "38d263b2bcbd545a73561d1e5fc1f83eb8cf56facd22ecb73d6de4bfd6123f7c",
+        "2d9087c5bb99bcee8513fd02266007657bef639cb89da48b3c4357eb4b0f0f8e",
+        "693fd11d305bd783d827278bf5cf441b0a8d86e5cff93307b4e2058caf41403e",
+        "d5386e6f7864192c129f2f799e01c3eaa849d4ba82ad99b448694bef13d069d7",
+        "da9bb47f09f725dabb0366b56baf63f4b2a63261cfe0eb9b91ba3029b7dfeec8",
+        "58ca93fc7400251e37f20713108e8fde127a62ba4860ecde86e3a84f0a594523"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 56,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "先后因手机、相机、钱包遗忘返回家中，总计三次。",
+      "refs": [
+        "H03.B06.L0822.SENSE",
+        "H03.B05.L0561.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；按三次不同返回事件计数，不把重复播放计为新事件。",
+      "segment_ids": [
+        98,
+        128
+      ],
+      "candidate_interval_seconds": [
+        550.82,
+        693.62
+      ],
+      "segment_text_sha256": [
+        "e2c7dffe0ef40572859e0955653f16c6b31bd655ed1af3eef4e0c5a9094709ef",
+        "a5e2ced680f0e6dd4fdc86bd0b4924d150167969f687b3c1a27e1db88f4b9c48",
+        "a2b13db4dafc30f09a3867c815376fefce1068e0845cc9bf3eae902bbfeac77f",
+        "1edffa63f8bff12bb5ad014780cee5cba56c9eb5a476e2b9533eaa6ce904bb05",
+        "6e8dd778287e83bff2a12a5f569d7842c7f1fd318181f81a0d54a996c6e94aa7",
+        "3390866e6c342aac548bd8a7590949ad7325596beff4e4606d301eec243d4b3b",
+        "a361c5a1e582a3d04bcc0f4a914bc9f4faeed0dc58b64bf14c5920518ef867f5",
+        "c8a2bb84dcb9aca158374aac92e50c8f9b4eb6f2038cb958e468dfc8e8914da1",
+        "a9026a04b9d758763496cc875df5e6a8b93947efda5d5963b1efc8b43673ddd0",
+        "b6af75ee73060869f372f6cf9fb71db62426e0c56f44e47ee44ca2c650ba3829",
+        "14e5fb381464b28b7ced76aaa1d641b63e0afa2e47273da8a0572c7e01c01981",
+        "f2c3d7d716e1e4936afd84eb5a55f23dd1b5a1abd9e3837c1cdec66e14f2a136",
+        "97a8bd953d2aa0e9616edac8973936f776003cbe46b2cdd72f405a8f2af1c307",
+        "2415abeec278f4aeb37b3fb134577b9fda31cd2aec52eef4dda282da5418bb8d",
+        "84494caf925fcefb731ff12e95e1535a17a2bde0f36e3a05ec8d7458a805dce9",
+        "853b1b8d0350166396c00b5c0f36e364a623a2e43d2fc00779fd5536d4533388",
+        "5834ee8b92cdceb8d201cf39ead4ac1e9e87c9d098df2cbe2b9de1a4f80e02d6",
+        "a343e6ad5fa19af038dbb4f60984e21b4989519e7b0bb30092ed7ff64f494247",
+        "c82ac0ff020cf57fa67fbbc8ffae490d1be44dc84e436dd5ad8c3c9337a02eea",
+        "45729f3000e6d2cde463f0a4ac8a7dcc48c19cd8c199a75ff342a6e2e4691b95",
+        "2bc5f9693ca830ad35bd3379ccc0564235e3a911ad2584a434b9231a2a8e3e8d",
+        "07ec8423e1c9259859b81b1c147d6bcb50e2be8aa42eb6899113be63d1c3f9d0",
+        "85c96e7a1d24d34b86b7ae9c8c1048aaf2e81e15e59656b0e469a5a88b9ca9be",
+        "e9522b4d14d8a7bc1158bc44a162dfe1e48863b514608c5ed5df6b3dbc3b4e5f",
+        "2d6289fd060746da47538a673d7212183c71c40a4d813ce43ce10c30af01f3d8",
+        "5089e38a4dd34b80475b253f835d0dd23422ad4f3ffad10ab90fbfee8bce9a93",
+        "566b048e0288eaa084360f492e90eea158f8d795dd7acdb89a9f57527f1c4ce2",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "4617039a5ef76a4d096f8636066190d7ebfeca03c4099250feab47eb3278e140",
+        "fc7edd399a5c4b93723eb0c091bf64e56e24c30195c1519067c68513a4d2c8fb",
+        "26cbec520b357fb0d052f5ab749455b198d655af7cffb1cb8f601b42978da277"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 56,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "说话者计划乘坐公交车前往会面地点，公交车即将到达。",
+      "refs": [
+        "H03.CORE.L040.SENSE",
+        "H03.B06.L0691.SENSE",
+        "H04.CORE.G27"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；公交车为计划交通方式，不声称已经乘车抵达。",
+      "segment_ids": [
+        98,
+        128
+      ],
+      "candidate_interval_seconds": [
+        550.82,
+        693.62
+      ],
+      "segment_text_sha256": [
+        "e2c7dffe0ef40572859e0955653f16c6b31bd655ed1af3eef4e0c5a9094709ef",
+        "a5e2ced680f0e6dd4fdc86bd0b4924d150167969f687b3c1a27e1db88f4b9c48",
+        "a2b13db4dafc30f09a3867c815376fefce1068e0845cc9bf3eae902bbfeac77f",
+        "1edffa63f8bff12bb5ad014780cee5cba56c9eb5a476e2b9533eaa6ce904bb05",
+        "6e8dd778287e83bff2a12a5f569d7842c7f1fd318181f81a0d54a996c6e94aa7",
+        "3390866e6c342aac548bd8a7590949ad7325596beff4e4606d301eec243d4b3b",
+        "a361c5a1e582a3d04bcc0f4a914bc9f4faeed0dc58b64bf14c5920518ef867f5",
+        "c8a2bb84dcb9aca158374aac92e50c8f9b4eb6f2038cb958e468dfc8e8914da1",
+        "a9026a04b9d758763496cc875df5e6a8b93947efda5d5963b1efc8b43673ddd0",
+        "b6af75ee73060869f372f6cf9fb71db62426e0c56f44e47ee44ca2c650ba3829",
+        "14e5fb381464b28b7ced76aaa1d641b63e0afa2e47273da8a0572c7e01c01981",
+        "f2c3d7d716e1e4936afd84eb5a55f23dd1b5a1abd9e3837c1cdec66e14f2a136",
+        "97a8bd953d2aa0e9616edac8973936f776003cbe46b2cdd72f405a8f2af1c307",
+        "2415abeec278f4aeb37b3fb134577b9fda31cd2aec52eef4dda282da5418bb8d",
+        "84494caf925fcefb731ff12e95e1535a17a2bde0f36e3a05ec8d7458a805dce9",
+        "853b1b8d0350166396c00b5c0f36e364a623a2e43d2fc00779fd5536d4533388",
+        "5834ee8b92cdceb8d201cf39ead4ac1e9e87c9d098df2cbe2b9de1a4f80e02d6",
+        "a343e6ad5fa19af038dbb4f60984e21b4989519e7b0bb30092ed7ff64f494247",
+        "c82ac0ff020cf57fa67fbbc8ffae490d1be44dc84e436dd5ad8c3c9337a02eea",
+        "45729f3000e6d2cde463f0a4ac8a7dcc48c19cd8c199a75ff342a6e2e4691b95",
+        "2bc5f9693ca830ad35bd3379ccc0564235e3a911ad2584a434b9231a2a8e3e8d",
+        "07ec8423e1c9259859b81b1c147d6bcb50e2be8aa42eb6899113be63d1c3f9d0",
+        "85c96e7a1d24d34b86b7ae9c8c1048aaf2e81e15e59656b0e469a5a88b9ca9be",
+        "e9522b4d14d8a7bc1158bc44a162dfe1e48863b514608c5ed5df6b3dbc3b4e5f",
+        "2d6289fd060746da47538a673d7212183c71c40a4d813ce43ce10c30af01f3d8",
+        "5089e38a4dd34b80475b253f835d0dd23422ad4f3ffad10ab90fbfee8bce9a93",
+        "566b048e0288eaa084360f492e90eea158f8d795dd7acdb89a9f57527f1c4ce2",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "4617039a5ef76a4d096f8636066190d7ebfeca03c4099250feab47eb3278e140",
+        "fc7edd399a5c4b93723eb0c091bf64e56e24c30195c1519067c68513a4d2c8fb",
+        "26cbec520b357fb0d052f5ab749455b198d655af7cffb1cb8f601b42978da277"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 129,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 9,
+    "candidate_associations": 9,
+    "semantic_hold": 1,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not blind evaluation. Q5 speaker attribution unresolved; Q7 only one replay recognized; Q9/Q10 share material. No exact question boundaries, raw transcript publication or canonical graph increment."
+}
