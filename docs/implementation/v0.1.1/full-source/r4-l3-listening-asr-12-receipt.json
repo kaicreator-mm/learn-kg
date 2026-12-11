@@ -1,0 +1,424 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-12",
+  "status": "CANDIDATE_CROSSCHECK_PASS_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "b68d08616e64ce5d445eca69b517fb86caea466fb933075800606c10df7ef304",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "d97d449b8da32b588af48b183f5bffd7cec78577a2d0e8e3761a8ee1bd52d938",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 687.542875,
+    "duration_after_vad": 462.822875,
+    "elapsed": 89.804,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 110,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "担心即将下雨，未带伞，商量到前面商店购买。",
+      "refs": [
+        "H03.B06.L0820.SENSE",
+        "H03.B07.L0506.47.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "同音误字保留；天气预测及购买计划不等于已下雨或已购买。",
+      "segment_ids": [
+        15,
+        18
+      ],
+      "candidate_interval_seconds": [
+        81.59,
+        116.26
+      ],
+      "segment_text_sha256": [
+        "e3b0e8c23bdd5c53dfe7fd7c5b8adb47852d2782049637dd259dd7f5c30678a7",
+        "10daad239beae9369170becbd2bf90c8b6e7a9248ba62c4ea8b0be60047eb4b7",
+        "fc348ceb4b35bc486c5f29716ed41ac5b4bb5fe1d85e26a8da986fb315712749",
+        "ddd12de8adba2db3e1b58ba0a73ecc7c66955a5e3cfcbead37adac226c53b0af"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 110,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "喜欢春天，因为气温适中且花开。",
+      "refs": [
+        "H03.B05.L0568.SENSE",
+        "H03.B06.L0694.SENSE",
+        "H03.B06.L0726.SENSE",
+        "H04.B21P.P393R04"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "题头与上一题共段，按语义和复播定位；个人偏好不等同普遍评价。",
+      "segment_ids": [
+        18,
+        21
+      ],
+      "candidate_interval_seconds": [
+        101.06,
+        138.22
+      ],
+      "segment_text_sha256": [
+        "ddd12de8adba2db3e1b58ba0a73ecc7c66955a5e3cfcbead37adac226c53b0af",
+        "d0e18b4aa5e78365f9024df7cf57de55a6e467a6f440f1e356b30a97619cc71b",
+        "d2a3f81c86f29552793c12c8cc9444de7704a27111252faefe85cfe2a1de7448",
+        "d0e18b4aa5e78365f9024df7cf57de55a6e467a6f440f1e356b30a97619cc71b"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 110,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "天气炎热，建议取消打球，改为看电影或在家休息。",
+      "refs": [
+        "H03.B06.L0904.SENSE",
+        "H04.B21O.P394R19"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两个备选行动不等于两个已执行事件；教材天气不作实时事实。",
+      "segment_ids": [
+        22,
+        32
+      ],
+      "candidate_interval_seconds": [
+        138.22,
+        172.08
+      ],
+      "segment_text_sha256": [
+        "c25d121a682e1fc598758e9f577305a250237949c3ba91981169face55eddf2e",
+        "003ee5eb2c7b558184fb017cba54f31c050382593011e21e60849fac45e903e3",
+        "bcf65696d7305e080758da84dd91c058088160ecd3a62fdc12fbed5b25ec68ed",
+        "812dd1422fc0ed6cdfe216e70fd1ba93d61933d967048e2eb19ed9938e149da8",
+        "fe95305596be250c36b32e253c3482c0a3c4bbc5a5f843129e87a9d49bbce600",
+        "eb20cc59a224e1a6d200c8dbeb103f45184f89f451010268823d0e0bc80a6d5c",
+        "003ee5eb2c7b558184fb017cba54f31c050382593011e21e60849fac45e903e3",
+        "bcf65696d7305e080758da84dd91c058088160ecd3a62fdc12fbed5b25ec68ed",
+        "812dd1422fc0ed6cdfe216e70fd1ba93d61933d967048e2eb19ed9938e149da8",
+        "0c65584ac0cf8d1aa83203f213cb18e6df1545c6cf0fecf167844d935a66bd3b",
+        "c616356564fa7e294ec0620a6f8a6fb81032b7d839bf51c316449e80f36a8f69"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 111,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "风势增大，因天气不佳建议改期爬山。",
+      "refs": [
+        "H03.B05.L0651.SENSE",
+        "H03.B01.L29f1a6b854232290.SENSE",
+        "H03.B05.L0649.SENSE",
+        "H04.CORE.G34"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两遍有刮风同音误字；原因唯一明确，女方归属仍待独立听音。",
+      "segment_ids": [
+        49,
+        61
+      ],
+      "candidate_interval_seconds": [
+        234.83,
+        278.23
+      ],
+      "segment_text_sha256": [
+        "754a9d5828d502f19ae91df8f089811d9affe9e0a487b20528975700f7c90f75",
+        "74c6b0bdf97867aca042ceec892b4a4718c9fa3ee85d3fffd47e3af4b260f066",
+        "56d4e39a84b9474d83dab49efd45938300b98b92ddce68e83664f72a1f50cd0f",
+        "73aef3b4a3cca0cbabdb91fc2990ec5c4c104921e913a083bf822c8a82198d2c",
+        "628ee41fbc738cd15b42df70f83e5400d0b305fe60ac7659e2a7bf07afd118f2",
+        "3a7c0c8b1ce2696af8c826df4b32f97f23f6dba775d6b9834bc314c4ba1fc850",
+        "6c1fb19da7a05b44219fc8103b6c84160ca111a7863fac9a06700406f56584d2",
+        "ea511e50eeed9bb32b9570042b880eef3b96548a99432e56d0759f6daefc63a8",
+        "7b03351e45e7e259d16967ebb2ee25d44d221adcd9d5ad8902797a8e313d7ae8",
+        "840ef583126ea6fcdfc0fb7da687d9c5d956b4c0dc9dcd5bc7100fda7f7681f0",
+        "c91b2c3ad53faeb7c095c41581a87527e295285e3df2b854c3f02878b8232ac9",
+        "3a7c0c8b1ce2696af8c826df4b32f97f23f6dba775d6b9834bc314c4ba1fc850",
+        "6c1fb19da7a05b44219fc8103b6c84160ca111a7863fac9a06700406f56584d2"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 111,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "对比两地季节特点，北京四季有差异。",
+      "refs": [
+        "H03.B06.L0694.SENSE",
+        "H03.B06.L0889.SENSE",
+        "H03.B05.L0601.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分两个地点的属性，不将一地气候推广至另一地。",
+      "segment_ids": [
+        62,
+        77
+      ],
+      "candidate_interval_seconds": [
+        278.23,
+        337.48
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "041be884773c2d23a22e6e451306955c7d612085cb5a951b068810f171afcdd5",
+        "d2de4a1b642a3c0dbcf676b5bc1e7e3d3db6b73c13367c89f01ff637397db9d6",
+        "3a22c3a3de178001f695ab42c5eaf16bab1e63f53b9c7144de5b8bed6f281683",
+        "584cd0fcf368adccb85c02d970196a7706892b881a51c4098dc5cc8f11c8e285",
+        "bef08915735f59fb0ef774ded11eab7d658c09316689c4712b13a4d65eac195b",
+        "ee1c63646fd4739944ba5c45380b5b760e05b38c3d61b495cad12089b5ea338f",
+        "4f81752956a977e3b3906da0a2bc7bec379c348239abe549daed22666145163f",
+        "1d4aa7a7f96daf536076520b32bd5d3166fc18b17dd63bc031722c263e914efe",
+        "34693937de5fd946dab9ae751fe7d517ed06ffaa4331fdf9e4388cc76ca99bb1",
+        "d2de4a1b642a3c0dbcf676b5bc1e7e3d3db6b73c13367c89f01ff637397db9d6",
+        "3a22c3a3de178001f695ab42c5eaf16bab1e63f53b9c7144de5b8bed6f281683",
+        "584cd0fcf368adccb85c02d970196a7706892b881a51c4098dc5cc8f11c8e285",
+        "bef08915735f59fb0ef774ded11eab7d658c09316689c4712b13a4d65eac195b",
+        "668c4d663646dbd3d41e423340d65398cd5cad5aa398709576e98f4b314f7496",
+        "27e12c36430af6773600c7dbfd31cda4f9337ba8b4be5e8b3cdb92699fd201c2"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 111,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "来电提醒对方可能下雨，未带伞应早点回家；接听方说明已开始下雨。",
+      "refs": [
+        "H03.B05.L0642.SENSE",
+        "H03.B06.L0820.SENSE",
+        "H04.B21P.P393R28"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "提醒目的、接听方报告及雨的开始状态分离；来电者性别待独立听音。",
+      "segment_ids": [
+        78,
+        87
+      ],
+      "candidate_interval_seconds": [
+        337.48,
+        395.28
+      ],
+      "segment_text_sha256": [
+        "8d0e5b180594690d1e4bd107448a9e1ca0a3a33f7b7242a2d1e095d6dad4c65b",
+        "f8b51c1c3bc96557d737acfd8681479164bedf28205d1e5d95bfbfffeb829545",
+        "c4b95956b621a2ac2e7dc60bb75e5145f50fc321625bd3431088a31fb6fec192",
+        "ae41836bff2294bc91eda50df73cf73acd9a9dc5d09fb36810c31f798a7e5823",
+        "9876ecc346c38b9ea96de7adfe31fe431ae5ee5392701ec6fa524a031ea5ad42",
+        "f6063c9fcf3346cbb0f858277bc2cfa7e05e4b599a3741f4014386d1222f801d",
+        "3132c467c7683edae58835dd9f5d768863ae4d4f70c8779fcd0cb39f3367c5ad",
+        "dc28a55dc37ec3c7304be0012e9d5a6118ddf7e6bc2bb516c0a900661cb581f0",
+        "ae41836bff2294bc91eda50df73cf73acd9a9dc5d09fb36810c31f798a7e5823",
+        "9876ecc346c38b9ea96de7adfe31fe431ae5ee5392701ec6fa524a031ea5ad42"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 111,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "夏天天气渐热，说话者习惯日落后外出吃饭或与朋友活动。",
+      "refs": [
+        "H03.B06.L0889.SENSE",
+        "H04.CORE.G34",
+        "H04.B21O.P394R19"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "日落是外出时间条件，不推断太阳很早下山或多数人行为。",
+      "segment_ids": [
+        99,
+        107
+      ],
+      "candidate_interval_seconds": [
+        446.22,
+        512.9
+      ],
+      "segment_text_sha256": [
+        "d96d214c9f4f1afe710acd83b1fdde61b1fced546162ac272113ce6d076cacb2",
+        "9cbcf95c2ce52707d9cca4823a895012a998b7bcc0ccbf80f21f4042069230d9",
+        "9f006922e999f4d579035207ecfee1ca038d9778540811142342f539313979d2",
+        "7278a5a158ed506eba7aa111f1c5b5b0d184a8719712476b22eeffbcf45e8f12",
+        "0c9a34465f8134aa1a15baa76de20dbf5b110a7a0964261910cff96d95568d28",
+        "9cbcf95c2ce52707d9cca4823a895012a998b7bcc0ccbf80f21f4042069230d9",
+        "9f006922e999f4d579035207ecfee1ca038d9778540811142342f539313979d2",
+        "409423031671d1d7b45ba47a50be2db8a88c68810c71f9e9fb058d34ccc47803",
+        "28818929585a66954d6d6d6491ed1215c85ae6515ef3e29eaf3373346dd2ae98"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 111,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "下午突然刮大风，说话者以为会下雨，随后转晴。",
+      "refs": [
+        "H03.B05.L0651.SENSE",
+        "H03.B01.L29f1a6b854232290.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "预测与实际天气区分；晴的词形误识别不影响两遍明确风势证据。",
+      "segment_ids": [
+        108,
+        114
+      ],
+      "candidate_interval_seconds": [
+        512.9,
+        543.8
+      ],
+      "segment_text_sha256": [
+        "923661402e91e2bd9d815ec08265dc102a67166f6e9bf6c9c7cdf054aa0b5e43",
+        "f79fae7497f10ff10df98a1a821beb406238a4c0a88a6de4167008ceb40609d8",
+        "d72145cc89d820ea28a2a4e99dbf027d66205957ddcb8b3025accbc781bb0b3b",
+        "d7544a507d5f39b11ed5b084203e365e0e740f91ba260094b019b878e56d2b70",
+        "923661402e91e2bd9d815ec08265dc102a67166f6e9bf6c9c7cdf054aa0b5e43",
+        "7cd6eeefff24caf97a19b9a304fb58683f6d7a5e5c8af7c870cd9d4ee9a4f071",
+        "0d268813a3932990d2c619a5b8c9237c677bd4b96e56e22826d843eb711091a4"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 111,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "王老师以前居住的地方气温适中。",
+      "refs": [
+        "H03.B05.L0591.SENSE",
+        "H04.B21P.P393R04"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；第一遍否定词有误，第二遍补足；仅描述以前地点。",
+      "segment_ids": [
+        115,
+        135
+      ],
+      "candidate_interval_seconds": [
+        543.8,
+        686.88
+      ],
+      "segment_text_sha256": [
+        "ac0a797dc21c113d3797ccbe43b74ac96a2327833697575dce361f252c76ead3",
+        "40b33fc2a6c1a64daa569171f01f67c558d27c9e0319cb22446e29c4d31d125b",
+        "c6e9d87c9af06a00914367e1fcb9a2bae1ecb5b985229cd919c5181748d5bde6",
+        "a8b24a07374701ca88ed485521a486f9bc013c1e0fbc48640e3427d90974b7a2",
+        "abacc6d2268da42a84b1a256128ed93a00c27dc8c9679f7af1d668f2e9bfd797",
+        "b9019801bd72b4ff9102b86d9476552345d0d5935fe1a9a14bc918f78f2dfe8e",
+        "da3ad6b23101b8033af7e2df4f2951401b374c23a1ea1444d5cfa2caa1ee36b0",
+        "56d94e4c127aa0e7a6d11a3d611898a4675c0aecafa987dde8c5bd9c2e6234a6",
+        "46e74b558baa2250e324d524abc974788ea2c5793ef9f8a809ec17aad6c59b27",
+        "95ead354c65e9487f16b457da6097a35ef8816a5346b0faa30965d822e591a12",
+        "ee0360145261e3a7db56d649a0cc5b351c6ad48f2e08c0e9de5ebb3d250427ca",
+        "35af6cee32afedd669978e27355bf529e122e31b5825890c348f873925e3002a",
+        "fa3b3fc657ecf44b28cca77d50daee9b92a36999ab2c20a8b68b98590e32b507",
+        "10e1609d92baaa9ae6650ebd0237768cb025836537ec0bd8c1671b22a0e7cbe4",
+        "be6fd84b7c6974994fbd29faff7f66647f6cefd74025e67f13ea8d42c81784af",
+        "9d5d1070597b11699b7b48d2dd82287c657c06fbf4502ec04b96cdf31583a393",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "bf78de8fdb3697c47cbe33533a87e1f52ddac99ec9ccbf09a0a7829f31264c8c",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "ae46b12e8e440427c41e515b6583b833966c750ec8029791ce2ed127f7d8e1f3",
+        "b03bd15ee2cde2223fbd6b42fe49c807bdbf7349560b58094e4e85c499c7eba0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 111,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "现在居住地冷的时段较长，冬天常有大风，王老师仍不太习惯。",
+      "refs": [
+        "H03.B05.L0591.SENSE",
+        "H03.B05.L0601.SENSE",
+        "H03.B01.L29f1a6b854232290.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；区分当前地点、季节范围及个人适应程度，不把半年推为全年。",
+      "segment_ids": [
+        115,
+        135
+      ],
+      "candidate_interval_seconds": [
+        543.8,
+        686.88
+      ],
+      "segment_text_sha256": [
+        "ac0a797dc21c113d3797ccbe43b74ac96a2327833697575dce361f252c76ead3",
+        "40b33fc2a6c1a64daa569171f01f67c558d27c9e0319cb22446e29c4d31d125b",
+        "c6e9d87c9af06a00914367e1fcb9a2bae1ecb5b985229cd919c5181748d5bde6",
+        "a8b24a07374701ca88ed485521a486f9bc013c1e0fbc48640e3427d90974b7a2",
+        "abacc6d2268da42a84b1a256128ed93a00c27dc8c9679f7af1d668f2e9bfd797",
+        "b9019801bd72b4ff9102b86d9476552345d0d5935fe1a9a14bc918f78f2dfe8e",
+        "da3ad6b23101b8033af7e2df4f2951401b374c23a1ea1444d5cfa2caa1ee36b0",
+        "56d94e4c127aa0e7a6d11a3d611898a4675c0aecafa987dde8c5bd9c2e6234a6",
+        "46e74b558baa2250e324d524abc974788ea2c5793ef9f8a809ec17aad6c59b27",
+        "95ead354c65e9487f16b457da6097a35ef8816a5346b0faa30965d822e591a12",
+        "ee0360145261e3a7db56d649a0cc5b351c6ad48f2e08c0e9de5ebb3d250427ca",
+        "35af6cee32afedd669978e27355bf529e122e31b5825890c348f873925e3002a",
+        "fa3b3fc657ecf44b28cca77d50daee9b92a36999ab2c20a8b68b98590e32b507",
+        "10e1609d92baaa9ae6650ebd0237768cb025836537ec0bd8c1671b22a0e7cbe4",
+        "be6fd84b7c6974994fbd29faff7f66647f6cefd74025e67f13ea8d42c81784af",
+        "9d5d1070597b11699b7b48d2dd82287c657c06fbf4502ec04b96cdf31583a393",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "bf78de8fdb3697c47cbe33533a87e1f52ddac99ec9ccbf09a0a7829f31264c8c",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "ae46b12e8e440427c41e515b6583b833966c750ec8029791ce2ed127f7d8e1f3",
+        "b03bd15ee2cde2223fbd6b42fe49c807bdbf7349560b58094e4e85c499c7eba0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 136,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 10,
+    "semantic_hold": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not blind evaluation. Speaker attribution Q4/Q6 remains pending independent listening. Q1/Q2 overlap and Q9/Q10 share source. Audio hash uses the subsequent verified full listening index rather than obsolete chapter audio-pending flag. No raw transcript publication, exact boundaries or canonical graph increment."
+}
