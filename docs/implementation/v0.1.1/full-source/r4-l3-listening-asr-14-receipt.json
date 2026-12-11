@@ -1,0 +1,404 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-14",
+  "status": "CANDIDATE_CROSSCHECK_PASS_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "de68a86f6b07b3d720268594d87a951b8fa9d3a164a8cbeae25047977060c360",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "2a141ec8f2bafefd394f10b627c4eb084b9d77d5bf1f1bfac2fb6ed62cf11ebd",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 657.1101875,
+    "duration_after_vad": 430.0541875,
+    "elapsed": 90.714,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 128,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "词典来自图书馆借阅，并非本人所有。",
+      "refs": [
+        "H03.B05.L0569.SENSE",
+        "H03.B06.L0863.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两遍词典和借字均有同音误识别；图像及借阅场景一致，区分所有权与使用权。",
+      "segment_ids": [
+        18,
+        22
+      ],
+      "candidate_interval_seconds": [
+        80.82,
+        99.23
+      ],
+      "segment_text_sha256": [
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "50453ce54817433f6135ccd690f5fa1a98ea8711f3d23aa65081c7b39f382948",
+        "576f956bc207cf555921b921db37c259d4d09aa9af90d9b3ef58c3d0c7eadf58",
+        "50453ce54817433f6135ccd690f5fa1a98ea8711f3d23aa65081c7b39f382948",
+        "576f956bc207cf555921b921db37c259d4d09aa9af90d9b3ef58c3d0c7eadf58"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 128,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "计划在晚会上唱中文歌。",
+      "refs": [
+        "H03.B05.L0530.SENSE",
+        "H03.B06.L0710.SENSE",
+        "H03.B06.L0871.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "题号缺失，依据复播与题序定位；表演计划不是已完成。",
+      "segment_ids": [
+        23,
+        26
+      ],
+      "candidate_interval_seconds": [
+        99.23,
+        119.96
+      ],
+      "segment_text_sha256": [
+        "420530636812742bc6840e073d0667c3d611bb302433f8e7415f4e4de6fa5c31",
+        "1af4c67258e21a46a9df0a67cae93201ee9755840af73d4ad2e42aa129649c1d",
+        "420530636812742bc6840e073d0667c3d611bb302433f8e7415f4e4de6fa5c31",
+        "1af4c67258e21a46a9df0a67cae93201ee9755840af73d4ad2e42aa129649c1d"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 128,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "班级节目获第一名，老师曾协助准备。",
+      "refs": [
+        "H03.B05.L0508.SENSE",
+        "H03.B06.L0710.SENSE",
+        "H03.B06.L0997.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分成绩、准备活动与致谢对象，不把协助当作获奖的唯一原因。",
+      "segment_ids": [
+        27,
+        33
+      ],
+      "candidate_interval_seconds": [
+        119.96,
+        151.87
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "d30d9a4f71c5df30fee36cfa5c4f21e72027b5cf9a0442876f27a15965915319",
+        "ea59e3a8f7d680ce5cd990e422c369673c08fe0e4125f30f500690886090ce3d",
+        "5c009a64e8ef882407d7c0af7b2f6e3d93fb69e15a805c202b56c72931283ef7",
+        "d30d9a4f71c5df30fee36cfa5c4f21e72027b5cf9a0442876f27a15965915319",
+        "ea59e3a8f7d680ce5cd990e422c369673c08fe0e4125f30f500690886090ce3d",
+        "5c009a64e8ef882407d7c0af7b2f6e3d93fb69e15a805c202b56c72931283ef7"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 129,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "班级表演历史故事，受到欢迎，并非唱歌。",
+      "refs": [
+        "H03.B05.L0508.SENSE",
+        "H03.B05.L0530.SENSE",
+        "H03.B05.L0650.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两遍均有明确节目内容，女方归属待独立听音。",
+      "segment_ids": [
+        48,
+        55
+      ],
+      "candidate_interval_seconds": [
+        214.52,
+        256.49
+      ],
+      "segment_text_sha256": [
+        "754a9d5828d502f19ae91df8f089811d9affe9e0a487b20528975700f7c90f75",
+        "4b2b650b194a6d284ec3ef50748d5223af2d5fdc5bb003ea9a09bd4033928ce8",
+        "35f9374d40d382134f29b902f74fb75a4213e9ba4d1766769f38373604c55366",
+        "d9f474bfd1497c86c594337d659ad83e46056761a9915ed568e6d78b7d601e20",
+        "efb73633343b6496a0dc7a0d6721ba1d37e7f0875436c26dd97b79eb4494be03",
+        "74397a8f07ec7ac9415ccaf617c9c01a0b5e5ca675cdc895911807894a49e41d",
+        "d9f474bfd1497c86c594337d659ad83e46056761a9915ed568e6d78b7d601e20",
+        "efb73633343b6496a0dc7a0d6721ba1d37e7f0875436c26dd97b79eb4494be03"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 129,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "一方现在经常用手机听书或看电子书。",
+      "refs": [
+        "H03.B05.L0595.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "首遍听书有误字，第二遍补足；实际阅读习惯与去书店的建议分离，男方归属待独立听音。",
+      "segment_ids": [
+        56,
+        71
+      ],
+      "candidate_interval_seconds": [
+        256.49,
+        308.19
+      ],
+      "segment_text_sha256": [
+        "cb5cc03aac923a33fd3df6758c53f6948e5fb56f0fe09189630458530aa17162",
+        "ed064361aefa840a3411c4d559448d6eb777182108e4a53ded9eaa84323866a6",
+        "99ae21ea6c39ccc19fba135c236c1592bb32672cbc1f79173a06296a0b9bfb67",
+        "36fb63e6a8c93664d5b10cbd84175f4a6e68fdbd9238f6baa51a754184545086",
+        "bead6e9822d5e4a60d559e1b6786da3e4e93766c5eadf4f6b37bc7ce1c3884c9",
+        "678de45d174313d965ee72c960713cab9fb837288f8a70ecb22dce13a16e66f9",
+        "0398632a6cea7954973b36c3a8d05ec4bded5f4e9efb9f5acb3d5e86d624e5d5",
+        "8ab95d862ca361369fe94fbe90824e7dfce65d68ae3305d118023c6f8dd156f5",
+        "cb5cc03aac923a33fd3df6758c53f6948e5fb56f0fe09189630458530aa17162",
+        "ed064361aefa840a3411c4d559448d6eb777182108e4a53ded9eaa84323866a6",
+        "99ae21ea6c39ccc19fba135c236c1592bb32672cbc1f79173a06296a0b9bfb67",
+        "36fb63e6a8c93664d5b10cbd84175f4a6e68fdbd9238f6baa51a754184545086",
+        "bd4b521d99d9a8c36d119a04710ca1e6da8cb43fd51217a4114de153bb861f3d",
+        "36fb63e6a8c93664d5b10cbd84175f4a6e68fdbd9238f6baa51a754184545086",
+        "35da70c650cc5477bcddb66e342a2dd7137aec9b097efd92d42129a74e6cd7f6",
+        "9e22d01112a95e0020120399f4a42d77dc22d2794093e51f43c3a3084c560ff7"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 129,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "教对方使用词典，依据号码找到对应页。",
+      "refs": [
+        "H03.B05.L0569.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "字典词形同音误识别；使用工具与选购工具区别，问句指定角色仍待独立听音。",
+      "segment_ids": [
+        72,
+        89
+      ],
+      "candidate_interval_seconds": [
+        308.19,
+        376.51
+      ],
+      "segment_text_sha256": [
+        "6d61622198588d86ac8c2ea709a59194d046287cca11b57dfb1cf6a50ee65237",
+        "f0a9f3360123fce7a3170b72d092c5ad5b53593f274f873bf2975a9335a0dc1e",
+        "1e555bbefc0224d5d2e1e7f4c9d973acfde8cfe3c4c7c3c28ab1d61bdc683332",
+        "404ff5f8b583135738d167f5c49074b58505977a3358bd6e512500644fb7ff27",
+        "413278d7b77ea218cf9896e7844bdb147f9249610fabded386c9074a5766fce9",
+        "1ecc1ea6956e0ec1b2d3bc334302caca72cc57df89b79896c7c0a6af0ee76ab1",
+        "1ecc1ea6956e0ec1b2d3bc334302caca72cc57df89b79896c7c0a6af0ee76ab1",
+        "be63683458723af10804a9b474cd34470c8e5a538cb5bbc4d04881e283deb44d",
+        "ff1e080b79b92ad9b6fdfb9062c4061f30e0fe406f77a541d9a2ff7d022ae08b",
+        "6d61622198588d86ac8c2ea709a59194d046287cca11b57dfb1cf6a50ee65237",
+        "f0a9f3360123fce7a3170b72d092c5ad5b53593f274f873bf2975a9335a0dc1e",
+        "31bf481d36ecc41414b4fc5c9ff28d74961473650ad0e450a49c31cf7f9e686c",
+        "c71f023e3465bb3502c89af49d31932ac5e4f5652cc060f05aea72669b6759eb",
+        "7ae96084664788c1a6360c12d4c4bdde9aa28038645eddfaac7f7cadbda39d16",
+        "f5cae8dec724393cba1d5be11cc00f807dd7fcbd36e4e1b66d6cd0b044fc3d5e",
+        "1ecc1ea6956e0ec1b2d3bc334302caca72cc57df89b79896c7c0a6af0ee76ab1",
+        "7338c1685c2fce12105679837f557e7072b5e02d59d91cfe2d363719197b86b8",
+        "7bb58eaa02c41141a8ec091e3f652a7fd94f3042777c5d5268306e2272560848"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 129,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "通过听外语故事学习外语，认为多听有帮助。",
+      "refs": [
+        "H03.B05.L0650.SENSE",
+        "H03.B06.L0892.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分个人学习方式和对效果的判断，不将自述视为实测成效。",
+      "segment_ids": [
+        103,
+        110
+      ],
+      "candidate_interval_seconds": [
+        427.56,
+        479.68
+      ],
+      "segment_text_sha256": [
+        "abe9568738f41233a46b3aa445345c0c0488ed7610246942ba3565a562b8ee44",
+        "1d22311d7f14b0c48f07f85a97cb750b06e34cea5203d2675d5f849a05492221",
+        "3a20fd4377250af513ff5a7491ab293ee499da74ce269620461be852b6a09349",
+        "753df7b14a4c4f560240f41dbf6968bfba147f36e5516c7195f9772eb6d33a97",
+        "46232a5c3e71654ec03c048591b8deea18114320c354ae6486909e949423b1ce",
+        "ff1006d78684cb2d2d4396d3d707a27b911027a36c976e1d32edacf09e30a3c9",
+        "3a20fd4377250af513ff5a7491ab293ee499da74ce269620461be852b6a09349",
+        "753df7b14a4c4f560240f41dbf6968bfba147f36e5516c7195f9772eb6d33a97"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 129,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "老师推荐的书已被其他班级留学生借走。",
+      "refs": [
+        "H03.B05.L0519.SENSE",
+        "H03.B06.L0760.SENSE",
+        "H03.B05.L0508.SENSE",
+        "H03.B06.L0863.SENSE",
+        "H04.CORE.G32"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "明确被动关系与借阅者，不能推断书的具体物理位置或永久所有权。",
+      "segment_ids": [
+        111,
+        118
+      ],
+      "candidate_interval_seconds": [
+        479.68,
+        541.12
+      ],
+      "segment_text_sha256": [
+        "a982304bda6179255ebadd9c883e09d98073d008070a5feba68546ba35859b25",
+        "baa6dffb1e24cd8d82d90fb581bbbdfd923ff9cab2e744182f35698b001eb542",
+        "12818f67ccb89db3a565882cc67c7eda2895a4e7d050802769bf93e9c2954302",
+        "2a5e287dc94d6f120ce7d9ae88efa49664d1a1c8f1a05b5fb99af543974e4f3a",
+        "7a57d649b37e7e4f3a7030f4537ad831f44665739091d6e8894f298cb4b82f36",
+        "e1f62f2ab8f45eb8329c906b0c5a31db20aa505d4e5c6c87ebe499b4792278dd",
+        "12818f67ccb89db3a565882cc67c7eda2895a4e7d050802769bf93e9c2954302",
+        "2a5e287dc94d6f120ce7d9ae88efa49664d1a1c8f1a05b5fb99af543974e4f3a"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 129,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "材料描述年轻人偏好网上学习，可自行安排时间。",
+      "refs": [
+        "H03.B21AC.V01673.SENSE",
+        "H03.B05.L0595.SENSE",
+        "H03.B05.L0569.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；教材群体描述不推广为所有年轻人的真实偏好。",
+      "segment_ids": [
+        119,
+        131
+      ],
+      "candidate_interval_seconds": [
+        541.12,
+        636.21
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "44697868439687a4a553c2503e99809d01fb4f274cb46a3eaa450da0d967d270",
+        "c269ffa26c9dab7b3af20cc783eb898afeeacc8a4c6d4139c78f7c9151799d4f",
+        "f79d816746cd66b3c57dd20c2170d95c17b14004108740d3eeed7bc628ea313a",
+        "a9e98d5fccd9219e9303f9d7350cf1bd32cc71a9aea457d856ec94cc33bf4f96",
+        "db09d0ddbcdac9120b62749bb3963711a91c85de01c4acf5f4c047f587c27090",
+        "ed49ed1a0016e6b9d3505deacf7d2c27c780c650d7355b1b2bc57feaacf1f9a5",
+        "20509fb56904d016a00b472a2207607b99de544b3181551273b9eac13f442221",
+        "ec07ba3427a870146dbefeb59fc3d2a5e5101033bb412261ebe24152c90e1ac2",
+        "14e72944aa0d67b43adfdebb7c7d5bb55599c382aec10c56396a408a7b1dd2c5",
+        "481253fb02478e0dd412e06e5df585a0ade5995d7662614acc622a8b04779222",
+        "224e6ba5af6ace4bbd333a00a92e421184f4e3058c570b930024bff2dc572f7d",
+        "99a1b84b98650fd4581b7156cd830ef74402cc54b6b834b677c269a41e731915"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 129,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "材料中的学习者认为这种学习方式方便且有趣。",
+      "refs": [
+        "H04.CORE.G30"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料，区分便利性、趣味性与实际学习效果。末次复播问句缺失但首次有问句。",
+      "segment_ids": [
+        119,
+        131
+      ],
+      "candidate_interval_seconds": [
+        541.12,
+        636.21
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "44697868439687a4a553c2503e99809d01fb4f274cb46a3eaa450da0d967d270",
+        "c269ffa26c9dab7b3af20cc783eb898afeeacc8a4c6d4139c78f7c9151799d4f",
+        "f79d816746cd66b3c57dd20c2170d95c17b14004108740d3eeed7bc628ea313a",
+        "a9e98d5fccd9219e9303f9d7350cf1bd32cc71a9aea457d856ec94cc33bf4f96",
+        "db09d0ddbcdac9120b62749bb3963711a91c85de01c4acf5f4c047f587c27090",
+        "ed49ed1a0016e6b9d3505deacf7d2c27c780c650d7355b1b2bc57feaacf1f9a5",
+        "20509fb56904d016a00b472a2207607b99de544b3181551273b9eac13f442221",
+        "ec07ba3427a870146dbefeb59fc3d2a5e5101033bb412261ebe24152c90e1ac2",
+        "14e72944aa0d67b43adfdebb7c7d5bb55599c382aec10c56396a408a7b1dd2c5",
+        "481253fb02478e0dd412e06e5df585a0ade5995d7662614acc622a8b04779222",
+        "224e6ba5af6ace4bbd333a00a92e421184f4e3058c570b930024bff2dc572f7d",
+        "99a1b84b98650fd4581b7156cd830ef74402cc54b6b834b677c269a41e731915"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 132,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 10,
+    "semantic_hold": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison. Q4/Q5/Q6 speaker attribution pending independent listening; single explicit candidate action in each. Q9/Q10 share source; last replay question incomplete. No raw transcript publication, exact boundaries or canonical graph increment."
+}
