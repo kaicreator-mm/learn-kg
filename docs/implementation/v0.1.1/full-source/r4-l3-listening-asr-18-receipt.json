@@ -1,0 +1,434 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-18",
+  "status": "SOURCE_CANDIDATE_CROSSCHECK_PASS_PARENT_RECHECK_PENDING",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "26025433d527d6f22edd6d883e82b3d8d4e55022e28e0b000474c52a6f52dbae",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "fe3b45ece3e96f199d8cef928868cede0dd7c14e6718fd47ddd359c926b08327",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 672.026125,
+    "duration_after_vad": 444.682125,
+    "elapsed": 93.478,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 164,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "照片拍摄时人物出生仅一个月。",
+      "refs": [
+        "H03.B05.L0563.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "照片时间与当前年龄分开，复播支持出生时长。",
+      "segment_ids": [
+        20,
+        28
+      ],
+      "candidate_interval_seconds": [
+        80.14,
+        100.2
+      ],
+      "segment_text_sha256": [
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "02a87eed428a445d174fbd2596ec6093298f25620c0e6de5c04e64b66fb1ceda",
+        "74570c72706a38b1dcaef58d6236a48457feee467acf65acae3604fa64c02a89",
+        "192c56a07d4f7dcd66e23bac7af8697a4f65bceaf003aa4bdebcda861efd3cd0",
+        "90cb30ab1d514a2cec3ace56c049346cf90a6236aa1f4c188f8632c21e5a5938",
+        "02a87eed428a445d174fbd2596ec6093298f25620c0e6de5c04e64b66fb1ceda",
+        "74570c72706a38b1dcaef58d6236a48457feee467acf65acae3604fa64c02a89",
+        "192c56a07d4f7dcd66e23bac7af8697a4f65bceaf003aa4bdebcda861efd3cd0",
+        "90cb30ab1d514a2cec3ace56c049346cf90a6236aa1f4c188f8632c21e5a5938"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 2,
+      "source_page": 164,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "一家人春节一起包饺子、吃饭聊天。",
+      "refs": [
+        "H03.B06.L0965.SENSE",
+        "H03.B05.L0659.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "饺子词形有同音误识别，结合图片及两遍动作语境形成候选；不泛化节日习俗。",
+      "segment_ids": [
+        29,
+        32
+      ],
+      "candidate_interval_seconds": [
+        100.2,
+        131.91
+      ],
+      "segment_text_sha256": [
+        "e18a6b3b181100515ed4de93163490e45b6b76da758f61d94ed978484f963383",
+        "411431d9e02e7b02efc26496b2685ed0f83a3d0174b0359062a71b717d614097",
+        "49b484494bde81011f3a75dc9534d196a6fde80679831bb582b3ea14d6a4afb7",
+        "411431d9e02e7b02efc26496b2685ed0f83a3d0174b0359062a71b717d614097"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 3,
+      "source_page": 164,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "一方口渴准备买矿泉水，另一方先走并约定等待地点。",
+      "refs": [
+        "H03.B06.L0742.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "关键词存在同音误字，图片和两遍购买语境支持候选；购买计划不是已完成。末段含下一部分题头。",
+      "segment_ids": [
+        33,
+        36
+      ],
+      "candidate_interval_seconds": [
+        131.91,
+        174.53
+      ],
+      "segment_text_sha256": [
+        "45ba9977b2b11dc70197598703083d4aee2fc4020f79233cb59a613fc64adeef",
+        "f4653308ef3d4dfed3aa87894d68e38580f5fa8364f015812712ef255c2c94a4",
+        "3070668c406f38af93289931f145c50394eb96507b7e2eb50b0a72a13e64c988",
+        "72ff917cefe4ff2a97f4bc84ec93dac71281a956f2ee11040f6388bd13403398"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 4,
+      "source_page": 165,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "说话者认为自己知道得多是因为阅读较多，有时间就看书。",
+      "refs": [
+        "H03.B06.L0979.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "唯一明确原因支持候选；女方归属待独立听音，不将阅读自述视为能力实测。",
+      "segment_ids": [
+        38,
+        46
+      ],
+      "candidate_interval_seconds": [
+        190.82,
+        264.82
+      ],
+      "segment_text_sha256": [
+        "e6ed81f61135fdc727dceca8dd680c883273877f90695ab64b6c87599254e459",
+        "b1645f5274b3dbea7ba88ca7b1eb8164ccabcc6246018841d162fa44f2896d80",
+        "eec097f6442be88dc60dc40f7976f31c86b035b2b8b53cd8c3f80d97e7626ad9",
+        "20a0976eae67fd184d0fe826f1ce8d60ae4b1c3bea7423f108b3c58761a1590f",
+        "198bf01c4e907036c955280747cd52ab7273dfb30f59a992cb15bb94eefd2f1c",
+        "b1645f5274b3dbea7ba88ca7b1eb8164ccabcc6246018841d162fa44f2896d80",
+        "eec097f6442be88dc60dc40f7976f31c86b035b2b8b53cd8c3f80d97e7626ad9",
+        "20a0976eae67fd184d0fe826f1ce8d60ae4b1c3bea7423f108b3c58761a1590f",
+        "ec09fb09a33fad454ba2f2c85ba802432c027691e1d09ff09d4d9f6c1ed15a07"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 5,
+      "source_page": 165,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "询问到国家图书馆还需多久，对方估计约二三十分钟并将在快到时提醒。",
+      "refs": [
+        "H03.B05.L0573.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "出租车为选项比较得到的场景推断，不是音频明说；保留近似时间和推断性质。",
+      "segment_ids": [
+        47,
+        58
+      ],
+      "candidate_interval_seconds": [
+        264.82,
+        312.82
+      ],
+      "segment_text_sha256": [
+        "c9b87f516a38ea36a0ca35f5137d4676a0705b6af36302cac4b68927a1e42c60",
+        "5abec7cc7a44916516ac065a79365ad976fc7b3f87538cd3e04de7cfcc85af6d",
+        "dd65b736a571b3d6fe14d75ed7c01274cbe0b5a602687f7aac1484d9c66e57ae",
+        "7d7df817404aea6e82814783b26c77f7902916f99d264b989aaa838ce0dee139",
+        "876978951bcb925f8d473b603c2872f3d1568d28d561925d2d2e7402814273c3",
+        "94df40021ee8f4203ba8f68ab7fa3de086f53a26f98e71a8240a1e3406974387",
+        "1903f0c0ed27d614eeeb69b45a544ded85e5fce50c2c5eb4549a6f42ac237676",
+        "5abec7cc7a44916516ac065a79365ad976fc7b3f87538cd3e04de7cfcc85af6d",
+        "dd65b736a571b3d6fe14d75ed7c01274cbe0b5a602687f7aac1484d9c66e57ae",
+        "7d7df817404aea6e82814783b26c77f7902916f99d264b989aaa838ce0dee139",
+        "876978951bcb925f8d473b603c2872f3d1568d28d561925d2d2e7402814273c3",
+        "db0f7ca202ce0f43891f846772d5fbcdd53fb01aa3f736cb24bedb56fe522cc1"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 6,
+      "source_page": 165,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "一方计划下周六爬山，另一方指出其昨天才开始跑步。",
+      "refs": [
+        "H03.R4TB.L3C18.QI.START.SENSE",
+        "H03.B05.L0641.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "起始时间与习惯频率区分，不能推断昨天去爬山；角色待独立听音。",
+      "segment_ids": [
+        59,
+        68
+      ],
+      "candidate_interval_seconds": [
+        314.06,
+        359.79
+      ],
+      "segment_text_sha256": [
+        "3214711727f6c9429fa63be484cdf1874fd054f97758dadefbb14ce262676b36",
+        "26daa14aa90aeb2a9123612e021a13a59fb2c4260b10692455e40db83acf35ad",
+        "e46e044851d2268f69a968051c172f3edd315027eb36ea25eb4d9d1b6cccf224",
+        "ff8751f86d30140cc7bd7f8a5efee3897d7d5ff9a02584b2c0cb46f2955b1296",
+        "da18e03c48ebb6a4ab33eff27ddddebc8aedfbb1406a3965e2faa1cd87b541b7",
+        "3214711727f6c9429fa63be484cdf1874fd054f97758dadefbb14ce262676b36",
+        "26daa14aa90aeb2a9123612e021a13a59fb2c4260b10692455e40db83acf35ad",
+        "e46e044851d2268f69a968051c172f3edd315027eb36ea25eb4d9d1b6cccf224",
+        "ff8751f86d30140cc7bd7f8a5efee3897d7d5ff9a02584b2c0cb46f2955b1296",
+        "da18e03c48ebb6a4ab33eff27ddddebc8aedfbb1406a3965e2faa1cd87b541b7"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 7,
+      "source_page": 165,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "劝父亲停止看电视早点睡，为次日爬山做准备。",
+      "refs": [
+        "H03.B06.L0841.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "当前行动与次日计划分开；题头有同音误字，复播证据一致。",
+      "segment_ids": [
+        76,
+        81
+      ],
+      "candidate_interval_seconds": [
+        409.88,
+        471.58
+      ],
+      "segment_text_sha256": [
+        "e543bf7d0835e6b4cff404be87bdd10f78f73ec366c9423e070419925f0156e8",
+        "51382b3a70fad90bac708965d2dc4287b7da23d8d0de141c1e850463aa30c6e3",
+        "58334e87966603776eefa21df270e9fd2857912efa66078c19c885f48a9e078f",
+        "2554dffb7be7ea8efc1687788e61a13dd99458312361c7668a43d23a2eec8c6a",
+        "51382b3a70fad90bac708965d2dc4287b7da23d8d0de141c1e850463aa30c6e3",
+        "58334e87966603776eefa21df270e9fd2857912efa66078c19c885f48a9e078f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 8,
+      "source_page": 165,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "说话者准备介绍自己爱人的弟弟给小月认识。",
+      "refs": [
+        "H03.B06.L0702.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "亲属关系与拟介绍对象分离，不把银行工作推成银行经理或已建立恋爱关系。",
+      "segment_ids": [
+        82,
+        93
+      ],
+      "candidate_interval_seconds": [
+        471.58,
+        508.1
+      ],
+      "segment_text_sha256": [
+        "829e72b3e3241265702b8d73de9448fcef30a42d75f10b50096dd81b0f3a4d11",
+        "05ce41f7f84a6fa462850f8fbff683c1947cdf4e4717b64f4015d6d31e576d80",
+        "8fd5f99517c04a7563a64ea4abc563aeb08a41ec9eb95e1483ae8d226c252fb6",
+        "42aa36651ba93e88dc5208185b3ac523b886d026a26bdecf4c396744c1ffec57",
+        "59da2cef61856ef44e4e6ad1fd6a48c3aaa295de5d7c2ec3d6e5935bfd6288b0",
+        "906c9fd49c8457ab34910757ab74485af0a744761201ee1bdabe76927e65cf97",
+        "829e72b3e3241265702b8d73de9448fcef30a42d75f10b50096dd81b0f3a4d11",
+        "05ce41f7f84a6fa462850f8fbff683c1947cdf4e4717b64f4015d6d31e576d80",
+        "8fd5f99517c04a7563a64ea4abc563aeb08a41ec9eb95e1483ae8d226c252fb6",
+        "42aa36651ba93e88dc5208185b3ac523b886d026a26bdecf4c396744c1ffec57",
+        "59da2cef61856ef44e4e6ad1fd6a48c3aaa295de5d7c2ec3d6e5935bfd6288b0",
+        "0ce573a8d2f0969c208a7c82b02f3e6a7864c1d7d535a93a15bf25f44d12d530"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 9,
+      "source_page": 165,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "材料描述过去春节时家人通常在家吃饭。",
+      "refs": [
+        "H03.B06.L0711.SENSE",
+        "H03.B05.L0659.SENSE",
+        "H03.B07.L0660.61.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；过去的情境描述不作普遍社会事实。",
+      "segment_ids": [
+        94,
+        123
+      ],
+      "candidate_interval_seconds": [
+        508.1,
+        670.9
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "1529ced41cff1dfd2a2eb1b34c0067497b97e70687e280b56a0652ecdcfa34e8",
+        "dee166eb64fe606bec3ac803c00450a7900f9596990d02b4117243f62b13c0e4",
+        "8d2d723ffa19292ee7a1e66fab0f823da9bc4f2dd91ad66bc488a9565391a0e0",
+        "b90bed5e222af90b76776405f7dd3fe7da6fa2c2fac4900d66f0c9f96836fc47",
+        "f2b3fa58d99f75253a5d9d51eb1666b1281891943b13a28129a6a1f9e1743986",
+        "1499e1ee9ff470de877fe3770da24fbabc7c132c5342eae827547c0111bb31de",
+        "7bcb3bea19bcf1d58b73d49b143d6e6bdc86e283a4cde10440ef43b66a6ef8b0",
+        "169ba59f63f6aa58d60fb639a6d9e5dfc8045e35f0daaec91a82788d6175830d",
+        "a6092197a7c80b9ab695e7a13eec57fc75292656807907cecc85e3db2c1d5815",
+        "e60b84880106178e74e0a4a78ca58a731e8c3faf7162321b60b0a14addbf9970",
+        "9b05dfce4d705660e778cc28a57c0bd8600393aa4ed13fc077334f9f0cdf67e1",
+        "d398933bbab7d142f5656863d0473296c0ce7e4f16a99ebfbefc8e7001e0a5e7",
+        "58c892a06dc5bfe511d140c86e0b5cd34ac6e1c4bda04a5d130adf75ed4a0a0c",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "3948ee3c1f8b4fe3bbc1b8336735584d91b7d9665d0f819bb3380c2172e148eb",
+        "6ace1d8c5cfe3f3f16f72071bb4c50f10d8b9765eba379c5abbaa2a1219c21f7",
+        "830588c05de9e8308d7575345adaf5d5f105527c57dd09ab806a145c9419711c",
+        "27dd8bd359ac9f85447648d5239d540cfc0d63be3f66c6e9540d45ed05b9affe",
+        "6097265e90d6dad01ff943c2fe50bc2238b69347e4dab6e18b074ba84f6fe7c0",
+        "8fffe852ad82c5263168a5296783094e04cb421a8c0c37300e00aaacaa0c6c25",
+        "0bd5c346f8fc35fe50d176750160e1909806166a4e180d7acd27a7bb8f5822f0",
+        "e911e454d91960e7fc5ce97bb0dbb44994a8b699b520461f484e2e791bcaf143",
+        "9b05dfce4d705660e778cc28a57c0bd8600393aa4ed13fc077334f9f0cdf67e1",
+        "d398933bbab7d142f5656863d0473296c0ce7e4f16a99ebfbefc8e7001e0a5e7",
+        "58c892a06dc5bfe511d140c86e0b5cd34ac6e1c4bda04a5d130adf75ed4a0a0c",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "3948ee3c1f8b4fe3bbc1b8336735584d91b7d9665d0f819bb3380c2172e148eb",
+        "6ace1d8c5cfe3f3f16f72071bb4c50f10d8b9765eba379c5abbaa2a1219c21f7",
+        "ba6cb85d142100c5597d790eea983b8d7ea41d430b6114c2d55fec9ff881524d"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    },
+    {
+      "q": 10,
+      "source_page": 165,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "材料描述现在不少人更愿意去饭馆吃饭，并有其他假期活动选择。",
+      "refs": [
+        "H03.B05.L0659.SENSE",
+        "H03.B06.L0711.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；偏好与备选行动分离，不把不少人推广为全体。",
+      "segment_ids": [
+        94,
+        123
+      ],
+      "candidate_interval_seconds": [
+        508.1,
+        670.9
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "1529ced41cff1dfd2a2eb1b34c0067497b97e70687e280b56a0652ecdcfa34e8",
+        "dee166eb64fe606bec3ac803c00450a7900f9596990d02b4117243f62b13c0e4",
+        "8d2d723ffa19292ee7a1e66fab0f823da9bc4f2dd91ad66bc488a9565391a0e0",
+        "b90bed5e222af90b76776405f7dd3fe7da6fa2c2fac4900d66f0c9f96836fc47",
+        "f2b3fa58d99f75253a5d9d51eb1666b1281891943b13a28129a6a1f9e1743986",
+        "1499e1ee9ff470de877fe3770da24fbabc7c132c5342eae827547c0111bb31de",
+        "7bcb3bea19bcf1d58b73d49b143d6e6bdc86e283a4cde10440ef43b66a6ef8b0",
+        "169ba59f63f6aa58d60fb639a6d9e5dfc8045e35f0daaec91a82788d6175830d",
+        "a6092197a7c80b9ab695e7a13eec57fc75292656807907cecc85e3db2c1d5815",
+        "e60b84880106178e74e0a4a78ca58a731e8c3faf7162321b60b0a14addbf9970",
+        "9b05dfce4d705660e778cc28a57c0bd8600393aa4ed13fc077334f9f0cdf67e1",
+        "d398933bbab7d142f5656863d0473296c0ce7e4f16a99ebfbefc8e7001e0a5e7",
+        "58c892a06dc5bfe511d140c86e0b5cd34ac6e1c4bda04a5d130adf75ed4a0a0c",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "3948ee3c1f8b4fe3bbc1b8336735584d91b7d9665d0f819bb3380c2172e148eb",
+        "6ace1d8c5cfe3f3f16f72071bb4c50f10d8b9765eba379c5abbaa2a1219c21f7",
+        "830588c05de9e8308d7575345adaf5d5f105527c57dd09ab806a145c9419711c",
+        "27dd8bd359ac9f85447648d5239d540cfc0d63be3f66c6e9540d45ed05b9affe",
+        "6097265e90d6dad01ff943c2fe50bc2238b69347e4dab6e18b074ba84f6fe7c0",
+        "8fffe852ad82c5263168a5296783094e04cb421a8c0c37300e00aaacaa0c6c25",
+        "0bd5c346f8fc35fe50d176750160e1909806166a4e180d7acd27a7bb8f5822f0",
+        "e911e454d91960e7fc5ce97bb0dbb44994a8b699b520461f484e2e791bcaf143",
+        "9b05dfce4d705660e778cc28a57c0bd8600393aa4ed13fc077334f9f0cdf67e1",
+        "d398933bbab7d142f5656863d0473296c0ce7e4f16a99ebfbefc8e7001e0a5e7",
+        "58c892a06dc5bfe511d140c86e0b5cd34ac6e1c4bda04a5d130adf75ed4a0a0c",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "3948ee3c1f8b4fe3bbc1b8336735584d91b7d9665d0f819bb3380c2172e148eb",
+        "6ace1d8c5cfe3f3f16f72071bb4c50f10d8b9765eba379c5abbaa2a1219c21f7",
+        "ba6cb85d142100c5597d790eea983b8d7ea41d430b6114c2d55fec9ff881524d"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW",
+      "reference_status": "CHAPTER_SOURCE_MAPPING_VERIFIED_PARENT_GRAPH_RECHECK_PENDING"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 124,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 10,
+    "semantic_hold": 0,
+    "parent_graph_rechecked_questions": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "parent_manifest_expected_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+  "parent_manifest_rechecked": false,
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not independent semantic acceptance. Q5 is an option-constrained inference, not explicit vehicle identification. Q4/Q6 speaker attribution pending. Q9/Q10 share material. Chapter source mapping checked; exact parent graph reconstruction pending. No exact boundaries or canonical graph increment."
+}
