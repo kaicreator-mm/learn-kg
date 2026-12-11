@@ -1,0 +1,413 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-05",
+  "status": "CANDIDATE_CROSSCHECK_PASS_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "ae838ebae00e78e2d4fa97cd15ed767239039b160b56dd3f4bbb670446cdc381",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "aa3eb2d952429896d8113bb571f52210a4f5efe54a8bb2b44eea0cb72d2c7d34",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 656.0914375,
+    "duration_after_vad": 429.8994375,
+    "elapsed": 109.702,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 45,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "相机损坏导致无法拍照，说话者为此难过。",
+      "refs": [
+        "H03.B06.L0777.SENSE",
+        "H03.B06.L0791.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "设备故障与情绪原因分开，不把不能拍照推广为能力缺失。",
+      "segment_ids": [
+        17,
+        21
+      ],
+      "candidate_interval_seconds": [
+        79.65,
+        98.43
+      ],
+      "segment_text_sha256": [
+        "51a75f4634dfa8598a0a1436da0b7764830edd1f3a97661222387da2fe2b38d1",
+        "9b43151fb24b3da877424927d57ccdbfc7f6653a7a6952a07fb60c963ae8409a",
+        "d727d580f47e87c2cd3495b4a9e15644222858fdb7ab47ac9b589a9f4f2687eb",
+        "9b43151fb24b3da877424927d57ccdbfc7f6653a7a6952a07fb60c963ae8409a",
+        "d727d580f47e87c2cd3495b4a9e15644222858fdb7ab47ac9b589a9f4f2687eb"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 45,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "天气转晴，久未见太阳，两人建议出门走走。",
+      "refs": [
+        "H03.B06.L0983.SENSE",
+        "H03.B06.L0849.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "题号未单独识别，按复播和相邻题顺序定位；建议不等于实际外出。",
+      "segment_ids": [
+        22,
+        25
+      ],
+      "candidate_interval_seconds": [
+        98.43,
+        124.52
+      ],
+      "segment_text_sha256": [
+        "05b3200740fd0a3fca4a0ad0a4e91d6b1a86bcd99438574431e201e072d55569",
+        "b6e2563d897129441ab1b4a172e6e271109c769622cbacfa2b09c9c889043414",
+        "99b51a18534bbb42608350134baef9ceea061bce105e4a908a4c811f60b3367f",
+        "b6e2563d897129441ab1b4a172e6e271109c769622cbacfa2b09c9c889043414"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 45,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "天气变冷，准备买鞋并进入前方鞋店看看。",
+      "refs": [
+        "H03.B06.L0901.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "复播出现鞋店同音误字，但首次识别与情景一致。",
+      "segment_ids": [
+        26,
+        29
+      ],
+      "candidate_interval_seconds": [
+        124.52,
+        151.3
+      ],
+      "segment_text_sha256": [
+        "42504803e3cb6e5383895a2c7faaba186ee02f00de986919e5f633fd403e5fb1",
+        "10619213f67ce40ef3d48d713ca499dba432d847d9d4dd38b44817f721bb1038",
+        "aafacbf1bd0e952a27d6f222cb17f510d05b4875a5b5fc028d2c0a71c3eb039f",
+        "69659bff6c7d5cc7d3bdd2aebe26eac935f0b517b97bcd2565b9824981fbd793"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 46,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "等待即将到达的小李，通过身高辨认来人。",
+      "refs": [],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "比较身高是辨认手段，等待人才是交际活动；不凭身高认定身份。",
+      "segment_ids": [
+        40,
+        52
+      ],
+      "candidate_interval_seconds": [
+        199.83,
+        254.14
+      ],
+      "segment_text_sha256": [
+        "8fc5439a5273a3e401f63d5e72c348d50a786ab5d408739dbea49e7b988b0788",
+        "3ce9aeb8c8f3f1d824d325c0f5db70dd74a06b07c5399cc9b9a7ce31237c581d",
+        "526f43858e3a26169dbb295370defb06d1ef61f4a477f70fa7e081ad28f0ddc1",
+        "2a66595d81d22834e62eec1a080c83487851875255933983f5c9157f33cc9895",
+        "c95c1bc96c25591822d70986ea704e2f58ddce79b649d04651b5ddbed49a94bc",
+        "9b43efad8e41759577c55a204e3b25ec2843ae2e5bbbc762a989e222f5877e23",
+        "ac4559a05977276206e5a14c19337ddfce37ddac79af08367a11d6602b68f1d1",
+        "b49a8625a0ae2f2d0b4a99b41425d1d1ed6b6d84d0887cec67ff57de2f55c437",
+        "526f43858e3a26169dbb295370defb06d1ef61f4a477f70fa7e081ad28f0ddc1",
+        "2a66595d81d22834e62eec1a080c83487851875255933983f5c9157f33cc9895",
+        "c95c1bc96c25591822d70986ea704e2f58ddce79b649d04651b5ddbed49a94bc",
+        "9b43efad8e41759577c55a204e3b25ec2843ae2e5bbbc762a989e222f5877e23",
+        "ac4559a05977276206e5a14c19337ddfce37ddac79af08367a11d6602b68f1d1"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 46,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "工作耽误时间，电影已结束，提出一起吃饭。",
+      "refs": [
+        "H03.B06.L0712.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "区分此前工作、已错过的活动与接下来的安排。",
+      "segment_ids": [
+        53,
+        60
+      ],
+      "candidate_interval_seconds": [
+        254.14,
+        300.78
+      ],
+      "segment_text_sha256": [
+        "aa21fa82efc46ee72341d9411b8389bf938c91059e757b44ec1c6f56c40db798",
+        "8cbd706dd0b2d5ecc5bc0a7483c2e8e4e1a57344d2f6abad8f9a7e5a60e12fac",
+        "8d02ad3990913449bc14eb23f5242161c4d13cf27b87abdef2288e195cecaaad",
+        "3d76fa800f699ab71fce3337becf15e2fda5d288a25ddbd8f753cd11112b1b7c",
+        "aa21fa82efc46ee72341d9411b8389bf938c91059e757b44ec1c6f56c40db798",
+        "8cbd706dd0b2d5ecc5bc0a7483c2e8e4e1a57344d2f6abad8f9a7e5a60e12fac",
+        "8d02ad3990913449bc14eb23f5242161c4d13cf27b87abdef2288e195cecaaad",
+        "d6e635d26b56e2bc75eefcafed2e8b725b696afea48963c52d63009c0874b9e8"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 6,
+      "source_page": 46,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "照片由女子的男朋友使用她的相机拍摄，因摄影水平高而邀请他为大家拍照。",
+      "refs": [
+        "H03.B06.L0973.SENSE",
+        "H03.B06.L0846.SENSE",
+        "H04.B21O.P392R15"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "相机所有者和拍摄者不是同一角色；复播代词转录不一致，不以代词字形单独判断性别。",
+      "segment_ids": [
+        61,
+        81
+      ],
+      "candidate_interval_seconds": [
+        300.78,
+        373.8
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "150481201b3c7fafd93453d92f4e488a034ce8e5d60a468105ec49001510c728",
+        "01c8f4be2e408c1d46ca286b1cfdd4bce4426ffe768d9906aad89601ede43ad0",
+        "39bd753ec7fbdf8fa480e177056e70972304d84196392394d1e76e1b5933fca2",
+        "cb40243a74bf7fc6c8bceab7fa687cc4e286e4ec3839c8b00bf3b558fcb08754",
+        "1c4f49d09446be1f29328fc1a1a8a37ead9cd3fe91bcbe441e3a2da1ff110492",
+        "dbca30be129822e5c8c9a262b4b9c2256d5ed7180e698fd9b780635fde2d787a",
+        "d6df486dd23af332e4017d581eda36f37e0bbf382e81485fbd3b48a9b58d0b49",
+        "2ce2464352653aad662d924192f631a1f9e6107c46098a07d7beaceca2425339",
+        "dd2322bf33ddb255175f4964eaa34ba660cb8df24e7c81b83506924dbfec4d0e",
+        "ca1e6911a0f3fa3e3c4f655f4a978fd944a3c01d73c68121621390aa2af62adc",
+        "0663a97a92f662f90dc08f752ff31288aba1c2921e01c8d147d98a5c6ab918bf",
+        "6b4a098b7a2092173b15c79c171a86c95666f8872819c1fd4721c7a43b2e76c2",
+        "5ca1699e4836bd2d51e98b39560f4be358cc2c5c9a375fe84d377a6b635004c5",
+        "84fdf5b011d8e46f31cab1255bac4eea5dafb3120639b290ca8e82e28a29586b",
+        "55fede392a7d98fdf60e78594863ae5b8a4103a927d4c5ed0d750876d5580010",
+        "403f0e3844c87882f4db97d9e38cdd80b867ecb077c611454494353312e3b7a8",
+        "d36565a87a43db27fffedb1984af897a016be44f899b3b717e8cfda72587bfbf",
+        "2ce2464352653aad662d924192f631a1f9e6107c46098a07d7beaceca2425339",
+        "53a03e1cefdb57118b6fd7393652d9dc0ba7e6b7764f3f5dffbb45e649bb24fd",
+        "ca1e6911a0f3fa3e3c4f655f4a978fd944a3c01d73c68121621390aa2af62adc"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 46,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "电脑故障导致说话者目前无法查看邮件。",
+      "refs": [
+        "H03.B06.L0837.SENSE",
+        "H03.B06.L0942.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "无法查看不证明邮件未收到，也不证明公司没有发邮件。",
+      "segment_ids": [
+        92,
+        97
+      ],
+      "candidate_interval_seconds": [
+        424.65,
+        470.44
+      ],
+      "segment_text_sha256": [
+        "bd74850d1a8029bb815632ecd09d8f0d4ecd018d067dbb65a2b2f9a464309f41",
+        "e36f1ff2e394be1f1d1a4c46dae63d100978e1b46a123e2b72cf959d688854c5",
+        "dee03e7e4cfbf0a7a82aad48a2476764c7dd3f5f604bb2680733a56bec14d0f1",
+        "e36f1ff2e394be1f1d1a4c46dae63d100978e1b46a123e2b72cf959d688854c5",
+        "060ee5dc4cec15be010fd79ac55fc552fdc9460a9de74f4a71fd7c16ee853b8f",
+        "a9963aa6c487dc8924c0b0e6da2bd1e06fb83cb0b49966e7bd399e41899514de"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 46,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "建议爬山时带上大衣，晚上早点回家。",
+      "refs": [
+        "H03.B06.L0789.SENSE",
+        "H03.B06.L0823.SENSE",
+        "H03.B05.L0577.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "天气描述有同音误字，但两次复播均有爬山关键动作；计划与实际行为分开。",
+      "segment_ids": [
+        98,
+        104
+      ],
+      "candidate_interval_seconds": [
+        470.44,
+        512.42
+      ],
+      "segment_text_sha256": [
+        "edcddb714c5797c3d8c4d7dcc1def38efd2edd89c841efe7df54d4f2fbfd0320",
+        "852ad081c9eddf1b700b0fad16e6ccdc8a2f581e954a9e72669d522b8ae86040",
+        "7652b9fa30580006705d8722aa0c11c0e537ef975cc69411166791fff9e07856",
+        "edcddb714c5797c3d8c4d7dcc1def38efd2edd89c841efe7df54d4f2fbfd0320",
+        "3d010b69691d5a841fd29c7bcf26e90c3f6f512881ac331a3878c697bcb7697f",
+        "5e62b01ee2fbc5cd2001c4b7331dad7c973c5fa7eb657c80ad073dcb31764724",
+        "f70ab9af040a943dbe4534d9afc5f8c60c915692a4ee252a3c94a2e3d2ee0961"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 46,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "说话者对几张照片的构图、人物大小及拍摄时机不满意。",
+      "refs": [
+        "H03.B06.L0791.SENSE",
+        "H03.B06.L0778.SENSE",
+        "H04.B21P.P393R31"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料；具体照片评价不推出所有照片或摄影者能力。",
+      "segment_ids": [
+        105,
+        128
+      ],
+      "candidate_interval_seconds": [
+        512.42,
+        655.13
+      ],
+      "segment_text_sha256": [
+        "6cc4b2a4d7456a615d49f2355f919db976ba15a1988ef65c7f20fe3eb953b5b8",
+        "3a78ed22c2b205920962f76198e45a4339d40c5ba319139753451aaf92011aa4",
+        "c55d16058debf58802f057761e64dc63e9882d3529ac1dbaf963fb2a77bfde25",
+        "24f67a1ea4e66db660da68f6e50d46fc4c6201ed84db4cafb1580d09e5c5eeb8",
+        "a49800b5c12c51462295a1b18d975383b3e5c24a1229a3a72eab67fc90d98caa",
+        "e6a731b3f16803f9115ca3fef13e282ee5acdd4cc7bac91f933526a906b7eb97",
+        "73787741619a3488a4210ec3bbf3e93244d7aeabb80363d1da588a6bd85e68f6",
+        "2e01716bfe6e331252b3717af2488d2831c556d15bb3c678696cdf475efb05d9",
+        "2b7663466954e66d121395c4807f92504cd3868b7f486a9ce623d50c7c56b865",
+        "2e9136041c1eea1e25abe890082df7852151201f08e88278bc9828c598caa385",
+        "6d10255a630f2ed4e5088885ad8cc0f158bdfb2833a94da04aea16d105a29527",
+        "fa5cd2b7bfa715561c1f5b5063105c3e48a16845df9abfb22c4e9058bbfb9f2e",
+        "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+        "7fa5e020dfd0f14a784da01a4758a8f43d6b2a91d740c96cc7efe4d06506667d",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f",
+        "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "2002e3ad9e45863bd7cf924f2bfce009521913b6432bd73763e5f540f69f0dca",
+        "17a2833b7cacaef81b2e28cc95db9993a3fdff74eeca0b290a675054e125eb60",
+        "bc390c209f4319768659d0c224e03c02d027d40ecd27ad04290b92d817ef8d36",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "62ca8ca41050023b4f4ee32e354c95c7ef6d19540cf1252150b14aa8116b6858",
+        "1e4b0f719389ac9883a80382d3e8904af34f7ce722efa6ec74363d43378a3948",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "1bdebd04113ab441ab172de29030c076a2f74aa3df284c66a786da67daecf1a4"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 46,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "希望下次拍照前先通知本人，待其准备好再拍摄。",
+      "refs": [
+        "H03.B06.L0791.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "共享材料；通知、准备和拍摄具有顺序关系，第二次问句末尾误识别不影响首次清楚证据。",
+      "segment_ids": [
+        105,
+        128
+      ],
+      "candidate_interval_seconds": [
+        512.42,
+        655.13
+      ],
+      "segment_text_sha256": [
+        "6cc4b2a4d7456a615d49f2355f919db976ba15a1988ef65c7f20fe3eb953b5b8",
+        "3a78ed22c2b205920962f76198e45a4339d40c5ba319139753451aaf92011aa4",
+        "c55d16058debf58802f057761e64dc63e9882d3529ac1dbaf963fb2a77bfde25",
+        "24f67a1ea4e66db660da68f6e50d46fc4c6201ed84db4cafb1580d09e5c5eeb8",
+        "a49800b5c12c51462295a1b18d975383b3e5c24a1229a3a72eab67fc90d98caa",
+        "e6a731b3f16803f9115ca3fef13e282ee5acdd4cc7bac91f933526a906b7eb97",
+        "73787741619a3488a4210ec3bbf3e93244d7aeabb80363d1da588a6bd85e68f6",
+        "2e01716bfe6e331252b3717af2488d2831c556d15bb3c678696cdf475efb05d9",
+        "2b7663466954e66d121395c4807f92504cd3868b7f486a9ce623d50c7c56b865",
+        "2e9136041c1eea1e25abe890082df7852151201f08e88278bc9828c598caa385",
+        "6d10255a630f2ed4e5088885ad8cc0f158bdfb2833a94da04aea16d105a29527",
+        "fa5cd2b7bfa715561c1f5b5063105c3e48a16845df9abfb22c4e9058bbfb9f2e",
+        "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+        "7fa5e020dfd0f14a784da01a4758a8f43d6b2a91d740c96cc7efe4d06506667d",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f",
+        "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "2002e3ad9e45863bd7cf924f2bfce009521913b6432bd73763e5f540f69f0dca",
+        "17a2833b7cacaef81b2e28cc95db9993a3fdff74eeca0b290a675054e125eb60",
+        "bc390c209f4319768659d0c224e03c02d027d40ecd27ad04290b92d817ef8d36",
+        "4302da3d1fe8e554ea88cbb7bb1fd4d10f5f18d8bdc87330b60a54ce7fb4abc9",
+        "62ca8ca41050023b4f4ee32e354c95c7ef6d19540cf1252150b14aa8116b6858",
+        "1e4b0f719389ac9883a80382d3e8904af34f7ce722efa6ec74363d43378a3948",
+        "0fbe868d1df356ca9df7ebff346da3a56280e059a7ea81186ef885b140d254ee",
+        "1bdebd04113ab441ab172de29030c076a2f74aa3df284c66a786da67daecf1a4"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 129,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 10,
+    "candidate_associations": 10,
+    "semantic_hold": 0,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not blind evaluation. No additional recovery required. Q9/Q10 share material; evidence windows not exact question boundaries. No raw transcript published or canonical graph increment."
+}
