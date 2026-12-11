@@ -1,0 +1,454 @@
+{
+  "revision": "R4-L3-LISTENING-ASR-07",
+  "status": "CANDIDATE_CROSSCHECK_WITH_HOLD_NOT_SEMANTIC_ACCEPTANCE",
+  "source_index_commit": "5e2ae16c3ae5d5e76963d1b4a88bc322948ef002",
+  "batch_runner_commit": "4b1058fa87de5ea5bb7b56c0780d0a2e83dc31b2",
+  "candidate_sha256": "0620f3ce6b0a04c41890da746bafaf2ebfbcf510ed165c87a2727b90934b5e46",
+  "asr_receipt": {
+    "status": "ASR_CANDIDATE_NOT_VERIFIED",
+    "input_sha256": "ac4d253b9c6331d7f22cdc231284eeb1fe62da9e74e0474f0fc011578b448c1a",
+    "model_files": {
+      "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    "engine": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.32.0"
+    },
+    "config": {
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 2,
+      "language": "zh",
+      "beam_size": 3,
+      "temperature": 0,
+      "condition_on_previous_text": false,
+      "vad_filter": true,
+      "decode": "ffmpeg mono 16kHz f32le"
+    },
+    "duration": 667.115125,
+    "duration_after_vad": 444.763125,
+    "elapsed": 87.94,
+    "boundary": "Blind audio-only candidate. No answer key, workbook or prompt supplied. No claim of transcription accuracy."
+  },
+  "questions": [
+    {
+      "q": 1,
+      "source_page": 64,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "比较两条裙子的颜色、舒适度与价格，并建议按喜好选择。",
+      "refs": [
+        "H03.B06.L0812.SENSE",
+        "H03.B05.L0646.SENSE",
+        "H04.B02.G33",
+        "H04.B21P.P393R32"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "价格和舒适度是不同维度；同音误字及复播保留，不将购买建议当购买事实。",
+      "segment_ids": [
+        16,
+        22
+      ],
+      "candidate_interval_seconds": [
+        78.25,
+        119.88
+      ],
+      "segment_text_sha256": [
+        "f2737c69a43123598c8501ddf42bcd2fdf4cf73389749f4687d76707f82c3778",
+        "2109cfb3ecee28765f56e327071fb15b857db90a180cd52959c8019b73031c1f",
+        "b22d966ac4f882731304cf94a500ee6c610e5d63b218a77985f5153515d9cbdc",
+        "115d53279a0e2281402c405451c793c985af507b21393fce3aea04696516729d",
+        "1ed4fc5aca1727f352d29c8122b7b22b9aed802ada771274f4751861aab237ba",
+        "b43be0353a73ad1c7a688cde104ed848950ce3b4455ac1c16e3200894a8518cf",
+        "863a1948cd262bfb65b3db2190cf45862a30254db309f6c5e28e1db66a8e2b68"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 2,
+      "source_page": 64,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "讨论桌子的大小和高矮是否适合长高后的女儿。",
+      "refs": [
+        "H03.B05.L0575.SENSE",
+        "H03.B05.L0668.SENSE",
+        "H03.B05.L0502.SENSE",
+        "H03.B05.L0538.SENSE",
+        "H03.B05.L0611.SENSE",
+        "H04.CORE.G30"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "两人评价不同；题号未独立识别，按连续材料定位。",
+      "segment_ids": [
+        23,
+        28
+      ],
+      "candidate_interval_seconds": [
+        119.88,
+        148.46
+      ],
+      "segment_text_sha256": [
+        "473ccb9fbb29dc3cf4e0fd56f8cdb237aacb258e9a3ae4c7bf043117a319254e",
+        "f5a6c8e5254ae341fda9f5fc386a86fc336b2f88b667809f6464046e7bd658fe",
+        "f6eec19e45159a8d1f582a40f73672868f5438b591c328b437f09702883bdce8",
+        "e19999583485481f7f402c703d1cd6a2985ee05afd49b8a21a523adeba313def",
+        "8a5b0a96682cd5e062945708dbf91dba7945ef0432af3a4716524e79b35a6fc7",
+        "3751eb0a8f4e8cf88095be6545e09178529a0023e17acda79458ae24e3780301"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 3,
+      "source_page": 64,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "评价自行车比旧车好看，并建议试骑。",
+      "refs": [
+        "H03.B06.L0754.SENSE",
+        "H03.B06.L0991.SENSE",
+        "H03.B06.L0721.SENSE",
+        "H03.B06.L0833.SENSE",
+        "H03.B05.L0646.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "自行车和旧车存在同音误字；试骑建议并非已经试骑。",
+      "segment_ids": [
+        29,
+        37
+      ],
+      "candidate_interval_seconds": [
+        148.46,
+        174.98
+      ],
+      "segment_text_sha256": [
+        "a4c3313deb180960469d0e79a770b9deee47fdeed74fe0f74d0bf51006fcc4f0",
+        "8dc151a65b9dc86fb50df846862c09f1ecae6108d844d04cf1f2e2661ed4e2dd",
+        "e055b7b144b9e8c5afc98361753a7adf59858d381c261994bc68e55cda061c62",
+        "f867f34178594f891eb70a4260f62b1d9289cfa60394f9fee1cbbe4a8b4bf436",
+        "80dce2a200124b5bf8f40c79b181267cc0c7ff1a713eba801ae85f09d41b36b2",
+        "8dc151a65b9dc86fb50df846862c09f1ecae6108d844d04cf1f2e2661ed4e2dd",
+        "e055b7b144b9e8c5afc98361753a7adf59858d381c261994bc68e55cda061c62",
+        "f867f34178594f891eb70a4260f62b1d9289cfa60394f9fee1cbbe4a8b4bf436",
+        "80dce2a200124b5bf8f40c79b181267cc0c7ff1a713eba801ae85f09d41b36b2"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 4,
+      "source_page": 65,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "下午买的西瓜味甜、新鲜且价格低。",
+      "refs": [
+        "H03.B06.L0883.SENSE",
+        "H03.B06.L0855.SENSE",
+        "H03.B06.L0905.SENSE",
+        "H04.B21P.P393R32"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "甜极了存在同音误字，第二遍保留甜的关键字，结合新鲜及购买时间形成候选；不称完整转录正确。",
+      "segment_ids": [
+        54,
+        68
+      ],
+      "candidate_interval_seconds": [
+        237.42,
+        288.19
+      ],
+      "segment_text_sha256": [
+        "754a9d5828d502f19ae91df8f089811d9affe9e0a487b20528975700f7c90f75",
+        "52588bf71380367ee4995f4630f954873ae61c8911df250b49daf57805b387b1",
+        "58e071dac8f8dd2ec9b2e6d351a2fe8f7c10e3aafec3c2f6c078db787b3fd65f",
+        "6f489ecdd6c30f88b1e8d86e47ec375afd19216e3d256c0297bb224acff6a7da",
+        "313e73e1ccf7ee905d733eddee697e58084a0bcb34f3c7b74cd250bcd1e54121",
+        "7c330dd03a86fb64b6a561f0ae0b7389bd767f7722f360a49aa18fd46150d500",
+        "8c8b827e54b64693d964ea508569ac2e4e8e8b43dac7773eb7c31b3481ebae69",
+        "6e847f2174bae5a27d9c750aa66e85b8599b9f5646351da79d19b4d14176b3c4",
+        "050469394376fc01921d217322e43ef6690d2f3ea6543f2e0690024755ca72f6",
+        "a0d46b3771ee0cf649fa8cf4432a842957946d7d77dd6afb5de0bd37807c3141",
+        "116dcc25f0cee176811a3ec0b0a801581bde08de7a0beac1d32c433014fd3ad7",
+        "b571210dd41fd3900892a0bab2adeb09ff4b8b69ca0c0f68130dd7cf020d9231",
+        "3554af6a7a2dca8ca1c604f486782feee17dd215f044bcb301c4be15126c3d4c",
+        "73c373e2eb6c3ade4ecdc320c14926c327dd79872288f50f36a3e0ad026bc375",
+        "b03bd15ee2cde2223fbd6b42fe49c807bdbf7349560b58094e4e85c499c7eba0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 5,
+      "source_page": 65,
+      "source_key": "A",
+      "candidate_option": null,
+      "summary": "一人认为黄色短裤颜色与大小合适，另一人觉得穿着不舒服，更喜欢旧短裤。",
+      "refs": [
+        "H03.B05.L0681.SENSE",
+        "H03.B05.L0606.SENSE",
+        "H03.B05.L0668.SENSE",
+        "H03.B06.L0721.SENSE",
+        "H03.B05.L0646.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "HOLD：问题要求男方评价，音频识别未标记说话者，不能根据参考键确定角色。",
+      "segment_ids": [
+        69,
+        78
+      ],
+      "candidate_interval_seconds": [
+        288.19,
+        327.7
+      ],
+      "segment_text_sha256": [
+        "7bcb0858fa2928b90f9af94587a2bcd5a90907d616d9e3d218ba8150c6681acc",
+        "5bb9090f7204132722c737df0a054c16b9c5af46aab199f2635edc27e3752f09",
+        "089b6df52b62c939d38d5ffbcca58ff96d5ce120cdff3983ccd1e57de353636b",
+        "7d2cb125ca22e40b66a41d49f8f15c05fd0504d2734fbb6fa78881bbd1dab3b0",
+        "2a8a006d122917dd41e4e6c05e3354566ae0e7e4778f0cfe738ead9ee7602941",
+        "54cbfa0d4d36b6ff554a44fc996ad4848699608fa064482b9186ade6544536d3",
+        "b28123c85c4847ba04370a09be932b7e0b54c973c207bfcefbdfee9f93aa91a5",
+        "b12927fa525f6850d79a8314b47cab8861fe533658cff1b978651c79444e10e8",
+        "502c5e465d73e482f5e0934ca27572ea64e23b41b31b3ed6480c009b089aa65f",
+        "2a8a006d122917dd41e4e6c05e3354566ae0e7e4778f0cfe738ead9ee7602941"
+      ],
+      "key_consistency": null,
+      "semantic_status": "HOLD_SPEAKER_ATTRIBUTION"
+    },
+    {
+      "q": 6,
+      "source_page": 65,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "因房间较小而选择较小的空调，并询问送货及付款方式。",
+      "refs": [],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "空调同音误字重复，但房间大小和送货语境支持物品候选；只关联听力能力，不将付款方式误当办理信用卡。",
+      "segment_ids": [
+        79,
+        90
+      ],
+      "candidate_interval_seconds": [
+        327.7,
+        385.01
+      ],
+      "segment_text_sha256": [
+        "de07b5383874b2a32bd141d2655a9e8b01ea1b8fc2bed8195e27fc6848864163",
+        "ed78ef8b7f1d678df63ad892a15c633c0a3bd57f66afb79235bf8801185d296b",
+        "11cc9901122f4ec366bbca9782b1d2d771f6f62a82d7cc1c5ea774fcb15afdb2",
+        "694ed3a58edf2d8a9ecbb83db61372b9a7c195917bb67a194cf8ffbeb41eb46a",
+        "18ec60738c1d39524acb1ba3a93dbb4526598816aae1446590e7b52fb4ef3ebd",
+        "8ad5276d3c1fb563b4405912a17b99f04791d1fdd38dbffd29b555a2685fa90b",
+        "e7d64f0ac2f2d83457db22324952a3a9a5790b382e0b94bcbff82dff5d907e0e",
+        "91368897b55993b1bfe1917946371386d00dcde2b835e079928147d9465bfcbd",
+        "694ed3a58edf2d8a9ecbb83db61372b9a7c195917bb67a194cf8ffbeb41eb46a",
+        "18ec60738c1d39524acb1ba3a93dbb4526598816aae1446590e7b52fb4ef3ebd",
+        "6e21ad813b91dbf366e84438d1c22fe0c2bce4979a7d6f2875c87992e64f1ac0",
+        "fa0de53ce5f45b07b8a89cdedf129cd683904b5e12eddc793c62e5c50b0c0fb0"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 7,
+      "source_page": 65,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "今天水果新鲜，而且比昨天便宜。",
+      "refs": [
+        "H03.B06.L0905.SENSE",
+        "H03.B05.L0646.SENSE",
+        "H03.B05.L0538.SENSE",
+        "H03.B05.L0611.SENSE",
+        "H04.CORE.G30"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "当前绝对价格未知；较昨日便宜不必然等同普遍低价。",
+      "segment_ids": [
+        101,
+        108
+      ],
+      "candidate_interval_seconds": [
+        436.17,
+        479.98
+      ],
+      "segment_text_sha256": [
+        "c8924edb644230f6828930ce3f0070c97a9e2447356e1105ecb5c947cdb66c18",
+        "1b0542878c67f6cdf30e23c175cdcfc8c341b835e66bbf1596a823812397b2a3",
+        "7c346ddf06778c7ca6f72f00bf549ad5fb213b910f29d156d942dc7bee8e74fb",
+        "04ff8f0480d1a7150b21be06797abca1a009242de362b84d95cb16e15ccfe8ba",
+        "deed673fa47e22a2337c780297cbb6dfed0bac60190f8dbcfbdc7eaa1ebf8808",
+        "85e7a9f6c95ba67b04b1bf31a24f864d52f79adcfda125f949add0ab81c16c9f",
+        "e10a6333af2f266668971bddc11e90e9d2e76920f9058480f13b26d50ce90bda",
+        "ae560bf79a48ca43a20bb8327946017a454ec4abcfde8c8c33692a0441476c6f"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 8,
+      "source_page": 65,
+      "source_key": "C",
+      "candidate_option": "C",
+      "summary": "西瓜十元，另外购买苹果和香蕉共二十五元七角，合计三十五元七角。",
+      "refs": [
+        "H03.B06.L0883.SENSE",
+        "H03.B06.L0891.SENSE",
+        "H03.B06.L0716.SENSE",
+        "H03.B06.L0923.SENSE",
+        "H03.B06.L0768.SENSE"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "按两笔支出求和，不把斤数当金额或把复播再计一次。",
+      "segment_ids": [
+        109,
+        120
+      ],
+      "candidate_interval_seconds": [
+        492.69,
+        529.74
+      ],
+      "segment_text_sha256": [
+        "6708d689b85619b28f83f71d7f959092db6625625df586d5ab2364255a343ea2",
+        "c03f956a086b9586cb3d85b2312b9c40dcbeafff87a6b5cfe060a7991717ebcf",
+        "a6d77da0cec240033f014da63a7c2342c7369461326fb9666b50a9f231c515fa",
+        "9c1dca86c3eaa40ab527a13c8d44d26fc91a9571fdaa69dda0b6aab90bf8004b",
+        "05de1d871326f5862515e993cae277b0da1f03da8fdd5164797084b15f05f8c5",
+        "ea81370ae62a21b93b8a7e3f2c133350d42fc9e6e5c76a40e2877bc5abe8e249",
+        "6708d689b85619b28f83f71d7f959092db6625625df586d5ab2364255a343ea2",
+        "c03f956a086b9586cb3d85b2312b9c40dcbeafff87a6b5cfe060a7991717ebcf",
+        "b8a4c293361b78fe936be97b70c2b892ccada67cc93460caf7d5e06464bc5158",
+        "9ec78b7716d1434e859dc29eaaff1f23b95762493894d1a7d75e88c17cf4000e",
+        "54760a12a98c5a2f3895f8a25e15f3b0ad36d201753608e229e8e26ccba816c5",
+        "32b9e91e8108df98ed7f55c40ca2e97da7adac48218115147b8480a6538ea7bb"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 9,
+      "source_page": 65,
+      "source_key": "B",
+      "candidate_option": "B",
+      "summary": "叙述者描述超市面积大且人多。",
+      "refs": [
+        "H03.B05.L0538.SENSE",
+        "H03.B05.L0611.SENSE",
+        "H04.CORE.G30"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "与第10题共享材料，描述限定为此次叙述场景。",
+      "segment_ids": [
+        121,
+        149
+      ],
+      "candidate_interval_seconds": [
+        529.74,
+        666.15
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "7c4d18ed6b92976ae4937823cdb3c806dc5f1d0942dee75c528156907362f45a",
+        "9f9e70d368ac901c64b6fccc2002685eaa6ecae536234993d1d9f1f295c47e31",
+        "9b88a894d646dbcb50bdaa78839ae6ff0fdcbee3a756b09929d86e5107313fe8",
+        "f77591c36a56a51607037467b4ad5e9b3ef8e0ec29204db8fa12be3eb36c8ddd",
+        "b28fab9636ec9999bab690da855402a825599eda468e3d110a57c83f399c132a",
+        "3b0676ff37aa74ee4a8e08463ec3e74976a2a6fc1c721cd39c43be1b62f6c4d3",
+        "35c77135750aabd8e1313b44a3f7a8f1e61e0160ef63b3609f758590a23c609c",
+        "a0e7a884c45f673b86f08e4d9950d2b329d26579f04cec10699eb899d9916306",
+        "4b46233ac16d3f4dd5ade9d40961c431b1360a0bf48311e19258963807982c23",
+        "a11586a7b220d77d0ab56118dfe84dc23fd139277a3cd5e77452de4d25bdf9e6",
+        "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+        "2144aa18bbbb6c5f8353f0c0b07782106615f394dbdfc9415f4b64e6f9402e6e",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "785bc791a495e58f466567fe92d6849d3068f08f65266a0d81d091c4b0cc2029",
+        "0af0dc537a4ff81628919ae74daa84099070161a5105adceac50a97b0af7f051",
+        "cad8874a861926906bf537d550fcead098bfa0386ad0684503e7d3334c6a768e",
+        "070f3f1548096d382384de95b915bd16ae17e40a0f20d41a4954959310247a59",
+        "b28fab9636ec9999bab690da855402a825599eda468e3d110a57c83f399c132a",
+        "f258818222f6d5dab342c5d8810ef2b80e0c1f40e26f72b0eecc70aa1a2d837e",
+        "35c77135750aabd8e1313b44a3f7a8f1e61e0160ef63b3609f758590a23c609c",
+        "a0e7a884c45f673b86f08e4d9950d2b329d26579f04cec10699eb899d9916306",
+        "4b46233ac16d3f4dd5ade9d40961c431b1360a0bf48311e19258963807982c23",
+        "12c627a854e1db9c385026b2547cfdd0490ff003f7d7685c669145306edb4b93",
+        "a30bf6c338620907adac34979180b9e8b625f8f298c8922771b290753d4a03b5",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "2144aa18bbbb6c5f8353f0c0b07782106615f394dbdfc9415f4b64e6f9402e6e",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "785bc791a495e58f466567fe92d6849d3068f08f65266a0d81d091c4b0cc2029"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    },
+    {
+      "q": 10,
+      "source_page": 65,
+      "source_key": "A",
+      "candidate_option": "A",
+      "summary": "朋友看手机时跟错了人，到超市外才发现。",
+      "refs": [
+        "H04.B21O.P394R08"
+      ],
+      "competency_ref": "H04.B13.COMPETENCY.L3",
+      "boundary": "伴随动作与误认原因分离；不见并不等于失踪或去买水果。",
+      "segment_ids": [
+        121,
+        149
+      ],
+      "candidate_interval_seconds": [
+        529.74,
+        666.15
+      ],
+      "segment_text_sha256": [
+        "af1cfc3ed4f1d1808e128392e26608736bb790256bc4a51a4b939b94300b4b3d",
+        "7c4d18ed6b92976ae4937823cdb3c806dc5f1d0942dee75c528156907362f45a",
+        "9f9e70d368ac901c64b6fccc2002685eaa6ecae536234993d1d9f1f295c47e31",
+        "9b88a894d646dbcb50bdaa78839ae6ff0fdcbee3a756b09929d86e5107313fe8",
+        "f77591c36a56a51607037467b4ad5e9b3ef8e0ec29204db8fa12be3eb36c8ddd",
+        "b28fab9636ec9999bab690da855402a825599eda468e3d110a57c83f399c132a",
+        "3b0676ff37aa74ee4a8e08463ec3e74976a2a6fc1c721cd39c43be1b62f6c4d3",
+        "35c77135750aabd8e1313b44a3f7a8f1e61e0160ef63b3609f758590a23c609c",
+        "a0e7a884c45f673b86f08e4d9950d2b329d26579f04cec10699eb899d9916306",
+        "4b46233ac16d3f4dd5ade9d40961c431b1360a0bf48311e19258963807982c23",
+        "a11586a7b220d77d0ab56118dfe84dc23fd139277a3cd5e77452de4d25bdf9e6",
+        "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+        "2144aa18bbbb6c5f8353f0c0b07782106615f394dbdfc9415f4b64e6f9402e6e",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "785bc791a495e58f466567fe92d6849d3068f08f65266a0d81d091c4b0cc2029",
+        "0af0dc537a4ff81628919ae74daa84099070161a5105adceac50a97b0af7f051",
+        "cad8874a861926906bf537d550fcead098bfa0386ad0684503e7d3334c6a768e",
+        "070f3f1548096d382384de95b915bd16ae17e40a0f20d41a4954959310247a59",
+        "b28fab9636ec9999bab690da855402a825599eda468e3d110a57c83f399c132a",
+        "f258818222f6d5dab342c5d8810ef2b80e0c1f40e26f72b0eecc70aa1a2d837e",
+        "35c77135750aabd8e1313b44a3f7a8f1e61e0160ef63b3609f758590a23c609c",
+        "a0e7a884c45f673b86f08e4d9950d2b329d26579f04cec10699eb899d9916306",
+        "4b46233ac16d3f4dd5ade9d40961c431b1360a0bf48311e19258963807982c23",
+        "12c627a854e1db9c385026b2547cfdd0490ff003f7d7685c669145306edb4b93",
+        "a30bf6c338620907adac34979180b9e8b625f8f298c8922771b290753d4a03b5",
+        "df897da6e02ecd3093c3c539ad905323f4b8413473f4e6abec237cec612542c0",
+        "2144aa18bbbb6c5f8353f0c0b07782106615f394dbdfc9415f4b64e6f9402e6e",
+        "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+        "785bc791a495e58f466567fe92d6849d3068f08f65266a0d81d091c4b0cc2029"
+      ],
+      "key_consistency": true,
+      "semantic_status": "CANDIDATE_POSTHOC_CONSISTENT_PENDING_INDEPENDENT_REVIEW"
+    }
+  ],
+  "counts": {
+    "audio_files": 1,
+    "asr_segments": 150,
+    "recovery_segments": 0,
+    "posthoc_key_consistent": 9,
+    "candidate_associations": 9,
+    "semantic_hold": 1,
+    "independent_semantic_verified": 0,
+    "exact_boundaries_verified": 0
+  },
+  "boundary": "Audio-only recognition followed by implementer posthoc comparison, not blind evaluation. Q5 speaker attribution unresolved; Q9/Q10 share material. No exact question boundaries, raw transcript publication or canonical graph increment."
+}
