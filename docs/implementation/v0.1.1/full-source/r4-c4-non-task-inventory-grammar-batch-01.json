@@ -1,0 +1,410 @@
+{
+  "task": "R4-C4",
+  "stage": "NON_TASK_MEMBERS_HISTORICAL_BASELINE_AND_CORE_GRAMMAR_BATCH01",
+  "status": "HISTORICAL_INVENTORY_VERIFIED_RELATION_CANDIDATES_ONLY",
+  "historical_parent": {
+    "archive_drive_id": "1j_sW1H-8Z4rnX4nLVyx6T4e_kWGXradQ",
+    "archive_sha256": "252718a0cbb22feb4037fb2169e50c84c567532c069080d54fbaf503467eed7c",
+    "manifest_sha256": "d0c51b47f98c007b98c3f369d953f90c5d1879fb6d5cf566e330991654fe7f87",
+    "files": [
+      {
+        "name": "H02.jsonl",
+        "count": 4638
+      },
+      {
+        "name": "H03.jsonl",
+        "count": 22869
+      },
+      {
+        "name": "H04.jsonl",
+        "count": 25559
+      }
+    ],
+    "manifest_file_hashes_verified": 4,
+    "unique_records": 53066,
+    "latest_expected_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+    "latest_parent_replayed": false
+  },
+  "inventory": {
+    "band": "H04.B17A.L4.BAND",
+    "source_memberships": 1717,
+    "sections": [
+      {
+        "section": "HSK词汇大纲",
+        "count": 1000,
+        "ordinal_range": [
+          1001,
+          2000
+        ],
+        "semantic_refs": {
+          "Lexeme": 1000,
+          "Reading": 1001,
+          "Sense": 1002
+        },
+        "missing_refs": 0
+      },
+      {
+        "section": "HSK语法大纲",
+        "count": 95,
+        "semantic_refs": {
+          "Construction": 100
+        },
+        "missing_refs": 0,
+        "note": "序号在不同分类中重复，成员ID及源页才是标识"
+      },
+      {
+        "section": "HSK汉字大纲/read/4",
+        "count": 441,
+        "semantic_refs": {
+          "HanCharacter": 441
+        },
+        "missing_refs": 0
+      },
+      {
+        "section": "HSK汉字大纲/write/4",
+        "count": 150,
+        "semantic_refs": {
+          "HanCharacter": 150
+        },
+        "missing_refs": 0
+      },
+      {
+        "section": "HSK任务大纲",
+        "count": 30,
+        "semantic_refs": {
+          "Competency": 30
+        },
+        "missing_refs": 0
+      },
+      {
+        "section": "HSK能力描述",
+        "count": 1,
+        "semantic_refs": {
+          "Competency": 1
+        },
+        "missing_refs": 0,
+        "source": "独立能力摘要，非考纲任务分母"
+      }
+    ],
+    "syllabus_non_task_members": 1686,
+    "non_task_including_ability_summary": 1687,
+    "syllabus_non_task_semantic_ref_occurrences": 3694,
+    "syllabus_non_task_unique_semantic_refs": 3536,
+    "all_historical_band_mapping_status": "CANDIDATE_MAPPED",
+    "direct_task_edge_scan": {
+      "scope": "Relations incident to 30 task membership IDs or their direct competency IDs; either endpoint",
+      "incident_relations": 3,
+      "types": {
+        "scope_topic": 3
+      },
+      "non_task_members_directly_connected": 0,
+      "limitation": "仅历史快照直接边检查，不证明间接语义覆盖不存在"
+    },
+    "separate_reference_band": {
+      "id": "H04.B19J.REFERENCE.L4",
+      "members": 1000,
+      "status": "UNMAPPED",
+      "counted_in_syllabus_non_task": false
+    }
+  },
+  "sources": {
+    "syllabus_drive_id": "1hND0EoMWQw-ckIR5fMdd0W0z8QSlyTiJ",
+    "syllabus_grammar_actual_text_matches": 8,
+    "textbook_candidate_receipts_reopened": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      11,
+      15
+    ],
+    "source_note": "本轮回读已固定的教材原文读取收据，并重新检查考纲实际文本；不声称本轮重新渲染教材"
+  },
+  "grammar_batch": {
+    "candidate_members": 8,
+    "denominator": 95,
+    "relation_candidates": [
+      {
+        "membership_id": "H04.B17B.G001.MEMBER",
+        "construction_id": "H04.B17B.G001",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "A不如B（+形容词）",
+        "textbook": {
+          "lesson": 15,
+          "volume": "4B",
+          "printed_pages": [
+            58
+          ],
+          "pdf_pages": [
+            62
+          ],
+          "candidate_record": "r4-l4c15-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.16.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "比较两份虚构实习资料，说明哪份经历在指定方面不足。",
+          "example": "甲的工作经验不如乙丰富。",
+          "expected_interpretation": "甲在经验维度低于乙；不能推出所有方面较差。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G002.MEMBER",
+        "construction_id": "H04.B17B.G002",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "不是……，而是……",
+        "textbook": {
+          "lesson": 11,
+          "volume": "4B",
+          "printed_pages": [
+            7,
+            8
+          ],
+          "pdf_pages": [
+            11,
+            12
+          ],
+          "candidate_record": "r4-l4c11-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.12.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "纠正学习困难的错误判断，并说明实际原因。",
+          "example": "我不是不想复习，而是没有找到资料。",
+          "expected_interpretation": "否定前判断、肯定替代原因；不作两个备选情况。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G003.MEMBER",
+        "construction_id": "H04.B17B.G003",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "既……，又/也……",
+        "textbook": {
+          "lesson": 4,
+          "volume": "4A",
+          "printed_pages": [
+            41
+          ],
+          "pdf_pages": [
+            51
+          ],
+          "candidate_record": "r4-l4c04-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.06.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "介绍两项同时成立的出行条件。",
+          "example": "坐地铁既方便又省时间。",
+          "expected_interpretation": "两项并列；不能推出因果或程度递进。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G004.MEMBER",
+        "construction_id": "H04.B17B.G004",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "不仅/不光……，还/而且……",
+        "textbook": {
+          "lesson": 3,
+          "volume": "4A",
+          "printed_pages": [
+            27
+          ],
+          "pdf_pages": [
+            37
+          ],
+          "candidate_record": "r4-l4c03-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.07.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "向朋友介绍移动支付带来的两项便利。",
+          "example": "手机不仅能付款，还能查询订单。",
+          "expected_interpretation": "同一主语及补充递进；不是时间顺序。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G005.MEMBER",
+        "construction_id": "H04.B17B.G005",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "尽管……，但是/可是……",
+        "textbook": {
+          "lesson": 9,
+          "volume": "4A",
+          "printed_pages": [
+            99
+          ],
+          "pdf_pages": [
+            109
+          ],
+          "candidate_record": "r4-l4c09-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.04.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "说明朋友关系中既有困难也有超出预期的结果。",
+          "example": "尽管我们住得很远，但是一直保持联系。",
+          "expected_interpretation": "承认距离远，说明联系仍在持续；与假设让步区分。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G006.MEMBER",
+        "construction_id": "H04.B17B.G006",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "不管……，都/也……",
+        "textbook": {
+          "lesson": 8,
+          "volume": "4A",
+          "printed_pages": [
+            85
+          ],
+          "pdf_pages": [
+            95
+          ],
+          "candidate_record": "r4-l4c08-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.09.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "说明天气变化下仍不变的休闲安排。",
+          "example": "不管天气怎么样，我都会抽时间阅读。",
+          "expected_interpretation": "条件域内主句不变；并非所有条件已发生。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G007.MEMBER",
+        "construction_id": "H04.B17B.G007",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "既然……，就……",
+        "textbook": {
+          "lesson": 7,
+          "volume": "4A",
+          "printed_pages": [
+            75
+          ],
+          "pdf_pages": [
+            85
+          ],
+          "candidate_record": "r4-l4c07-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.15.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "在办公对话中由已确认的前提提出建议。",
+          "example": "既然调查已经结束，我们就整理结果吧。",
+          "expected_interpretation": "已接受前提与建议区分；建议不等于已经执行。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      },
+      {
+        "membership_id": "H04.B17B.G008.MEMBER",
+        "construction_id": "H04.B17B.G008",
+        "syllabus_printed_page": 394,
+        "syllabus_pdf_page": 397,
+        "source_pattern": "即使……，也……",
+        "textbook": {
+          "lesson": 11,
+          "volume": "4B",
+          "printed_pages": [
+            3
+          ],
+          "pdf_pages": [
+            7
+          ],
+          "candidate_record": "r4-l4c11-source-candidate.json",
+          "ref": "28ce0112dcfe20331c3740e80b499ab26df9a1f0"
+        },
+        "relation_candidate": {
+          "type": "project_candidate_task_support",
+          "target_member_id": "H04.B19K.T4.12.MEMBER",
+          "status": "HISTORICAL_IDS_PRESENT_LATEST_PARENT_NOT_REPLAYED",
+          "direction": "construction_to_task",
+          "automatic_inverse": false,
+          "automatic_transitive": false
+        },
+        "application_candidate": {
+          "task": "说明学习计划在假设困难下仍保持不变。",
+          "example": "即使这次考试没通过，我也会继续学习。",
+          "expected_interpretation": "不利条件为假设，不能判断考试实际结果。",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      }
+    ],
+    "remaining_grammar_members_for_same_reconciliation": 87,
+    "independently_executed": 0,
+    "imported": 0
+  },
+  "methodology": {
+    "id": "M09.1",
+    "lesson": "等级任务与独立词汇/语法/认读/书写成员分别建账；认读与书写是不同成员资格，不能按字形去重合并；词汇行与词义引用数量分离，参考词表不可混入官方考纲分母。历史成员及引用存在性不代表最新父图谱或语义资格；直接边缺口优先用教材实际构式和任务语境建立候选关系，保留精确身份、方向、否定边界及原创新例。语法按成员ID及来源定位，不按局部重复序号聚合。"
+  },
+  "limitations": [
+    "历史53066记录快照非最新父图谱，未回放后续delta",
+    "1686为历史考纲独立成员库存分母，未重新逐行核定考纲全表",
+    "8项仅语法关系候选及原创新例，无正式导入或独立应用评价",
+    "词汇义项及汉字教学关系逐项核定尚待推进",
+    "音视频及正式入图仍暂缓"
+  ]
+}
