@@ -1,0 +1,203 @@
+{
+  "task": "R5-C4",
+  "status": "LOCAL_RESEARCH_CANDIDATE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "grammar_source_rows": 8,
+    "contrast_cases": 8,
+    "original_examples": 16,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "id": "R5.L4.G001.CONTRAST",
+      "member_id": "H04.B17B.G001.MEMBER",
+      "construction_id": "H04.B17B.G001",
+      "source_page": 397,
+      "source_pattern": "（1）A不如B（+形容词）",
+      "construction_pattern": "A不如B",
+      "meaning": "比较中A在指定维度上低于B",
+      "conditions": [
+        "评价维度须可比较；可由上下文补出"
+      ],
+      "positive_example": "这家店的价格不如那家店便宜。",
+      "contrast_example": "两家店的价格一样便宜。",
+      "prompt": "哪句表示前一家在价格优势上较弱？",
+      "options": [
+        "这家店的价格不如那家店便宜。",
+        "两家店的价格一样便宜。"
+      ],
+      "reference_answer_index": 0,
+      "reason": "比较中A在指定维度上低于B；不如比较指定维度，不推出整体品质较差。",
+      "negative_boundary": "不如比较指定维度，不推出整体品质较差。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G002.CONTRAST",
+      "member_id": "H04.B17B.G002.MEMBER",
+      "construction_id": "H04.B17B.G002",
+      "source_page": 397,
+      "source_pattern": "不是……，而是……",
+      "construction_pattern": "不是P，而是Q",
+      "meaning": "否定原判断并提出替代判断",
+      "conditions": [
+        "P、Q针对同一待纠正信息"
+      ],
+      "positive_example": "我不是忘了开会，而是记错了时间。",
+      "contrast_example": "我忘了开会，也记错了时间。",
+      "prompt": "哪句纠正了原判断？",
+      "options": [
+        "我忘了开会，也记错了时间。",
+        "我不是忘了开会，而是记错了时间。"
+      ],
+      "reference_answer_index": 1,
+      "reason": "否定原判断并提出替代判断；否定P并提出Q，不表示P和Q都成立。",
+      "negative_boundary": "否定P并提出Q，不表示P和Q都成立。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G003.CONTRAST",
+      "member_id": "H04.B17B.G003.MEMBER",
+      "construction_id": "H04.B17B.G003",
+      "source_page": 397,
+      "source_pattern": "既……，又/也……",
+      "construction_pattern": "既P，又Q",
+      "meaning": "同一对象同时具有两项性质或活动",
+      "conditions": [
+        "P、Q可并列成立"
+      ],
+      "positive_example": "这间教室既安静，又明亮。",
+      "contrast_example": "这间教室或者安静，或者明亮。",
+      "prompt": "哪句表示两项性质同时成立？",
+      "options": [
+        "这间教室既安静，又明亮。",
+        "这间教室或者安静，或者明亮。"
+      ],
+      "reference_answer_index": 0,
+      "reason": "同一对象同时具有两项性质或活动；并列性质均成立；不能自动推出因果。",
+      "negative_boundary": "并列性质均成立；不能自动推出因果。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G004.CONTRAST",
+      "member_id": "H04.B17B.G004.MEMBER",
+      "construction_id": "H04.B17B.G004",
+      "source_page": 397,
+      "source_pattern": "不仅/不光……，还/而且……",
+      "construction_pattern": "不仅P，而且Q",
+      "meaning": "在已有信息基础上增加更进一步的信息",
+      "conditions": [
+        "两分句语义相关，Q体现追加或递进"
+      ],
+      "positive_example": "他不仅完成了报告，而且提出了新的建议。",
+      "contrast_example": "他完成了报告，但是没有提出建议。",
+      "prompt": "哪句增加一项进一步的信息？",
+      "options": [
+        "他完成了报告，但是没有提出建议。",
+        "他不仅完成了报告，而且提出了新的建议。"
+      ],
+      "reference_answer_index": 1,
+      "reason": "在已有信息基础上增加更进一步的信息；递进关系由语境确定，不表示所有追加信息都更重要。",
+      "negative_boundary": "递进关系由语境确定，不表示所有追加信息都更重要。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G005.CONTRAST",
+      "member_id": "H04.B17B.G005.MEMBER",
+      "construction_id": "H04.B17B.G005",
+      "source_page": 397,
+      "source_pattern": "尽管……，但是/可是……",
+      "construction_pattern": "尽管P，但是Q",
+      "meaning": "承认P而说明与预期相反的Q",
+      "conditions": [
+        "P是已承认的情况，Q与通常预期形成转折"
+      ],
+      "positive_example": "尽管天气很冷，但是他还是按时到了。",
+      "contrast_example": "如果明天天气冷，他也会按时到。",
+      "prompt": "哪句将寒冷作为已承认的情况？",
+      "options": [
+        "尽管天气很冷，但是他还是按时到了。",
+        "如果明天天气冷，他也会按时到。"
+      ],
+      "reference_answer_index": 0,
+      "reason": "承认P而说明与预期相反的Q；尽管与假设性即使不同；不从让步推出现实因果。",
+      "negative_boundary": "尽管与假设性即使不同；不从让步推出现实因果。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G006.CONTRAST",
+      "member_id": "H04.B17B.G006.MEMBER",
+      "construction_id": "H04.B17B.G006",
+      "source_page": 397,
+      "source_pattern": "不管……，都/也……",
+      "construction_pattern": "不管P，都Q",
+      "meaning": "说明不同条件下同一结论仍成立",
+      "conditions": [
+        "P表示可变化的条件或选择范围"
+      ],
+      "positive_example": "不管坐哪趟车，他都会提前出门。",
+      "contrast_example": "他只在坐早班车时提前出门。",
+      "prompt": "哪句表示不同选择下结论不变？",
+      "options": [
+        "他只在坐早班车时提前出门。",
+        "不管坐哪趟车，他都会提前出门。"
+      ],
+      "reference_answer_index": 1,
+      "reason": "说明不同条件下同一结论仍成立；范围限于讨论的车次。",
+      "negative_boundary": "范围限于讨论的车次。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G007.CONTRAST",
+      "member_id": "H04.B17B.G007.MEMBER",
+      "construction_id": "H04.B17B.G007",
+      "source_page": 397,
+      "source_pattern": "既然……，就……",
+      "construction_pattern": "既然P，就Q",
+      "meaning": "从双方接受的前提推出结论或建议",
+      "conditions": [
+        "P视为已知或被接受的前提"
+      ],
+      "positive_example": "既然会议取消了，我们就先回办公室吧。",
+      "contrast_example": "万一会议取消，我们就先回办公室。",
+      "prompt": "哪句把取消当作已接受的前提？",
+      "options": [
+        "既然会议取消了，我们就先回办公室吧。",
+        "万一会议取消，我们就先回办公室。"
+      ],
+      "reference_answer_index": 0,
+      "reason": "从双方接受的前提推出结论或建议；既然的前提是话语中接受的，不保证外部事实为真。",
+      "negative_boundary": "既然的前提是话语中接受的，不保证外部事实为真。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.G008.CONTRAST",
+      "member_id": "H04.B17B.G008.MEMBER",
+      "construction_id": "H04.B17B.G008",
+      "source_page": 397,
+      "source_pattern": "即使……，也……",
+      "construction_pattern": "即使P，也Q",
+      "meaning": "即使假设的不利情况成立，结论仍不变",
+      "conditions": [
+        "P为让步假设，Q不因P改变"
+      ],
+      "positive_example": "即使明天下雨，我们也会继续在室内学习。",
+      "contrast_example": "尽管今天下雨，我们还是在室内学习。",
+      "prompt": "哪句让步前提是尚未发生的假设？",
+      "options": [
+        "尽管今天下雨，我们还是在室内学习。",
+        "即使明天下雨，我们也会继续在室内学习。"
+      ],
+      "reference_answer_index": 1,
+      "reason": "即使假设的不利情况成立，结论仍不变；假设不表示下雨已发生；结论限于室内学习计划。",
+      "negative_boundary": "假设不表示下雨已发生；结论限于室内学习计划。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    }
+  ],
+  "limitations": [
+    "只核定选中原表行及现有构式连接；例句与辨析为原创候选，非教材例句或独立验收。"
+  ]
+}
