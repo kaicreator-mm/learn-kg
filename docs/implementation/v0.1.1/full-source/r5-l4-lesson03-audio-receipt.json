@@ -1,0 +1,345 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "ACTUAL_LESSON03_CPU_ASR_BOUNDED_ALIGNMENT",
+  "source_pins": {
+    "prior_receipt_sha256": "aa7f50abac495d886db7dc06269db2d60804ace5ace55bc3ecef4063fecf7a83",
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_sha256": "cad18272e03aa398f90f0919fe0820275b655fc15021f520f342c22579ec29d8",
+    "execution_script_sha256": "d6923ddc0458a7f9fd7170b396458de454fadec682c627392e60728a08a5d117"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "counts": {
+    "batch_asr_tracks": 8,
+    "batch_content_anchor_aligned": 4,
+    "batch_word_level_holds": 4,
+    "batch_ordered_anchor_matches": 12,
+    "batch_audio_seconds": 303.712,
+    "batch_processing_seconds": 74.484,
+    "cumulative_asr_tracks": 23,
+    "cumulative_content_anchor_aligned": 11,
+    "cumulative_word_level_holds": 12,
+    "cumulative_anchor_matches": 33,
+    "remaining_available_tracks_not_asr_processed": 54,
+    "available_tracks": 77,
+    "human_listening_accepted": 0
+  },
+  "records": [
+    {
+      "lesson": 3,
+      "track": 1,
+      "filename": "3-1.mp3",
+      "audio_sha256": "a0a1d2425e4216774656112900c51082ff2d0d2690ae7c8401b34d40ced730f7",
+      "drive_file_id": "1Fqg6wt_dBl-efnEH_kkIxohsIycsI6JS",
+      "duration_seconds": 43.423,
+      "asr_elapsed_seconds": 8.19,
+      "segment_count": 15,
+      "raw_segment_digest": "00393805ccabb1e0f98ae9d6143f131edd4fff12280042318f8b193b8e7f446c",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 34,
+        "printed_page": 24,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "直接右转",
+          "recognized_anchor": "直接右轉",
+          "segment_start_seconds": 7.64,
+          "segment_end_seconds": 10.64
+        },
+        {
+          "textbook_anchor": "手机地图",
+          "recognized_anchor": "手機地圖",
+          "segment_start_seconds": 29.32,
+          "segment_end_seconds": 31.82
+        },
+        {
+          "textbook_anchor": "中文地名",
+          "recognized_anchor": "中文地名",
+          "segment_start_seconds": 35.32,
+          "segment_end_seconds": 39.32
+        }
+      ],
+      "observed_asr_errors": [
+        "马路误识满路",
+        "好找误识好长"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 2,
+      "filename": "3-2.mp3",
+      "audio_sha256": "2ab5c40b5d4a73972c0089cbc31cf5e00e0d8c6e3356714d2a57989a9e2ed56c",
+      "drive_file_id": "1ksa5LxmR179Iiv-DaMpG-AWcTKRjYSoG",
+      "duration_seconds": 20.436,
+      "asr_elapsed_seconds": 3.304,
+      "segment_count": 1,
+      "raw_segment_digest": "faf6342899f297e38234fddd5a9fbeb685fac95b66511e5d1b7dfde4f888783b",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 34,
+        "printed_page": 24,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "十字路口误识十字路考",
+        "目的地误识目地地"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 3,
+      "filename": "3-3.mp3",
+      "audio_sha256": "0e3f1ca8f5910e433f64da547ec2a75213370b90510aea7fc21600c8096213df",
+      "drive_file_id": "1mOyb4xTDSQuudYbSZi--bXKRCdRvFpGY",
+      "duration_seconds": 43.241,
+      "asr_elapsed_seconds": 9.106,
+      "segment_count": 15,
+      "raw_segment_digest": "f85f3d84777a8f71eb7b94e417638fb26741c22ca1bab288438e78eea11a6361",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 36,
+        "printed_page": 26,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "下载了微信和支付宝",
+          "recognized_anchor": "下載了微信和支付寶",
+          "segment_start_seconds": 2.72,
+          "segment_end_seconds": 5.96
+        },
+        {
+          "textbook_anchor": "手机进行支付",
+          "recognized_anchor": "手机进行支付",
+          "segment_start_seconds": 8.16,
+          "segment_end_seconds": 11.36
+        },
+        {
+          "textbook_anchor": "今天下午一点送到",
+          "recognized_anchor": "今天下午1点送到",
+          "segment_start_seconds": 24.84,
+          "segment_end_seconds": 27.24
+        }
+      ],
+      "observed_asr_errors": [
+        "扫码结账误识扫马截仗",
+        "购物误识够误",
+        "快递员误识快地远"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 4,
+      "filename": "3-4.mp3",
+      "audio_sha256": "275c7b30ecfdb3718ea8914f2c74701d2014a6ffcad51b16d4f6d081383b79f1",
+      "drive_file_id": "1-HNLbq6c9J9_BYnIFJ2WVoypa7X1gokw",
+      "duration_seconds": 36.161,
+      "asr_elapsed_seconds": 6.348,
+      "segment_count": 24,
+      "raw_segment_digest": "06f78968816e28a369d01235c0d4902e4d9c86caea327f6745cfd1982390a3cd",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 36,
+        "printed_page": 26,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "不仅误识不紧",
+        "扫码误识走马",
+        "结账误识紧张"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 5,
+      "filename": "3-5.mp3",
+      "audio_sha256": "84789da62127b50aab439954e848c635bde91e82650994e64fab395557007057",
+      "drive_file_id": "1ybgEZI08lk06m6v0WLZFf72CX5qTMtU8",
+      "duration_seconds": 50.712,
+      "asr_elapsed_seconds": 14.714,
+      "segment_count": 15,
+      "raw_segment_digest": "efb82d1bec19cd1fa04dc8edde308eede58c29b12edc13abd63275656f59bb63",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 38,
+        "printed_page": 28,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "几乎都用手机支付",
+          "recognized_anchor": "幾乎都用手機支付",
+          "segment_start_seconds": 8.0,
+          "segment_end_seconds": 10.72
+        },
+        {
+          "textbook_anchor": "而且送货很快",
+          "recognized_anchor": "而且送貨很快",
+          "segment_start_seconds": 28.24,
+          "segment_end_seconds": 30.2
+        },
+        {
+          "textbook_anchor": "购物习惯",
+          "recognized_anchor": "購物習慣",
+          "segment_start_seconds": 30.2,
+          "segment_end_seconds": 34.72
+        }
+      ],
+      "observed_asr_errors": [
+        "结账误识截账",
+        "乱花钱误识漏花钱"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 6,
+      "filename": "3-6.mp3",
+      "audio_sha256": "3ce0eb9e7860ea965174a2cd09680555623f053d6e11ca09eaacec69edc7326c",
+      "drive_file_id": "18z_C_jzbVgyQ9-0EwaZAe1dtuSuKDxpd",
+      "duration_seconds": 24.877,
+      "asr_elapsed_seconds": 5.01,
+      "segment_count": 1,
+      "raw_segment_digest": "8d8e3ddb0f032ff9a5a230fac40a6ac4bca4deb7eb83ec268922432677b82025",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 38,
+        "printed_page": 28,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "寄误识记",
+        "等误识党",
+        "货误识火"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 7,
+      "filename": "3-7.mp3",
+      "audio_sha256": "6465780aecb92a47201d063bf0a9626813677254ea6d42d17bbca9b9edb1ab3e",
+      "drive_file_id": "1TgtZVHXTFxrKDZoKsRabaNWrYIu67_3z",
+      "duration_seconds": 47.943,
+      "asr_elapsed_seconds": 16.98,
+      "segment_count": 15,
+      "raw_segment_digest": "340577889f42678d43881ecc08a2cdcca8d93f603ed6ff79bbbca4d0953b7900",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 40,
+        "printed_page": 30,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "身份证号等个人信息",
+          "recognized_anchor": "身份證號等個人信息",
+          "segment_start_seconds": 6.36,
+          "segment_end_seconds": 9.08
+        },
+        {
+          "textbook_anchor": "个人信息能否得到保护",
+          "recognized_anchor": "個人信息能否得到保護",
+          "segment_start_seconds": 13.08,
+          "segment_end_seconds": 16.36
+        },
+        {
+          "textbook_anchor": "密码随便告诉别人",
+          "recognized_anchor": "密碼隨便告訴別人",
+          "segment_start_seconds": 24.64,
+          "segment_end_seconds": 27.32
+        }
+      ],
+      "observed_asr_errors": [
+        "姓名误识信名",
+        "机票误识揭票"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 3,
+      "track": 8,
+      "filename": "3-8.mp3",
+      "audio_sha256": "e768cdeeb378e3cc13599db47b94d36e6901af110d37e15e8348460528d3365b",
+      "drive_file_id": "1c_w-Yhiwo2ej13-Ka1ft6KemAwCr_ym6",
+      "duration_seconds": 36.919,
+      "asr_elapsed_seconds": 10.832,
+      "segment_count": 8,
+      "raw_segment_digest": "fafe8d6c9f12b265a2028d090fdfcacc72fea3f30de9a98fd4870453c2f58533",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 40,
+        "printed_page": 30,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "随便未准确识别，输出隐秀；部分词重复次数不符"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "methodology": "M09.4/M09.5: 继续复用已验证的课文级无提示ASR；以实读教材课文和轨号定位，保留词表及课文错识，锚点匹配不等同完整语义核定。",
+  "limitations": [
+    "人工听辨和逐词发音资格均为0；12生词轨保持HOLD，未新增正式音频关系。",
+    "原音频及完整转写不上传GitHub。"
+  ]
+}

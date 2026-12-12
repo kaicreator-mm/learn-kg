@@ -622,11 +622,119 @@
         "R5-C6"
       ],
       "methodology_delta": "M09.5: 文本哈希不是跨级描述身份；按任务成员+描述序号保留205不同文本哈希对应206成员。字帖按物理行、Unicode字形与拼音源标签分别登记。"
+    },
+    {
+      "batch_id": "R5-BATCH-006",
+      "parent_sha": "a01497d62fd25641b0e4a38256fa57d9911675cc",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L1-GAP",
+          "exact_scope": {
+            "new_canonical_claims": 3,
+            "reused_constructions": 3,
+            "grammar_member_routes": 5,
+            "existing_application_cases": 9
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-batch006-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch006-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch006-import-receipt.json",
+              "sha256": "4e3037aa58ac1a68915637c5757b151795df65c4a532206b9e56cbbe5ed25dd7"
+            }
+          ],
+          "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+          "remaining_scope": [
+            "缺页和独立资格仍待，37完整3部分教材证据不变。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L2-GAP",
+          "exact_scope": {
+            "actual_pages": 41,
+            "visually_read_pages": 41,
+            "remaining_pages": 0,
+            "new_pages": 35,
+            "new_glyph_rows": 283,
+            "glyph_rows": 330,
+            "continuation_rows": 36,
+            "distinct_glyphs": 205,
+            "exact_character_refs": 330,
+            "new_canonical_records": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l2-copybook-full-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-full-receipt.json",
+              "sha256": "f63f6fc14e58eb58629360a40fb271e9df9d65074e1f93c6caad6bcdf167478b"
+            }
+          ],
+          "result": "ALL_COPYBOOK_ROW_HEADS_VISUALLY_INDEXED",
+          "remaining_scope": [
+            "全部41页行首与拼音标签已定位，未核完整笔画序列。",
+            "字帖单行并不表示独立词义、标准发音或二级全部汉字，未授予独立资格。",
+            "原件仅临时读取，未上传GitHub。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "batch_asr_tracks": 8,
+            "batch_content_anchor_aligned": 4,
+            "batch_word_level_holds": 4,
+            "batch_ordered_anchor_matches": 12,
+            "batch_audio_seconds": 303.712,
+            "batch_processing_seconds": 74.484,
+            "cumulative_asr_tracks": 23,
+            "cumulative_content_anchor_aligned": 11,
+            "cumulative_word_level_holds": 12,
+            "cumulative_anchor_matches": 33,
+            "remaining_available_tracks_not_asr_processed": 54,
+            "available_tracks": 77,
+            "human_listening_accepted": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-lesson03-audio-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson03-audio-receipt.json",
+              "sha256": "b47e5912dfa65730ad94117bf545bedd5cd68088b51366edddd0e6083873e4ee"
+            }
+          ],
+          "result": "ACTUAL_LESSON03_CPU_ASR_BOUNDED_ALIGNMENT",
+          "remaining_scope": [
+            "人工听辨和逐词发音资格均为0；12生词轨保持HOLD，未新增正式音频关系。",
+            "原音频及完整转写不上传GitHub。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "L1缺页及音频语义，L2字帖完整笔顺和音视频专业资格，L3第8课历史工具限制不绕过，L4四P1待定向裁决；L5–6教材及专业深化待。"
+      ],
+      "next_ready_nodes": [
+        "R5-L1-GAP",
+        "R5-L2-GAP",
+        "R5-L3-AUDIO",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-C5",
+        "R5-C6"
+      ],
+      "methodology_delta": "M09.5: 字帖跨页续行不增加字形；全册行首/拼音证据与笔顺、认写资格分开。"
     }
   ],
   "next_ready_candidates": [
-    "R5-L2-GAP",
     "R5-L1-GAP",
+    "R5-L2-GAP",
     "R5-L3-AUDIO",
     "R5-L4-SEM",
     "R5-L4-AUDIO",
@@ -634,6 +742,6 @@
     "R5-C6"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
-  "current_research_records": 53805,
-  "current_research_manifest_sha256": "5872c1e718fde9e5f1c1ecf22699a54dfec0591000c88f298d4e51cff499a002"
+  "current_research_records": 53808,
+  "current_research_manifest_sha256": "666aa8dc57c1df271b62f72ea91202b7bd28fdbe3898947d06d709125690ff88"
 }
