@@ -3148,18 +3148,71 @@
         "R5-D1234"
       ],
       "methodology_delta": "M10/P03/P05/P07: 将教材直接语境、既有Sense和独立限定Claim分别标记；当正文只支持语境时复用Claim而非强行扩展词义，新增原创辨析练习不作为原教材证据。复用已验证页码，语境补证无需重新ASR；覆盖分母与原索引/历史候选独立。"
+    },
+    {
+      "batch_id": "R5-BATCH-032",
+      "parent_sha": "91cab496a46e9745beadb9a54b24ecca99299e73",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-SEM",
+          "exact_scope": {
+            "independent_review_comment": 7657455914,
+            "accepted_sense": 29,
+            "accepted_context": 23,
+            "remaining_focused_review": 0,
+            "replaced_records": 9,
+            "canonical_records": 53808,
+            "verified_source_paths": 158,
+            "formal_mapping_changes": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b032/r5-c4-focused-acceptance.json",
+            "docs/implementation/v0.1.1/full-source/r5-b032/build-r5-c4-focused-sync.py",
+            "docs/implementation/v0.1.1/full-source/r5-b032/r5-b032-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b032/r5-c4-focused-replacement-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-b032/r5-c4-focused-query-index.json",
+            "docs/implementation/v0.1.1/full-source/r5-b032/r5-b032-receipt.json",
+            "docs/methodology/evidence/r5-b032.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b032/r5-b032-receipt.json",
+              "sha256": "4b0d0927e6920af2e97f882d72734c8ffdd3269d6a0ba1ed0419dd980772f588"
+            }
+          ],
+          "result": "PASS_ACTUAL_CANONICAL_RESEARCH_SYNC",
+          "remaining_scope": [
+            "四级52语义提案限定通过，不等同全库专业、正式任务映射、听辨、学习成效或发布资格。",
+            "压力、紧张额外Sense仍HOLD，B023/B030未处理。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "B030仓库固化、B023隔离构建仍未完成；来源权利、正式任务映射、听辨与学习效果资格保持。",
+        "旧研究包尚未同步B032语义替换；四P1/一P2专业裁决与规范研究同步已完成。"
+      ],
+      "next_ready_nodes": [
+        "R5-D1234",
+        "R5-C4",
+        "R5-C5",
+        "R5-L4-SEM",
+        "R5-L4-SOURCE",
+        "R5-L3-AUDIO",
+        "R5-L4-AUDIO"
+      ],
+      "methodology_delta": "M10/P02/P03/P09/P10：独立裁决按既有稳定ID执行最小替换，Sense与Claim资格分开；同样记录数不代表内容未变，使用替换集合与实际规范导入验证。"
     }
   ],
   "next_ready_candidates": [
+    "R5-D1234",
+    "R5-C4",
+    "R5-C5",
     "R5-L4-SEM",
     "R5-L4-SOURCE",
-    "R5-C5",
-    "R5-C6",
-    "R5-06",
-    "R5-08",
-    "R5-L4-AUDIO",
     "R5-L3-AUDIO",
-    "R5-D1234"
+    "R5-L4-AUDIO"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,
