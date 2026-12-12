@@ -1,0 +1,146 @@
+{
+  "slice_id": "R5-BATCH-043-L56",
+  "goal": "独立分级研究包交付与实际离线消费",
+  "parent": {
+    "revision": "B042",
+    "sha256": "d96d78a7e53ce3a3ac93be4ef6508c3b9d1bf17611d950e8eb3f245981f03596"
+  },
+  "sources": [
+    {
+      "id": "reconstructed-parent/chinese.manifest.json",
+      "sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-l5-research-member-index.json",
+      "sha256": "369af07f39a5b6b6fe2880fa889f8ca8a682bf1206e043a6ed5537cf4ff1eb34",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-l6-research-member-index.json",
+      "sha256": "a4bddc8af3af95123c774d948f5b00a6096a4559da7af2f3ade6a67109257a2c",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-b041/review-overlay-manifest.json",
+      "sha256": "385d21472799143e1c5d0f96edbaa2588cb6b77f98ef88453de9db59677d0a66",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-b042/l56-study-routes.json",
+      "sha256": "d96d78a7e53ce3a3ac93be4ef6508c3b9d1bf17611d950e8eb3f245981f03596",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-b023/r5_l456_grammar_query_v8.py",
+      "sha256": "6e48ff81c0c9d9c46187f0c047519ac208662ab9f279026e0d556f8108a4fbf1",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-b038/r5_review_overlay_engine.py",
+      "sha256": "1803d506aaf17f42c9d704d8711065362c3420b50cfbd136be11414a0aabbf8c",
+      "locator": "Exact pinned source projection or runtime"
+    },
+    {
+      "id": "r5-b032/r5-c4-focused-replacement-delta.jsonl",
+      "sha256": "1959c4da84b4f9785b5dc21ce82cd35adb73f9e27c01c741158ca8b5ece988e7",
+      "locator": "Exact pinned source projection or runtime"
+    }
+  ],
+  "targets": [
+    {
+      "id": "L5"
+    },
+    {
+      "id": "L6"
+    }
+  ],
+  "records": [
+    {
+      "id": "L5.DELIVERY043",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "L5",
+      "scope": "STANDALONE_RESEARCH_PROJECTION",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "L6.DELIVERY043",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "L6",
+      "scope": "STANDALONE_RESEARCH_PROJECTION",
+      "status": "CANDIDATE"
+    }
+  ],
+  "relations": [],
+  "exercises": [],
+  "coverage": [
+    {
+      "name": "L5_members",
+      "covered": 2281,
+      "denominator": 2281
+    },
+    {
+      "name": "L6_members",
+      "covered": 2440,
+      "denominator": 2440
+    },
+    {
+      "name": "L5_grammar_candidates",
+      "covered": 70,
+      "denominator": 71
+    },
+    {
+      "name": "L6_grammar_candidates",
+      "covered": 52,
+      "denominator": 52
+    }
+  ],
+  "evidence": [
+    {
+      "path": "manifest5.json",
+      "sha256": "35958056d57684ccb55f37cf2e513915554430c0e57506c5ca6fcdf8ae5a5041",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "manifest6.json",
+      "sha256": "b6f84668efdad475d7b3fb38a693594bfee1a597be069ce25234afc243af3819",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "selftest5.json",
+      "sha256": "7f21ff1ba609313fcd64265bc388d9e9ee2e073acd869ac8919091ff5d1f6654",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "selftest6.json",
+      "sha256": "3fc4a851f6aa8919102406de088a2d2a24704d6f9682f242b0120f62b27a9d22",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "delivery-receipt.json",
+      "sha256": "2756661ae164d8d63e1e0bd70d4f0ca30c96d6e0bcce1aa53614de7264ddc064",
+      "kind": "DELIVERY_RECEIPT"
+    }
+  ],
+  "exclusions": [
+    "直接成员及知识端点投影，未声明完整规范引用闭包；不可用作正式规范导入包。",
+    "五六级教材未提供，考纲及项目原创候选；无实际听辨、独立专业及学习效果资格。",
+    "原始编号词义与语法HOLD保留；权利与公开发布资格HOLD。",
+    "复习关联不等于先修或错误归因。"
+  ],
+  "qualification": {
+    "professional": "NOT_PERFORMED",
+    "learner_effect": "NOT_PERFORMED",
+    "public_release": "HOLD"
+  },
+  "method_patterns": [
+    "P01",
+    "P02",
+    "P04",
+    "P06",
+    "P08",
+    "P09",
+    "P10",
+    "P12"
+  ]
+}
