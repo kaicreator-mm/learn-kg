@@ -2981,18 +2981,72 @@
         "R5-L4-AUDIO"
       ],
       "methodology_delta": "将已推断的物理页到印刷页偏移与真实逐页目视观察分开；只用直接观察确认源定位，不重复ASR或提升语音资格。"
+    },
+    {
+      "batch_id": "R5-BATCH-028",
+      "parent_sha": "e95c6cf94a3cb2984004f75f91c26c56184a8bac",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-C4",
+          "exact_scope": {
+            "new_grammar_members": 12,
+            "new_exercises": 24,
+            "cumulative_level4_members": 72,
+            "grammar_denominator": 95,
+            "cumulative_l456_members": 184,
+            "cumulative_exercises": 344,
+            "isolated_b023_overlap": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5-l4-grammar-functional-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b028/build-r5-l4-grammar-functional.py",
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5-l4-grammar-functional.json",
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5_l456_grammar_query_v6.py",
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5-l4-grammar-functional-query-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5-b028-method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b028/r5-b028-receipt.json",
+            "docs/methodology/evidence/r5-b028.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b028/r5-b028-receipt.json",
+              "sha256": "0d4c4b46c3efbc931bd5be7a2a01698e5ef4d3dfa6ff4e641b6a243f8d4b1638"
+            }
+          ],
+          "result": "PASS_M10_REUSE_NEW_GRAMMAR_SLICE",
+          "remaining_scope": [
+            "限定子型原创候选，不授全部子型或独立专业资格。",
+            "B023保持隔离；无新增规范记录。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "B023隔离，四级23及五级11成员尚未覆盖；独立专业资格与历史来源/音频HOLD保持。"
+      ],
+      "next_ready_nodes": [
+        "R5-C4",
+        "R5-C5",
+        "R5-D1234",
+        "R5-L4-SEM",
+        "R5-L3-AUDIO",
+        "R5-L4-AUDIO",
+        "R5-06",
+        "R5-08"
+      ],
+      "methodology_delta": "M10/P07/P11: 先从已验证目录反向选择源成员差集，并对未验证批次实行源成员级排除；功能词、固定格式按交际意图与语义作用域组织练习；使用增量投影而非复制历史构建器，历史172成员320练习保持不变。"
     }
   ],
   "next_ready_candidates": [
     "R5-C4",
-    "R5-D1234",
-    "R5-C1",
-    "R5-C2",
-    "R5-C3",
     "R5-C5",
-    "R5-L3-AUDIO",
+    "R5-D1234",
     "R5-L4-SEM",
-    "R5-L4-AUDIO"
+    "R5-L3-AUDIO",
+    "R5-L4-AUDIO",
+    "R5-06",
+    "R5-08"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,
