@@ -1,0 +1,229 @@
+{
+  "task": "R5-C6",
+  "status": "VERIFIED_RESEARCH_APPLICATION_SLICE",
+  "counts": {
+    "new_grammar_members": 8,
+    "new_exercises": 16,
+    "cumulative_specialized_members": 16,
+    "grammar_denominator": 52
+  },
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "prior_grammar_sha256": "a8ed7599d8347a709bfe1a8cab44774fb37492e4d4d54af5043031c724a1dff6",
+    "parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "records": [
+    {
+      "id": "R5.L6.H04.B21B.G027.APPLICATION02",
+      "member_id": "H04.B21B.G027.MEMBER",
+      "construction_id": "H04.B21B.G027",
+      "source_page": 401,
+      "source_pattern": "未必",
+      "pattern": "未必+P",
+      "meaning": "表示某种判断不一定成立",
+      "scope": "非必然判断",
+      "original_example": "价格高的商品未必质量更好。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "句子是否认为高价商品一定质量差？",
+          "reference": "否，只否定一定更好的判断。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "价格高的商品___质量更好。",
+          "reference": "未必",
+          "resolved_text": "价格高的商品未必质量更好。"
+        }
+      ],
+      "negative_boundary": "未必P不是必然非P。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21B.G029.APPLICATION02",
+      "member_id": "H04.B21B.G029.MEMBER",
+      "construction_id": "H04.B21B.G029",
+      "source_page": 401,
+      "source_pattern": "至于",
+      "pattern": "至于X，P",
+      "meaning": "引出另一个待讨论的相关话题",
+      "scope": "转入相关话题",
+      "original_example": "时间已经确定了，至于地点，我们还要商量。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "哪项还需商量？",
+          "reference": "地点。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "时间已确定，___地点，我们还要商量。",
+          "reference": "至于",
+          "resolved_text": "时间已确定，至于地点，我们还要商量。"
+        }
+      ],
+      "negative_boundary": "只引出话题，不保证随后给出确定结果。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21B.G030.APPLICATION02",
+      "member_id": "H04.B21B.G030.MEMBER",
+      "construction_id": "H04.B21B.G030",
+      "source_page": 401,
+      "source_pattern": "所",
+      "pattern": "所+V+的+N",
+      "meaning": "以所字结构限定动作涉及的对象",
+      "scope": "所字结构",
+      "original_example": "请核对报告中所引用的资料。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "要核对什么？",
+          "reference": "报告中引用的资料。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "请核对报告中___引用的资料。",
+          "reference": "所",
+          "resolved_text": "请核对报告中所引用的资料。"
+        }
+      ],
+      "negative_boundary": "限定引用涉及的对象，不自动证明资料可靠。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21B.G032.APPLICATION02",
+      "member_id": "H04.B21B.G032.MEMBER",
+      "construction_id": "H04.B21B.G032",
+      "source_page": 401,
+      "source_pattern": "好（不）容易",
+      "pattern": "好不容易+P",
+      "meaning": "表示经过困难或较长努力才达到结果",
+      "scope": "历经困难",
+      "original_example": "我们好不容易才找到原来的文件。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "找到文件容易吗？",
+          "reference": "不容易，经过努力才找到。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "我们___才找到原来的文件。",
+          "reference": "好不容易",
+          "resolved_text": "我们好不容易才找到原来的文件。"
+        }
+      ],
+      "negative_boundary": "限定好不容易这一形式，不能据此覆盖好容易的全部用法。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21B.G035.APPLICATION02",
+      "member_id": "H04.B21B.G035.MEMBER",
+      "construction_id": "H04.B21B.G035",
+      "source_page": 402,
+      "source_pattern": "虽……，但/可/却/也……",
+      "pattern": "虽P，但Q",
+      "meaning": "承认前项情况，同时提出不同于预期的后项",
+      "scope": "书面让步",
+      "original_example": "虽有一些困难，但大家仍按计划开展工作。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "困难使计划停止了吗？",
+          "reference": "没有，仍按计划工作。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "___有一些困难，___大家仍按计划开展工作。",
+          "reference": "虽；但",
+          "resolved_text": "虽有一些困难，但大家仍按计划开展工作。"
+        }
+      ],
+      "negative_boundary": "让步不证明任务最终成功。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21B.G036.APPLICATION02",
+      "member_id": "H04.B21B.G036.MEMBER",
+      "construction_id": "H04.B21B.G036",
+      "source_page": 402,
+      "source_pattern": "就算……，也……",
+      "pattern": "就算P，也Q",
+      "meaning": "以假设的让步条件强调结论保持不变",
+      "scope": "假设让步",
+      "original_example": "就算明天没时间见面，我们也可以先用邮件交流。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "没有时间见面时可以怎样？",
+          "reference": "先用邮件交流。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "___明天没时间见面，我们___可以先用邮件交流。",
+          "reference": "就算；也",
+          "resolved_text": "就算明天没时间见面，我们也可以先用邮件交流。"
+        }
+      ],
+      "negative_boundary": "假设不等于已经不能见面。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21F.G016.APPLICATION02",
+      "member_id": "H04.B21F.G016.MEMBER",
+      "construction_id": "H04.B21F.G016",
+      "source_page": 401,
+      "source_pattern": "不料",
+      "pattern": "P，不料Q",
+      "meaning": "引出与预期不一致的后续事件",
+      "scope": "意外结果",
+      "original_example": "我们以为文件在办公室，不料它在家里。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "实际在哪里？",
+          "reference": "家里。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "我们以为文件在办公室，___它在家里。",
+          "reference": "不料",
+          "resolved_text": "我们以为文件在办公室，不料它在家里。"
+        }
+      ],
+      "negative_boundary": "结果与预期不一致，不推断责任。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L6.H04.B21F.G018.APPLICATION02",
+      "member_id": "H04.B21F.G018.MEMBER",
+      "construction_id": "H04.B21F.G018",
+      "source_page": 402,
+      "source_pattern": "（1）主语（非生物体）+把+宾语+动词+其他 成分",
+      "pattern": "非生物主语+把+受事+V+结果",
+      "meaning": "描述自然力量或非生命因素造成受事变化",
+      "scope": "非生物致变",
+      "original_example": "大风把院子里的椅子吹倒了。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "什么导致椅子倒下？",
+          "reference": "大风。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "大风___院子里的椅子吹倒了。",
+          "reference": "把",
+          "resolved_text": "大风把院子里的椅子吹倒了。"
+        }
+      ],
+      "negative_boundary": "非生物体作为原因，受事发生变化，不涉及拟人化意图。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    }
+  ],
+  "limitations": [
+    "原创解释和受控填空仅候选；并非完整语法子型覆盖或专业验收。",
+    "不改变原规范记录，不赋予真实学习者成绩。"
+  ]
+}

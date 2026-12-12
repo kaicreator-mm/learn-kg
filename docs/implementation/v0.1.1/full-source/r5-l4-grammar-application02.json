@@ -1,0 +1,229 @@
+{
+  "task": "R5-C4",
+  "status": "VERIFIED_RESEARCH_APPLICATION_SLICE",
+  "counts": {
+    "new_grammar_members": 8,
+    "new_exercises": 16,
+    "cumulative_specialized_members": 16,
+    "grammar_denominator": 95
+  },
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "prior_grammar_sha256": "b3bbf04d99f0f7287760bc4634c06678a6e195e6fa21cab222b02673e349b1a7",
+    "parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "records": [
+    {
+      "id": "R5.L4.H04.B21B.G001.APPLICATION02",
+      "member_id": "H04.B21B.G001.MEMBER",
+      "construction_id": "H04.B21B.G001",
+      "source_page": 395,
+      "source_pattern": "来得及/来不及",
+      "pattern": "来得及/来不及+V",
+      "meaning": "判断在所剩时间内能否完成行动",
+      "scope": "时间余量",
+      "original_example": "离开车还有半小时，现在出门还来得及。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "现在出门还能赶上车吗？",
+          "reference": "能。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "离开车还有半小时，现在出门还___。",
+          "reference": "来得及",
+          "resolved_text": "离开车还有半小时，现在出门还来得及。"
+        }
+      ],
+      "negative_boundary": "来得及只判断时间是否允许，不保证实际上车。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21B.G002.APPLICATION02",
+      "member_id": "H04.B21B.G002.MEMBER",
+      "construction_id": "H04.B21B.G002",
+      "source_page": 395,
+      "source_pattern": "说不定",
+      "pattern": "说不定+P",
+      "meaning": "提出尚不确定的可能情况",
+      "scope": "不确定推测",
+      "original_example": "天还没黑，说不定他一会儿就到了。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "说话者是否确认他会到？",
+          "reference": "没有，只提出可能。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "他还没回消息，___正在开会。",
+          "reference": "说不定",
+          "resolved_text": "他还没回消息，说不定正在开会。"
+        }
+      ],
+      "negative_boundary": "不将推测当事实。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21F.G003.APPLICATION02",
+      "member_id": "H04.B21F.G003.MEMBER",
+      "construction_id": "H04.B21F.G003",
+      "source_page": 396,
+      "source_pattern": "动词+得/不+了",
+      "pattern": "V+得了/不了",
+      "meaning": "表示在条件、能力限制下能否完成动作",
+      "scope": "能力及条件",
+      "original_example": "这个箱子太重，我一个人搬不了。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "搬不了说明什么？",
+          "reference": "在当前条件下不能搬动。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "这个箱子太重，我一个人搬___。",
+          "reference": "不了",
+          "resolved_text": "这个箱子太重，我一个人搬不了。"
+        }
+      ],
+      "negative_boundary": "与动作未完成的搬了不同，不能泛化到所有动词。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21N.P396R24.APPLICATION02",
+      "member_id": "H04.B21N.P396R24.MEMBER",
+      "construction_id": "H04.B21N.P396R24",
+      "source_page": 396,
+      "source_pattern": "（2）主语+把+宾语+动词+了",
+      "pattern": "主语+把+宾语+V了（处置完成）",
+      "meaning": "强调对已知受事的处理及其完成。",
+      "scope": "处置完成",
+      "original_example": "我把昨天的作业交了。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "受事是什么？动作是否已完成？",
+          "reference": "昨天的作业；已交。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "我___昨天的作业交了。",
+          "reference": "把",
+          "resolved_text": "我把昨天的作业交了。"
+        }
+      ],
+      "negative_boundary": "已知受事的处置，不自动推断老师已批改。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21B.G009.APPLICATION02",
+      "member_id": "H04.B21B.G009.MEMBER",
+      "construction_id": "H04.B21B.G009",
+      "source_page": 397,
+      "source_pattern": "一方面……，另一方面……",
+      "pattern": "一方面P，另一方面Q",
+      "meaning": "从两个方面组织同一主题的信息",
+      "scope": "分方面说明",
+      "original_example": "一方面，这个地方交通方便；另一方面，房租比较高。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "说话者从哪两个方面评价？",
+          "reference": "交通和房租。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "一方面，交通方便；___，房租较高。",
+          "reference": "另一方面",
+          "resolved_text": "一方面，交通方便；另一方面，房租较高。"
+        }
+      ],
+      "negative_boundary": "同一主题的两方面，不要求必然矛盾。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21B.G012.APPLICATION02",
+      "member_id": "H04.B21B.G012.MEMBER",
+      "construction_id": "H04.B21B.G012",
+      "source_page": 397,
+      "source_pattern": "……，然而……",
+      "pattern": "P，然而Q",
+      "meaning": "表达后项与前项形成转折",
+      "scope": "转折",
+      "original_example": "我们已经准备了很久，然而活动还是取消了。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "后项与前项形成什么关系？",
+          "reference": "转折，结果与预期不同。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "我们准备了很久，___活动还是取消了。",
+          "reference": "然而",
+          "resolved_text": "我们准备了很久，然而活动还是取消了。"
+        }
+      ],
+      "negative_boundary": "准备时间长并非取消原因。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21F.G005.APPLICATION02",
+      "member_id": "H04.B21F.G005.MEMBER",
+      "construction_id": "H04.B21F.G005",
+      "source_page": 397,
+      "source_pattern": "……，否则……",
+      "pattern": "P，否则Q",
+      "meaning": "说明不满足前项条件时的后果",
+      "scope": "条件后果",
+      "original_example": "请先保存文件，否则关闭程序后可能丢失修改。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "不保存可能怎样？",
+          "reference": "丢失修改。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "请先保存文件，___可能丢失修改。",
+          "reference": "否则",
+          "resolved_text": "请先保存文件，否则可能丢失修改。"
+        }
+      ],
+      "negative_boundary": "后果来自不满足前项，不保证一定发生。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    },
+    {
+      "id": "R5.L4.H04.B21N.P397R25.APPLICATION02",
+      "member_id": "H04.B21N.P397R25.MEMBER",
+      "construction_id": "H04.B21N.P397R25",
+      "source_page": 397,
+      "source_pattern": "（由于）……，因此……",
+      "pattern": "由于P，因此Q",
+      "meaning": "说明原因及其导致的结果或结论。",
+      "scope": "因果",
+      "original_example": "由于道路维修，因此公交车临时改道。",
+      "exercises": [
+        {
+          "mode": "READ_INTERPRETATION",
+          "prompt": "公交车改道的原因是什么？",
+          "reference": "道路维修。"
+        },
+        {
+          "mode": "CONTROLLED_CLOZE",
+          "prompt": "由于道路维修，___公交车临时改道。",
+          "reference": "因此",
+          "resolved_text": "由于道路维修，因此公交车临时改道。"
+        }
+      ],
+      "negative_boundary": "因果由情境给定，不从相关性推断因果。",
+      "status": "ORIGINAL_APPLICATION_CANDIDATE_NOT_QUALIFIED"
+    }
+  ],
+  "limitations": [
+    "原创解释和受控填空仅候选；并非完整语法子型覆盖或专业验收。",
+    "不改变原规范记录，不赋予真实学习者成绩。"
+  ]
+}
