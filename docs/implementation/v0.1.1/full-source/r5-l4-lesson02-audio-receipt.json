@@ -1,0 +1,312 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "ACTUAL_LESSON02_CPU_ASR_BOUNDED_ALIGNMENT",
+  "prior_pilot_sha256": "4d6388410dcce3bae23d09a38feb43e5dd198ddbe52c8d7e570862ed91d2fe62",
+  "source_pins": {
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_transcript_sha256": "e303c038b2cc783cb41ac2230be74ad077f3a9db522875cc10c783a414f8b9f3",
+    "execution_script_sha256": "f28bd25f1af391be109a5421931b5bcc844b4dc9f918d58ebe911d74b1d09f8b"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "counts": {
+    "batch_asr_tracks": 7,
+    "batch_content_anchor_aligned": 3,
+    "batch_word_level_holds": 4,
+    "batch_ordered_anchor_matches": 9,
+    "batch_audio_seconds": 239.65,
+    "batch_processing_seconds": 57.025,
+    "cumulative_asr_tracks": 15,
+    "cumulative_content_anchor_aligned": 7,
+    "cumulative_word_level_holds": 8,
+    "cumulative_anchor_matches": 21,
+    "remaining_available_tracks_not_asr_processed": 62,
+    "available_tracks": 77,
+    "human_listening_accepted": 0
+  },
+  "records": [
+    {
+      "lesson": 2,
+      "track": 1,
+      "filename": "2--1.mp3",
+      "audio_sha256": "4b6825c95fa5bb1d30153f256f0f96302297e55f98750a4706ed78cc4988e46d",
+      "drive_file_id": "18jrfFAiMjLu4lj9w6DydtanR7KklA0X9",
+      "duration_seconds": 33.601,
+      "asr_elapsed_seconds": 7.85,
+      "segment_count": 10,
+      "raw_segment_digest": "5954f702f9f55e4063723b2a2e55d925f92c5751473c324943c58809e23c2d73",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 23,
+        "printed_page": 13,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "两个房间",
+          "recognized_anchor": "兩個房間",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 5.0
+        },
+        {
+          "textbook_anchor": "大房间出租",
+          "recognized_anchor": "大房間出租",
+          "segment_start_seconds": 5.0,
+          "segment_end_seconds": 7.0
+        },
+        {
+          "textbook_anchor": "地铁站也很近",
+          "recognized_anchor": "地鐵站也很近",
+          "segment_start_seconds": 21.0,
+          "segment_end_seconds": 26.0
+        }
+      ],
+      "observed_asr_errors": [
+        "真不小误识真不想",
+        "离误识里"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 2,
+      "filename": "2-2.mp3",
+      "audio_sha256": "d53631e8a987b8ed4df94c1c7050e4cb5a8584802453d1ec1514383a993e82b5",
+      "drive_file_id": "1YiacVmqLm09dhR6SwQFbG_dcmNfzscUn",
+      "duration_seconds": 22.264,
+      "asr_elapsed_seconds": 13.667,
+      "segment_count": 1,
+      "raw_segment_digest": "8f6ebb79a7e80bf2563fc6dbc13fe5dd066b74f3235e35882327d834df0aca27",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 23,
+        "printed_page": 13,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "房东、房租等同音误识",
+        "房租相关错误串反复出现，明显不符合词表"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 3,
+      "filename": "2-3.mp3",
+      "audio_sha256": "6bd37124f35856157e7c743e790abb91dd617f2e3d4f8f33365f8f6636f6f09d",
+      "drive_file_id": "1UecuW5JmmdYlOrt_VTURf1KmRJQ3_iDK",
+      "duration_seconds": 50.947,
+      "asr_elapsed_seconds": 9.393,
+      "segment_count": 12,
+      "raw_segment_digest": "6d63a450ffba2c5231224b274edea1892e3157d90ac65f950f0c27d6387c5fc2",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 25,
+        "printed_page": 15,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "周围也很安静",
+          "recognized_anchor": "周圍也很安靜",
+          "segment_start_seconds": 5.0,
+          "segment_end_seconds": 12.0
+        },
+        {
+          "textbook_anchor": "恐怕会影响你休息",
+          "recognized_anchor": "恐怕會影響你休息",
+          "segment_start_seconds": 27.8,
+          "segment_end_seconds": 30.16
+        },
+        {
+          "textbook_anchor": "我决定租这个房子了",
+          "recognized_anchor": "我決定租這個房子了",
+          "segment_start_seconds": 45.8,
+          "segment_end_seconds": 48.4
+        }
+      ],
+      "observed_asr_errors": [
+        "花园误识花圆",
+        "种树相关误识",
+        "毕业误识"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 4,
+      "filename": "2-4.mp3",
+      "audio_sha256": "305a84412c1d4bd1a24f276aa238abb3bbb71a7f107bd534574cc32ac367e91d",
+      "drive_file_id": "1OzWXYYr8LHkoTwM0gInoEJbmdOw21x19",
+      "duration_seconds": 19.365,
+      "asr_elapsed_seconds": 3.221,
+      "segment_count": 1,
+      "raw_segment_digest": "2a7a1a964fdc564093199b487e801e9c03b0422112270ea1dfa4f6206952e723",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 25,
+        "printed_page": 15,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "种误识中",
+        "毕业误识逼夜",
+        "热闹重复过多"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 5,
+      "filename": "2-5.mp3",
+      "audio_sha256": "ebacaf899446e1f848ec51869f96487658e6c4e794f965edda5507fa8456f462",
+      "drive_file_id": "1MiNFVSjjYLdtOJe4EXZNtGy6ffA2nZ-x",
+      "duration_seconds": 51.521,
+      "asr_elapsed_seconds": 11.234,
+      "segment_count": 15,
+      "raw_segment_digest": "d444c2bc4347744f4fbc27b0bceea0511a8724d201c4c5b2f243e67b46df1563",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 27,
+        "printed_page": 17,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "今天李文帮我搬家",
+          "recognized_anchor": "今天李文幫我搬家",
+          "segment_start_seconds": 7.0,
+          "segment_end_seconds": 9.0
+        },
+        {
+          "textbook_anchor": "还有一台大电视",
+          "recognized_anchor": "還有一台大電視",
+          "segment_start_seconds": 23.0,
+          "segment_end_seconds": 25.0
+        },
+        {
+          "textbook_anchor": "基本上不做饭",
+          "recognized_anchor": "基本上不做饭",
+          "segment_start_seconds": 29.48,
+          "segment_end_seconds": 35.52
+        }
+      ],
+      "observed_asr_errors": [
+        "合适误识合士",
+        "食堂误识时堂",
+        "书桌误识书猪"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 6,
+      "filename": "2--6.mp3",
+      "audio_sha256": "7c9ad687a3139ef51a0c478b62cde2785aae00beafe3e3104bf7411dc239fc95",
+      "drive_file_id": "17K_zxaTucAfx1DqWI2CdfL2Eq4nSZbEF",
+      "duration_seconds": 27.28,
+      "asr_elapsed_seconds": 5.883,
+      "segment_count": 1,
+      "raw_segment_digest": "c7cc50b12405a7cfadc7556552a0e56c77bea000b9fa35adc927f3a8a62ddf21",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 27,
+        "printed_page": 17,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "并误识病",
+        "毛巾误识毛津",
+        "部分词只识别一次，不能证明所有音节或声调"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 2,
+      "track": 8,
+      "filename": "2-8.mp3",
+      "audio_sha256": "6eb53b533bafa82943c898315378656863f50b9901e8e8aaef100671b66269f1",
+      "drive_file_id": "13cjEPUjKl5_kyHA3wPVyma24-FBzvzOC",
+      "duration_seconds": 34.672,
+      "asr_elapsed_seconds": 5.777,
+      "segment_count": 20,
+      "raw_segment_digest": "fbeb04ae03da47722630dbba758a30bf89cff87ea6294378cb14298cd9dc980f",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 29,
+        "printed_page": 19,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "工资误识公子",
+        "感误识赶；建议、查看等部分词形可辨认但未逐词核定"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "missing_track": {
+    "lesson": 2,
+    "track": 7,
+    "pdf_pages": [
+      28,
+      29
+    ],
+    "observation": "教材课文4标注2-7；现有音频目录无2-7文件，不能用2-8生词替代。"
+  },
+  "methodology": "M09.4/M09.5: 课文编号由实际教材页核定；选定文本短锚点与独立ASR输出对齐；保留词表错识/重复，缺失课文轨不得由生词轨替代。",
+  "limitations": [
+    "仅短锚点对齐，非完整全文语义或人工听辨。",
+    "四个新生词轨仍不可靠；未执行分段识别改进试验。",
+    "本批不增加正式音频关系或规范知识记录，原全文转写不提交GitHub。"
+  ]
+}

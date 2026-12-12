@@ -214,16 +214,142 @@
         "R5-L1-GAP",
         "R5-L2-GAP"
       ]
+    },
+    {
+      "batch_id": "R5-BATCH-003",
+      "parent_sha": "d1981d04af06609678dbedae560834aea2d6efba",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L5-01/02",
+          "exact_scope": {
+            "task_count": 12,
+            "new_canonical_claims": 12,
+            "sense_routes": 60,
+            "fixture_index": 49
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+              "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded"
+            }
+          ],
+          "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+          "remaining_scope": [
+            "独立专业核定、实际学习者验证及教材来源待补；其余考纲任务待建设。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L6-01/02",
+          "exact_scope": {
+            "task_count": 12,
+            "new_canonical_claims": 12,
+            "sense_routes": 60,
+            "fixture_index": 49
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+              "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded"
+            }
+          ],
+          "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+          "remaining_scope": [
+            "独立专业核定、实际学习者验证及教材来源待补；其余考纲任务待建设。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L2-GAP",
+          "exact_scope": {
+            "new_canonical_claims": 2,
+            "new_constructions": 1,
+            "grammar_routes": 2
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+              "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded"
+            }
+          ],
+          "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+          "remaining_scope": [
+            "教材76直接、1部分、1HOLD保持；字帖、音视频及独立资格待。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "batch_asr_tracks": 7,
+            "batch_content_anchor_aligned": 3,
+            "batch_word_level_holds": 4,
+            "batch_ordered_anchor_matches": 9,
+            "batch_audio_seconds": 239.65,
+            "batch_processing_seconds": 57.025,
+            "cumulative_asr_tracks": 15,
+            "cumulative_content_anchor_aligned": 7,
+            "cumulative_word_level_holds": 8,
+            "cumulative_anchor_matches": 21,
+            "remaining_available_tracks_not_asr_processed": 62,
+            "available_tracks": 77,
+            "human_listening_accepted": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-lesson02-audio-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson02-audio-receipt.json",
+              "sha256": "aa7f50abac495d886db7dc06269db2d60804ace5ace55bc3ecef4063fecf7a83"
+            }
+          ],
+          "result": "ACTUAL_LESSON02_CPU_ASR_BOUNDED_ALIGNMENT",
+          "remaining_scope": [
+            "仅短锚点对齐，非完整全文语义或人工听辨。",
+            "四个新生词轨仍不可靠；未执行分段识别改进试验。",
+            "本批不增加正式音频关系或规范知识记录，原全文转写不提交GitHub。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "L5/6教材缺失与独立验收；L3第8课工具限制；L4四P1待独立裁决、2-7课文轨缺失，8生词轨未核定"
+      ],
+      "next_ready_nodes": [
+        "R5-L5-03",
+        "R5-L6-03",
+        "R5-L3-AUDIO",
+        "R5-L1-GAP",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-L2-GAP"
+      ]
     }
   ],
   "next_ready_candidates": [
-    "R5-L3-AUDIO",
-    "R5-L4-AUDIO",
-    "R5-L4-SEM",
     "R5-L5-03",
     "R5-L6-03",
+    "R5-L3-AUDIO",
     "R5-L1-GAP",
+    "R5-L4-SEM",
+    "R5-L4-AUDIO",
     "R5-L2-GAP"
   ],
-  "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。"
+  "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
+  "current_research_records": 53777,
+  "current_research_manifest_sha256": "306aa015f6d4deea447503c95f24632f04f78424a4be6e589fb7ecf79a8d87e1"
 }
