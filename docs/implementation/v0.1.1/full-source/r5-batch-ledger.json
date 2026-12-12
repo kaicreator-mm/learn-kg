@@ -1,20 +1,125 @@
 {
   "schema": "R5-BATCH-LEDGER-V1",
-  "status": "INITIALIZED_NO_NEW_KNOWLEDGE_EXECUTION",
+  "status": "ACTIVE_BATCH_CHECKPOINT",
   "baseline_head": "0c15141d0f1e1259570bee370f2d061f5e035afc",
   "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
   "policy_sha256": "ac252b666f536e926ac9467bf77bea78285b77876be46843157dc756b2f6c193",
   "prior_research_records": 53750,
-  "batches": [],
+  "batches": [
+    {
+      "batch_id": "R5-BATCH-001",
+      "parent_sha": "6edcc102cc5ab8f36fae6715f8e561ed84146ae3",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L5-01",
+          "exact_scope": {
+            "tasks": 6,
+            "descriptor_hashes_rechecked": 25,
+            "authored_fixtures": 25,
+            "knowledge_links": 30,
+            "materials": 12,
+            "actual_learners": 0,
+            "independent_qualification": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l5-01-candidate-knowledge.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l5-01-candidate-knowledge.json",
+              "sha256": "34cb5ca00ccf1034a39fc490c71c7a926727229460cc18ca22d408cc91f51a78"
+            }
+          ],
+          "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+          "remaining_scope": [
+            "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+            "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L6-01",
+          "exact_scope": {
+            "tasks": 6,
+            "descriptor_hashes_rechecked": 25,
+            "authored_fixtures": 25,
+            "knowledge_links": 30,
+            "materials": 12,
+            "actual_learners": 0,
+            "independent_qualification": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l6-01-candidate-knowledge.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l6-01-candidate-knowledge.json",
+              "sha256": "96aa7a67b9ec0685b543b2b98be7bed27607e08c94448ca5a94ce2cd23ebc5bd"
+            }
+          ],
+          "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+          "remaining_scope": [
+            "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+            "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L2-GAP",
+          "exact_scope": {
+            "source_rows_rechecked": 2,
+            "supplemental_subconstruction_candidates": 1,
+            "existing_construction_reuse": 1,
+            "original_application_cases": 6,
+            "textbook_direct": 76,
+            "textbook_partial": 1,
+            "textbook_hold": 1,
+            "grammar_total": 78,
+            "actual_learners": 0,
+            "independent_qualification": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l2-grammar-gap-supplement.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l2-grammar-gap-supplement.json",
+              "sha256": "fa97f6f79c5ed8bfc3ee8ad1ada88d89b02f7583834f7ced7981ae6c4a1de7a7"
+            }
+          ],
+          "result": "VERIFIED_SYLLABUS_SEMANTIC_SUPPLEMENT_SLICE",
+          "remaining_scope": [
+            "教材直接定位缺口2项原状态不变；字帖、音视频和独立专业核定未完成。",
+            "未修改规范主包或授予正式资格。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "HSK5–6教材未取得；原创听力仅脚本；独立验收待",
+        "L2教材缺口原状态及字帖音视频待",
+        "L4 4 P1定向结果尚未见；不阻塞其他节点"
+      ],
+      "next_ready_nodes": [
+        "R5-L1-GAP",
+        "R5-L3-AUDIO",
+        "R5-L5-02",
+        "R5-L6-02",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-L2-GAP"
+      ]
+    }
+  ],
   "next_ready_candidates": [
     "R5-L1-GAP",
-    "R5-L2-GAP",
     "R5-L3-AUDIO",
-    "R5-L5-01",
-    "R5-L6-01",
+    "R5-L5-02",
+    "R5-L6-02",
     "R5-L4-SEM",
     "R5-L4-AUDIO",
-    "R5-L4-SOURCE"
+    "R5-L2-GAP"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。"
 }

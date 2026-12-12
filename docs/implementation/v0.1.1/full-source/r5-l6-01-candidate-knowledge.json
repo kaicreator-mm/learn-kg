@@ -1,0 +1,916 @@
+{
+  "task": "R5-L6-01",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 25,
+    "authored_fixtures": 25,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 6,
+      "task_ordinal": 1,
+      "task_member_id": "H04.B17B.T6.01.MEMBER",
+      "title": "一、交流、处理日常事务",
+      "topic": "复杂事务协商",
+      "knowledge_links": [
+        {
+          "form": "代理",
+          "member_id": "H04.B21J.V03859.MEMBER",
+          "sense_id": "H03.B21U.V03859.SENSE",
+          "source_level": "6",
+          "gloss": "受委托代他人办理或行使一定事务",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "违规",
+          "member_id": "H04.B21J.V04968.MEMBER",
+          "sense_id": "H03.B21AU.V04968.SENSE",
+          "source_level": "6",
+          "gloss": "违反所述规则或规定",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "补偿",
+          "member_id": "H04.B21A.V3674.MEMBER",
+          "sense_id": "H03.B21A.V3674.SENSE",
+          "source_level": "6",
+          "gloss": "通过补给或其他措施弥补损失或不足",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "求助",
+          "member_id": "H04.B21J.V04672.MEMBER",
+          "sense_id": "H03.B21AI.V04672.SENSE",
+          "source_level": "6",
+          "gloss": "向他人或机构请求帮助",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "手续",
+          "member_id": "H04.B21J.V03052.MEMBER",
+          "sense_id": "H03.B21AH.V03052.SENSE",
+          "source_level": "5",
+          "gloss": "办理某项事务所要求的程序或文件等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "居民收到交通违规通知，表示需要核实记录；代理人可协助提交材料，但补偿申请尚未受理。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "虚构办事说明：委托代理须核对授权范围；提交补偿申请后等待受理通知，不表示获准。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T01.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "4974fc7d4b0232b77ebee503c237819220008cce245283f9e838ce827cd78c24",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "代理人可以做什么？补偿目前是什么状态？",
+          "reference_answer": "协助提交材料；尚未受理。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。"
+        },
+        {
+          "id": "R5.L6.T01.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "543d471233b9ad8448a0ec301260987ba9452343fcc8e47a6fa94997fa46732d",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "模拟与工作人员核对通知、说明困难、确认代理权限及下一步。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。"
+        },
+        {
+          "id": "R5.L6.T01.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "c8a4afd8d5b4e265d9c773f79172832b930a590401504abc9d4b59aff1466b89",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "流畅叙述一次复杂事务，区分提交、受理、决定，并表达处理看法。",
+          "reference_answer": null,
+          "rubric": [
+            "交代经过与结果",
+            "区分实际进展和待确认事项",
+            "叙述连贯"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。"
+        },
+        {
+          "id": "R5.L6.T01.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "fa7c118e516492af453ddb8df29f58b4ddc590b391dcdb83b0c4403525ee400b",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "委托代理的前提是什么？提交补偿等于获准吗？",
+          "reference_answer": "核对授权范围；不等于。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。"
+        },
+        {
+          "id": "R5.L6.T01.D05",
+          "descriptor": {
+            "ordinal": 5,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "6c8cdee1a40c2bc94cf62884fa29fad1901f3e7863e77293f8eccbf0a6339dd9",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章说明一次虚构事务经过、证据和解决建议。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。"
+        }
+      ],
+      "boundary": "语言情境不是法律规则；代理权限、违规认定和补偿决定须依据实际规定。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 2,
+      "task_member_id": "H04.B17B.T6.02.MEMBER",
+      "title": "二、谈论饮食",
+      "topic": "饮食及食品信息",
+      "knowledge_links": [
+        {
+          "form": "营养",
+          "member_id": "H04.B21J.V03380.MEMBER",
+          "sense_id": "H03.B21AS.V03380.SENSE",
+          "source_level": "5",
+          "gloss": "生物维持生命、生长和活动所需的养分及相关过程的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "储存",
+          "member_id": "H04.B21F.V3796.MEMBER",
+          "sense_id": "H03.B21F.V3796.SENSE",
+          "source_level": "6",
+          "gloss": "将物品或数据保存以供以后使用",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "安全",
+          "member_id": "H04.B21J.V00505.MEMBER",
+          "sense_id": "H03.B01.L7dc34dec5cd81b09.SENSE",
+          "source_level": "3",
+          "gloss": "在特定条件下没有明显危险",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "评价",
+          "member_id": "H04.B21J.V02842.MEMBER",
+          "sense_id": "H03.B21AD.V02842.SENSE",
+          "source_level": "5",
+          "gloss": "按一定目标或标准判断对象的价值、表现等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "服务",
+          "member_id": "H04.B21J.V00632.MEMBER",
+          "sense_id": "H03.B05.L0632.SENSE",
+          "source_level": "3",
+          "gloss": "为他人或某对象提供帮助或满足需求",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "两人交流就餐体验，一人喜欢服务和环境，另一人关注包装标注的储存要求，提醒不能凭味道判断安全。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "虚构餐饮介绍：餐厅提供菜品介绍和储存标示。顾客可评价服务，但食品安全信息需另核实。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T02.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "4deb00e608f98b857bf18d45d7a38c7e71386bcd79389e454896084b5c150d97",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "双方关注点分别是什么？味道能否证明安全？",
+          "reference_answer": "服务环境；储存要求；不能。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "营养、储存与食品安全术语仅语言学习；不提供未经核实的安全判断。"
+        },
+        {
+          "id": "R5.L6.T02.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "d3e9fd57b3dbaa1452e397aa12406e027bb510d85269acd437d9b19bf05e2477",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "比较餐饮体验，分别谈食物、服务、信息标示并表达评价依据。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "营养、储存与食品安全术语仅语言学习；不提供未经核实的安全判断。"
+        },
+        {
+          "id": "R5.L6.T02.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "29d302302b8487ae6df8b9276532d757a659621bc512a029e1d46c7e310c482d",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "顾客评价和安全信息有什么区别？",
+          "reference_answer": "服务体验属个人评价；安全信息需独立核实。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "营养、储存与食品安全术语仅语言学习；不提供未经核实的安全判断。"
+        },
+        {
+          "id": "R5.L6.T02.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "13b3a2d31f36bbb0e4ef40f680e4b5902b77f7f470439794a4eb7b3fb07ff740",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一次就餐经历或一道菜的介绍，明确哪些是体验、哪些是待核信息。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "营养、储存与食品安全术语仅语言学习；不提供未经核实的安全判断。"
+        }
+      ],
+      "boundary": "营养、储存与食品安全术语仅语言学习；不提供未经核实的安全判断。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 3,
+      "task_member_id": "H04.B17B.T6.03.MEMBER",
+      "title": "三、谈论交通出行",
+      "topic": "出行体验及攻略",
+      "knowledge_links": [
+        {
+          "form": "野外",
+          "member_id": "H04.B21J.V05133.MEMBER",
+          "sense_id": "H03.B21AU.V05133.SENSE",
+          "source_level": "6",
+          "gloss": "相对于室内或集中居住区域而言的自然户外环境",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "行程",
+          "member_id": "H04.B21J.V03286.MEMBER",
+          "sense_id": "H03.B21AK.V03286.SENSE",
+          "source_level": "5",
+          "gloss": "一次出行或活动过程的路线与时间安排",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "意外",
+          "member_id": "H04.B21J.V03367.MEMBER",
+          "sense_id": "H03.B21AQ.V03367.SENSE",
+          "source_level": "5",
+          "gloss": "未预料到的事情或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "体验",
+          "member_id": "H04.B21J.V03122.MEMBER",
+          "sense_id": "H03.B21AI.V03122.SENSE",
+          "source_level": "5",
+          "gloss": "通过实际参与或接触感受某种活动或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "预防",
+          "member_id": "H04.B21J.V03424.MEMBER",
+          "sense_id": "H03.B21AS.V03424.SENSE",
+          "source_level": "5",
+          "gloss": "事先采取措施以降低不希望发生的情况出现的可能性",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "旅行者计划野外徒步，遇天气变化后调整行程，说明需要先核对官方提示再决定是否出发。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创出行说明：路线开放状态尚待确认，出现天气变化时先查当地公告，再调整活动安排。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T03.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "c855e1b43707045318647ec447ae4be57802f1ec32cbfe7a472770171803221c",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "为何调整行程？出发前还需核对什么？",
+          "reference_answer": "天气变化；官方提示。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "行程建议为虚构语言材料，不构成真实路线或应急安全指导。"
+        },
+        {
+          "id": "R5.L6.T03.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "a237eb5dbda82b4e26a897f77a49a65b904a6882604d876461152e4f088eb2b3",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "交流一次旅行计划变化，区分沿途体验、风险信息和调整建议。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "行程建议为虚构语言材料，不构成真实路线或应急安全指导。"
+        },
+        {
+          "id": "R5.L6.T03.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "01e2a0c67d734d83f8b33c61843f5d24a59d871163b09e56bcba754463e7596a",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "路线是否已确认开放？天气变化时先做什么？",
+          "reference_answer": "未确认；查询当地公告。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "行程建议为虚构语言材料，不构成真实路线或应急安全指导。"
+        },
+        {
+          "id": "R5.L6.T03.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 40,
+            "end_page": 40,
+            "text_sha256": "76473783115d63ec494edda64d7779692f0b9d8f2502759a70ee931d049ee521",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一篇出行攻略，列明信息来源、适用条件与个人感悟。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "行程建议为虚构语言材料，不构成真实路线或应急安全指导。"
+        }
+      ],
+      "boundary": "行程建议为虚构语言材料，不构成真实路线或应急安全指导。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 4,
+      "task_member_id": "H04.B19K.T6.04.MEMBER",
+      "title": "四、谈论医疗健康",
+      "topic": "医疗健康与健康观念",
+      "knowledge_links": [
+        {
+          "form": "症状",
+          "member_id": "H04.B21J.V05293.MEMBER",
+          "sense_id": "H03.B21AV.V05293.SENSE",
+          "source_level": "6",
+          "gloss": "疾病或身体异常所表现出的可感知现象的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "诊断",
+          "member_id": "H04.B21J.V03486.MEMBER",
+          "sense_id": "H03.B21AS.V03486.SENSE",
+          "source_level": "5",
+          "gloss": "根据检查和其他证据判断疾病或问题的性质",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "治疗",
+          "member_id": "H04.B21J.V03515.MEMBER",
+          "sense_id": "H03.B21AS.V03515.SENSE",
+          "source_level": "5",
+          "gloss": "针对疾病或损伤等采取医疗措施",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "发育",
+          "member_id": "H04.B21J.V03958.MEMBER",
+          "sense_id": "H03.B21W.V03958.SENSE",
+          "source_level": "6",
+          "gloss": "生物个体或器官在生长过程中逐渐发展成熟",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "讲座",
+          "member_id": "H04.B21J.V02585.MEMBER",
+          "sense_id": "H03.B21AA.V02585.SENSE",
+          "source_level": "5",
+          "gloss": "围绕特定主题开展的讲授活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "讲座讨论健康管理观念，听众提出身体症状，讲者说明应由专业人员进一步评估，讲座不提供个人诊断。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "讲座简报：主题为健康管理与发育；一般概念与个人情况不同，症状变化需要进一步咨询。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T04.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 40,
+            "end_page": 41,
+            "text_sha256": "28290b06b46bd7b7e9c21589f16d1259c6bc5d3610afc205e2e4dc70c3d64598",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲座主题是什么？能否据此获得个人诊断？",
+          "reference_answer": "健康管理；不能。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不从一般信息推导诊断或治疗方案；医学事实需权威来源。"
+        },
+        {
+          "id": "R5.L6.T04.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "e3443fb594d7266511b1688bb532579549e4277aae453b20f146f72a1759f500",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "讨论健康讲座中听到的概念，陈述自身情况并说明专业判断的边界。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不从一般信息推导诊断或治疗方案；医学事实需权威来源。"
+        },
+        {
+          "id": "R5.L6.T04.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "295c1f69e98960a600f087fec95b8596ac9d5b5a298c8a2c9e363f229657aba0",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "简报如何区分一般概念和个人情况？",
+          "reference_answer": "一般概念不等同个人诊断，需要进一步咨询。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不从一般信息推导诊断或治疗方案；医学事实需权威来源。"
+        },
+        {
+          "id": "R5.L6.T04.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "b38fea5262c9d341d9b1efed94c3885b96179fda67d9ef6a8a12e856d4f5f2a5",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍一次健康交流经历和自己对健康生活的理解，分清事实与意见。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不从一般信息推导诊断或治疗方案；医学事实需权威来源。"
+        }
+      ],
+      "boundary": "不从一般信息推导诊断或治疗方案；医学事实需权威来源。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 5,
+      "task_member_id": "H04.B19K.T6.05.MEMBER",
+      "title": "五、沟通、交流社区生活情况",
+      "topic": "社区生活及管理",
+      "knowledge_links": [
+        {
+          "form": "物业",
+          "member_id": "H04.B21J.V03219.MEMBER",
+          "sense_id": "H03.B21AJ.V03219.SENSE",
+          "source_level": "5",
+          "gloss": "与建筑及相关设施的管理服务有关的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "维护",
+          "member_id": "H04.B21J.V04969.MEMBER",
+          "sense_id": "H03.B21AU.V04969.SENSE",
+          "source_level": "6",
+          "gloss": "采取行动使有关对象维持所需状态或免受损害",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "故障",
+          "member_id": "H04.B21J.V04085.MEMBER",
+          "sense_id": "H03.B21Y.V04085.SENSE",
+          "source_level": "6",
+          "gloss": "设备或系统不能正常实现某项功能的情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "设施",
+          "member_id": "H04.B21J.V02976.MEMBER",
+          "sense_id": "H03.B21AG.V02976.SENSE",
+          "source_level": "5",
+          "gloss": "为一定活动或服务而设置的设备、建筑等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "管理",
+          "member_id": "H04.B21J.V01273.MEMBER",
+          "sense_id": "H03.B21U.V01273.SENSE",
+          "source_level": "4",
+          "gloss": "对人员事务或资源进行组织和协调",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "居民报告公共设施故障，物业登记维修需求，说明尚未确认修复时间，并请居民关注公告。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创社区通知：设备故障已登记，维护安排待确认；公共区域暂按公告使用，后续更新另行发布。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T05.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "ac4d3250fbd59063de84f634901e0fdc2c6cd815eaf6ff05cfcc88a46f72695e",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "物业已完成什么？哪项仍未确定？",
+          "reference_answer": "登记故障；修复时间。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "报告、登记、维护与修复是不同状态；不依据虚构公约主张权利。"
+        },
+        {
+          "id": "R5.L6.T05.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "2df876fbf71464a5b21a37eae18910a4dcbbc17f02b4b840e25067ca45eb5d1c",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "向物业说明故障现象、发生时间和影响，协商处理并确认后续沟通方式。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "报告、登记、维护与修复是不同状态；不依据虚构公约主张权利。"
+        },
+        {
+          "id": "R5.L6.T05.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "f219c60eeeb28de03b39bae84e507b7b20dd7255eea34d0bc248876a34253691",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "通知是否说明设施已经修复？后续信息从哪获取？",
+          "reference_answer": "没有；公告更新。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "报告、登记、维护与修复是不同状态；不依据虚构公约主张权利。"
+        },
+        {
+          "id": "R5.L6.T05.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "849ab31f0d2d2f6353dc5434dd99ed747cf51b3092071b252ce78d946adc0fa3",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写邮件向物业说明社区设施问题及合理请求，注明尚未确认的事项。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "报告、登记、维护与修复是不同状态；不依据虚构公约主张权利。"
+        }
+      ],
+      "boundary": "报告、登记、维护与修复是不同状态；不依据虚构公约主张权利。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 6,
+      "task_member_id": "H04.B19K.T6.06.MEMBER",
+      "title": "六、交流学习情况",
+      "topic": "学习情况及专业发展",
+      "knowledge_links": [
+        {
+          "form": "学位",
+          "member_id": "H04.B21J.V05090.MEMBER",
+          "sense_id": "H03.B21AT.V05090.SENSE",
+          "source_level": "6",
+          "gloss": "依据教育制度授予的表示学术水平等的资格称谓",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "课程",
+          "member_id": "H04.B21J.V01431.MEMBER",
+          "sense_id": "H03.B21X.V01431.SENSE",
+          "source_level": "4",
+          "gloss": "按学习目标和教学安排组织的学习内容",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "资源",
+          "member_id": "H04.B21J.V03571.MEMBER",
+          "sense_id": "H03.B21AM.V03571.SENSE",
+          "source_level": "5",
+          "gloss": "可供某种活动利用的材料、条件或能力等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "规划",
+          "member_id": "H04.B21J.V04101.MEMBER",
+          "sense_id": "H03.B21Y.V04101.SENSE",
+          "source_level": "6",
+          "gloss": "从较整体或长期角度安排目标和实施方向",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "学科",
+          "member_id": "H04.B21J.V03310.MEMBER",
+          "sense_id": "H03.B21AK.V03310.SENSE",
+          "source_level": "5",
+          "gloss": "按照知识对象和研究教学体系划分的领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "交流会上同学介绍学科方向、课程安排和学习资源，表示计划申请学位项目但尚未达到全部条件。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "学校信息示例：课程资源可供学生学习；学位申请另有条件，专业发展规划需要个人结合目标制定。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T06.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "8e1b56d1305a897f38809f2dde6f165df778ed580ff2d82559bf40e26f3f66aa",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "同学计划申请什么？目前是否已满足全部条件？",
+          "reference_answer": "学位项目；没有。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "课程、学科、学位、学习表现与资格不同，不以计划代替实际取得。"
+        },
+        {
+          "id": "R5.L6.T06.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "ace381680cf6d634a003fce8cbfffe686cd97256269ae47832f51ead13326899",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "与同学交流学习特点、课程资源和专业发展安排，明确个人计划与已完成成果。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "课程、学科、学位、学习表现与资格不同，不以计划代替实际取得。"
+        },
+        {
+          "id": "R5.L6.T06.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "b2d10de66a9d130733be5523f2664cd7583552c1faf209a49fc3a614c18503f8",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "使用课程资源是否代表取得学位？规划依据是什么？",
+          "reference_answer": "不代表；个人目标。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "课程、学科、学位、学习表现与资格不同，不以计划代替实际取得。"
+        },
+        {
+          "id": "R5.L6.T06.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "04bf027c55255ef35667a7b7864924ff10a51e4fda0b924cf5ba84faa13dcdb8",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍自己的学业情况和专业规划，区别计划、条件与实际成绩。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "课程、学科、学位、学习表现与资格不同，不以计划代替实际取得。"
+        }
+      ],
+      "boundary": "课程、学科、学位、学习表现与资格不同，不以计划代替实际取得。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 缺教材不停止考纲建设；实际考纲哈希逐能力核对，复用明确历史义项，按复杂度和条件形成原创练习，跨级词义复用不改变等级。",
+  "limitations": [
+    "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+    "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+  ]
+}

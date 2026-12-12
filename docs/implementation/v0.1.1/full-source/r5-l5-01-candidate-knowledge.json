@@ -1,0 +1,916 @@
+{
+  "task": "R5-L5-01",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 25,
+    "authored_fixtures": 25,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 5,
+      "task_ordinal": 1,
+      "task_member_id": "H04.B17B.T5.01.MEMBER",
+      "title": "一、交流、处理日常事务",
+      "topic": "业务办理及求助",
+      "knowledge_links": [
+        {
+          "form": "邮寄",
+          "member_id": "H04.B21J.V03403.MEMBER",
+          "sense_id": "H03.B21AP.V03403.SENSE",
+          "source_level": "5",
+          "gloss": "通过邮政等寄递服务发送物品",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "配送",
+          "member_id": "H04.B21J.V02821.MEMBER",
+          "sense_id": "H03.B21AD.V02821.SENSE",
+          "source_level": "5",
+          "gloss": "按安排把货物等送到指定对象或地点",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "保险",
+          "member_id": "H04.B17B.V2028.MEMBER",
+          "sense_id": "H03.B17B.V2028.SENSE",
+          "source_level": "5",
+          "gloss": "依合同分担约定风险损失的制度或产品",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "手续",
+          "member_id": "H04.B21J.V03052.MEMBER",
+          "sense_id": "H03.B21AH.V03052.SENSE",
+          "source_level": "5",
+          "gloss": "办理某项事务所要求的程序或文件等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "海关",
+          "member_id": "H04.B21J.V02460.MEMBER",
+          "sense_id": "H03.B21Y.V02460.SENSE",
+          "source_level": "5",
+          "gloss": "依法承担进出境监管等职责的机构",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "包裹因地址不完整未配送，工作人员说明先补充地址，再确认是否需要保险。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "服务说明：地址有误可在发货前修改；发货后须联系配送方，保险另行确认。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T01.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "23f2a76ec5144841cd485d4e6f857eeed2d01a0c64a286b4f3b8ff26cb8b3380",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "包裹为什么没送到？下一步是什么？",
+          "reference_answer": "地址不完整；先补充地址。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。"
+        },
+        {
+          "id": "R5.L5.T01.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "7b5557cc4c3e6ea557388bd908987eb977e0071198d492d4b770b6e9b289a46c",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "你发现包裹未送达，与工作人员协商修改地址并确认保险。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。"
+        },
+        {
+          "id": "R5.L5.T01.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "39333af042a98672616d40be3cea91d0624154ece45f1600d029e6bb1d8955d9",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "回顾这次办理经过，说明问题、处理及结果是否确认。",
+          "reference_answer": null,
+          "rubric": [
+            "交代经过与结果",
+            "区分实际进展和待确认事项",
+            "叙述连贯"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。"
+        },
+        {
+          "id": "R5.L5.T01.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "181525d288150aefd44fea15c77312d67075444caf368dfa80246d4c80ea0db4",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "发货后怎样修改地址？保险是否自动生效？",
+          "reference_answer": "联系配送方；保险需要另行确认。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。"
+        },
+        {
+          "id": "R5.L5.T01.D05",
+          "descriptor": {
+            "ordinal": 5,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "8d1a357054b8132091d7a5488234e969887d9ccce12586753661631587f18035",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一段办理经历，明确已经完成与尚待确认的手续。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。"
+        }
+      ],
+      "boundary": "区别申请、协商和实际办结；保险是否赔付以合同为准。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 2,
+      "task_member_id": "H04.B17B.T5.02.MEMBER",
+      "title": "二、谈论餐饮体验",
+      "topic": "餐饮体验",
+      "knowledge_links": [
+        {
+          "form": "口味",
+          "member_id": "H04.B21J.V02675.MEMBER",
+          "sense_id": "H03.B21AB.V02675.SENSE",
+          "source_level": "5",
+          "gloss": "食物的味道特点或个人对味道的偏好",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "夜市",
+          "member_id": "H04.B21J.V03343.MEMBER",
+          "sense_id": "H03.B21AL.V03343.SENSE",
+          "source_level": "5",
+          "gloss": "主要在夜间营业的市场",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "餐厅",
+          "member_id": "H04.B21J.V01064.MEMBER",
+          "sense_id": "H03.B21K.V01064.SENSE",
+          "source_level": "4",
+          "gloss": "供人就餐的场所",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "快餐",
+          "member_id": "H04.B21J.V01442.MEMBER",
+          "sense_id": "H03.B21X.V01442.SENSE",
+          "source_level": "4",
+          "gloss": "通常能够较快准备或供应的餐食",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "体验",
+          "member_id": "H04.B21J.V03122.MEMBER",
+          "sense_id": "H03.B21AI.V03122.SENSE",
+          "source_level": "5",
+          "gloss": "通过实际参与或接触感受某种活动或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "朋友推荐夜市的一家餐厅，菜偏辣，但可以提前说明希望少辣。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "餐饮体验记录：这家餐厅菜量适中，口味偏辣，提供少辣选择；周末等候较久。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T02.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "ba64a1d1086304022bdd40b5f74d6d0e1c69fad950081d6ce6220c4b52c1c800",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "菜的口味如何？可以提出什么要求？",
+          "reference_answer": "偏辣；要求少辣。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个人口味评价不等于食品安全，忌口需具体说明。"
+        },
+        {
+          "id": "R5.L5.T02.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "52315bbcdca0d51bc044b192fc715886ad6894a69018758485f45d75ca58c701",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "比较自己两次用餐体验，说明口味偏好并给出选餐建议。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个人口味评价不等于食品安全，忌口需具体说明。"
+        },
+        {
+          "id": "R5.L5.T02.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "3d1b255b81389005899f615f3d0e20db2327fb12e7ef7e2cd47fe46f48b066ce",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "餐厅有哪些可选口味？周末有什么不便？",
+          "reference_answer": "可选少辣；等待较久。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个人口味评价不等于食品安全，忌口需具体说明。"
+        },
+        {
+          "id": "R5.L5.T02.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "32b9165434ed3a10ddfc458c819a9c01f21a33274b9f54bf24061c7e7a84afc3",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍一次夜市或餐厅的用餐感受。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个人口味评价不等于食品安全，忌口需具体说明。"
+        }
+      ],
+      "boundary": "个人口味评价不等于食品安全，忌口需具体说明。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 3,
+      "task_member_id": "H04.B17B.T5.03.MEMBER",
+      "title": "三、谈论交通出行",
+      "topic": "交通出行",
+      "knowledge_links": [
+        {
+          "form": "运输",
+          "member_id": "H04.B21J.V03440.MEMBER",
+          "sense_id": "H03.B21AP.V03440.SENSE",
+          "source_level": "5",
+          "gloss": "借助运输方式将人员或物品等送往所需地点",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "驾驶",
+          "member_id": "H04.B21J.V02561.MEMBER",
+          "sense_id": "H03.B21Z.V02561.SENSE",
+          "source_level": "5",
+          "gloss": "操纵交通工具使其运行",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "行程",
+          "member_id": "H04.B21J.V03286.MEMBER",
+          "sense_id": "H03.B21AK.V03286.SENSE",
+          "source_level": "5",
+          "gloss": "一次出行或活动过程的路线与时间安排",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "货物",
+          "member_id": "H04.B21J.V02518.MEMBER",
+          "sense_id": "H03.B21Z.V02518.SENSE",
+          "source_level": "5",
+          "gloss": "用于运输、交易或储存的物品",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "体验",
+          "member_id": "H04.B21J.V03122.MEMBER",
+          "sense_id": "H03.B21AI.V03122.SENSE",
+          "source_level": "5",
+          "gloss": "通过实际参与或接触感受某种活动或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "司机说明货物运输要先检查装载情况，原定行程因道路施工改变。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "运输记录：原计划上午到达，施工绕行后预计下午；货物未确认签收。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T03.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "161848b7eee5ea1123f82983643a5580cefdd18b0e3c87f12ec94f2ff3ce573a",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "行程为什么改变？预计何时到达？",
+          "reference_answer": "道路施工；预计下午。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "运输、驾驶、行程不同；预计不是已经完成。"
+        },
+        {
+          "id": "R5.L5.T03.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "f088c4649158573fc6986db61481401f97837db50e6046a68f02a677cd6e5824",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一次交通变化，讲清原计划、实际变化和感受。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "运输、驾驶、行程不同；预计不是已经完成。"
+        },
+        {
+          "id": "R5.L5.T03.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "d251f9da26edf794c6e4ec38928fc46fbc22b4155efa0efe63ad13955347bcc1",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "何时预计到达？货物是否签收？",
+          "reference_answer": "下午；未确认签收。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "运输、驾驶、行程不同；预计不是已经完成。"
+        },
+        {
+          "id": "R5.L5.T03.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 32,
+            "end_page": 32,
+            "text_sha256": "c3d3226d75d887a23ee84b9360e741ad21d950e954ca47f7db5e47652e2abf4f",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一次出行经历，区分预计时间与实际到达。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "运输、驾驶、行程不同；预计不是已经完成。"
+        }
+      ],
+      "boundary": "运输、驾驶、行程不同；预计不是已经完成。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 4,
+      "task_member_id": "H04.B19K.T5.04.MEMBER",
+      "title": "四、谈论购物体验",
+      "topic": "购物体验",
+      "knowledge_links": [
+        {
+          "form": "促销",
+          "member_id": "H04.B21J.V02206.MEMBER",
+          "sense_id": "H03.B21R.V02206.SENSE",
+          "source_level": "5",
+          "gloss": "通过优惠或宣传等方式促进商品销售",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "品牌",
+          "member_id": "H04.B21J.V02833.MEMBER",
+          "sense_id": "H03.B21AD.V02833.SENSE",
+          "source_level": "5",
+          "gloss": "用于区分商品服务来源等的标识及相关商业认知",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "品质",
+          "member_id": "H04.B21J.V02834.MEMBER",
+          "sense_id": "H03.B21AD.V02834.SENSE",
+          "source_level": "5",
+          "gloss": "事物或个人表现出的相对稳定性质与质量",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "消费",
+          "member_id": "H04.B21J.V03262.MEMBER",
+          "sense_id": "H03.B21AK.V03262.SENSE",
+          "source_level": "5",
+          "gloss": "为满足需要而购买或使用商品和服务",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "说明书",
+          "member_id": "H04.B21J.V01701.MEMBER",
+          "sense_id": "H03.B21AD.V01701.SENSE",
+          "source_level": "4",
+          "gloss": "介绍产品用途、使用方法等信息的文字材料",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "店员说两款品牌的用途相似，一款参加促销，但售后服务要查看具体说明。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "商品说明：A款适合室内，促销价较低；B款适合室外。退换条件另见服务条款。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T04.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "36855c220829faca92aef810fc565e8c2a773a59e9b2a3fc1de82ad4d006d85b",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "两款商品有何区别？售后怎样确认？",
+          "reference_answer": "一款促销；查看具体说明。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "品牌、品质、促销价格与售后条件不互相推出。"
+        },
+        {
+          "id": "R5.L5.T04.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "f26603a9ce20a0bd90ff798e764df60e59d95d6f2e27b77c2bc17502810e4c7c",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "向商家比较用途、品质和优惠条件，再表达购买理由。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "品牌、品质、促销价格与售后条件不互相推出。"
+        },
+        {
+          "id": "R5.L5.T04.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "06a7fb11de29975b01e914902c85268889e21059d302a4985f0d22c716aa9afa",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "室外使用应选哪款？优惠是否意味着无条件退换？",
+          "reference_answer": "B款；否。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "品牌、品质、促销价格与售后条件不互相推出。"
+        },
+        {
+          "id": "R5.L5.T04.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "a2ba5875ee49a7b542c66c7195386ad7a4ae298a65ffe2240f1a20ac092cf118",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一次购物经历，说明选择理由及尚待确认的售后条件。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "品牌、品质、促销价格与售后条件不互相推出。"
+        }
+      ],
+      "boundary": "品牌、品质、促销价格与售后条件不互相推出。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 5,
+      "task_member_id": "H04.B19K.T5.05.MEMBER",
+      "title": "五、谈论医疗健康",
+      "topic": "医疗健康",
+      "knowledge_links": [
+        {
+          "form": "诊断",
+          "member_id": "H04.B21J.V03486.MEMBER",
+          "sense_id": "H03.B21AS.V03486.SENSE",
+          "source_level": "5",
+          "gloss": "根据检查和其他证据判断疾病或问题的性质",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "治疗",
+          "member_id": "H04.B21J.V03515.MEMBER",
+          "sense_id": "H03.B21AS.V03515.SENSE",
+          "source_level": "5",
+          "gloss": "针对疾病或损伤等采取医疗措施",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "心理",
+          "member_id": "H04.B21J.V03277.MEMBER",
+          "sense_id": "H03.B21AK.V03277.SENSE",
+          "source_level": "5",
+          "gloss": "人的认识、情感、意志等心理活动及状态",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "疾病",
+          "member_id": "H04.B21J.V02528.MEMBER",
+          "sense_id": "H03.B21Z.V02528.SENSE",
+          "source_level": "5",
+          "gloss": "影响生物正常健康状态的病症的通称",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "预防",
+          "member_id": "H04.B21J.V03424.MEMBER",
+          "sense_id": "H03.B21AS.V03424.SENSE",
+          "source_level": "5",
+          "gloss": "事先采取措施以降低不希望发生的情况出现的可能性",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "就诊者说明最近睡眠不好，医护人员建议先记录症状，安排进一步检查，尚未确定诊断。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "健康交流记录：工作人员询问睡眠及压力情况，建议记录变化并咨询专业人员，检查结果待确认。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T05.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "602c92a71f7bc471ebd44901f83206835352a800d2a54b981fcab36d060c852e",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "目前确定诊断了吗？需要记录什么？",
+          "reference_answer": "没有；症状及其变化。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言学习案例，不诊断疾病；症状、诊断、治疗与预防不能混同。"
+        },
+        {
+          "id": "R5.L5.T05.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "1ea1795f68f6703d9002532dbbf1c0a93f115e8caa1e889f79cc00f9c1c28346",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "模拟就诊交流，陈述自己的症状时间和感受，询问后续安排。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言学习案例，不诊断疾病；症状、诊断、治疗与预防不能混同。"
+        },
+        {
+          "id": "R5.L5.T05.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "5db90b9eb16adfe8cd15e577ee1c704cbb7485f2937373e5752ce8c1a9318ae6",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "哪些信息尚待确认？记录变化的建议来自谁？",
+          "reference_answer": "检查结果；工作人员。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言学习案例，不诊断疾病；症状、诊断、治疗与预防不能混同。"
+        },
+        {
+          "id": "R5.L5.T05.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "bcefb096a59beec85f42582a4548703f94b900a4088703106dd98b41218b9978",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一段就医经历，分清自己的感受与专业判断。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言学习案例，不诊断疾病；症状、诊断、治疗与预防不能混同。"
+        }
+      ],
+      "boundary": "语言学习案例，不诊断疾病；症状、诊断、治疗与预防不能混同。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 6,
+      "task_member_id": "H04.B19K.T5.06.MEMBER",
+      "title": "六、谈论休闲活动",
+      "topic": "休闲活动",
+      "knowledge_links": [
+        {
+          "form": "摄影",
+          "member_id": "H04.B21J.V02977.MEMBER",
+          "sense_id": "H03.B21AG.V02977.SENSE",
+          "source_level": "5",
+          "gloss": "使用摄影设备记录影像或进行摄影创作",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "展览",
+          "member_id": "H04.B21J.V03465.MEMBER",
+          "sense_id": "H03.B21AT.V03465.SENSE",
+          "source_level": "5",
+          "gloss": "将物品或作品陈列供人观看",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "度假",
+          "member_id": "H04.B21J.V01170.MEMBER",
+          "sense_id": "H03.B21R.V01170.SENSE",
+          "source_level": "4",
+          "gloss": "利用假期进行休息或游览",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "手工",
+          "member_id": "H04.B21J.V03049.MEMBER",
+          "sense_id": "H03.B21AH.V03049.SENSE",
+          "source_level": "5",
+          "gloss": "主要借助手的操作完成的制作活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "体验",
+          "member_id": "H04.B21J.V03122.MEMBER",
+          "sense_id": "H03.B21AI.V03122.SENSE",
+          "source_level": "5",
+          "gloss": "通过实际参与或接触感受某种活动或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "朋友分享周末参加摄影展，原想度假但改为手工活动，觉得更轻松。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "休闲活动记录：周六上午参观展览，下午体验手工；材料需提前预约，感受因人而异。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T06.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "2ff6612b033a3b3736f290b07f3596babd6219efcb46c3b2d0d91c618ec98cf5",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "原计划是什么？后来做了什么？",
+          "reference_answer": "度假；改参加手工活动。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "感受为个人评价，不将单次体验推断为普遍效果。"
+        },
+        {
+          "id": "R5.L5.T06.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "d192fb22af01c6aae507dc0424d66f16c961190f7ec0569af91a3a3b3b7f5bc9",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一次休闲活动的安排和感受，并说明与原计划的差别。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "感受为个人评价，不将单次体验推断为普遍效果。"
+        },
+        {
+          "id": "R5.L5.T06.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "19bb6fce24f3f0837008c947ff6c6a77e68d01bee7138f572247888d0525c5f3",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "手工活动需提前准备什么？",
+          "reference_answer": "预约材料。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "感受为个人评价，不将单次体验推断为普遍效果。"
+        },
+        {
+          "id": "R5.L5.T06.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "af73f00cb3f5bd4384efdfd16119c8291af5eff63aece7a390d284e87fb540f7",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍休闲方式及一条个人感悟。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "感受为个人评价，不将单次体验推断为普遍效果。"
+        }
+      ],
+      "boundary": "感受为个人评价，不将单次体验推断为普遍效果。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 缺教材不停止考纲建设；实际考纲哈希逐能力核对，复用明确历史义项，按复杂度和条件形成原创练习，跨级词义复用不改变等级。",
+  "limitations": [
+    "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+    "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+  ]
+}
