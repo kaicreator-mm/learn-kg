@@ -1,0 +1,102 @@
+{
+  "slice_id": "R5-BATCH-030-D1234",
+  "goal": "四级专项语法与复习导航统一离线交付",
+  "parent": {
+    "revision": "B024 immutable archive",
+    "sha256": "aa6df7ccc03af17c8f4fdf9cfb2c8e0523a88edabd3d3d973ff9805d5cfb0fca"
+  },
+  "sources": [
+    {
+      "id": "B029",
+      "sha256": "a01189cc141562fbea116841b45249eba00aa77b48d5be3f6a14bb63967c5ccf",
+      "locator": "195 source members / 366 exercises"
+    },
+    {
+      "id": "B026",
+      "sha256": "b69b442adf0ae2deeff1adef4f11c3a4c7f601ea14af6c4a72c82721ac6d011c",
+      "locator": "40 optional support candidates"
+    }
+  ],
+  "targets": [
+    {
+      "id": "grammar"
+    },
+    {
+      "id": "routes"
+    }
+  ],
+  "records": [
+    {
+      "id": "grammar-extension",
+      "source_id": "B029",
+      "target_id": "grammar",
+      "scope": "L4 23 additional member projections and 46 exercises",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "support-extension",
+      "source_id": "B026",
+      "target_id": "routes",
+      "scope": "383/383 optional support navigation",
+      "status": "CANDIDATE"
+    }
+  ],
+  "relations": [],
+  "exercises": [],
+  "coverage": [
+    {
+      "name": "L4_grammar_members",
+      "covered": 83,
+      "denominator": 95
+    },
+    {
+      "name": "L1234_supported_fixtures",
+      "covered": 383,
+      "denominator": 383
+    }
+  ],
+  "evidence": [
+    {
+      "path": "delivery-manifest.json",
+      "sha256": "c7db110aae3fd3536c45fc5ef50329619e551f4fef43b17d96b8507d10af5195",
+      "kind": "DELIVERY_OR_RUNTIME_EVIDENCE"
+    },
+    {
+      "path": "fresh-selftest.json",
+      "sha256": "4930cd475069045f9b79a2558f4f1c316166ddf8b05984c825fca899cfd3e05d",
+      "kind": "DELIVERY_OR_RUNTIME_EVIDENCE"
+    },
+    {
+      "path": "cli-smoke.json",
+      "sha256": "be9fedaa36caaaf13c64031ac9f6d8d8219c77a9bba7095693dd4104d3fc86e7",
+      "kind": "DELIVERY_OR_RUNTIME_EVIDENCE"
+    },
+    {
+      "path": "r5-b030-delivery-receipt.json",
+      "sha256": "03c2c1f25061570cf32bb0af23cc65b122a8168641bab7d1b0a3de9dc7f9bbd4",
+      "kind": "DELIVERY_OR_RUNTIME_EVIDENCE"
+    }
+  ],
+  "exclusions": [
+    "一级教材缺页；二级音视频、笔顺和图文菜单资格缺口；三级听力残余；四级四P1、教材及音频源缺口。",
+    "四级77现有音轨已ASR，37课文短锚点对齐，40生词发音HOLD，人工听辨0。",
+    "独立专业与交付资格未授予；发布权利HOLD；学习者视图不是安全访问控制。",
+    "不包含五六级数据、原教材音视频、完整规范主包或SQLite持久数据库。",
+    "四级专项83/95仅限定子型候选；B023隔离12个四级成员。",
+    "40条新增词义支持为实施者候选；复习导航非正式先修。"
+  ],
+  "qualification": {
+    "professional": "NOT_PERFORMED",
+    "learner_effect": "NOT_PERFORMED",
+    "public_release": "HOLD"
+  },
+  "method_patterns": [
+    "P02",
+    "P04",
+    "P07",
+    "P09",
+    "P10",
+    "P11",
+    "P12"
+  ]
+}
