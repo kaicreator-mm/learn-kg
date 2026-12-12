@@ -1,0 +1,88 @@
+{
+  "status": "PASS_FOCUSED_P1_CORRECTION_PENDING_INDEPENDENT_ACCEPTANCE",
+  "source_review_comment": 7660919840,
+  "archive": {
+    "drive_id": "1dYTl1_rJzr-oh-Aiw6hmf4CrjhVeghz-",
+    "sha256": "2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d",
+    "bytes": 7762457,
+    "files": 243,
+    "readback": "BYTE_IDENTICAL"
+  },
+  "manifest_sha256": "9b02b8d100f2ba357ccf4471c646205d815fe5605583c20d13a56213f067231b",
+  "fresh_selftest_sha256": "18cf857281c6d2e86b30e8c5d59dfe8ace61e39a179d8a7f955669b445a90411",
+  "boundary_receipt_sha256": "6c4abf48302b83fe4997427aa1eefa891acde812d0e4b184389023bcd7aab6da",
+  "counts": {
+    "members": 309,
+    "empty_parent_cells_witnessed": 35,
+    "distinct_empty_boundary_rules": 12,
+    "changed_parent_paths": 8,
+    "retained_hold": 1,
+    "unchanged_records": 300
+  },
+  "archive_delta": {
+    "parent_sha256": "fbe6716e5f83b003810e1dd860150ebaa3c42739313a12dfa80309cd949a1f24",
+    "archive_sha256": "2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d",
+    "changed": [
+      "README.md",
+      "closeout-remainder.json",
+      "r5-b048/topic-members.json",
+      "verify-delivery.py"
+    ],
+    "added": [
+      "r5-b049/boundary-reconciliation.json",
+      "r5-b049/build-topic-members-v2.py"
+    ],
+    "unchanged_payload_files": 236,
+    "removed": [],
+    "manifest_sha256": "9b02b8d100f2ba357ccf4471c646205d815fe5605583c20d13a56213f067231b",
+    "archive_files": 243
+  },
+  "canonical": {
+    "status": "PASS_FRESH_CANONICAL_IMPORT",
+    "records": 53808,
+    "record_status_counts": {
+      "CANDIDATE": 52350,
+      "HOLD": 1458
+    },
+    "packages": 19,
+    "source_paths": 158,
+    "sqlite_integrity": "ok",
+    "foreign_keys": "PASS",
+    "query_only": true,
+    "rights": "HOLD",
+    "qualification": "RESEARCH_ONLY"
+  },
+  "learning": {
+    "status": "PASS_FULL_CATALOG_MANUAL_REVIEW",
+    "fixtures": 589,
+    "focused_feedback_checks": 206,
+    "inherited_tests": [
+      "589_simulated_feedback",
+      "589_learner_facilitator_views",
+      "simulation_isolation",
+      "136_task_routes",
+      "6_level_filters",
+      "4_modality_filters",
+      "ORAL_RESPONSE_EVIDENCE_REQUIRED",
+      "MODALITY_EVIDENCE_MISMATCH",
+      "ATTEMPT_BINDING",
+      "SIMULATION_ISOLATION",
+      "review_feedback",
+      "due_remediation",
+      "review_interval",
+      "idempotence",
+      "CONFLICTING_ATTEMPT_ID",
+      "early_review_no_inflation",
+      "unassessed_no_progress",
+      "catalog_state_binding",
+      "no_qualification"
+    ],
+    "actual_learner_attempts": 0
+  },
+  "limits": [
+    "原B048历史通过项与未完成义务全部继承，未授新专业/发布/真实学习资格。",
+    "保留T026 HOLD；仅修复源表父级，不新增规范记录。",
+    "独立P1裁决与Z05冻结尚待。"
+  ],
+  "methodology_delta": "跨页合并单元格分为页首延续与页尾新组，按几何边界加双向邻页显式证据解析，未列明空白格拒绝；三级分母与父级分母同时校验，保留独立HOLD。"
+}
