@@ -1,0 +1,70 @@
+{
+  "contract_id": "learning-task-support-index",
+  "version": "0.1.0-candidate",
+  "status": "RESEARCH_CANDIDATE_ONLY",
+  "semantics": "A bounded learning support route associates one exact knowledge unit with one exact curriculum task in a declared scope; it is not an official required word, prerequisite, proficiency assessment or canonical Relation.",
+  "identity": {
+    "route_id": "Stable opaque identifier",
+    "member_id": "SourceMembership with explicit curriculum scope",
+    "knowledge_id": "Exact Sense or Claim ID",
+    "task_id": "Exact task SourceMembership ID",
+    "scope": [
+      "curriculum",
+      "subject",
+      "level"
+    ],
+    "direction": "knowledge-to-task; reverse lookup only, not inverse inference"
+  },
+  "admission": {
+    "source_kinds": [
+      "TEXTBOOK",
+      "AUTHORED",
+      "PROJECT_AUTHORED_SECONDARY_TASK_SUPPORT",
+      "REPAIR"
+    ],
+    "nonheld_status": "CANDIDATE_NOT_QUALIFIED",
+    "held_status": "HOLD_PENDING_INDEPENDENT_REVIEW",
+    "held_default": "Excluded from all default lookups",
+    "qualified_or_release_mode": "Not implemented; reject",
+    "duplicate_policy": "Identical payload is a no-op; same ID different content aborts the transaction",
+    "scope_policy": "No inference from spelling, cross-level coincidence, co-occurrence or task labels",
+    "knowledge_registry": "Exact known Sense/Claim endpoint kind and HOLD status checked on every load."
+  },
+  "provenance": {
+    "required": [
+      "source_path",
+      "source_sha256",
+      "json_pointer"
+    ],
+    "secondary": "Pin exact secondary delta row; retain original primary route and its source locator separately",
+    "textbook_and_authored": "Source type classifies support evidence, not learner performance or official coverage",
+    "repair": "Preserve canonical HOLD and source review decision"
+  },
+  "queries": [
+    "tasks",
+    "by-task",
+    "by-member",
+    "by-knowledge",
+    "by-form",
+    "evidence",
+    "summary"
+  ],
+  "query_rules": {
+    "research_only": true,
+    "order": "task ordinal, vocabulary ordinal, stable route ID",
+    "same_form": "Return separate members and readings; no automatic merging",
+    "held": "Explicit include-held option for diagnostic inspection only",
+    "unknown": "Empty lookup; unknown evidence returns no record",
+    "formal_relation": "None created",
+    "learner_scores": "None"
+  },
+  "adapter": {
+    "id": "HSK3.0-ZH-L4-R4-C4",
+    "curriculum": "HSK3.0",
+    "subject": "zh",
+    "level": "4",
+    "scope": "1000 syllabus vocabulary members and 30 task members; exact parent plus held C4 delta",
+    "portability": "The index and query semantics are reusable; another language or subject must provide a separate validated member/task adapter and source pins. This run validates Chinese only.",
+    "source_label_policy": "Preserve 32 cross-level annotated raw labels, primary level 4; preserve six missing POS as null, not inferred values."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS_RESEARCH_CONSUMER_TEST",
+  "counts": {
+    "members": 1000,
+    "tasks": 30,
+    "tasks_with_candidate_support": 30,
+    "nonheld_routes": 960,
+    "held_routes": 52,
+    "status": "RESEARCH_CANDIDATE_ONLY"
+  },
+  "tests": [
+    "exact_counts",
+    "task25",
+    "task26",
+    "all_task_forward",
+    "all_held_diagnostic",
+    "all_1012_member_reverse",
+    "all_1012_knowledge_reverse",
+    "all_1012_evidence",
+    "all_1012_default_hold_exclusion",
+    "homograph_no_merge",
+    "multitask",
+    "raw_level_labels",
+    "missing_pos_preserved",
+    "unknown",
+    "exact_replay_no_change",
+    "conflicting_id_rejected",
+    "atomic_rollback",
+    "hold_promotion_rejected",
+    "unknown_knowledge_rejected",
+    "sqlite_integrity"
+  ],
+  "source_files_verified": 28,
+  "canonical_record_count": 53750,
+  "formal_relations_added": 0,
+  "independent_qualification": 0,
+  "methodology": "M09.3: separate exact endpoint identity, primary curriculum scope and raw cross-level labels; preserve missing POS; distinguish support from official prerequisites; verify source hash and pointer once per source; reuse query engine with validated subject adapter; held diagnosis is opt-in; exact replay or atomic conflict rejection.",
+  "limitations": [
+    "HSK four-level adapter only validated; no other subject validation.",
+    "Research query only; no formal Relation extension or release, no independent semantic acceptance.",
+    "50 held members, 296 textbook locations, listening and learner outcome checks remain."
+  ],
+  "actual_cli_probe": {
+    "form": "交流",
+    "task_ordinals": [
+      13,
+      25
+    ]
+  }
+}
