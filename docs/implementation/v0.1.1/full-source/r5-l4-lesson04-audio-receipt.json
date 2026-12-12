@@ -1,0 +1,349 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "ACTUAL_LESSON04_CPU_ASR_BOUNDED_ALIGNMENT",
+  "source_pins": {
+    "prior_receipt_sha256": "b47e5912dfa65730ad94117bf545bedd5cd68088b51366edddd0e6083873e4ee",
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_sha256": "88f797a47a4c276a90b700109a65513c2cf4765a71969982497f2ca404f8c8f1",
+    "execution_script_sha256": "1fbac23aef8d5ef4acf64450abb76a3e62171494a0f046bf3a73ba07856bdc99"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "counts": {
+    "batch_asr_tracks": 8,
+    "batch_content_anchor_aligned": 4,
+    "batch_word_level_holds": 4,
+    "batch_ordered_anchor_matches": 12,
+    "batch_audio_seconds": 263.743,
+    "batch_processing_seconds": 59.804,
+    "cumulative_asr_tracks": 31,
+    "cumulative_content_anchor_aligned": 15,
+    "cumulative_word_level_holds": 16,
+    "cumulative_anchor_matches": 45,
+    "remaining_available_tracks_not_asr_processed": 46,
+    "available_tracks": 77,
+    "human_listening_accepted": 0
+  },
+  "records": [
+    {
+      "lesson": 4,
+      "track": 1,
+      "filename": "4-1.mp3",
+      "audio_sha256": "74b13227d612ac7c9c460612da34efde5613cc42d13b64804999f8d9c9487297",
+      "drive_file_id": "1H_47SwHrIWybMSvvL6szk3KkrZHZklSZ",
+      "duration_seconds": 36.762,
+      "asr_elapsed_seconds": 9.672,
+      "segment_count": 20,
+      "raw_segment_digest": "9776085101b9a310828fb503ef6e687a6f96a8344c4a52154caa1c29f9f3cb24",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 46,
+        "printed_page": 36,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "手机停机了",
+          "recognized_anchor": "手机停机了",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 3.0
+        },
+        {
+          "textbook_anchor": "手机没有信号",
+          "recognized_anchor": "手机没有信号",
+          "segment_start_seconds": 15.0,
+          "segment_end_seconds": 17.0
+        },
+        {
+          "textbook_anchor": "联系方式",
+          "recognized_anchor": "联系方式",
+          "segment_start_seconds": 28.0,
+          "segment_end_seconds": 30.0
+        }
+      ],
+      "observed_asr_errors": [
+        "电话费误识电话废",
+        "上不了网误识上不了王",
+        "大学站误识大学战"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 2,
+      "filename": "4-2.mp3",
+      "audio_sha256": "664d073563d7358993563e66bb4ec638e0f56c7d8a1f74a723da1ffe2fad39bd",
+      "drive_file_id": "1Rs2CONe4nr81y1GlgChTnSA5VPKyHbSp",
+      "duration_seconds": 22.395,
+      "asr_elapsed_seconds": 6.384,
+      "segment_count": 1,
+      "raw_segment_digest": "475c94d0c36af15d4ec8a8cd2ad28375ee080cf66ce214281f7ae0bdb5adc953",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 46,
+        "printed_page": 36,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "感谢误识赶谢",
+        "联系误识连细"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 3,
+      "filename": "4-3.mp3",
+      "audio_sha256": "492f2c629f75da5cc23391f6f962a5aa05e0d4f13ebc9f5204959738258d44ca",
+      "drive_file_id": "1KaIeMhHSIZHY2xvvwfpOYlJ2g1rVjkOs",
+      "duration_seconds": 34.463,
+      "asr_elapsed_seconds": 11.5,
+      "segment_count": 4,
+      "raw_segment_digest": "2db7634055ebcc4d993bc7f64810945ae90447164dd8f476f24b8da9b98232ee",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 48,
+        "printed_page": 38,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "超市买了不少东西",
+          "recognized_anchor": "超市买了不少东西",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 21.48
+        },
+        {
+          "textbook_anchor": "我帮您提上去吧",
+          "recognized_anchor": "我帮您提上去吧",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 21.48
+        },
+        {
+          "textbook_anchor": "互相帮助",
+          "recognized_anchor": "互相幫助",
+          "segment_start_seconds": 25.96,
+          "segment_end_seconds": 29.8
+        }
+      ],
+      "observed_asr_errors": [
+        "袋子误识带子",
+        "剩下的误识上下的",
+        "邻居误识林居"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 4,
+      "filename": "4-4.mp3",
+      "audio_sha256": "1d957c6ec78250cfa7cff11d233bc5b6ed6687b3812d21d4dde59916b1e8970c",
+      "drive_file_id": "1Bz-sTHf6_iVt4__EFMtoks1EcoYECZeH",
+      "duration_seconds": 22.16,
+      "asr_elapsed_seconds": 4.973,
+      "segment_count": 4,
+      "raw_segment_digest": "27c8e1149f5c537b6b43afa0946047b3b24b002af2e8c1dd0e01220a500a6480",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 48,
+        "printed_page": 38,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "剩误识上",
+        "算误识宋且长重复",
+        "互相误识呼香"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 5,
+      "filename": "4-5.mp3",
+      "audio_sha256": "bbdf7ffc7bd5c1b67fa458dfd7208bec9140d6ac4735564168fa112a5896b2c3",
+      "drive_file_id": "1HpTc0OHcn_a5MCeoefilL8nPQH2wOrAx",
+      "duration_seconds": 44.181,
+      "asr_elapsed_seconds": 8.458,
+      "segment_count": 7,
+      "raw_segment_digest": "13ca2ce9831eee671497a5b606ed5e34c80705d1d86981fc416c0d4910002564",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 50,
+        "printed_page": 40,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "短距离出行",
+          "recognized_anchor": "短距離出行",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 7.8
+        },
+        {
+          "textbook_anchor": "电动车速度快",
+          "recognized_anchor": "電動車速度快",
+          "segment_start_seconds": 27.2,
+          "segment_end_seconds": 34.76
+        },
+        {
+          "textbook_anchor": "打算买一辆电动车",
+          "recognized_anchor": "打算買一輛電動車",
+          "segment_start_seconds": 34.76,
+          "segment_end_seconds": 43.84
+        }
+      ],
+      "observed_asr_errors": [
+        "骑误识其",
+        "锻炼误识断脸",
+        "力气误识地起"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 6,
+      "filename": "4-6.mp3",
+      "audio_sha256": "712b76f47197cc68d32bea044b2d19e416b3a3285c3a0494d9e58b5df94d485a",
+      "drive_file_id": "1tOpDTTBmQY-b0kKtX9Wu9DPuHh0sfzAh",
+      "duration_seconds": 28.508,
+      "asr_elapsed_seconds": 4.364,
+      "segment_count": 20,
+      "raw_segment_digest": "deadd04af946ab5876939e18de263a9dc074714953e972f60132b351c6e7bfe1",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 50,
+        "printed_page": 40,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "既误识距",
+        "省误识上",
+        "力气误识立起"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 7,
+      "filename": "4-7.mp3",
+      "audio_sha256": "53df37eedd5b46d2d1290882cfe384553528776a06a4db06d4457f61aed17a69",
+      "drive_file_id": "132oO2QMc0GjXEhIXJh25u2Jj2goBhtIv",
+      "duration_seconds": 43.162,
+      "asr_elapsed_seconds": 8.905,
+      "segment_count": 8,
+      "raw_segment_digest": "395a45de09097c87297a3a15244f8e95ea099ee8ab4401eff7e53f8f9f91b691",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 52,
+        "printed_page": 42,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "扫码购买食物和饮料",
+          "recognized_anchor": "掃碼購買食物和飲料",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 7.76
+        },
+        {
+          "textbook_anchor": "早餐车",
+          "recognized_anchor": "早餐車",
+          "segment_start_seconds": 13.2,
+          "segment_end_seconds": 18.84
+        },
+        {
+          "textbook_anchor": "心情变得更加愉快",
+          "recognized_anchor": "心情變得更加愉快",
+          "segment_start_seconds": 39.16,
+          "segment_end_seconds": 42.52
+        }
+      ],
+      "observed_asr_errors": [
+        "雨伞雨衣相关短语错识",
+        "省了误识省得"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 4,
+      "track": 8,
+      "filename": "4-8.mp3",
+      "audio_sha256": "dc1de5cd502157558358dad19700bdf2f37b2b9eaeb9647e8e21d210910c078f",
+      "drive_file_id": "1lnD5D18JNMamb1707lhMrcZfYoFFOG12",
+      "duration_seconds": 32.112,
+      "asr_elapsed_seconds": 5.548,
+      "segment_count": 18,
+      "raw_segment_digest": "48e435fd028a089581a5fbf9ab06d25b2a73e2d6d68cbc072ccf6c85228e2d6c",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 52,
+        "printed_page": 42,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "购买误识够买",
+        "来得及误识来的起",
+        "愉快误识愚快"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "methodology": "M09.4/M09.5: 继续复用已验证的课文级无提示ASR；以实读教材课文和轨号定位，保留词表及课文错识，锚点匹配不等同完整语义核定。",
+  "limitations": [
+    "人工听辨和逐词发音资格均为0；16生词轨保持HOLD，未新增正式音频关系。",
+    "原音频及完整转写不上传GitHub。"
+  ]
+}
