@@ -338,11 +338,131 @@
         "R5-L4-AUDIO",
         "R5-L2-GAP"
       ]
+    },
+    {
+      "batch_id": "R5-BATCH-004",
+      "parent_sha": "6ffdba732e77fb03377db04c8cbde736eb55fa4b",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L5-03",
+          "exact_scope": {
+            "tasks": 6,
+            "descriptor_hashes_rechecked": 24,
+            "authored_fixtures": 24,
+            "knowledge_links": 30,
+            "materials": 12,
+            "actual_learners": 0,
+            "independent_qualification": 0,
+            "new_canonical_claims": 6
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l5-03-candidate-knowledge.json",
+            "docs/implementation/v0.1.1/full-source/r5-batch004-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch004-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch004-import-receipt.json",
+              "sha256": "3a0ef94316eebbfbdd4dff28a2392f8a7ab2e77844275d3dc766dd10a49b89f9"
+            },
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l5-03-candidate-knowledge.json",
+              "sha256": "7a8c0d6fa09c3b05016cd523fe6b808759153657d96f0cdc96144e07cdd5b7ca"
+            }
+          ],
+          "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+          "remaining_scope": [
+            "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+            "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L6-03",
+          "exact_scope": {
+            "tasks": 6,
+            "descriptor_hashes_rechecked": 24,
+            "authored_fixtures": 24,
+            "knowledge_links": 30,
+            "materials": 12,
+            "actual_learners": 0,
+            "independent_qualification": 0,
+            "new_canonical_claims": 6
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l6-03-candidate-knowledge.json",
+            "docs/implementation/v0.1.1/full-source/r5-batch004-canonical-delta.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-batch004-query-index.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-batch004-import-receipt.json",
+              "sha256": "3a0ef94316eebbfbdd4dff28a2392f8a7ab2e77844275d3dc766dd10a49b89f9"
+            },
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l6-03-candidate-knowledge.json",
+              "sha256": "1d09799865d6d440e834ab7669fc44c128e07fb0a7f970d2caa2813f3b1a23d6"
+            }
+          ],
+          "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+          "remaining_scope": [
+            "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+            "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "tracks_reprocessed": 2,
+            "new_tracks_processed": 0,
+            "distinct_reference_words": 15,
+            "baseline_distinct_exact_matches": 5,
+            "segmented_distinct_exact_matches": 12,
+            "speech_window_candidates": 30,
+            "ordered_window_exact_matches": 20,
+            "baseline_processing_seconds": 16.887999999999998,
+            "segmented_processing_seconds": 53.97,
+            "human_listening_accepted": 0,
+            "cumulative_asr_tracks": 15,
+            "word_track_holds": 8
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-vocab-seg-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-vocab-seg-receipt.json",
+              "sha256": "9760de0a2876dae9d3ca9ecde99d25d02f5bc6440b8f113b9d717611664bdf74"
+            }
+          ],
+          "result": "BOUNDED_PAIRED_SEGMENTATION_EXPERIMENT_RETAINS_HOLD",
+          "remaining_scope": [
+            "仅两条选定失败音轨的探索性比较，非代表性准确率；参考词表不作模型提示。",
+            "分段仍有长重复、同音及英文误识；20/30为按预期双次顺序的文字匹配，不是实际声调或发音核定。",
+            "两轨维持HOLD；不新增已处理轨数、人工听辨数或正式资格。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "HSK5–6教材缺失、独立资格及真实音频/学习者待；L3第8课历史工具限制；L4四P1待定向裁决，生词ASR仍不足"
+      ],
+      "next_ready_nodes": [
+        "R5-L5-04",
+        "R5-L6-04",
+        "R5-L3-AUDIO",
+        "R5-L1-GAP",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-L2-GAP"
+      ]
     }
   ],
   "next_ready_candidates": [
-    "R5-L5-03",
-    "R5-L6-03",
+    "R5-L5-04",
+    "R5-L6-04",
     "R5-L3-AUDIO",
     "R5-L1-GAP",
     "R5-L4-SEM",
@@ -350,6 +470,6 @@
     "R5-L2-GAP"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
-  "current_research_records": 53777,
-  "current_research_manifest_sha256": "306aa015f6d4deea447503c95f24632f04f78424a4be6e589fb7ecf79a8d87e1"
+  "current_research_records": 53789,
+  "current_research_manifest_sha256": "88fed2cc891f5092634efb0aa8a2e5f0b3637d6fcf7e3608ad8dccdc76a6c065"
 }

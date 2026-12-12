@@ -1,0 +1,417 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "BOUNDED_PAIRED_SEGMENTATION_EXPERIMENT_RETAINS_HOLD",
+  "pins": {
+    "audio_receipt_sha256": "aa7f50abac495d886db7dc06269db2d60804ace5ace55bc3ecef4063fecf7a83",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "execution_script_sha256": "c9ef5fdac4386c8a17d0e0a7fb0e412bc29db779a5ce0b3d54576ac882511c8d",
+    "temporary_raw_sha256": "a7ec0330d154557e1cb3a018d72f86e37910a6c46d53d9d510f4c099c9350f97"
+  },
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "silence_db": -35,
+    "min_silence_seconds": 0.22,
+    "padding": "midpoint_between_speech",
+    "beam_size": 3,
+    "language": "zh",
+    "reference_prompt": null,
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2
+  },
+  "counts": {
+    "tracks_reprocessed": 2,
+    "new_tracks_processed": 0,
+    "distinct_reference_words": 15,
+    "baseline_distinct_exact_matches": 5,
+    "segmented_distinct_exact_matches": 12,
+    "speech_window_candidates": 30,
+    "ordered_window_exact_matches": 20,
+    "baseline_processing_seconds": 16.887999999999998,
+    "segmented_processing_seconds": 53.97,
+    "human_listening_accepted": 0,
+    "cumulative_asr_tracks": 15,
+    "word_track_holds": 8
+  },
+  "records": [
+    {
+      "track": 2,
+      "audio_sha256": "d53631e8a987b8ed4df94c1c7050e4cb5a8584802453d1ec1514383a993e82b5",
+      "pdf_page": 23,
+      "reference_words": [
+        "房东",
+        "出租",
+        "房租",
+        "收拾",
+        "租",
+        "嗯",
+        "亮",
+        "就是"
+      ],
+      "baseline_exact_distinct_words": [
+        "出租"
+      ],
+      "segmented_exact_distinct_words": [
+        "房东",
+        "出租",
+        "房租",
+        "收拾",
+        "租",
+        "嗯",
+        "亮"
+      ],
+      "baseline_elapsed_seconds": 13.667,
+      "segmented_elapsed_seconds": 33.421,
+      "window_count": 16,
+      "matching_windows": 11,
+      "windows": [
+        {
+          "start": 0.0,
+          "end": 1.76,
+          "expected_word": "房东",
+          "recognized_text": "房东",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "f028763b3379b1fa681d1fd87962edbd80d835421d57dd6b8cec71dea3b8455e",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 1.76,
+          "end": 3.2067,
+          "expected_word": "房东",
+          "recognized_text": "煩動",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "45936bbbd21772af0f23e4b752f88d32d8a080d57c0944c3a2dbf86ae9beb48d",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 3.2067,
+          "end": 4.7335,
+          "expected_word": "出租",
+          "recognized_text": "出租",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "1e76895bf54661bd5faeafe28f4bb9f32882b06eda0c4c2fc4b1e509941897c5",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 4.7335,
+          "end": 6.1412,
+          "expected_word": "出租",
+          "recognized_text": "出租",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "1e76895bf54661bd5faeafe28f4bb9f32882b06eda0c4c2fc4b1e509941897c5",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 6.1412,
+          "end": 7.5675,
+          "expected_word": "房租",
+          "recognized_text": "房租",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "d6d8b50d89f686dd6c56104e82b6757501f9ad5bd37223f6e46a84acd082b18d",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 7.5675,
+          "end": 8.9993,
+          "expected_word": "房租",
+          "recognized_text": "房租",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "d6d8b50d89f686dd6c56104e82b6757501f9ad5bd37223f6e46a84acd082b18d",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 8.9993,
+          "end": 10.3297,
+          "expected_word": "收拾",
+          "recognized_text": "收拾",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "71da8c2ee37e7a7f2d2e5ef63a68ef700e8bcc41bb54e332951e958b43c1d246",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 10.3297,
+          "end": 11.7733,
+          "expected_word": "收拾",
+          "recognized_text": "收拾",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "71da8c2ee37e7a7f2d2e5ef63a68ef700e8bcc41bb54e332951e958b43c1d246",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 11.7733,
+          "end": 12.9641,
+          "expected_word": "租",
+          "recognized_text": null,
+          "recognized_character_count": 222,
+          "recognized_text_sha256": "6a245b0a634579aee2cd68d83cc58476d2e502377b5b7603ab9f4ba4f44a0c79",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 12.9641,
+          "end": 14.1953,
+          "expected_word": "租",
+          "recognized_text": "租",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "b16a0df0aaec897f4f5eb5533e9f629a1dac2fc14b3b0559d7390138ea5d6bc5",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 14.1953,
+          "end": 15.3978,
+          "expected_word": "嗯",
+          "recognized_text": "嗯",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "821ea6fd74a74c12dfe83babf1c9f495bee9012e2301d5b7f3010fff99b8fd6f",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 15.3978,
+          "end": 16.6842,
+          "expected_word": "嗯",
+          "recognized_text": "嗯",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "821ea6fd74a74c12dfe83babf1c9f495bee9012e2301d5b7f3010fff99b8fd6f",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 16.6842,
+          "end": 17.9645,
+          "expected_word": "亮",
+          "recognized_text": "Lia",
+          "recognized_character_count": 3,
+          "recognized_text_sha256": "7cb8e7a4df51f018cd6a5edad00fde28fb7e2fb6eff890e67cf57ae6a663b785",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 17.9645,
+          "end": 19.0673,
+          "expected_word": "亮",
+          "recognized_text": "亮",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "d680f3d3343c4b966928357b2d6d2b84733acf910359d8ed2632e95feacd62fd",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 19.0673,
+          "end": 20.4739,
+          "expected_word": "就是",
+          "recognized_text": "既有趣",
+          "recognized_character_count": 3,
+          "recognized_text_sha256": "170245b095a0a564b6e06034eeb58a6e9e3abadff01be7931f6d67699c35e3c9",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 20.4739,
+          "end": 22.2563,
+          "expected_word": "就是",
+          "recognized_text": "既誤誓",
+          "recognized_character_count": 3,
+          "recognized_text_sha256": "2c5ab81b2334de364f3ccf1157040436524d47e5473381e3edd89ae34de609d5",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        }
+      ],
+      "disposition": "SEGMENTATION_IMPROVES_BOUNDED_TEXT_MATCH_RETAIN_HOLD"
+    },
+    {
+      "track": 4,
+      "audio_sha256": "305a84412c1d4bd1a24f276aa238abb3bbb71a7f107bd534574cc32ac367e91d",
+      "pdf_page": 25,
+      "reference_words": [
+        "种",
+        "周围",
+        "不过",
+        "毕业",
+        "恐怕",
+        "热闹",
+        "入住"
+      ],
+      "baseline_exact_distinct_words": [
+        "周围",
+        "不过",
+        "恐怕",
+        "热闹"
+      ],
+      "segmented_exact_distinct_words": [
+        "周围",
+        "不过",
+        "恐怕",
+        "热闹",
+        "入住"
+      ],
+      "baseline_elapsed_seconds": 3.221,
+      "segmented_elapsed_seconds": 20.549,
+      "window_count": 14,
+      "matching_windows": 9,
+      "windows": [
+        {
+          "start": 0.0,
+          "end": 1.645,
+          "expected_word": "种",
+          "recognized_text": "中",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "a567bdaa11367f260f0708391f4d10766b5962f565d9e432f17981a3584fe1e2",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 1.645,
+          "end": 2.9176,
+          "expected_word": "种",
+          "recognized_text": "住",
+          "recognized_character_count": 1,
+          "recognized_text_sha256": "cbba0a98abd10ccc947c40b35efb6a3746a88d5434f88481f3c205f6993ab81b",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 2.9176,
+          "end": 4.3197,
+          "expected_word": "周围",
+          "recognized_text": "周围",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "7c09270891f8ea4f533955fd6caab2687e7c1ac82ac1cc2d7f22ec0c5a749c1c",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 4.3197,
+          "end": 5.7059,
+          "expected_word": "周围",
+          "recognized_text": "周围",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "7c09270891f8ea4f533955fd6caab2687e7c1ac82ac1cc2d7f22ec0c5a749c1c",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 5.7059,
+          "end": 6.8995,
+          "expected_word": "不过",
+          "recognized_text": "不过",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "72113362c682a512213c2614e83e3dc0dff625227fd0e7fbd9ff8a41369e4812",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 6.8995,
+          "end": 8.2663,
+          "expected_word": "不过",
+          "recognized_text": "不过",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "72113362c682a512213c2614e83e3dc0dff625227fd0e7fbd9ff8a41369e4812",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 8.2663,
+          "end": 9.6131,
+          "expected_word": "毕业",
+          "recognized_text": "B.E.",
+          "recognized_character_count": 4,
+          "recognized_text_sha256": "70017d1ff9cc76dbbd3390dedcf9904b1303ec2578937f13139ac3f7186d6ce6",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 9.6131,
+          "end": 10.9678,
+          "expected_word": "毕业",
+          "recognized_text": "B-E-E-E",
+          "recognized_character_count": 7,
+          "recognized_text_sha256": "28f344be2f51395cee5abfc28ad111af50dc95dca176edf0117ee4fa5daed72e",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 10.9678,
+          "end": 12.399,
+          "expected_word": "恐怕",
+          "recognized_text": "狂怕",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "0476535eff742d7aceb26d159dd9ffc8f9a0bf998ea6e47482b97698e8799bed",
+          "exact_text_match": false,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 12.399,
+          "end": 13.7328,
+          "expected_word": "恐怕",
+          "recognized_text": "恐怕",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "0a4be8f8147ac270a1e361a7d424f3e301b713bae32019b8671b8ce34fb01fc7",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 13.7328,
+          "end": 14.9403,
+          "expected_word": "热闹",
+          "recognized_text": "热闹",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "db83d5b4fc93f17bc463dc28a19c3a71203a3c6c4fde3118d025fb26f218b4bc",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 14.9403,
+          "end": 16.2956,
+          "expected_word": "热闹",
+          "recognized_text": "热闹",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "db83d5b4fc93f17bc463dc28a19c3a71203a3c6c4fde3118d025fb26f218b4bc",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 16.2956,
+          "end": 17.6809,
+          "expected_word": "入住",
+          "recognized_text": "入住",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "067a7f0a2675417c8e5d93f017ff9eab0e9df73d00448de51d3adf012036435b",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        },
+        {
+          "start": 17.6809,
+          "end": 19.3568,
+          "expected_word": "入住",
+          "recognized_text": "入住",
+          "recognized_character_count": 2,
+          "recognized_text_sha256": "067a7f0a2675417c8e5d93f017ff9eab0e9df73d00448de51d3adf012036435b",
+          "exact_text_match": true,
+          "position_scope": "ORDERED_PAIR_HYPOTHESIS_NOT_MANUAL_BOUNDARY"
+        }
+      ],
+      "disposition": "SEGMENTATION_IMPROVES_BOUNDED_TEXT_MATCH_RETAIN_HOLD"
+    }
+  ],
+  "methodology": "M09.4/M09.5: 相同音频与模型配对比较，静音中点划窗后独立解码；精确词形对齐不以子串计数，区分覆盖与重复；声学窗口与双次朗读顺序为待人工核定假设。",
+  "limitations": [
+    "仅两条选定失败音轨的探索性比较，非代表性准确率；参考词表不作模型提示。",
+    "分段仍有长重复、同音及英文误识；20/30为按预期双次顺序的文字匹配，不是实际声调或发音核定。",
+    "两轨维持HOLD；不新增已处理轨数、人工听辨数或正式资格。"
+  ]
+}
