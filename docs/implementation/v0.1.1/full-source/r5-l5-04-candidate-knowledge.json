@@ -1,0 +1,895 @@
+{
+  "task": "R5-L5-04",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 24,
+    "authored_fixtures": 24,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 5,
+      "task_ordinal": 19,
+      "task_member_id": "H04.B19K.T5.19.MEMBER",
+      "title": "十九、谈论经济现象",
+      "topic": "经济现象",
+      "knowledge_links": [
+        {
+          "form": "商业",
+          "member_id": "H04.B21J.V02961.MEMBER",
+          "sense_id": "H03.B21AF.V02961.SENSE",
+          "source_level": "5",
+          "gloss": "以商品和服务交易等为主要内容的经济活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "产业",
+          "member_id": "H04.B21J.V02107.MEMBER",
+          "sense_id": "H03.B21K.V02107.SENSE",
+          "source_level": "5",
+          "gloss": "按经济活动性质形成的生产服务领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "趋势",
+          "member_id": "H04.B21J.V02895.MEMBER",
+          "sense_id": "H03.B21AE.V02895.SENSE",
+          "source_level": "5",
+          "gloss": "事物在一定时期内表现出的发展方向",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "企业",
+          "member_id": "H04.B21J.V02856.MEMBER",
+          "sense_id": "H03.B21AE.V02856.SENSE",
+          "source_level": "5",
+          "gloss": "从事生产、经营等经济活动的组织",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "合作",
+          "member_id": "H04.B21J.V02481.MEMBER",
+          "sense_id": "H03.B21Y.V02481.SENSE",
+          "source_level": "5",
+          "gloss": "相关人员或组织共同开展某项活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "商展上企业介绍新产品，双方正在商谈合作，参展人数较多，但订单和未来趋势还需要数据支持。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创展会简报：企业展示产品并收集反馈，合作协议尚未签署；作者认为应先调查行业需求。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T19.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "98e141976ff7ebab548a02e40124394bb18eaed786500d22aec5286af59a2cbd",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "企业已经做了什么？什么还没有确定？",
+          "reference_answer": "展示产品；合作协议及订单。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "参展不等于成交，单次活动不能证明产业趋势。"
+        },
+        {
+          "id": "R5.L5.T19.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "6b2330689fb1cff03f745c4169a624fc057027e651cc6cfc55ee99959f7a365f",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍商业展览的过程和企业合作情况，说明判断产业趋势所需信息。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "参展不等于成交，单次活动不能证明产业趋势。"
+        },
+        {
+          "id": "R5.L5.T19.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "5ca9906f9905d146ba63d884b4ef5d5a6f7cc1b1964bcb019b3e44be67adde09",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "简报中合作协议状态如何？",
+          "reference_answer": "尚未签署。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "参展不等于成交，单次活动不能证明产业趋势。"
+        },
+        {
+          "id": "R5.L5.T19.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "ccd8b892ee5e1f7b649669752b6251592f64381a6cf4832faa81a62f08187465",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍一次虚构商业活动，区分事实与经济趋势判断。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "参展不等于成交，单次活动不能证明产业趋势。"
+        }
+      ],
+      "boundary": "参展不等于成交，单次活动不能证明产业趋势。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 20,
+      "task_member_id": "H04.B19K.T5.20.MEMBER",
+      "title": "二十、谈论社会现象",
+      "topic": "社会现象",
+      "knowledge_links": [
+        {
+          "form": "就业",
+          "member_id": "H04.B21J.V02631.MEMBER",
+          "sense_id": "H03.B21AA.V02631.SENSE",
+          "source_level": "5",
+          "gloss": "获得并从事一定工作",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "失业",
+          "member_id": "H04.B21J.V03009.MEMBER",
+          "sense_id": "H03.B21AG.V03009.SENSE",
+          "source_level": "5",
+          "gloss": "原有工作失去或有就业意愿而处于无工作的状态",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "人口",
+          "member_id": "H04.B21J.V02920.MEMBER",
+          "sense_id": "H03.B21AF.V02920.SENSE",
+          "source_level": "5",
+          "gloss": "一定地区或范围内居住或统计的人数",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "观念",
+          "member_id": "H04.B21J.V02434.MEMBER",
+          "sense_id": "H03.B21X.V02434.SENSE",
+          "source_level": "5",
+          "gloss": "相对稳定的认识方式或基本想法",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "设施",
+          "member_id": "H04.B21J.V02976.MEMBER",
+          "sense_id": "H03.B21AG.V02976.SENSE",
+          "source_level": "5",
+          "gloss": "为一定活动或服务而设置的设备、建筑等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "社区交流会上有人介绍就业服务，另有人提出完善公共设施的建议；相关人口统计尚未公布。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创社区报道：当地准备增设就业咨询服务和公共活动设施，居民对安排有不同看法。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T20.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "dcd89966739f5e55c845060d02111ebc7e8d39617bdeb7b4f3a9cbad4b534152",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "两项讨论分别涉及什么？",
+          "reference_answer": "就业服务；公共设施。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个案不代表人口总体，失业与未就业概念需按语境区分。"
+        },
+        {
+          "id": "R5.L5.T20.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "a3c794810d011da915d9be70add7980300bbe2d6e9918b1c11ea1ed0e4535111",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一项社会现象并表达看法，区分个人经验与群体情况。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个案不代表人口总体，失业与未就业概念需按语境区分。"
+        },
+        {
+          "id": "R5.L5.T20.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "1d37f55bbc0063485ce9fc9d6f20b7fba808836c4e6fefea401db6cfd4052ea8",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "报道中的服务和设施已经建成了吗？",
+          "reference_answer": "没有，只是准备增设。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个案不代表人口总体，失业与未就业概念需按语境区分。"
+        },
+        {
+          "id": "R5.L5.T20.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "04cf9628f7b6c1193dcce8bbe974d1ba2b05c6d3eadd56cb305fe98ba5b3b1f4",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍社会生活变化，说明信息来源和自己的观点。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "个案不代表人口总体，失业与未就业概念需按语境区分。"
+        }
+      ],
+      "boundary": "个案不代表人口总体，失业与未就业概念需按语境区分。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 21,
+      "task_member_id": "H04.B19K.T5.21.MEMBER",
+      "title": "二十一、谈论文艺形式、常识、作品",
+      "topic": "文艺形式与作品",
+      "knowledge_links": [
+        {
+          "form": "小说",
+          "member_id": "H04.B21J.V01814.MEMBER",
+          "sense_id": "H03.B21AF.V01814.SENSE",
+          "source_level": "4",
+          "gloss": "以人物、情节等叙述内容为主要形式的文学作品",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "摄影",
+          "member_id": "H04.B21J.V02977.MEMBER",
+          "sense_id": "H03.B21AG.V02977.SENSE",
+          "source_level": "5",
+          "gloss": "使用摄影设备记录影像或进行摄影创作",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "戏剧",
+          "member_id": "H04.B21J.V03228.MEMBER",
+          "sense_id": "H03.B21AJ.V03228.SENSE",
+          "source_level": "5",
+          "gloss": "以演员表演等方式呈现情节和人物的艺术形式或作品",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "导演",
+          "member_id": "H04.B21J.V02254.MEMBER",
+          "sense_id": "H03.B21V.V02254.SENSE",
+          "source_level": "5",
+          "gloss": "组织和指导影视或舞台作品创作表演的人",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "文学",
+          "member_id": "H04.B21J.V03200.MEMBER",
+          "sense_id": "H03.B21AJ.V03200.SENSE",
+          "source_level": "5",
+          "gloss": "以语言文字表现思想情感等的艺术活动及作品领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "读书会先交流小说，随后观看戏剧片段，导演分享如何将文字故事改编为舞台表演。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创活动记录：上午讨论小说人物，下午观看戏剧；摄影作品展示在另一展区。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T21.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "0e9ee7e756aba47aa6e11beb63594e05099f31c45927632a83d9a2e790a1231b",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "读书会讨论什么？导演分享了什么？",
+          "reference_answer": "小说；文字故事改编为舞台表演。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "小说、戏剧、摄影不是相同媒介；评价不等于普遍标准。"
+        },
+        {
+          "id": "R5.L5.T21.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "443e091397bd0f31a0f09ad0135b1cea0bec3ad2151c80762b92280b59aed439",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一部熟悉的小说或戏剧，说明文艺形式及自己的体验。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "小说、戏剧、摄影不是相同媒介；评价不等于普遍标准。"
+        },
+        {
+          "id": "R5.L5.T21.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "e7a61c69fdf166f9074828c671db0d4fcf61bb23606c11849c297a2774808f63",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "下午安排什么？摄影作品在哪里？",
+          "reference_answer": "观看戏剧；另一展区。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "小说、戏剧、摄影不是相同媒介；评价不等于普遍标准。"
+        },
+        {
+          "id": "R5.L5.T21.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 37,
+            "end_page": 37,
+            "text_sha256": "d5c652db15b4d237d77708450a8e5626c254bdf06a1f1e2b379e90e0b30d4e1c",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍一次文艺活动或作品，并表达评价。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "小说、戏剧、摄影不是相同媒介；评价不等于普遍标准。"
+        }
+      ],
+      "boundary": "小说、戏剧、摄影不是相同媒介；评价不等于普遍标准。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 22,
+      "task_member_id": "H04.B19K.T5.22.MEMBER",
+      "title": "二十二、谈论体育项目及赛事",
+      "topic": "体育项目与赛事",
+      "knowledge_links": [
+        {
+          "form": "跳高",
+          "member_id": "H04.B21J.V03134.MEMBER",
+          "sense_id": "H03.B21AI.V03134.SENSE",
+          "source_level": "5",
+          "gloss": "进行以越过一定高度为目标的跳跃活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "跳远",
+          "member_id": "H04.B21J.V03135.MEMBER",
+          "sense_id": "H03.B21AI.V03135.SENSE",
+          "source_level": "5",
+          "gloss": "进行以跳过较远距离为目标的跳跃活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "裁判",
+          "member_id": "H04.B21J.V02084.MEMBER",
+          "sense_id": "H03.B21K.V02084.SENSE",
+          "source_level": "5",
+          "gloss": "在比赛中依据规则作出判定的人",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "成就",
+          "member_id": "H04.B21J.V02141.MEMBER",
+          "sense_id": "H03.B21M.V02141.SENSE",
+          "source_level": "5",
+          "gloss": "经过努力取得的显著成绩",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "赛事",
+          "member_id": "H04.B21J.V04725.MEMBER",
+          "sense_id": "H03.B21AJ.V04725.SENSE",
+          "source_level": "6",
+          "gloss": "按一定规则组织的竞赛活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "学校运动会介绍跳高和跳远，裁判说明分别按高度、距离等相应规则评判；比赛尚未结束。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创赛事简报：两项比赛正在进行，裁判记录成绩，最终名次待公布。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T22.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "37c1cd2e3ee4cca3bf983f59d2713a9be22d830447cc7ad8130bfb282b15d409",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "两项运动如何区分？名次是否已确定？",
+          "reference_answer": "目标分别涉及高度和距离；未确定。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "具体竞赛规则和纪录需独立核实，不虚构真实运动员成就。"
+        },
+        {
+          "id": "R5.L5.T22.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "664179848646948ffbb1b673083db1ec22356a41dacb1601ee80271e290c0439",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍运动项目或赛事的特点、评判和个人感受。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "具体竞赛规则和纪录需独立核实，不虚构真实运动员成就。"
+        },
+        {
+          "id": "R5.L5.T22.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "f6fba9f2de8b7f3abec6298a2047ffc9f35a6f88c7589ab821b70c3c5a8f6f69",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "谁记录成绩？最终名次何时确认？",
+          "reference_answer": "裁判；结果公布后。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "具体竞赛规则和纪录需独立核实，不虚构真实运动员成就。"
+        },
+        {
+          "id": "R5.L5.T22.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "90763dc367d7d5fa923eb386af7fc9aed813d204211f1400e949a68a0bd80841",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍一次虚构赛事及观察到的运动表现。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "具体竞赛规则和纪录需独立核实，不虚构真实运动员成就。"
+        }
+      ],
+      "boundary": "具体竞赛规则和纪录需独立核实，不虚构真实运动员成就。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 23,
+      "task_member_id": "H04.B19K.T5.23.MEMBER",
+      "title": "二十三、谈论国际交往事件",
+      "topic": "国际交往",
+      "knowledge_links": [
+        {
+          "form": "国际",
+          "member_id": "H04.B21J.V01280.MEMBER",
+          "sense_id": "H03.B21AN.V01280.SENSE",
+          "source_level": "4",
+          "gloss": "涉及不同国家之间或跨国范围的",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "访问",
+          "member_id": "H04.B21J.V02344.MEMBER",
+          "sense_id": "H03.B21W.V02344.SENSE",
+          "source_level": "5",
+          "gloss": "为交流、了解或联系而到某处拜访",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "友谊",
+          "member_id": "H04.B21J.V01893.MEMBER",
+          "sense_id": "H03.B21AI.V01893.SENSE",
+          "source_level": "4",
+          "gloss": "朋友之间形成的友好感情和关系",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "交流",
+          "member_id": "H04.B21J.V01370.MEMBER",
+          "sense_id": "H03.B21W.V01370.SENSE",
+          "source_level": "4",
+          "gloss": "相互传递信息、意见或经验",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "合作",
+          "member_id": "H04.B21J.V02481.MEMBER",
+          "sense_id": "H03.B21Y.V02481.SENSE",
+          "source_level": "5",
+          "gloss": "相关人员或组织共同开展某项活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "两所学校安排跨国访问，学生交流学习经历；双方计划合作开展阅读活动，尚未确定时间。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创友好交流记录：来访学生参加课堂交流并分享读书经验，合作活动仍在商议。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T23.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "7d06b964127c16511b7bdfcd3b027deaf1180278a33f8ecae30b9cc236a0b390",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "访问中已开展什么？什么仍在商议？",
+          "reference_answer": "课堂学习交流；合作活动。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "交流和合作意向不等于协议或成果，不虚构真实外交事件。"
+        },
+        {
+          "id": "R5.L5.T23.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "b76140371464943385f90f9c5afe376678d587a5614f1cadf3dd7eef55392ff7",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "讲述一次虚构国际友好访问，交代经过并说明合作意向。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "交流和合作意向不等于协议或成果，不虚构真实外交事件。"
+        },
+        {
+          "id": "R5.L5.T23.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "72fbc5430a4c1be3954189e4a7ee555fed1ce278f8bf38965b1ad05b4605cd11",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "来访学生做了什么？合作是否已经开展？",
+          "reference_answer": "参加课堂交流、分享经验；没有。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "交流和合作意向不等于协议或成果，不虚构真实外交事件。"
+        },
+        {
+          "id": "R5.L5.T23.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "01e4cc00ee7ebf428854d69fb8e50380fbfd54c2e309f0860307ea49c5f5e787",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍国际友好交往故事。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "交流和合作意向不等于协议或成果，不虚构真实外交事件。"
+        }
+      ],
+      "boundary": "交流和合作意向不等于协议或成果，不虚构真实外交事件。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 24,
+      "task_member_id": "H04.B19K.T5.24.MEMBER",
+      "title": "二十四、介绍中国语言文字",
+      "topic": "中国语言文字",
+      "knowledge_links": [
+        {
+          "form": "成语",
+          "member_id": "H04.B21J.V03767.MEMBER",
+          "sense_id": "H03.B21R.V03767.SENSE",
+          "source_level": "6",
+          "gloss": "汉语中长期习用、结构较固定且意义相对稳定的短语",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "语音",
+          "member_id": "H04.B21J.V03420.MEMBER",
+          "sense_id": "H03.B21AP.V03420.SENSE",
+          "source_level": "5",
+          "gloss": "语言中用于表达和区分意义的声音及其系统",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "词汇",
+          "member_id": "H04.B21J.V02194.MEMBER",
+          "sense_id": "H03.B21R.V02194.SENSE",
+          "source_level": "5",
+          "gloss": "某种语言或一定范围内的词语集合",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "语法",
+          "member_id": "H04.B21J.V01898.MEMBER",
+          "sense_id": "H03.B21AI.V01898.SENSE",
+          "source_level": "4",
+          "gloss": "语言中组织词语和句子等的规则及其体系",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "汉字",
+          "member_id": "H04.B21J.V00070.MEMBER",
+          "sense_id": "H03.B03.L0070.SENSE",
+          "source_level": "1",
+          "gloss": "用于记录汉语等语言的文字字符",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "老师举例说明成语常有固定形式，例如一心一意表达专注；又说明语音、词汇和语法是不同学习方面。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创语言短文：一心一意通常形容专心；汉字是文字字符，词汇是词语集合，两者不是同一分母。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T24.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "6699ed7cc90cadb22bfa3450abda6055adaf3a35c5ead234b9e9e520e401e208",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "成语例子表达什么？老师区分哪些学习方面？",
+          "reference_answer": "专注；语音、词汇和语法。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "成语例释为原创候选，不声称考纲规定此例或完整语源。"
+        },
+        {
+          "id": "R5.L5.T24.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "c3fb78b8a45582d21dce27cbd6aac74947a83ec785da03a5f455a414dff2f3b0",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "向同学介绍一心一意及一个原创用例，区分成语与普通短语。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "成语例释为原创候选，不声称考纲规定此例或完整语源。"
+        },
+        {
+          "id": "R5.L5.T24.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "0a645cb3fc988548fc7a871b1a8c64b58fc575b20177e992f9594d251e4c8641",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "汉字和词汇的区别是什么？",
+          "reference_answer": "文字字符与词语集合。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "成语例释为原创候选，不声称考纲规定此例或完整语源。"
+        },
+        {
+          "id": "R5.L5.T24.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 38,
+            "end_page": 38,
+            "text_sha256": "bc0de6c48284682d4de9222e33bc9d3993f3df6aa06cd2f97460f31fd1920c70",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文介绍一个常见成语或汉语学习特点。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "成语例释为原创候选，不声称考纲规定此例或完整语源。"
+        }
+      ],
+      "boundary": "成语例释为原创候选，不声称考纲规定此例或完整语源。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 真实考纲全部源描述精确核对，跨级复用既有Sense，三技能文化任务不机械添加写作；原创文化史实与正式专业证据分账。",
+  "limitations": [
+    "仅能力描述候选练习与有限词义支持，未覆盖所有子主题、真实文化史实源和独立专业资格。",
+    "听力仅原创脚本；未实际学习者执行；无教材，不计教材覆盖。"
+  ]
+}

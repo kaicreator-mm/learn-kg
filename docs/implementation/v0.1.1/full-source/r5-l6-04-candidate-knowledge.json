@@ -1,0 +1,895 @@
+{
+  "task": "R5-L6-04",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 24,
+    "authored_fixtures": 24,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 6,
+      "task_ordinal": 19,
+      "task_member_id": "H04.B19K.T6.19.MEMBER",
+      "title": "十九、谈论国际活动、中外友好交流事件",
+      "topic": "国际活动与友好交流",
+      "knowledge_links": [
+        {
+          "form": "国际",
+          "member_id": "H04.B21J.V01280.MEMBER",
+          "sense_id": "H03.B21AN.V01280.SENSE",
+          "source_level": "4",
+          "gloss": "涉及不同国家之间或跨国范围的",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "会议",
+          "member_id": "H04.B21J.V00684.MEMBER",
+          "sense_id": "H03.B05.L0684.SENSE",
+          "source_level": "3",
+          "gloss": "多人为商议或交流等目的组织的聚会",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "交流",
+          "member_id": "H04.B21J.V01370.MEMBER",
+          "sense_id": "H03.B21W.V01370.SENSE",
+          "source_level": "4",
+          "gloss": "相互传递信息、意见或经验",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "合作",
+          "member_id": "H04.B21J.V02481.MEMBER",
+          "sense_id": "H03.B21Y.V02481.SENSE",
+          "source_level": "5",
+          "gloss": "相关人员或组织共同开展某项活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "展览",
+          "member_id": "H04.B21J.V03465.MEMBER",
+          "sense_id": "H03.B21AT.V03465.SENSE",
+          "source_level": "5",
+          "gloss": "将物品或作品陈列供人观看",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "会议交流会上各方展示文化项目并提出合作计划，主持人强调已举办展览与待签协议属于不同事项。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创国际活动简报：会议和展览已举办，各方交换意见；后续合作项目仍需确定参与范围与安排。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T19.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "74339e705e1b896437a95db1c83435558b6321e85b1baa396dc0d893fbdc2124",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "哪些活动已经发生？后续还需确定什么？",
+          "reference_answer": "会议、展览；合作范围与安排。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构真实外交关系、会议成果或协议。"
+        },
+        {
+          "id": "R5.L6.T19.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "472f0a3f9eac382ae72accc391f8020ff6dd8567f855b20ab396e58532e9d06e",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一个虚构国际交流活动，说明各方参与方式、实际成果与待定事项。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构真实外交关系、会议成果或协议。"
+        },
+        {
+          "id": "R5.L6.T19.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "23550c656e70a2d6f42b90ab405b975612262b3877f58d1402b952b23eccb264",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "简报是否确认了合作项目实施？",
+          "reference_answer": "没有，仍需确定。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构真实外交关系、会议成果或协议。"
+        },
+        {
+          "id": "R5.L6.T19.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "0df4160633bc778dd2e66520c52601513a1f0499615e4c3f313466de94d8a9dd",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍国际文化交流活动，按事实与观点分别叙述。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构真实外交关系、会议成果或协议。"
+        }
+      ],
+      "boundary": "不虚构真实外交关系、会议成果或协议。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 20,
+      "task_member_id": "H04.B19K.T6.20.MEMBER",
+      "title": "二十、介绍中国语言文字",
+      "topic": "中国语言文字",
+      "knowledge_links": [
+        {
+          "form": "成语",
+          "member_id": "H04.B21J.V03767.MEMBER",
+          "sense_id": "H03.B21R.V03767.SENSE",
+          "source_level": "6",
+          "gloss": "汉语中长期习用、结构较固定且意义相对稳定的短语",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "方言",
+          "member_id": "H04.B21J.V03971.MEMBER",
+          "sense_id": "H03.B21W.V03971.SENSE",
+          "source_level": "6",
+          "gloss": "在特定地域或群体中使用的语言变体",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "语音",
+          "member_id": "H04.B21J.V03420.MEMBER",
+          "sense_id": "H03.B21AP.V03420.SENSE",
+          "source_level": "5",
+          "gloss": "语言中用于表达和区分意义的声音及其系统",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "词汇",
+          "member_id": "H04.B21J.V02194.MEMBER",
+          "sense_id": "H03.B21R.V02194.SENSE",
+          "source_level": "5",
+          "gloss": "某种语言或一定范围内的词语集合",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "汉字",
+          "member_id": "H04.B21J.V00070.MEMBER",
+          "sense_id": "H03.B03.L0070.SENSE",
+          "source_level": "1",
+          "gloss": "用于记录汉语等语言的文字字符",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "讲座介绍成语一心一意，指出固定词形和语境意义；另一部分讨论方言的语音和词汇差异。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创语言介绍：一心一意表示专心；不同方言可在语音、词汇等方面存在差异，不能仅凭一个词断定整个变体。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T20.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "35c2b65346821ed4870a69be2b194c6aba4f9584fd5b40868be78cfd2ea8959f",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲座从哪两方面介绍语言？",
+          "reference_answer": "成语用法和方言差异。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构方言分布、语源或诗词引文，成语例释需专业复核。"
+        },
+        {
+          "id": "R5.L6.T20.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "d566f1e25426446a13fd411502554e6fa0ee20dee311080424c3e2113c37ccec",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一个成语或语言现象，给出适用语境及反例。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构方言分布、语源或诗词引文，成语例释需专业复核。"
+        },
+        {
+          "id": "R5.L6.T20.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "b40daa50793e06b7dba7a2ac7503c57ba8621f3e4ec55b468b4da025c788231e",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "仅凭一个词可确定整个方言吗？",
+          "reference_answer": "不能。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构方言分布、语源或诗词引文，成语例释需专业复核。"
+        },
+        {
+          "id": "R5.L6.T20.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "943f045bb5a5105e3518c2554cc679283353eeb854665c601a0b08b0f39c3fb3",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍一种中文语言现象，明确观察范围和例证。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不虚构方言分布、语源或诗词引文，成语例释需专业复核。"
+        }
+      ],
+      "boundary": "不虚构方言分布、语源或诗词引文，成语例释需专业复核。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 21,
+      "task_member_id": "H04.B19K.T6.21.MEMBER",
+      "title": "二十一、介绍中国古代民俗传统、人文景观",
+      "topic": "传统民俗与景观",
+      "knowledge_links": [
+        {
+          "form": "民俗",
+          "member_id": "H04.B21J.V04520.MEMBER",
+          "sense_id": "H03.B21AF.V04520.SENSE",
+          "source_level": "6",
+          "gloss": "一定社会或群体中传承的生活习俗",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "习俗",
+          "member_id": "H04.B21J.V05004.MEMBER",
+          "sense_id": "H03.B21AT.V05004.SENSE",
+          "source_level": "6",
+          "gloss": "在一定社会或群体中长期形成的生活习惯及做法",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "景观",
+          "member_id": "H04.B21J.V04324.MEMBER",
+          "sense_id": "H03.B21AB.V04324.SENSE",
+          "source_level": "6",
+          "gloss": "自然或人文环境中具有一定整体特征的景象",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "古迹",
+          "member_id": "H04.B21J.V04076.MEMBER",
+          "sense_id": "H03.B21Y.V04076.SENSE",
+          "source_level": "6",
+          "gloss": "保存下来、具有历史意义的遗址或建筑等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "传说",
+          "member_id": "H04.B21J.V02186.MEMBER",
+          "sense_id": "H03.B21R.V02186.SENSE",
+          "source_level": "5",
+          "gloss": "在人群中长期传播而真实性未必确定的故事",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "文化活动介绍清明节的一些纪念活动和踏青习俗，又展示传统建筑图片，讲解员提醒传说与史料证据有别。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创文化短文：清明节有祭扫、踏青等常见习俗；介绍古迹时应区分建筑遗存、地方传说与已核历史事实。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T21.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 45,
+            "end_page": 45,
+            "text_sha256": "0796123fee7379133d671929f518f79f7a7681a81532094457d7e0ab085fa423",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲解员区分了什么？",
+          "reference_answer": "习俗、古迹及传说与史料。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "节日习俗非全部人群行为；不把传说当实证历史。"
+        },
+        {
+          "id": "R5.L6.T21.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "46998811130315439668fb03b70ff11c807d206e70696e180464ec66f2b66a0a",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一种民俗或人文景观，讨论地域差异和证据边界。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "节日习俗非全部人群行为；不把传说当实证历史。"
+        },
+        {
+          "id": "R5.L6.T21.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "c35907e7b0a4aa74dfcca32477c429d3c6d2989f5b04ba099a979030eddad450",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "介绍古迹为什么要区分地方传说与史料？",
+          "reference_answer": "传说不必然等于已核历史事实。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "节日习俗非全部人群行为；不把传说当实证历史。"
+        },
+        {
+          "id": "R5.L6.T21.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "3f7a24e4dcecb98d9e5639753d353ebd8a2942d8f794fe7c2b229474e2e9e262",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍某种传统民俗，说明常见活动和可能差异。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "节日习俗非全部人群行为；不把传说当实证历史。"
+        }
+      ],
+      "boundary": "节日习俗非全部人群行为；不把传说当实证历史。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 22,
+      "task_member_id": "H04.B19K.T6.22.MEMBER",
+      "title": "二十二、介绍中国传统思想与艺术",
+      "topic": "传统思想与艺术",
+      "knowledge_links": [
+        {
+          "form": "思想",
+          "member_id": "H04.B21J.V03080.MEMBER",
+          "sense_id": "H03.B21AH.V03080.SENSE",
+          "source_level": "5",
+          "gloss": "关于事物、社会或行为等形成的观念和认识",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "哲学",
+          "member_id": "H04.B21J.V03480.MEMBER",
+          "sense_id": "H03.B21AP.V03480.SENSE",
+          "source_level": "5",
+          "gloss": "研究存在、认识、价值等基本问题的学术领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "书法",
+          "member_id": "H04.B21J.V03056.MEMBER",
+          "sense_id": "H03.B21AH.V03056.SENSE",
+          "source_level": "5",
+          "gloss": "以书写文字的形式表现审美和技艺的艺术",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "国画",
+          "member_id": "H04.B21J.V02450.MEMBER",
+          "sense_id": "H03.B21X.V02450.SENSE",
+          "source_level": "5",
+          "gloss": "中国传统绘画形式的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "审美",
+          "member_id": "H04.B21J.V04768.MEMBER",
+          "sense_id": "H03.B21AW.V04768.SENSE",
+          "source_level": "6",
+          "gloss": "从审美角度感受和评价对象",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "讲座展示梅兰竹菊题材的国画，讨论传统审美意象；老师提醒思想流派和艺术表现应分别介绍。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创艺术短文：梅兰竹菊常被用于中国传统绘画题材；书法与国画可表达不同审美感受，思想主张需依据原著理解。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T22.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "60443aa4c9ac2114473507846b01631d90d6939b3654f54355f29c3de571f26a",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲座介绍何种题材？为何区分思想与艺术？",
+          "reference_answer": "梅兰竹菊；表现形式与思想主张不能直接等同。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不凭题材推出唯一象征含义，不杜撰儒道思想引文。"
+        },
+        {
+          "id": "R5.L6.T22.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "ac06d116b3a7458c0c9f39bced9e75bc8c4f9d9bee7211a02fe5aeae14b4e719",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一种传统艺术或思想现象，说明自己的理解和依据。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不凭题材推出唯一象征含义，不杜撰儒道思想引文。"
+        },
+        {
+          "id": "R5.L6.T22.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "26b2b08910b0e67e09f158507352e2a95db982a3c642445b8002ad674bc5d5dc",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "短文如何建议理解思想主张？",
+          "reference_answer": "依据原著。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不凭题材推出唯一象征含义，不杜撰儒道思想引文。"
+        },
+        {
+          "id": "R5.L6.T22.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "d4887c1a97c0093c471d0049ee650f9144942f3a3e729b2ca3b9d087bdb4050a",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍传统艺术形式或审美题材，区分事实与个人看法。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不凭题材推出唯一象征含义，不杜撰儒道思想引文。"
+        }
+      ],
+      "boundary": "不凭题材推出唯一象征含义，不杜撰儒道思想引文。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 23,
+      "task_member_id": "H04.B19K.T6.23.MEMBER",
+      "title": "二十三、介绍中国历史",
+      "topic": "中国历史",
+      "knowledge_links": [
+        {
+          "form": "朝代",
+          "member_id": "H04.B21J.V03742.MEMBER",
+          "sense_id": "H03.B21R.V03742.SENSE",
+          "source_level": "6",
+          "gloss": "历史中由特定统治政权延续形成的时期",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "历史",
+          "member_id": "H04.B21J.V00749.MEMBER",
+          "sense_id": "H03.B06.L0749.SENSE",
+          "source_level": "3",
+          "gloss": "过去发生的事及其发展过程",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "人物",
+          "member_id": "H04.B21J.V02927.MEMBER",
+          "sense_id": "H03.B21AF.V02927.SENSE",
+          "source_level": "5",
+          "gloss": "作品、历史事件或某领域中被描述的人",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "文物",
+          "member_id": "H04.B21J.V04991.MEMBER",
+          "sense_id": "H03.B21AT.V04991.SENSE",
+          "source_level": "6",
+          "gloss": "具有历史、艺术或科学等价值的历史遗存的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "事件",
+          "member_id": "H04.B21J.V03032.MEMBER",
+          "sense_id": "H03.B21AG.V03032.SENSE",
+          "source_level": "5",
+          "gloss": "在一定时空中发生并被视作整体的一件事情",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "历史课介绍秦朝和兵马俑，老师说明兵马俑是与秦始皇陵相关的文物，并要求区分物证和历史解释。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创历史介绍：兵马俑与秦始皇陵相关；了解秦朝历史时，可结合文物与文字资料，具体年代、解释应有来源。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T23.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "df1be620d2fd7d23fa1e84b1d9ea257f0624e0d951dfee3684ab587726581d1f",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "介绍了什么文物？应怎样理解历史解释？",
+          "reference_answer": "兵马俑；结合证据，不把解释当作物证本身。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "仅基础文物关联候选，未核定所有朝代、人物及具体史实。"
+        },
+        {
+          "id": "R5.L6.T23.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "e6dd1b262fedc3647267438895cee5cedfbaae0d008ec3ce422ae4884ad13f01",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍秦朝或其他熟悉的历史事件、人物或文物，说明事实与解释。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "仅基础文物关联候选，未核定所有朝代、人物及具体史实。"
+        },
+        {
+          "id": "R5.L6.T23.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "5efdc69cfd087795a5187634b6a04dca0aa8dfefdf3a705bdd5c562f1965471a",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "研究秦朝可以参考哪些材料？",
+          "reference_answer": "文物与文字资料。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "仅基础文物关联候选，未核定所有朝代、人物及具体史实。"
+        },
+        {
+          "id": "R5.L6.T23.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "1f0e18d2d8b69978e1e34e0b4723e59b165c80c5d694f462b95a25a7e6602ec6",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍一个历史主题并给出自己的理解，标明未核事实。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "仅基础文物关联候选，未核定所有朝代、人物及具体史实。"
+        }
+      ],
+      "boundary": "仅基础文物关联候选，未核定所有朝代、人物及具体史实。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 24,
+      "task_member_id": "H04.B19K.T6.24.MEMBER",
+      "title": "二十四、介绍中国古代科技",
+      "topic": "古代科技成就",
+      "knowledge_links": [
+        {
+          "form": "科技",
+          "member_id": "H04.B21J.V01425.MEMBER",
+          "sense_id": "H03.B21X.V01425.SENSE",
+          "source_level": "4",
+          "gloss": "科学和技术的合称",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "发明",
+          "member_id": "H04.B21J.V02320.MEMBER",
+          "sense_id": "H03.B21V.V02320.SENSE",
+          "source_level": "5",
+          "gloss": "创造原先没有的技术、装置或方法等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "天文",
+          "member_id": "H04.B21J.V04892.MEMBER",
+          "sense_id": "H03.B21AL.V04892.SENSE",
+          "source_level": "6",
+          "gloss": "有关天体及宇宙现象的知识领域的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "数学",
+          "member_id": "H04.B21J.V00843.MEMBER",
+          "sense_id": "H03.B06.L0843.SENSE",
+          "source_level": "3",
+          "gloss": "研究数量、结构等的学科名称",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "科学",
+          "member_id": "H04.B21J.V01426.MEMBER",
+          "sense_id": "H03.B21AN.V01426.SENSE",
+          "source_level": "4",
+          "gloss": "通过系统观察、研究和论证等建立的知识及研究活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "讲座介绍中国古代造纸、印刷等技术，也提到天文观测与数学研究，建议分别说明方法和贡献。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "原创科技介绍：造纸涉及纸张制作，印刷用于复制文字或图像；天文观测与数学研究属于不同知识活动。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T24.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "4a18d067fd64665a7137fc6733879a268298841178a54bf617ab4940b8bc395d",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲座提到哪些科技类别？",
+          "reference_answer": "造纸、印刷、天文观测、数学研究。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不指定未核发明人和年代，不将介绍等同完整四大发明或古代科学史。"
+        },
+        {
+          "id": "R5.L6.T24.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 46,
+            "end_page": 46,
+            "text_sha256": "02b91a67ad28eded424fa5209f7cecde74113eb2ad02529a0afadc737aad69b9",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一项古代科技成就、应用与后续影响，明确资料依据。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不指定未核发明人和年代，不将介绍等同完整四大发明或古代科学史。"
+        },
+        {
+          "id": "R5.L6.T24.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 46,
+            "end_page": 47,
+            "text_sha256": "65dbf55719541f9ed4d51939cb5a3d4d0c269c15a07507b87b0f97da1d135459",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "造纸和印刷用途有何区别？",
+          "reference_answer": "制作纸张与复制文字图像。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不指定未核发明人和年代，不将介绍等同完整四大发明或古代科学史。"
+        },
+        {
+          "id": "R5.L6.T24.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 47,
+            "end_page": 47,
+            "text_sha256": "fbc8ae1b6413760984164abf96906315546c1a1bba9036665059130d444e08f7",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章介绍一种古代科技成就，分清方法、用途及待核史实。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不指定未核发明人和年代，不将介绍等同完整四大发明或古代科学史。"
+        }
+      ],
+      "boundary": "不指定未核发明人和年代，不将介绍等同完整四大发明或古代科学史。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 真实考纲全部源描述精确核对，跨级复用既有Sense，三技能文化任务不机械添加写作；原创文化史实与正式专业证据分账。",
+  "limitations": [
+    "仅能力描述候选练习与有限词义支持，未覆盖所有子主题、真实文化史实源和独立专业资格。",
+    "听力仅原创脚本；未实际学习者执行；无教材，不计教材覆盖。"
+  ]
+}
