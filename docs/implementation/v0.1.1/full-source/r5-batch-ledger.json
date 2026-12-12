@@ -1903,6 +1903,114 @@
         "R5-C6"
       ],
       "methodology_delta": "M09.5: 实际教材语境与既有增补义精确关联，不重复增加覆盖计数；词表无释义不得用作同形义项资格，保留负结果。"
+    },
+    {
+      "batch_id": "R5-BATCH-015",
+      "parent_sha": "ce5db8484b663ccc69e2f0a6bf6b8dd40b2da649",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-D1234",
+          "exact_scope": {
+            "members": 4112,
+            "semantic_links": 8235,
+            "tasks": 84,
+            "exercise_descriptors": 383,
+            "files_verified": 29,
+            "real_learner_attempts": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/build-r5-d1234-delivery-preflight.py",
+            "docs/implementation/v0.1.1/full-source/r5-d1234-research-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-l4-semantic-content-index.jsonl",
+            "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json",
+              "sha256": "2780c5eed45f5a408742552085806a93b2968a1002377466b79022cb9f97d762"
+            }
+          ],
+          "result": "PASS_REBUILT_INTERNAL_QUERY_PREFLIGHT_NOT_ACCEPTED_DELIVERY",
+          "remaining_scope": [
+            "历史1–3查询投影及四级范围仅候选，未取得独立交付资格。",
+            "一级教材缺页、二级音视频及笔顺、三级听力残余、四级四P1及音频/教材缺口维持。",
+            "不包括原教材或完整规范主包、不公开发布，不依赖五六级知识数据。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-C4",
+          "exact_scope": {
+            "base_semantic_ids": 3564,
+            "scoped_supplement_ids": 48,
+            "new_canonical_records": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-semantic-content-index.jsonl"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json",
+              "sha256": "2780c5eed45f5a408742552085806a93b2968a1002377466b79022cb9f97d762"
+            }
+          ],
+          "result": "ACTUAL_CANONICAL_ENDPOINT_CONTENT_PROJECTION",
+          "remaining_scope": [
+            "研究引用内容投影不新增规范记录或独立资格。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "batch_asr_tracks": 30,
+            "batch_audio_seconds": 1105.505,
+            "batch_processing_seconds": 235.468,
+            "batch_text_anchor_aligned": 4,
+            "batch_anchor_matches": 12,
+            "batch_text_comparison_pending": 10,
+            "batch_vocabulary_holds": 16,
+            "cumulative_asr_tracks": 77,
+            "available_tracks": 77,
+            "cumulative_content_anchor_aligned": 27,
+            "cumulative_anchor_matches": 81,
+            "cumulative_text_comparison_pending": 10,
+            "cumulative_word_level_holds": 40,
+            "remaining_available_tracks_not_asr_processed": 0,
+            "human_listening_accepted": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-remaining-audio-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-remaining-audio-receipt.json",
+              "sha256": "a618f36a41b255209150639dcdfa66387788fdc8f77d90b4b9f0db8618e4d128"
+            }
+          ],
+          "result": "ALL_77_AVAILABLE_TRACKS_ASR_COMPLETE_NOT_AUDIO_QUALIFIED",
+          "remaining_scope": [
+            "第8–10课低清预览不能作为精确教材正文证据；10条课文待精读及对齐，40词表发音HOLD。",
+            "77轨仅实际已有库存，不等于上下册全量；上册缺槽2-7、10-5、10-7仍按历史及库存定位，未证明不存在原源。",
+            "原音频及完整转写仅临时处理；正式音频关系、人工听辨及发音资格均未授予。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "四级77轨ASR全量完成，10课文仍需逐项精读对齐，40词表发音HOLD；四P1、三级历史工具限制、五六级5个语义缺口及教材缺失；独立交付资格待核。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-AUDIO",
+        "R5-D1234",
+        "R5-L3-AUDIO",
+        "R5-L4-SEM",
+        "R5-C4",
+        "R5-C5",
+        "R5-C6"
+      ],
+      "methodology_delta": "M09.4/M09.5: 现有库存全量ASR与语义/发音资格独立；1–4级可重建查询包以精确内容及来源引用作为消费边界，不依赖5–6级。"
     }
   ],
   "next_ready_candidates": [
