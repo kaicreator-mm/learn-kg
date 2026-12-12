@@ -2011,13 +2011,90 @@
         "R5-C6"
       ],
       "methodology_delta": "M09.4/M09.5: 现有库存全量ASR与语义/发音资格独立；1–4级可重建查询包以精确内容及来源引用作为消费边界，不依赖5–6级。"
+    },
+    {
+      "batch_id": "R5-BATCH-016",
+      "parent_sha": "71289225612b6b4a6f6eab55f8a2a7fa49e8504f",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "new_text_tracks": 10,
+            "new_ordered_anchors": 30,
+            "cumulative_asr_tracks": 77,
+            "available_tracks": 77,
+            "cumulative_content_anchor_aligned": 37,
+            "cumulative_anchor_matches": 111,
+            "cumulative_text_comparison_pending": 0,
+            "cumulative_word_level_holds": 40,
+            "human_listening_accepted": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-final-text-alignment-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-final-text-alignment-receipt.json",
+              "sha256": "2c7c01b4cac89c5bb06792b7aaffddbba143738dac1fa0f7be14ada945f98f56"
+            }
+          ],
+          "result": "ALL_AVAILABLE_TEXT_TRACKS_CONTEXT_ANCHORED_CANDIDATE",
+          "remaining_scope": [
+            "37/37仅现有课文轨短锚点匹配，不是逐句语义准确率；40生词轨发音HOLD。",
+            "上册3缺槽及下册源缺口保持；人工听辨0，不新增正式音频关系。",
+            "原音频及完整转写不入Git。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-D1234",
+          "exact_scope": {
+            "members": 4112,
+            "semantic_links": 8235,
+            "tasks": 84,
+            "fixtures": 383,
+            "tests": 13
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5_d1234_query.py",
+            "docs/implementation/v0.1.1/full-source/r5-d1234-consumer-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-d1234-consumer-receipt.json",
+              "sha256": "b3308f2711fdc53cfc0f35552ecce6acf8f8f695057962815077de8db35819c2"
+            }
+          ],
+          "result": "PASS_ACTUAL_READ_ONLY_CONSUMER",
+          "remaining_scope": [
+            "内部研究查询，不自动评价能力或授予专业资格。",
+            "依赖固定29文件的1–4研究重建包，未解除历史来源或权利HOLD。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "四级37课文轨锚点已对齐，40词表发音及人工听辨仍待；缺失原音频及教材未补齐。",
+        "三级听力历史限制、四P1、五六级5缺口、分级独立专业验收及权利HOLD不变。"
+      ],
+      "next_ready_nodes": [
+        "R5-D1234",
+        "R5-L3-AUDIO",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-C4",
+        "R5-C5",
+        "R5-C6"
+      ],
+      "methodology_delta": "M09.4/M09.5: 在全量ASR后按需高分辨率阅读教材正文；短锚点按音段顺序核定，错误及简繁差异保留，不重跑模型、不冒充逐句精确或发音验收。；M09.5: 独立分级查询入口保持原词形及等级歧义；共享认写不重复，反向链接及限定增补作用域可消费，学习者视图与参考答案分离。"
     }
   ],
   "next_ready_candidates": [
-    "R5-L4-AUDIO",
     "R5-D1234",
     "R5-L3-AUDIO",
     "R5-L4-SEM",
+    "R5-L4-AUDIO",
     "R5-C4",
     "R5-C5",
     "R5-C6"
