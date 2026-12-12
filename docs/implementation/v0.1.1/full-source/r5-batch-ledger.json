@@ -3768,6 +3768,98 @@
         "R5-D1234"
       ],
       "methodology_delta": "在信息闭合检查中区分材料缺事实与题目范围过宽；缺事实时更正原创材料，范围过宽时收窄问题，不凭参考答案反推材料。累计覆盖检查使用真实增量集合，复用V3反馈逻辑，逐项验证已有和新增评价点，不重复构建学习循环。"
+    },
+    {
+      "batch_id": "R5-BATCH-038",
+      "parent_sha": "a94dc92cef50ce5a082c09cf39be3c0a1b6ba327",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-C5",
+          "exact_scope": {
+            "level": 5,
+            "tasks": 4,
+            "updated_fixtures": 16,
+            "review_points": 50,
+            "new_fixtures": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b038/rubric-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/overlay-config.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/build-rubric-overlay.py",
+            "docs/implementation/v0.1.1/full-source/r5-b038/focused-rubrics03.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/r5_review_overlay_engine.py",
+            "docs/implementation/v0.1.1/full-source/r5-b038/review-overlay-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/selftest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/r5-b038-receipt.json",
+            "docs/methodology/evidence/r5-b038.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b038/r5-b038-receipt.json",
+              "sha256": "6bb71cda6f92ca855a34b8000de8228a710130ba3a6e2cf5b87baeb9f221e036"
+            }
+          ],
+          "result": "PASS_THIRD_FOCUSED_RUBRIC_AND_DATA_DRIVEN_LOADER",
+          "remaining_scope": [
+            "原创人工评价候选，非官方评分；未授独立专业、听辨或实际学习效果资格。",
+            "修订材料仅为原创候选，不声称教材原文。",
+            "旧账本不自动迁移；引擎多增量加载接口已实现，本轮仅实际应用一个新增增量并验证重复拒绝。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-C6",
+          "exact_scope": {
+            "level": 6,
+            "tasks": 4,
+            "updated_fixtures": 16,
+            "review_points": 50,
+            "new_fixtures": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b038/rubric-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/overlay-config.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/build-rubric-overlay.py",
+            "docs/implementation/v0.1.1/full-source/r5-b038/focused-rubrics03.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/r5_review_overlay_engine.py",
+            "docs/implementation/v0.1.1/full-source/r5-b038/review-overlay-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/selftest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b038/r5-b038-receipt.json",
+            "docs/methodology/evidence/r5-b038.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b038/r5-b038-receipt.json",
+              "sha256": "6bb71cda6f92ca855a34b8000de8228a710130ba3a6e2cf5b87baeb9f221e036"
+            }
+          ],
+          "result": "PASS_THIRD_FOCUSED_RUBRIC_AND_DATA_DRIVEN_LOADER",
+          "remaining_scope": [
+            "原创人工评价候选，非官方评分；未授独立专业、听辨或实际学习效果资格。",
+            "修订材料仅为原创候选，不声称教材原文。",
+            "旧账本不自动迁移；引擎多增量加载接口已实现，本轮仅实际应用一个新增增量并验证重复拒绝。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "五六级剩余116练习尚待细化；五级1无语义映射成员；四级280教材定位缺口；专业/发音/发布权利与真实学习效果资格保持。"
+      ],
+      "next_ready_nodes": [
+        "R5-C5",
+        "R5-C6",
+        "R5-06",
+        "R5-08",
+        "R5-L4-SEM",
+        "R5-L4-SOURCE",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234"
+      ],
+      "methodology_delta": "在连续三批同类任务后抽取稳定构建逻辑与有序增量加载器，配置描述考纲范围与原创修正，数据保留逐题评价点；父目录、旧练习与结果目录精确绑定，拒绝重复应用。后续复用数据入口，不再按批次复制反馈引擎。区分未取得结果与正在办理，海报采用文体专用信息要点。"
     }
   ],
   "next_ready_candidates": [
