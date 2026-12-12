@@ -1,0 +1,44 @@
+{
+  "status": "PASS_RESEARCH_WITNESS_CONSUMER",
+  "counts": {
+    "members": 1000,
+    "tasks": 30,
+    "tasks_with_candidate_support": 30,
+    "nonheld_routes": 960,
+    "held_routes": 52,
+    "status": "RESEARCH_CANDIDATE_ONLY",
+    "base_textbook_members": 704,
+    "recovered_aligned_members": 12,
+    "textbook_location_candidates": 716,
+    "remaining_without_aligned_location": 284,
+    "nonaligned_witness_records": 7,
+    "formal_release": false
+  },
+  "tests": [
+    "coverage_716",
+    "unchanged_base_counts",
+    "all_19_witness_lookup",
+    "all_19_default_scope",
+    "original_route_payload_preserved",
+    "task_query_all_12_recovered",
+    "hold_isolated",
+    "exact_replay",
+    "conflict_rejected",
+    "sqlite_integrity"
+  ],
+  "witness_source_files_verified": 3,
+  "canonical_records_changed": 0,
+  "methodology": "M09.3: 同一知识单元的教材定位与原创练习并存；证据增量独立于任务边；非对齐旁证仅诊断可见；不改变资格。",
+  "parent_ref": "2b8f4fb761081773ca67ed968066c7075b1749e7",
+  "actual_cli_probe": {
+    "form": "信心",
+    "source": "4B PDF63",
+    "example_sha256": "1994e17a28264bda04d951e9e06dc48c979d64b4f714480ed125a057dd8fcc58"
+  },
+  "limitations": [
+    "查询叠加层复用冻结的隔离版任务支持索引，而非修改最新语义候选规范包。",
+    "716是教材定位候选覆盖（包含历史704及新12），不是独立验收量或正式关系数；非对齐7条仅诊断可见。",
+    "4项定向验收结果未见；48项限定语义通过、53750条最新研究规范记录和来源权利HOLD不变。",
+    "284个未定位成员不表示教材全书无该词；待继续实际核定。"
+  ]
+}
