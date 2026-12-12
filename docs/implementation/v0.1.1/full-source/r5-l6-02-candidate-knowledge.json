@@ -1,0 +1,895 @@
+{
+  "task": "R5-L6-02",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 24,
+    "authored_fixtures": 24,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 6,
+      "task_ordinal": 7,
+      "task_member_id": "H04.B19K.T6.07.MEMBER",
+      "title": "七、谈论校园生活",
+      "topic": "校园生活与管理",
+      "knowledge_links": [
+        {
+          "form": "招生",
+          "member_id": "H04.B21J.V05271.MEMBER",
+          "sense_id": "H03.B21AP.V05271.SENSE",
+          "source_level": "6",
+          "gloss": "教育机构按相关条件招收学生",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "策划",
+          "member_id": "H04.B21J.V03712.MEMBER",
+          "sense_id": "H03.B21M.V03712.SENSE",
+          "source_level": "6",
+          "gloss": "为实现目的预先设计活动或方案",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "公益",
+          "member_id": "H04.B21J.V04063.MEMBER",
+          "sense_id": "H03.B21X.V04063.SENSE",
+          "source_level": "6",
+          "gloss": "面向社会公共利益的事业或活动性质",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "学术",
+          "member_id": "H04.B21J.V03313.MEMBER",
+          "sense_id": "H03.B21AK.V03313.SENSE",
+          "source_level": "5",
+          "gloss": "以系统研究和知识探讨为主要内容的活动及领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "管理",
+          "member_id": "H04.B21J.V01273.MEMBER",
+          "sense_id": "H03.B21U.V01273.SENSE",
+          "source_level": "4",
+          "gloss": "对人员事务或资源进行组织和协调",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "宣讲会上老师介绍招生条件，学生介绍已策划的公益活动和拟开展的学术交流。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "学校网页示例：公益活动已确认，学术交流尚在策划；招生信息以正式公告为准。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T07.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "e222b9bc158a4c78ab4cfb0360a406ece44455c1270aec8baf1563b8aef4f6ac",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "哪项活动仍在策划？招生信息如何核实？",
+          "reference_answer": "学术交流；正式公告。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不将虚构招生规则当作真实资格。"
+        },
+        {
+          "id": "R5.L6.T07.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 41,
+            "end_page": 41,
+            "text_sha256": "b8126e5d7a8c51014a1e79136077a5a1a7f0358bb355c53a3ccd6bf200796f9f",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "向校友介绍校园活动和管理安排，说明已确定及待确认事项。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不将虚构招生规则当作真实资格。"
+        },
+        {
+          "id": "R5.L6.T07.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "7271725dcf462aec4032bb1ad704549c93c039efa0bbc68c58dfd84937d61b7a",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "公益活动与学术交流处于何种状态？",
+          "reference_answer": "前者确认，后者策划中。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不将虚构招生规则当作真实资格。"
+        },
+        {
+          "id": "R5.L6.T07.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "1493a65b484f46103f33111d903b66b9e6bed7e5e4d9544f611706c4f6357e4c",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章推荐虚构学校，介绍活动、管理及信息确认渠道。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不将虚构招生规则当作真实资格。"
+        }
+      ],
+      "boundary": "不将虚构招生规则当作真实资格。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 8,
+      "task_member_id": "H04.B19K.T6.08.MEMBER",
+      "title": "八、谈论教育事件、教育理念",
+      "topic": "教育事件与理念",
+      "knowledge_links": [
+        {
+          "form": "背景",
+          "member_id": "H04.B21B.V2038.MEMBER",
+          "sense_id": "H03.B21B.V2038.SENSE",
+          "source_level": "5",
+          "gloss": "帮助理解事件或事物的相关环境和条件",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "事件",
+          "member_id": "H04.B21J.V03032.MEMBER",
+          "sense_id": "H03.B21AG.V03032.SENSE",
+          "source_level": "5",
+          "gloss": "在一定时空中发生并被视作整体的一件事情",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "观念",
+          "member_id": "H04.B21J.V02434.MEMBER",
+          "sense_id": "H03.B21X.V02434.SENSE",
+          "source_level": "5",
+          "gloss": "相对稳定的认识方式或基本想法",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "原则",
+          "member_id": "H04.B21J.V03433.MEMBER",
+          "sense_id": "H03.B21AP.V03433.SENSE",
+          "source_level": "5",
+          "gloss": "处理事务或作出判断时所依据的基本准则",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "教育",
+          "member_id": "H04.B21J.V01377.MEMBER",
+          "sense_id": "H03.B21W.V01377.SENSE",
+          "source_level": "4",
+          "gloss": "促进学习者知识、能力等发展的培养活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "访谈介绍学校调整课程的背景，讨论者分别从学习负担和教学目标提出意见。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "教育报道示例：课程调整正在试行，学校公布目标和原则，效果尚未评估。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T08.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "7d357c2407e5a21348dc72dbc829ff5b9c4c3142c0b01a4432673662a393052c",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讨论者关注哪些方面？效果已证实吗？",
+          "reference_answer": "学习负担和教学目标；没有。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区分教育理念、试点事件、观察结果和因果结论。"
+        },
+        {
+          "id": "R5.L6.T08.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "f429e9af19d8ed89da63a509641cd09dfe3e01d5890761f1043596f4356dc6e1",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "概述一个虚构教育事件的背景、经过及争议，表达有依据的看法。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区分教育理念、试点事件、观察结果和因果结论。"
+        },
+        {
+          "id": "R5.L6.T08.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "b85cb57e86ddd617c44b904024fd9b51692959b4fb57247184c55b33d61ba32c",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "调整处于什么阶段？哪项证据仍缺？",
+          "reference_answer": "试行；效果评价。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区分教育理念、试点事件、观察结果和因果结论。"
+        },
+        {
+          "id": "R5.L6.T08.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "aab123396adfceba8ba9c2bbe3b6521833007e9b795358d5098a0322e6b042e2",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章分析教育理念的适用条件与可能局限。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "区分教育理念、试点事件、观察结果和因果结论。"
+        }
+      ],
+      "boundary": "区分教育理念、试点事件、观察结果和因果结论。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 9,
+      "task_member_id": "H04.B19K.T6.09.MEMBER",
+      "title": "九、谈论工作内容和职业定位",
+      "topic": "工作内容与职业定位",
+      "knowledge_links": [
+        {
+          "form": "决策",
+          "member_id": "H04.B21J.V04355.MEMBER",
+          "sense_id": "H03.B21AC.V04355.SENSE",
+          "source_level": "6",
+          "gloss": "为达到目标而选择的行动方案或作出选择的过程",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "职责",
+          "member_id": "H04.B21J.V05304.MEMBER",
+          "sense_id": "H03.B21AO.V05304.SENSE",
+          "source_level": "6",
+          "gloss": "在某种角色或岗位上应承担的工作和责任",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "职务",
+          "member_id": "H04.B21J.V05302.MEMBER",
+          "sense_id": "H03.B21AO.V05302.SENSE",
+          "source_level": "6",
+          "gloss": "组织中所担任的工作职责及相应职务称谓",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "财务",
+          "member_id": "H04.B21J.V03698.MEMBER",
+          "sense_id": "H03.B21K.V03698.SENSE",
+          "source_level": "6",
+          "gloss": "机构或个人有关资金收支与管理的事务",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "汇报",
+          "member_id": "H04.B21J.V04189.MEMBER",
+          "sense_id": "H03.B21Z.V04189.SENSE",
+          "source_level": "6",
+          "gloss": "向有关人员或组织报告工作或情况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "负责人汇报财务方案，说明决策尚未通过；同事介绍自己的职务及实际职责。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "工作报告示例：财务组提交预算建议，负责人核对后再作决策；职责不因建议提交而变更。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T09.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "9cea14fa75c306e686e2ef67def5b35f4bf356bbba619bb94da5e13c2dcbfb6a",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "决策是否通过？同事介绍哪些信息？",
+          "reference_answer": "未通过；职务和职责。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "职务名称不自动推出全部职责或决策权。"
+        },
+        {
+          "id": "R5.L6.T09.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "82454bbd350ec80278eee66450558d7ee26732b06ae3a2f0e1aed3e293fd2c93",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "报告自己的工作内容与职业方向，明确职责、权限及决策状态。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "职务名称不自动推出全部职责或决策权。"
+        },
+        {
+          "id": "R5.L6.T09.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "e1cbe2a0593bce3ca51fa56cb7abd2cc1f90fa70bc0619253a9c058949bda40e",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "预算建议是否已成为决定？为什么？",
+          "reference_answer": "没有；还待核对决策。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "职务名称不自动推出全部职责或决策权。"
+        },
+        {
+          "id": "R5.L6.T09.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "623e04ad665085ce08f2ad4bd606e3614fa8200b3de7ba0bb2a94459a0b66e4d",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写工作简报或职业规划，分清计划、任务及授权。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "职务名称不自动推出全部职责或决策权。"
+        }
+      ],
+      "boundary": "职务名称不自动推出全部职责或决策权。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 10,
+      "task_member_id": "H04.B19K.T6.10.MEMBER",
+      "title": "十、谈论经营与管理情况",
+      "topic": "经营与管理",
+      "knowledge_links": [
+        {
+          "form": "考核",
+          "member_id": "H04.B21J.V04377.MEMBER",
+          "sense_id": "H03.B21AC.V04377.SENSE",
+          "source_level": "6",
+          "gloss": "根据一定标准对工作、能力等进行检查和评价",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "福利",
+          "member_id": "H04.B21J.V04003.MEMBER",
+          "sense_id": "H03.B21W.V04003.SENSE",
+          "source_level": "6",
+          "gloss": "用于改善个人或群体生活的待遇及保障",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "企业",
+          "member_id": "H04.B21J.V02856.MEMBER",
+          "sense_id": "H03.B21AE.V02856.SENSE",
+          "source_level": "5",
+          "gloss": "从事生产、经营等经济活动的组织",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "前景",
+          "member_id": "H04.B21J.V04635.MEMBER",
+          "sense_id": "H03.B21AH.V04635.SENSE",
+          "source_level": "6",
+          "gloss": "某事物未来发展的可能状况",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "机遇",
+          "member_id": "H04.B21J.V04213.MEMBER",
+          "sense_id": "H03.B21AA.V04213.SENSE",
+          "source_level": "6",
+          "gloss": "对实现目标有利且可能较难得的机会",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "经理介绍企业考核标准和福利政策，表示新业务具有机遇，但前景还要依据市场数据判断。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "企业公告示例：试行新的考核流程，福利说明另行发布；拓展计划尚未获批。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T10.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "52ff0b43824e504b067b3f97dd14651acd418c0baf631188712bb298345c683d",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "经理谈到哪些管理内容？前景如何判断？",
+          "reference_answer": "考核和福利；依据市场数据。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "前景和机遇不是已实现收益，虚构福利不作劳动权利判断。"
+        },
+        {
+          "id": "R5.L6.T10.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "3f6dccdfa18e3d0648d0c29c4aeb61e8b5fcd85097c8e629b07f690f9e5ff9f9",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一家虚构企业的管理情况，区分现状、机会和预期。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "前景和机遇不是已实现收益，虚构福利不作劳动权利判断。"
+        },
+        {
+          "id": "R5.L6.T10.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "d3732696ed0b6ec2960867d5e3349be1a7dfad23c472dff2019e62f08d1af118",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "考核和拓展计划分别处于什么状态？",
+          "reference_answer": "试行；尚未获批。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "前景和机遇不是已实现收益，虚构福利不作劳动权利判断。"
+        },
+        {
+          "id": "R5.L6.T10.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 42,
+            "end_page": 42,
+            "text_sha256": "761516d0d8f32f90d19aabd611306da96b3ce11c5c1faf5b00bc714b863de93b",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章讨论企业管理方案及其评价依据。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "前景和机遇不是已实现收益，虚构福利不作劳动权利判断。"
+        }
+      ],
+      "boundary": "前景和机遇不是已实现收益，虚构福利不作劳动权利判断。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 11,
+      "task_member_id": "H04.B19K.T6.11.MEMBER",
+      "title": "十一、谈论地理、气候与自然资源",
+      "topic": "地理气候与自然资源",
+      "knowledge_links": [
+        {
+          "form": "高原",
+          "member_id": "H04.B21J.V04038.MEMBER",
+          "sense_id": "H03.B21X.V04038.SENSE",
+          "source_level": "6",
+          "gloss": "海拔较高且总体相对平坦或开阔的地形区域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "草原",
+          "member_id": "H04.B21J.V03710.MEMBER",
+          "sense_id": "H03.B21M.V03710.SENSE",
+          "source_level": "6",
+          "gloss": "以草本植物为主的广阔自然区域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "台风",
+          "member_id": "H04.B21J.V04857.MEMBER",
+          "sense_id": "H03.B21AU.V04857.SENSE",
+          "source_level": "6",
+          "gloss": "在特定海域和分类标准下达到相应强度的热带气旋的称谓",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "石油",
+          "member_id": "H04.B21J.V04791.MEMBER",
+          "sense_id": "H03.B21AK.V04791.SENSE",
+          "source_level": "6",
+          "gloss": "自然形成的以多种烃类等为主的液态矿产资源",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "能源",
+          "member_id": "H04.B21J.V04554.MEMBER",
+          "sense_id": "H03.B21AG.V04554.SENSE",
+          "source_level": "6",
+          "gloss": "可供获取能量并满足生产生活需要的资源",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "讲解员比较高原和草原概念，提及台风报道与能源展示，提醒地形和植被是不同分类维度。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "科普展板示例：高原描述地形，草原描述植被；能源展区介绍石油等资源，不提供实时天气信息。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T11.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 42,
+            "end_page": 43,
+            "text_sha256": "bb875ffaae1c07ffe87fc730511762af4813dc977a3135692f4748a394fa872f",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "讲解员强调哪两类概念不同？",
+          "reference_answer": "地形与植被。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言概念非完整科学分类；台风及资源具体事实需可靠来源。"
+        },
+        {
+          "id": "R5.L6.T11.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "a2e0cd1ee2074db8e9195d86a4964a5022baa0e63287c00ff98cfffbc0650f4c",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍地形、气候现象与能源资源，使用恰当分类并说明信息来源。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言概念非完整科学分类；台风及资源具体事实需可靠来源。"
+        },
+        {
+          "id": "R5.L6.T11.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "3985ad230f5f7f8d874d192c7bda0980caf7b208b600ffc70a0770f36d1e5598",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "高原和草原各描述什么？",
+          "reference_answer": "地形；植被。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言概念非完整科学分类；台风及资源具体事实需可靠来源。"
+        },
+        {
+          "id": "R5.L6.T11.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "72898a310d5ce40047deca707f476a00519d9c3bc19fd138007c9d3b07476513",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写科普短文介绍一种自然现象或资源，注明尚需核实的事实。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "语言概念非完整科学分类；台风及资源具体事实需可靠来源。"
+        }
+      ],
+      "boundary": "语言概念非完整科学分类；台风及资源具体事实需可靠来源。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 6,
+      "task_ordinal": 12,
+      "task_member_id": "H04.B19K.T6.12.MEMBER",
+      "title": "十二、谈论环境问题",
+      "topic": "环境问题",
+      "knowledge_links": [
+        {
+          "form": "洪水",
+          "member_id": "H04.B21J.V04151.MEMBER",
+          "sense_id": "H03.B21Z.V04151.SENSE",
+          "source_level": "6",
+          "gloss": "河流等水量显著增大并可能造成淹没的水流",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "火灾",
+          "member_id": "H04.B21J.V04200.MEMBER",
+          "sense_id": "H03.B21AA.V04200.SENSE",
+          "source_level": "6",
+          "gloss": "失去控制并造成或可能造成损害的燃烧事件",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "旱灾",
+          "member_id": "H04.B21J.V04126.MEMBER",
+          "sense_id": "H03.B21Z.V04126.SENSE",
+          "source_level": "6",
+          "gloss": "长期水分供应不足等导致的灾害",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "节能",
+          "member_id": "H04.B21J.V04287.MEMBER",
+          "sense_id": "H03.B21AB.V04287.SENSE",
+          "source_level": "6",
+          "gloss": "减少实现一定目标所需的能源消耗",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "绿化",
+          "member_id": "H04.B21J.V04474.MEMBER",
+          "sense_id": "H03.B21AE.V04474.SENSE",
+          "source_level": "6",
+          "gloss": "通过种植植物等改善某区域的绿色环境",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "报道讨论洪水与旱灾风险，社区介绍节能和绿化计划，尚未公布实际效果。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "环境简报示例：社区拟开展节能改造和绿化，先记录用能基线，之后比较变化。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L6.T12.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "704d1894feb1b4f033f65134bf35fff40fab29b1b97d87fde7d3247054849899",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "报道涉及什么风险？计划效果已公布吗？",
+          "reference_answer": "洪水与旱灾；没有。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不把计划当实际减排；灾害案例不提供真实应急指导。"
+        },
+        {
+          "id": "R5.L6.T12.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "f4fcc8e1365a16da40e0aa5faf1746fbff7c64e3af6b4545febe69122dbf41d6",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "交流环境问题，区分灾害、治理措施、预期与实际效果。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不把计划当实际减排；灾害案例不提供真实应急指导。"
+        },
+        {
+          "id": "R5.L6.T12.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "fbbbe3f586fafc1efe7e6701cdacfada7b548906965842a7feba64fd15e521ac",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "评估节能效果需要先做什么？",
+          "reference_answer": "记录用能基线。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不把计划当实际减排；灾害案例不提供真实应急指导。"
+        },
+        {
+          "id": "R5.L6.T12.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 43,
+            "end_page": 43,
+            "text_sha256": "7d43b59cc84fe844c1e40c2b1b07b97951504d48d1448065d94ed6acc34d3e6f",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写文章讨论虚构社区环保计划及其评价方法。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "不把计划当实际减排；灾害案例不提供真实应急指导。"
+        }
+      ],
+      "boundary": "不把计划当实际减排；灾害案例不提供真实应急指导。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 缺教材不停止考纲建设；实际考纲哈希逐能力核对，复用明确历史义项，按复杂度和条件形成原创练习，跨级词义复用不改变等级。",
+  "limitations": [
+    "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+    "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+  ]
+}

@@ -1,0 +1,895 @@
+{
+  "task": "R5-L5-02",
+  "status": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+  "source_pins": {
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+    "historical_parent_manifest_sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5"
+  },
+  "counts": {
+    "tasks": 6,
+    "descriptor_hashes_rechecked": 24,
+    "authored_fixtures": 24,
+    "knowledge_links": 30,
+    "materials": 12,
+    "actual_learners": 0,
+    "independent_qualification": 0
+  },
+  "records": [
+    {
+      "level": 5,
+      "task_ordinal": 7,
+      "task_member_id": "H04.B19K.T5.07.MEMBER",
+      "title": "七、沟通、交流社区生活情况",
+      "topic": "社区生活",
+      "knowledge_links": [
+        {
+          "form": "物业",
+          "member_id": "H04.B21J.V03219.MEMBER",
+          "sense_id": "H03.B21AJ.V03219.SENSE",
+          "source_level": "5",
+          "gloss": "与建筑及相关设施的管理服务有关的常用称呼",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "设施",
+          "member_id": "H04.B21J.V02976.MEMBER",
+          "sense_id": "H03.B21AG.V02976.SENSE",
+          "source_level": "5",
+          "gloss": "为一定活动或服务而设置的设备、建筑等",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "装修",
+          "member_id": "H04.B21J.V03561.MEMBER",
+          "sense_id": "H03.B21AP.V03561.SENSE",
+          "source_level": "5",
+          "gloss": "对建筑内部等进行修整和装饰",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "管理",
+          "member_id": "H04.B21J.V01273.MEMBER",
+          "sense_id": "H03.B21U.V01273.SENSE",
+          "source_level": "4",
+          "gloss": "对人员事务或资源进行组织和协调",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "维护",
+          "member_id": "H04.B21J.V04969.MEMBER",
+          "sense_id": "H03.B21AU.V04969.SENSE",
+          "source_level": "6",
+          "gloss": "采取行动使有关对象维持所需状态或免受损害",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "居民询问装修时间，物业介绍公共设施维护安排，并请居民留意新公告。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "社区通知：本周登记装修需求，公共设施维护时间另行确认；有问题可向物业咨询。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T07.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 33,
+            "end_page": 33,
+            "text_sha256": "796084f66d2aec480aff52aed1af2f23877acc7bb363c8865b5b1429f6248ae4",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "居民询问什么？什么时间仍待确认？",
+          "reference_answer": "装修时间；维护时间。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "登记、安排、实际完成分开，不把虚构公告当真实规定。"
+        },
+        {
+          "id": "R5.L5.T07.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "530b87f19b505e3048982fdb2ebc8bcdfb9f0c5f7eb6ca4c4c9aa600dbefc7d3",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一次社区生活问题，与物业沟通解决办法。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "登记、安排、实际完成分开，不把虚构公告当真实规定。"
+        },
+        {
+          "id": "R5.L5.T07.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "a456d4f74102ebb001d16153ef9b2bb35cf3f5f505da43b432f372f8fca03dd0",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "公告已确认哪项活动？维护时间是否确定？",
+          "reference_answer": "登记装修需求；未确定。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "登记、安排、实际完成分开，不把虚构公告当真实规定。"
+        },
+        {
+          "id": "R5.L5.T07.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "483b366580a2fdad9c5014d22adf54c7ba59f7f0e015aadc71ccbf0315a0b8a6",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写邮件向物业询问设施维护安排并说明需求。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "登记、安排、实际完成分开，不把虚构公告当真实规定。"
+        }
+      ],
+      "boundary": "登记、安排、实际完成分开，不把虚构公告当真实规定。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 8,
+      "task_member_id": "H04.B19K.T5.08.MEMBER",
+      "title": "八、交流家庭生活",
+      "topic": "家庭生活",
+      "knowledge_links": [
+        {
+          "form": "家具",
+          "member_id": "H04.B21J.V01335.MEMBER",
+          "sense_id": "H03.B21V.V01335.SENSE",
+          "source_level": "4",
+          "gloss": "供生活或工作使用的桌椅柜床等器具的统称",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "家电",
+          "member_id": "H04.B21J.V02552.MEMBER",
+          "sense_id": "H03.B21Z.V02552.SENSE",
+          "source_level": "5",
+          "gloss": "家庭日常使用的电器的简称",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "婚礼",
+          "member_id": "H04.B21J.V02513.MEMBER",
+          "sense_id": "H03.B21Z.V02513.SENSE",
+          "source_level": "5",
+          "gloss": "为结婚举行的仪式或庆祝活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "义务",
+          "member_id": "H04.B21J.V03369.MEMBER",
+          "sense_id": "H03.B21AQ.V03369.SENSE",
+          "source_level": "5",
+          "gloss": "按相关规范或约定应承担的责任或任务",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "家庭",
+          "member_id": "H04.B21J.V01340.MEMBER",
+          "sense_id": "H03.B21V.V01340.SENSE",
+          "source_level": "4",
+          "gloss": "由亲属等关系形成的共同生活或社会单位",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "一家人讨论布置新居和参加婚礼，商量分担购买家具、家电的任务。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "家庭活动记录：两人共同准备婚礼，分别负责联系亲友和布置家具，费用尚待商议。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T08.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "cb13076823ea1ed920fbd399fdbc6324c59a68cd3e9269ba62abfac96f6c1583",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "他们在讨论哪两类事情？",
+          "reference_answer": "布置新居和参加婚礼。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "家庭义务可能依约定或制度而异，不将个案推作普遍规则。"
+        },
+        {
+          "id": "R5.L5.T08.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "372bcf1aee3d5e13ed0cbe49f5039314fd139afc8f5c266c27e3cab427229fec",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "谈论一次家庭活动及分工，说明自己的感受。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "家庭义务可能依约定或制度而异，不将个案推作普遍规则。"
+        },
+        {
+          "id": "R5.L5.T08.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "245ac35790f96d40b463f08b30416285579a2148b4b664eabec5a107a944f9ea",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "家庭成员怎样分工？哪件事未确定？",
+          "reference_answer": "联系亲友、布置家具；费用。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "家庭义务可能依约定或制度而异，不将个案推作普遍规则。"
+        },
+        {
+          "id": "R5.L5.T08.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "282b292c93645581eee2bcc06e31cc86d353fc8ca9dc87ff39ed2c242bb9291a",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一次家庭活动经历或表达对家庭分工的看法。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "家庭义务可能依约定或制度而异，不将个案推作普遍规则。"
+        }
+      ],
+      "boundary": "家庭义务可能依约定或制度而异，不将个案推作普遍规则。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 9,
+      "task_member_id": "H04.B19K.T5.09.MEMBER",
+      "title": "九、报告学习情况",
+      "topic": "报告学习",
+      "knowledge_links": [
+        {
+          "form": "教材",
+          "member_id": "H04.B21J.V02594.MEMBER",
+          "sense_id": "H03.B21AA.V02594.SENSE",
+          "source_level": "5",
+          "gloss": "为教学和学习编制的材料",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "学科",
+          "member_id": "H04.B21J.V03310.MEMBER",
+          "sense_id": "H03.B21AK.V03310.SENSE",
+          "source_level": "5",
+          "gloss": "按照知识对象和研究教学体系划分的领域",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "论文",
+          "member_id": "H04.B21J.V02746.MEMBER",
+          "sense_id": "H03.B21AC.V02746.SENSE",
+          "source_level": "5",
+          "gloss": "围绕某研究问题论述依据、分析或观点的文章",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "证书",
+          "member_id": "H04.B21J.V03497.MEMBER",
+          "sense_id": "H03.B21AO.V03497.SENSE",
+          "source_level": "5",
+          "gloss": "用于证明资格、经历或完成某项活动的文件",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "实验",
+          "member_id": "H04.B21J.V03022.MEMBER",
+          "sense_id": "H03.B21AG.V03022.SENSE",
+          "source_level": "5",
+          "gloss": "为观察、检验某种现象或假设而安排的活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "同学报告本学期读完教材一部分、完成一次实验，论文仍在修改，证书尚未获得。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "学习报告：完成两次实验，论文初稿已提交，下一步改进写作；证书申请尚未开始。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T09.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "83ca612b17978ae155c22410cbf3d39c9742f31ade8122e4c8956f2870056cc2",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "已经完成什么？什么仍待处理？",
+          "reference_answer": "部分教材和一次实验；修改论文、未获证书。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "提交论文、通过审核、获得证书与学科能力不是同一状态。"
+        },
+        {
+          "id": "R5.L5.T09.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "ba0ae1673959d7268f77511021ef940520dd51119931abf2d237c83ec0f86c5c",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "报告学习进展，交流学习方法、目标与困难。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "提交论文、通过审核、获得证书与学科能力不是同一状态。"
+        },
+        {
+          "id": "R5.L5.T09.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "9b49f05151231facd00a581785b6f593f6a08740e7528f0964542a0c6ba9b61b",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "报告中论文处于什么阶段？证书是否申请？",
+          "reference_answer": "初稿已提交；尚未申请。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "提交论文、通过审核、获得证书与学科能力不是同一状态。"
+        },
+        {
+          "id": "R5.L5.T09.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "167d89452bfc75dbaedd7d42b67e5111c3415df8abb4bb77d03765c1ba7d5f8d",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一段学习成果汇报及下一阶段规划。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "提交论文、通过审核、获得证书与学科能力不是同一状态。"
+        }
+      ],
+      "boundary": "提交论文、通过审核、获得证书与学科能力不是同一状态。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 10,
+      "task_member_id": "H04.B19K.T5.10.MEMBER",
+      "title": "十、分享校园生活的经历、经验",
+      "topic": "校园活动",
+      "knowledge_links": [
+        {
+          "form": "培训",
+          "member_id": "H04.B21J.V02817.MEMBER",
+          "sense_id": "H03.B21AD.V02817.SENSE",
+          "source_level": "5",
+          "gloss": "有组织地帮助学习者获得知识或技能",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "讲座",
+          "member_id": "H04.B21J.V02585.MEMBER",
+          "sense_id": "H03.B21AA.V02585.SENSE",
+          "source_level": "5",
+          "gloss": "围绕特定主题开展的讲授活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "宣传",
+          "member_id": "H04.B21J.V03307.MEMBER",
+          "sense_id": "H03.B21AK.V03307.SENSE",
+          "source_level": "5",
+          "gloss": "通过传播信息等使较多人了解某种内容或主张",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "校园",
+          "member_id": "H04.B21J.V00899.MEMBER",
+          "sense_id": "H03.B06.L0899.SENSE",
+          "source_level": "3",
+          "gloss": "学校内的区域及相关场所",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "课程",
+          "member_id": "H04.B21J.V01431.MEMBER",
+          "sense_id": "H03.B21X.V01431.SENSE",
+          "source_level": "4",
+          "gloss": "按学习目标和教学安排组织的学习内容",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "学生分享校园讲座和培训活动，宣传海报上的时间已更新，报名仍需确认。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "校园海报：周三举行学习经验讲座，周四安排培训；报名方式见校园公告。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T10.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "8129dbe9c423b175b7a6e0cb9586aa3aa80dc39977010f878a2b1c159afe6a67",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "活动有什么变化？报名是否已确认？",
+          "reference_answer": "时间更新；未确认。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "海报是虚构材料，不表示真实活动或报名成功。"
+        },
+        {
+          "id": "R5.L5.T10.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 34,
+            "end_page": 34,
+            "text_sha256": "25639531d124e7c8f9f2e498e5622e1fe85aaf7b75e4fae4f149f014647238b5",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍校园活动经验，说明安排和报名时遇到的问题。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "海报是虚构材料，不表示真实活动或报名成功。"
+        },
+        {
+          "id": "R5.L5.T10.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "d06f7b56b3302cd2ccbdba8e81a889f1dbc3dc6f3c3b9a9211f33558aba4afd7",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "周三、周四分别安排什么？",
+          "reference_answer": "讲座；培训。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "海报是虚构材料，不表示真实活动或报名成功。"
+        },
+        {
+          "id": "R5.L5.T10.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "efa7e2b81667be738389f37610194ffa7fad65e432116956d390654a3a243fe6",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "制作原创校园讲座海报，包含时间、主题及报名提示。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "海报是虚构材料，不表示真实活动或报名成功。"
+        }
+      ],
+      "boundary": "海报是虚构材料，不表示真实活动或报名成功。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 11,
+      "task_member_id": "H04.B19K.T5.11.MEMBER",
+      "title": "十一、谈论教育情况和问题",
+      "topic": "教育情况",
+      "knowledge_links": [
+        {
+          "form": "教育",
+          "member_id": "H04.B21J.V01377.MEMBER",
+          "sense_id": "H03.B21W.V01377.SENSE",
+          "source_level": "4",
+          "gloss": "促进学习者知识、能力等发展的培养活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "观念",
+          "member_id": "H04.B21J.V02434.MEMBER",
+          "sense_id": "H03.B21X.V02434.SENSE",
+          "source_level": "5",
+          "gloss": "相对稳定的认识方式或基本想法",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "职业",
+          "member_id": "H04.B21J.V01950.MEMBER",
+          "sense_id": "H03.B21AJ.V01950.SENSE",
+          "source_level": "4",
+          "gloss": "个人从事并具有一定社会分工的工作类型",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "方式",
+          "member_id": "H04.B21F.V1194.MEMBER",
+          "sense_id": "H03.B21F.V1194.SENSE",
+          "source_level": "4",
+          "gloss": "进行活动或处理事情采用的方法或形式",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": true
+        },
+        {
+          "form": "原则",
+          "member_id": "H04.B21J.V03433.MEMBER",
+          "sense_id": "H03.B21AP.V03433.SENSE",
+          "source_level": "5",
+          "gloss": "处理事务或作出判断时所依据的基本准则",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "两位教师讨论职业教育，一人重视实践，另一人认为课程还应结合理论。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "教育交流短文：某学习项目同时安排实践与理论课程；作者认为两者应相互支持。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T11.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "07775076551a0e332dedfe071f6f7eabc817de8b0128f5a90f25789681445130",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "两人分别重视什么？",
+          "reference_answer": "实践；结合理论。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "教育观念属于观点，不从个案推出普遍效果。"
+        },
+        {
+          "id": "R5.L5.T11.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "469ac46e3141369e3cb0ba81c9b6c82dff500920756a2224c5ff8129b40f54a6",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "谈论了解的教育方式，给出具体例子和个人观点。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "教育观念属于观点，不从个案推出普遍效果。"
+        },
+        {
+          "id": "R5.L5.T11.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "b85f6f91a816bd5bc24ff3e32f409980703216452134125b1b5cbc75f57b8370",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "作者如何评价实践与理论？",
+          "reference_answer": "两者应相互支持。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "教育观念属于观点，不从个案推出普遍效果。"
+        },
+        {
+          "id": "R5.L5.T11.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "6a80f1868da07ef8b959930841779ac5d86114836e760d84b9f2700137566dbe",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写短文讨论一种教育方式的优点和适用条件。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "教育观念属于观点，不从个案推出普遍效果。"
+        }
+      ],
+      "boundary": "教育观念属于观点，不从个案推出普遍效果。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    },
+    {
+      "level": 5,
+      "task_ordinal": 12,
+      "task_member_id": "H04.B19K.T5.12.MEMBER",
+      "title": "十二、交流工作内容和工作经历",
+      "topic": "工作经历",
+      "knowledge_links": [
+        {
+          "form": "项目",
+          "member_id": "H04.B21J.V03258.MEMBER",
+          "sense_id": "H03.B21AK.V03258.SENSE",
+          "source_level": "5",
+          "gloss": "为一定目标安排的一项相对独立的工作或活动",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "业务",
+          "member_id": "H04.B21J.V03344.MEMBER",
+          "sense_id": "H03.B21AL.V03344.SENSE",
+          "source_level": "5",
+          "gloss": "组织或个人在一定职责或经营范围内开展的事务",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "方案",
+          "member_id": "H04.B21J.V02339.MEMBER",
+          "sense_id": "H03.B21W.V02339.SENSE",
+          "source_level": "5",
+          "gloss": "针对目标或问题拟定的具体办法和安排",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "实习",
+          "member_id": "H04.B21J.V03019.MEMBER",
+          "sense_id": "H03.B21AG.V03019.SENSE",
+          "source_level": "5",
+          "gloss": "在实际工作环境中练习和应用相关知识技能",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        },
+        {
+          "form": "辞职",
+          "member_id": "H04.B21F.V2195.MEMBER",
+          "sense_id": "H03.B21F.V2195.SENSE",
+          "source_level": "5",
+          "gloss": "主动提出离开所任职务或工作",
+          "role": "REUSE_EXISTING_CANDIDATE_SENSE",
+          "cross_level": false
+        }
+      ],
+      "materials": {
+        "LISTEN_SCRIPT": {
+          "text": "同事介绍实习时参与的项目，方案已提交，业务尚未启动，之后因个人计划辞职。",
+          "status": "AUTHORED_SCRIPT_NO_AUDIO"
+        },
+        "READ_MATERIAL": {
+          "text": "工作简报：项目完成需求整理，方案待审核；实习生协助整理业务资料。",
+          "status": "AUTHORED_NOT_TEXTBOOK"
+        }
+      },
+      "fixtures": [
+        {
+          "id": "R5.L5.T12.D01",
+          "descriptor": {
+            "ordinal": 1,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "99e6513f5d5458ecf98f8cb53c874c48a65d1a5da90dd3ada96676a72c4514cf",
+            "candidate_modality": "LISTEN"
+          },
+          "modality": "LISTEN",
+          "prompt": "项目进展如何？同事为何辞职？",
+          "reference_answer": "方案已提交、业务未启动；个人计划。",
+          "rubric": null,
+          "material_key": "LISTEN_SCRIPT",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "辞职与被辞退不同；提交方案不表示批准。"
+        },
+        {
+          "id": "R5.L5.T12.D02",
+          "descriptor": {
+            "ordinal": 2,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "70dab00e4e066b2c6b56ef2fa75788a47748b281981dcfca8b95c0f2fb8aa9c5",
+            "candidate_modality": "SPEAK_CANDIDATE"
+          },
+          "modality": "SPEAK",
+          "prompt": "介绍一项工作或实习经历，区分职责、进展与结果。",
+          "reference_answer": null,
+          "rubric": [
+            "准确回应任务情境",
+            "说明理由或条件",
+            "区分已发生、计划和未确认信息"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "辞职与被辞退不同；提交方案不表示批准。"
+        },
+        {
+          "id": "R5.L5.T12.D03",
+          "descriptor": {
+            "ordinal": 3,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "54d02acc4c05c545c29c49ea13f28557e8d0a51d7b1ff3aa9d30b2d993f030e0",
+            "candidate_modality": "READ"
+          },
+          "modality": "READ",
+          "prompt": "项目是否已通过审核？实习生负责什么？",
+          "reference_answer": "没有；整理业务资料。",
+          "rubric": null,
+          "material_key": "READ_MATERIAL",
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "辞职与被辞退不同；提交方案不表示批准。"
+        },
+        {
+          "id": "R5.L5.T12.D04",
+          "descriptor": {
+            "ordinal": 4,
+            "start_page": 35,
+            "end_page": 35,
+            "text_sha256": "bf09ebe3cea2471f4c2004588dd37fa426fd197c34f93e528327cbd051eb9d3b",
+            "candidate_modality": "WRITE"
+          },
+          "modality": "WRITE",
+          "prompt": "写一段工作经历，介绍任务、个人贡献与反思。",
+          "reference_answer": null,
+          "rubric": [
+            "符合指定文体和情境",
+            "内容连贯、关键条件完整",
+            "遵守语义及事实边界"
+          ],
+          "material_key": null,
+          "status": "AUTHORED_CANDIDATE_NOT_EXECUTED",
+          "negative_boundary": "辞职与被辞退不同；提交方案不表示批准。"
+        }
+      ],
+      "boundary": "辞职与被辞退不同；提交方案不表示批准。",
+      "status": "RESEARCH_CANDIDATE_NOT_QUALIFIED",
+      "textbook_status": "SOURCE_NOT_AVAILABLE"
+    }
+  ],
+  "methodology": "M09.5: 缺教材不停止考纲建设；实际考纲哈希逐能力核对，复用明确历史义项，按复杂度和条件形成原创练习，跨级词义复用不改变等级。",
+  "limitations": [
+    "仅首批任务候选知识支持，非所有源描述子主题覆盖；尚未独立验收、实际学习者验证或规范关系导入。",
+    "听力材料为原创脚本，无实际音频。教材缺失不计教材覆盖。"
+  ]
+}
