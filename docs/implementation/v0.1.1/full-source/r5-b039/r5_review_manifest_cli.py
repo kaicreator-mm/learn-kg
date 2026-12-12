@@ -1,0 +1,59 @@
+"""Consume a pinned ordered manifest with the B038 engine. No copied loader or feedback logic."""
+import argparse,json,pathlib,sys,tempfile,os,hashlib
+P=pathlib.Path;HERE=P(__file__).resolve().parent
+ENGINE_SHA='1803d506aaf17f42c9d704d8711065362c3420b50cfbd136be11414a0aabbf8c'
+def load(root,manifest):
+ root=P(root).resolve();p=root/'r5-b038/r5_review_overlay_engine.py'
+ assert hashlib.sha256(p.read_bytes()).hexdigest()==ENGINE_SHA
+ sys.path.insert(0,str(p.parent));import r5_review_overlay_engine as engine
+ return engine,engine.load(root,manifest)
+def selftest(root,manifest):
+ engine,(prior,old,cat,pin)=load(root,manifest)
+ _,_,before,bpin=engine.load(root)
+ d=old.read(manifest);assert len(d['overlays'])==2
+ changed={i for i in cat if cat[i]!=before[i]}
+ assert len(changed)==32 and len(cat)==589 and pin!=bpin
+ assert {(f['task_member_id'],f['descriptor_ordinal'],f['descriptor_sha256']) for f in cat.values()}=={(f['task_member_id'],f['descriptor_ordinal'],f['descriptor_sha256']) for f in before.values()}
+ assert all(cat[i]==before[i] for i in before if i not in changed)
+ focused={i:f for i,f in cat.items() if 'review_actions' in f}
+ assert len(focused)==122 and sum(len(f['reference']) for f in focused.values())==372
+ inherited=old.selftest(cat,pin)
+ for i,f in focused.items():
+  n=len(f['reference']);learner=old.view(f);fac=old.view(f,True)
+  assert 'reference' not in learner and 'review_actions' not in learner and fac['reference']==f['reference']
+  if f['modality']=='LISTEN':assert not learner['materials']
+  a={'attempt_id':'SIM.'+i,'fixture_id':i,'descriptor_sha256':f['descriptor_sha256'],'day':0,'evidence_kind':'SIMULATED_TEST','reviewer_role':'SIMULATED_TEST','evidence_ref':'SYNTHETIC_TEST_ONLY','delivery':{'LISTEN':'LIVE_READ_ALOUD','SPEAK':'LIVE_ORAL','READ':'READ_TEXT','WRITE':'WRITTEN_RESPONSE'}[f['modality']],'point_results':['NOT_MET']+['MET']*(n-1)}
+  l,fb=prior.record(old,cat,pin,old.fresh(pin),a)
+  assert not old.derive(cat,pin,l) and fb['points'][0]['next_action']==f['review_actions'][0]
+  assert len(fb['points'])==n
+  a=dict(a,attempt_id='TEST.'+i,evidence_kind='OBSERVED_PRACTICE',reviewer_role='SELF_REVIEWER')
+  l,_=prior.record(old,cat,pin,old.fresh(pin),a)
+  r=prior.recommend(old,cat,pin,l,1,level=f['level'],task=f['task_ordinal'],mode=f['modality'])
+  assert r[0]['fixture_id']==i and r[0]['remediation_actions']==[f['review_actions'][0]]
+  assert old.summary(cat,pin,l)['observed_reviewed_attempts']==1
+ for bad in (list(reversed(d['overlays'])),d['overlays']+[d['overlays'][-1]],d['overlays'][1:]):
+  with tempfile.TemporaryDirectory() as td:
+   p=P(td)/'bad.json';p.write_text(json.dumps(dict(d,overlays=bad)))
+   try:engine.load(root,p)
+   except AssertionError:pass
+   else:raise AssertionError('invalid overlay order admitted')
+ try:old.derive(cat,pin,old.fresh(bpin))
+ except ValueError as e:assert str(e)=='STATE_PIN'
+ else:raise AssertionError('stale ledger')
+ f=cat['R5.L6.T15.D01']
+ assert '已经举行' in f['materials'][0]['text'] and '仍在协商中' in f['materials'][0]['text']
+ return {'status':'PASS_TWO_REAL_OVERLAYS_AND_CUMULATIVE_REVIEW','catalog_pin':pin,'prior_catalog_pin':bpin,'fixtures':589,'tasks':136,'updated_fixtures':32,'unchanged_from_b038':557,'cumulative_focused_fixtures':122,'cumulative_points':372,'new_points':96,'focused_feedback_and_remediation_tests':122,'inherited_tests':inherited['tests'],'real_ordered_overlays':2,'invalid_order_duplicate_missing_parent_rejected':3,'stale_catalog_rejected':True,'actual_learner_attempts':0,'qualification':'NONE'}
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=P);p.add_argument('command',choices=['selftest','recommend','fixture','record','summary']);p.add_argument('--manifest',type=P,default=HERE/'review-overlay-manifest.json');p.add_argument('--state',type=P);p.add_argument('--day',type=int,default=0);p.add_argument('--level',type=int,choices=range(1,7));p.add_argument('--task',type=int);p.add_argument('--mode',choices=('LISTEN','SPEAK','READ','WRITE'));p.add_argument('--fixture');p.add_argument('--facilitator',action='store_true');p.add_argument('--attempt',type=P);p.add_argument('--limit',type=int,default=8);a=p.parse_args()
+ engine,(prior,old,cat,pin)=load(a.root,a.manifest);l=old.read(a.state) if a.state and a.state.exists() else old.fresh(pin)
+ if a.command=='selftest':out=selftest(a.root,a.manifest)
+ elif a.command=='recommend':out=prior.recommend(old,cat,pin,l,a.day,a.level,a.task,a.mode,a.limit)
+ elif a.command=='fixture':out=old.view(cat[a.fixture],a.facilitator)
+ elif a.command=='summary':out=old.summary(cat,pin,l)
+ else:
+  old.need(a.state is not None and a.attempt is not None,'STATE_AND_ATTEMPT_REQUIRED');new,out=prior.record(old,cat,pin,l,old.read(a.attempt))
+  with tempfile.NamedTemporaryFile(mode='w',encoding='utf8',dir=a.state.parent,delete=False) as f:
+   json.dump(new,f,ensure_ascii=False,indent=2);f.write('\n');name=f.name
+  os.replace(name,a.state)
+ print(json.dumps(out,ensure_ascii=False,indent=2))
+if __name__=='__main__':main()
