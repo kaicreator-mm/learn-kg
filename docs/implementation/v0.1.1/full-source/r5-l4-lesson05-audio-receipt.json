@@ -1,0 +1,355 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "ACTUAL_LESSON05_CPU_ASR_BOUNDED_ALIGNMENT",
+  "source_pins": {
+    "prior_receipt_sha256": "82b7b5a5f49cacdcb8e8c5d34b217e3a37ee0c3469aebf155aa54fcfe0ef7f2b",
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_sha256": "b9cf07b5727c064b83cddc714fd7b5c1dc07e9f3e7ff57cfa739bbb0edfb6aba",
+    "execution_script_sha256": "e900ae0cb3bae1f8896fcb05f993458f2df93fe1dc74d7cd35aca6cc725df21c"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "counts": {
+    "batch_asr_tracks": 8,
+    "batch_content_anchor_aligned": 4,
+    "batch_word_level_holds": 4,
+    "batch_word_list_ordered_exact_text_candidates": 1,
+    "batch_ordered_anchor_matches": 12,
+    "batch_audio_seconds": 311.13,
+    "batch_processing_seconds": 78.645,
+    "cumulative_asr_tracks": 39,
+    "cumulative_content_anchor_aligned": 19,
+    "cumulative_word_level_holds": 20,
+    "cumulative_anchor_matches": 57,
+    "remaining_available_tracks_not_asr_processed": 38,
+    "available_tracks": 77,
+    "human_listening_accepted": 0
+  },
+  "records": [
+    {
+      "lesson": 5,
+      "track": 1,
+      "filename": "5-1.mp3",
+      "audio_sha256": "8d0544efcff942cd246150c8d019773787e7cade6cd108016fb69c3567756b3c",
+      "drive_file_id": "1OEi24lOu_d_IFHoxIMrFMnm0iAz-lVjN",
+      "duration_seconds": 38.826,
+      "asr_elapsed_seconds": 8.853,
+      "segment_count": 12,
+      "raw_segment_digest": "e6b7893d60867e008f862c349f1ec132dfe60822e1fb8ffaeeafd44078c09b55",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 58,
+        "printed_page": 48,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "习惯吃中餐了吗",
+          "recognized_anchor": "习惯吃中餐了吗",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 5.5
+        },
+        {
+          "textbook_anchor": "先用水把鱼煮熟",
+          "recognized_anchor": "先用水把鱼煮熟",
+          "segment_start_seconds": 19.5,
+          "segment_end_seconds": 23.0
+        },
+        {
+          "textbook_anchor": "辣椒油",
+          "recognized_anchor": "辣椒油",
+          "segment_start_seconds": 23.0,
+          "segment_end_seconds": 25.3
+        }
+      ],
+      "observed_asr_errors": [
+        "人名误识加月",
+        "更像误识更香",
+        "辣不辣误识辣補辣"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 2,
+      "filename": "5-2.mp3",
+      "audio_sha256": "828ddcf29a8c68b19fba82fa04f4e48394ce97d9e0eda3c60a10f8207abdbfa1",
+      "drive_file_id": "1uhY4xi-LLc__CUbYb5fKH_2ETmlSpDnF",
+      "duration_seconds": 32.87,
+      "asr_elapsed_seconds": 11.972,
+      "segment_count": 3,
+      "raw_segment_digest": "96625b92969cefc409846a72bc769f21b4883499db73db716e3ce25985847063",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 59,
+        "printed_page": 49,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "至少误识聚少",
+        "煮/熟等词出现大量重复祝",
+        "水煮鱼尾部错识"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 3,
+      "filename": "5-3.mp3",
+      "audio_sha256": "95fb511ea20651b59acac9e4ad37246adc3b111f0985a91e005bdae521670f54",
+      "drive_file_id": "1WrCKAf9AYPiNCnSQ9DZVdD6HqKsDdKVm",
+      "duration_seconds": 55.701,
+      "asr_elapsed_seconds": 14.709,
+      "segment_count": 14,
+      "raw_segment_digest": "332f9fd2b4f28600db10bd01568289d9240fb3390e4eee2de337bfd5603e83d0",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 60,
+        "printed_page": 50,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "越来越喜欢吃辣",
+          "recognized_anchor": "越来越喜欢吃辣",
+          "segment_start_seconds": 4.38,
+          "segment_end_seconds": 9.42
+        },
+        {
+          "textbook_anchor": "肚子不舒服",
+          "recognized_anchor": "肚子不舒服",
+          "segment_start_seconds": 9.42,
+          "segment_end_seconds": 14.9
+        },
+        {
+          "textbook_anchor": "慢慢适应了",
+          "recognized_anchor": "慢慢适应了",
+          "segment_start_seconds": 14.9,
+          "segment_end_seconds": 18.42
+        }
+      ],
+      "observed_asr_errors": [
+        "顺序一换误识順去一幅",
+        "怕不辣误识怕補辣"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 4,
+      "filename": "5-4.mp3",
+      "audio_sha256": "7adda22c02a286ca27872aa56ae7e1a073984935b7f07a481880ebaa3e9cf459",
+      "drive_file_id": "1Vwul3Gyi2jydzYIi10CK2GnDhMpLGcWo",
+      "duration_seconds": 19.182,
+      "asr_elapsed_seconds": 3.408,
+      "segment_count": 14,
+      "raw_segment_digest": "ed324eef9db3976e503addde8ec95243d3539e4e11c943319a905138d86ba155",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 61,
+        "printed_page": 51,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE",
+      "word_list_text_match": {
+        "status": "ORDERED_EXACT_TEXT_CANDIDATE_ONLY",
+        "matched_distinct_words": 7,
+        "reference_words": 7,
+        "matched_segments": 14,
+        "pronunciation_qualification": "NONE"
+      }
+    },
+    {
+      "lesson": 5,
+      "track": 5,
+      "filename": "5-5.mp3",
+      "audio_sha256": "c892619beb599cc8d602cbb37917e6b259e9dedf877dfda610bd9a64f2f200c2",
+      "drive_file_id": "1_-qOFpgZ7tvjdbVD-t_0ybGVDL1sjTgh",
+      "duration_seconds": 48.883,
+      "asr_elapsed_seconds": 11.794,
+      "segment_count": 10,
+      "raw_segment_digest": "9a8c808fe3f85beedb2aa38c22776a7168901295fe7f2d78ca6d5035b9c89723",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 62,
+        "printed_page": 52,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "红烧羊肉",
+          "recognized_anchor": "红烧羊肉",
+          "segment_start_seconds": 16.0,
+          "segment_end_seconds": 22.0
+        },
+        {
+          "textbook_anchor": "酸汤米线",
+          "recognized_anchor": "酸汤米线",
+          "segment_start_seconds": 22.0,
+          "segment_end_seconds": 28.0
+        },
+        {
+          "textbook_anchor": "把钱转给了他",
+          "recognized_anchor": "把錢轉給了他",
+          "segment_start_seconds": 42.08,
+          "segment_end_seconds": 44.64
+        }
+      ],
+      "observed_asr_errors": [
+        "聚误识居",
+        "辣子鸡误识辣子妻",
+        "松鼠鳜鱼误识松鼠贵鱼",
+        "各付各的误识各覆誤的"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 6,
+      "filename": "5-6.mp3",
+      "audio_sha256": "f1b86899e12b958e2a810ec79db624796d388e128eab237c6ef7810bd1a64204",
+      "drive_file_id": "13Go4FwSze8IApq_6k08-mpaj1YNoyzO_",
+      "duration_seconds": 39.113,
+      "asr_elapsed_seconds": 10.86,
+      "segment_count": 6,
+      "raw_segment_digest": "ae19d284f92bfc444f36d5115e97c46978190244bd6da80605f4e3e6a5e0634d",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 62,
+        "printed_page": 52,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "午餐误识五餐",
+        "咸误识闪",
+        "聚餐误识巨餐",
+        "菜名多处错识及重复"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 7,
+      "filename": "5-7.mp3",
+      "audio_sha256": "34b32622a93282ef888c6f00ee66b0ea4bcf0175c7e96a66f89bbc6a6abcebfc",
+      "drive_file_id": "1L3SEw2DQEhensUbq-roGUjh9rMQ5879B",
+      "duration_seconds": 42.718,
+      "asr_elapsed_seconds": 10.605,
+      "segment_count": 3,
+      "raw_segment_digest": "b111c5aacf72e5e1ed0b229e851525ea58c8b030e12181f76e201f4e6901fc38",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 64,
+        "printed_page": 54,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "正式聚餐和普通聚餐不同",
+          "recognized_anchor": "正式聚餐和普通聚餐不同",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 24.0
+        },
+        {
+          "textbook_anchor": "按照年龄大小来安排",
+          "recognized_anchor": "按照年龄大小来安排",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 24.0
+        },
+        {
+          "textbook_anchor": "尊重老人的表现",
+          "recognized_anchor": "尊重老人的表現",
+          "segment_start_seconds": 34.0,
+          "segment_end_seconds": 42.0
+        }
+      ],
+      "observed_asr_errors": [
+        "座位误识作为",
+        "聚餐时误识計餐石"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 5,
+      "track": 8,
+      "filename": "5-8.mp3",
+      "audio_sha256": "2d6e4412604bf24f20e62362da89fc0ec59dc14ebcc3647257f59e3780ab4bb3",
+      "drive_file_id": "1wtvr2Fqaz_Zo3_hTvvrTRAKnS81TnUYH",
+      "duration_seconds": 33.837,
+      "asr_elapsed_seconds": 6.444,
+      "segment_count": 19,
+      "raw_segment_digest": "fd8a52f29aa19701e95888d7d70c0a3840d4fc884de9db125fcad2441310363f",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 64,
+        "printed_page": 54,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "重视漏识或误识正式",
+        "座位误识作为",
+        "等误识當"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "methodology": "M09.4/M09.5: 继续复用已验证的课文级无提示ASR；以实读教材课文和轨号定位，保留词表及课文错识，锚点匹配不等同完整语义核定。",
+  "limitations": [
+    "人工听辨和逐词发音资格均为0；20生词轨保持HOLD，未新增正式音频关系。",
+    "原音频及完整转写不上传GitHub。"
+  ]
+}
