@@ -1,0 +1,617 @@
+{
+  "slice_id": "R5-BATCH-042-L56",
+  "goal": "五六级已有词义支持与能力练习真实双向消费、限定语法复习路线",
+  "parent": {
+    "revision": "B041 complete review catalog",
+    "sha256": "797c9f1974d85f01cf82f072d8d6236ffce84084683c4075bf14a24af2a415c0"
+  },
+  "sources": [
+    {
+      "id": "reconstructed-parent/chinese.manifest.json",
+      "sha256": "5500e7f9585a7284d522e8b5009cfdaac9cf4a07e261d787e83c3c20ee5315b5",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-l5-research-member-index.json",
+      "sha256": "369af07f39a5b6b6fe2880fa889f8ca8a682bf1206e043a6ed5537cf4ff1eb34",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-l6-research-member-index.json",
+      "sha256": "a4bddc8af3af95123c774d948f5b00a6096a4559da7af2f3ade6a67109257a2c",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-b041/review-overlay-manifest.json",
+      "sha256": "385d21472799143e1c5d0f96edbaa2588cb6b77f98ef88453de9db59677d0a66",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-b023/r5_l456_grammar_query_v8.py",
+      "sha256": "6e48ff81c0c9d9c46187f0c047519ac208662ab9f279026e0d556f8108a4fbf1",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-b038/r5_review_overlay_engine.py",
+      "sha256": "1803d506aaf17f42c9d704d8711065362c3420b50cfbd136be11414a0aabbf8c",
+      "locator": "Exact pinned inherited source or consumer"
+    },
+    {
+      "id": "r5-b032/r5-c4-focused-replacement-delta.jsonl",
+      "sha256": "1959c4da84b4f9785b5dc21ce82cd35adb73f9e27c01c741158ca8b5ece988e7",
+      "locator": "Exact pinned inherited source or consumer"
+    }
+  ],
+  "targets": [
+    {
+      "id": "H04.B17B.T5.01.MEMBER"
+    },
+    {
+      "id": "H04.B17B.T5.02.MEMBER"
+    },
+    {
+      "id": "H04.B17B.T5.03.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.04.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.05.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.06.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.07.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.08.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.09.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.10.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.11.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.12.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.13.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.14.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.15.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.16.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.17.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.18.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.19.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.20.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.21.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.22.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.23.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.24.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.25.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.26.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.27.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T5.28.MEMBER"
+    },
+    {
+      "id": "H04.B17B.T6.01.MEMBER"
+    },
+    {
+      "id": "H04.B17B.T6.02.MEMBER"
+    },
+    {
+      "id": "H04.B17B.T6.03.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.04.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.05.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.06.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.07.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.08.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.09.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.10.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.11.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.12.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.13.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.14.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.15.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.16.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.17.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.18.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.19.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.20.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.21.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.22.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.23.MEMBER"
+    },
+    {
+      "id": "H04.B19K.T6.24.MEMBER"
+    }
+  ],
+  "records": [
+    {
+      "id": "H04.B17B.T5.01.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B17B.T5.01.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B17B.T5.02.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B17B.T5.02.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B17B.T5.03.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B17B.T5.03.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.04.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.04.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.05.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.05.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.06.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.06.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.07.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.07.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.08.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.08.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.09.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.09.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.10.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.10.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.11.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.11.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.12.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.12.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.13.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.13.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.14.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.14.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.15.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.15.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.16.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.16.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.17.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.17.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.18.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.18.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.19.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.19.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.20.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.20.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.21.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.21.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.22.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.22.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.23.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.23.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.24.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.24.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.25.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.25.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.26.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.26.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.27.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.27.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T5.28.MEMBER.STUDY042",
+      "source_id": "r5-l5-research-member-index.json",
+      "target_id": "H04.B19K.T5.28.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B17B.T6.01.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B17B.T6.01.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B17B.T6.02.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B17B.T6.02.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B17B.T6.03.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B17B.T6.03.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.04.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.04.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.05.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.05.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.06.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.06.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.07.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.07.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.08.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.08.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.09.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.09.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.10.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.10.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.11.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.11.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.12.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.12.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.13.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.13.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.14.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.14.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.15.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.15.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.16.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.16.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.17.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.17.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.18.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.18.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.19.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.19.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.20.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.20.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.21.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.21.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.22.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.22.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.23.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.23.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "H04.B19K.T6.24.MEMBER.STUDY042",
+      "source_id": "r5-l6-research-member-index.json",
+      "target_id": "H04.B19K.T6.24.MEMBER",
+      "scope": "OPTIONAL_STUDY_ROUTE",
+      "status": "CANDIDATE"
+    }
+  ],
+  "relations": [],
+  "exercises": [],
+  "coverage": [
+    {
+      "name": "task_study_routes",
+      "covered": 52,
+      "denominator": 52
+    },
+    {
+      "name": "fixture_task_navigation",
+      "covered": 206,
+      "denominator": 206
+    }
+  ],
+  "evidence": [
+    {
+      "path": "l56-study-routes.json",
+      "sha256": "d96d78a7e53ce3a3ac93be4ef6508c3b9d1bf17611d950e8eb3f245981f03596",
+      "kind": "STUDY_PROJECTION_OR_RUNTIME_RECEIPT"
+    },
+    {
+      "path": "selftest.json",
+      "sha256": "eb5d9db12eb774764d15ff3a4c38bde945636deb49e3a84d102d6730aaa4236d",
+      "kind": "STUDY_PROJECTION_OR_RUNTIME_RECEIPT"
+    }
+  ],
+  "exclusions": [
+    "任务级复习支持不等于每个描述符的直接义项证据、先修或评价点因果关系。",
+    "词形出现仅为子串导航线索，未经分词或语境核义不计直接语义关联。",
+    "新增语法路线为限定教学建议，复用既有练习，不授独立专业或学习效果资格。",
+    "必须与当前测试分开使用，不在练习作答视图显示词义支持、参考答案或听力材料。"
+  ],
+  "qualification": {
+    "professional": "NOT_PERFORMED",
+    "learner_effect": "NOT_PERFORMED",
+    "public_release": "HOLD"
+  },
+  "method_patterns": [
+    "P02",
+    "P03",
+    "P04",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P12"
+  ]
+}
