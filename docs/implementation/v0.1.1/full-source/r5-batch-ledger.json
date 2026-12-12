@@ -3369,16 +3369,90 @@
         "R5-L4-AUDIO"
       ],
       "methodology_delta": "M10/P02/P03/P09/P10：独立裁决按既有稳定ID执行最小替换，Sense与Claim资格分开；同样记录数不代表内容未变，使用替换集合与实际规范导入验证。"
+    },
+    {
+      "batch_id": "R5-BATCH-033",
+      "parent_sha": "455800a75603b9f4f6aacf9bf0fc25a2a57f7a6d",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-D1234",
+          "exact_scope": {
+            "recovered_B023_B030": true,
+            "members": 4112,
+            "semantic_links": 8239,
+            "scoped_semantic_proposals": 52,
+            "grammar_members": 95,
+            "grammar_exercises": 182,
+            "ability_fixtures": 383,
+            "study_support_links": 2135,
+            "unchanged_base_files": 44
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b033/build-r5-d1234-portable-v3.py",
+            "docs/implementation/v0.1.1/full-source/r5-b033/r5_d1234_portable_v3.py",
+            "docs/implementation/v0.1.1/full-source/r5-b033/snapshot-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/grammar-extension.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/semantic-extension.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/fresh-selftest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/cli-smoke.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/r5-b033-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/r5-b033-method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/r5-b033-method-preflight.json",
+            "docs/implementation/v0.1.1/full-source/r5-b033/README.md",
+            "docs/methodology/evidence/r5-b033.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b033/r5-b033-receipt.json",
+              "sha256": "6e8088986fa78e0dc42e1f4d3dcb85b14f3ba15fd465a7622a509f6a67e19fdc"
+            },
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b033/r5-b033-method-preflight.json",
+              "sha256": "47b338e8569a72471a70d4e1425e84a22d2b29a24b75f59c237b32aa0e82026e"
+            }
+          ],
+          "result": "PASS_V3_SUCCESSOR_DELIVERY",
+          "remaining_scope": [
+            "四级77现有音轨已ASR，37课文短锚点对齐，40生词发音HOLD，人工听辨0。",
+            "独立专业与交付资格未授予；发布权利HOLD；学习者视图不是安全访问控制。",
+            "不包含五六级数据、原教材音视频、完整规范主包或SQLite持久数据库。",
+            "40条新增词义支持为实施者候选；复习导航非正式先修。",
+            "四级专项95/95为限定子型候选；独立专项专业核定仍未完成。",
+            "52语义提案限定独立通过；非正式映射、整库资格或全义项。",
+            "一级教材缺页、二级音视频/笔顺/图文菜单、三级听力、四级教材和音频来源缺口保持。",
+            "B031另有8项词义练习候选，未纳入本次快照。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "B023/B030执行阻塞及四级定向验收已解除；五级1无映射成员HOLD，专业/来源/发音/发布资格等范围仍保留。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-SOURCE",
+        "R5-L4-SEM",
+        "R5-C5",
+        "R5-C6",
+        "R5-06",
+        "R5-08",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234"
+      ],
+      "methodology_delta": "M10/P02/P03/P09/P10/P11：内容冻结版本与恢复执行版本分离，验证恢复成果后构建新的交付快照；同步独立专业裁决时，以研究查询投影的精确变化范围检验，不回写历史包、不扩大原映射资格。"
     }
   ],
   "next_ready_candidates": [
-    "R5-D1234",
-    "R5-C4",
-    "R5-C5",
-    "R5-L4-SEM",
     "R5-L4-SOURCE",
+    "R5-L4-SEM",
+    "R5-C5",
+    "R5-C6",
+    "R5-06",
+    "R5-08",
+    "R5-L4-AUDIO",
     "R5-L3-AUDIO",
-    "R5-L4-AUDIO"
+    "R5-D1234"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,

@@ -1,0 +1,104 @@
+{
+  "slice_id": "R5-BATCH-033-D1234",
+  "goal": "同步恢复的四级语法应用与独立验收后的限定词义",
+  "parent": {
+    "revision": "B030 immutable V2",
+    "sha256": "1c5aed6326029970c7f6456a6f4cec9fe37c71df56688786a0e21081e4672ad0"
+  },
+  "sources": [
+    {
+      "id": "B023",
+      "sha256": "4b1c1e666c5d78a51301ed79ee1a30ff7fee5b63bb4c1e9807780834a0b7ddf6",
+      "locator": "12 level4 members / 24 exercises"
+    },
+    {
+      "id": "B032",
+      "sha256": "4b0d0927e6920af2e97f882d72734c8ffdd3269d6a0ba1ed0419dd980772f588",
+      "locator": "52 accepted proposals / 5 affected member views"
+    }
+  ],
+  "targets": [
+    {
+      "id": "grammar"
+    },
+    {
+      "id": "semantics"
+    }
+  ],
+  "records": [
+    {
+      "id": "grammar-extension",
+      "source_id": "B023",
+      "target_id": "grammar",
+      "scope": "95 L4 grammar members",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "semantic-extension",
+      "source_id": "B032",
+      "target_id": "semantics",
+      "scope": "52 scoped accepted proposals",
+      "status": "CANDIDATE"
+    }
+  ],
+  "relations": [],
+  "exercises": [],
+  "coverage": [
+    {
+      "name": "L4_grammar",
+      "covered": 95,
+      "denominator": 95
+    },
+    {
+      "name": "scoped_semantic_review",
+      "covered": 52,
+      "denominator": 52
+    }
+  ],
+  "evidence": [
+    {
+      "path": "snapshot-manifest.json",
+      "sha256": "afec3e90956653709be0383f19d7c0cd787da9d2032e0199f3361a3f0b47d38e",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "fresh-selftest.json",
+      "sha256": "ba7a54873914173340d14b0cac54ad60fc7b15d06c37716d4bfc22e092ede8bd",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "cli-smoke.json",
+      "sha256": "feaec64360ba27d8b22a8d7114d44ac3a00aeced10954d2dd3b7f71e4dc101f4",
+      "kind": "DELIVERY_RECEIPT"
+    },
+    {
+      "path": "r5-b033-receipt.json",
+      "sha256": "6e8088986fa78e0dc42e1f4d3dcb85b14f3ba15fd465a7622a509f6a67e19fdc",
+      "kind": "DELIVERY_RECEIPT"
+    }
+  ],
+  "exclusions": [
+    "四级77现有音轨已ASR，37课文短锚点对齐，40生词发音HOLD，人工听辨0。",
+    "独立专业与交付资格未授予；发布权利HOLD；学习者视图不是安全访问控制。",
+    "不包含五六级数据、原教材音视频、完整规范主包或SQLite持久数据库。",
+    "40条新增词义支持为实施者候选；复习导航非正式先修。",
+    "四级专项95/95为限定子型候选；独立专项专业核定仍未完成。",
+    "52语义提案限定独立通过；非正式映射、整库资格或全义项。",
+    "一级教材缺页、二级音视频/笔顺/图文菜单、三级听力、四级教材和音频来源缺口保持。",
+    "B031另有8项词义练习候选，未纳入本次快照。"
+  ],
+  "qualification": {
+    "professional": "ACCEPTED_SCOPED",
+    "learner_effect": "NOT_PERFORMED",
+    "public_release": "HOLD"
+  },
+  "method_patterns": [
+    "P02",
+    "P03",
+    "P07",
+    "P09",
+    "P10",
+    "P11",
+    "P12"
+  ]
+}
