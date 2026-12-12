@@ -1,0 +1,969 @@
+{
+  "task": "R4-C4",
+  "stage": "DESCRIPTOR_LEARNING_FIXTURES_BATCH_01",
+  "status": "AUTHORED_NOT_EXECUTED",
+  "parent_ref": "9aeb3fe6deac88d12cfd397a1a6f784483e83a5b",
+  "sources": {
+    "descriptor_route_batch_sha256": "a1fa29a6704ff2a83751aef0b2ef55ae092f86dfddcfbe45dc26d4789399f53b",
+    "syllabus_sha256": "ec74ce0439e837bbb15154be13e747ae798903b2fd3a331629df6c3b45504941",
+    "syllabus_pages_visually_read": [
+      21,
+      22
+    ],
+    "upper_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "textbook_scope": "继承第01批已读取4A教材5页的路径和证据；本批仅重读考纲，不重新读教材。",
+    "base_route_sha256": "85f48926b1854a677650ec3bb380dfeec87f7ac090e78d1b0c6ae0643d4d02d4"
+  },
+  "tasks": [
+    {
+      "task_ordinal": 1,
+      "task_member_id": "H04.B17B.T4.01.MEMBER",
+      "title": "谈论某个人物",
+      "materials": [
+        {
+          "material_id": "R4C4.T01.MA",
+          "genre": "LISTEN_SCRIPT",
+          "text": "小周是我的新同事。他以前在一家书店工作，去年才来到我们公司。他的性格很活泼，常主动和大家打招呼。第一次见面时，他认真听我介绍工作，给我留下了很好的印象。我觉得他很诚实，但我还不了解他的家庭情况。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T01.MB",
+          "genre": "PERSON_PROFILE",
+          "text": "小赵，28岁，社区图书馆工作人员。大学毕业后曾在学校工作，后来来到图书馆。她周末常参加阅读活动。朋友小李说她性格活泼，做事认真。资料没有介绍她的家庭背景。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T01.MC",
+          "genre": "READ_TEXT",
+          "text": "我和小陈是在一次读书活动中认识的。起初我们不太熟悉，后来因为共同喜欢阅读，经常交流。小陈在学校工作。朋友们觉得她性格活泼，也很诚实。我对她的第一印象是热情，但她的家庭情况我并不了解。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        }
+      ],
+      "optional_vocabulary_support": [
+        {
+          "form": "诚实",
+          "member_id": "H04.B21B.V1081.MEMBER",
+          "sense_id": "H03.B21B.V1081.SENSE",
+          "route_id": "R4C4.V01081.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "活泼",
+          "member_id": "H04.B21J.V01313.MEMBER",
+          "sense_id": "H03.B21V.V01313.SENSE",
+          "route_id": "R4C4.V01313.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "性格",
+          "member_id": "H04.B21J.V01831.MEMBER",
+          "sense_id": "H03.B21AF.V01831.SENSE",
+          "route_id": "R4C4.V01831.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "印象",
+          "member_id": "H04.B21J.V01873.MEMBER",
+          "sense_id": "H03.B21AH.V01873.SENSE",
+          "route_id": "R4C4.V01873.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "R4C4.T01.D01.FIX01",
+          "descriptor_ordinal": 1,
+          "descriptor_sha256": "6caef135a919d7210302c17662721bbf4409dde70a1a7cb1d958aff553bd7411",
+          "modality": "LISTEN",
+          "prior_route_task": "听后辨认人物关系及评价，不把说话者评价当客观事实",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            }
+          ],
+          "material_id": "R4C4.T01.MA",
+          "prompt": "听完介绍，回答小周以前在哪里工作、何时来到公司、说话者的第一印象以及是否知道家庭情况。",
+          "reference_points": [
+            "书店",
+            "去年",
+            "认真听介绍，印象很好",
+            "不了解"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "把诚实作为叙述者评价，而非已证实人格事实。",
+          "delivery": "FACILITATOR_READ_ALOUD_NOT_RECORDED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T01.D02.FIX01",
+          "descriptor_ordinal": 2,
+          "descriptor_sha256": "f1c4d88c6e5193e1d646ae449c488f0a0d59328034854aab8fed306bfe625363",
+          "modality": "SPEAK",
+          "prior_route_task": "两人依据人物资料互问职业、性格及关系，信息不明时回答未知",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            },
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            }
+          ],
+          "material_id": "R4C4.T01.MB",
+          "prompt": "甲持资料，乙不看资料，询问小赵年龄、职业经历、性格和家庭情况；交换角色。",
+          "reference_points": [
+            "28岁",
+            "图书馆；曾在学校工作",
+            "小李认为活泼、认真",
+            "家庭情况未知"
+          ],
+          "evaluation_type": "INTERACTION",
+          "assessment_boundary": "至少提出三个有效问题并依据资料回答，未知可直接说不知道。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T01.D03.FIX01",
+          "descriptor_ordinal": 3,
+          "descriptor_sha256": "0e1724f7dbd182e8aaf260d034a0d956d23cdbb902a81469c9c7bbfa852f8314",
+          "modality": "SPEAK",
+          "prior_route_task": "介绍人物、同事评价及相识过程，保留评价者",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            }
+          ],
+          "material_id": "R4C4.T01.MB",
+          "prompt": "向新同事介绍小赵的经历、现职及朋友对她的评价。",
+          "reference_points": [
+            "曾在学校工作",
+            "现为图书馆工作人员",
+            "小李认为她活泼认真"
+          ],
+          "evaluation_type": "OPEN_SPEAK",
+          "assessment_boundary": "表达连贯，评价有归属；不编造家庭或外貌。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T01.D04.FIX01",
+          "descriptor_ordinal": 4,
+          "descriptor_sha256": "78aad7e57cf29e5a0553b91850cc84724a3e148d2f11a6efee4fe50920473795",
+          "modality": "READ",
+          "prior_route_task": "依据叙事回答两人如何熟悉，以及是谁认为同事工作负责",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            }
+          ],
+          "material_id": "R4C4.T01.MC",
+          "prompt": "两人如何认识？后来为何经常交流？谁认为小陈诚实？能否确定她的家庭背景？",
+          "reference_points": [
+            "读书活动",
+            "共同喜欢阅读",
+            "朋友们",
+            "不能"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "明确文本支持与未知信息。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T01.D05.FIX01",
+          "descriptor_ordinal": 5,
+          "descriptor_sha256": "eb97d1713b07c31d107d1f36048dddb18190f6c642b68068ca5dbdf25e0b40d0",
+          "modality": "WRITE",
+          "prior_route_task": "写一段人物介绍，区分可核实经历和他人评价",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            }
+          ],
+          "material_id": "R4C4.T01.MB",
+          "prompt": "依据人物资料写一段介绍（建议80–120字），包括职业经历及他人评价。",
+          "reference_points": [
+            "职业经历",
+            "现职与活动",
+            "评价者",
+            "无依据的信息不编造"
+          ],
+          "evaluation_type": "OPEN_WRITE",
+          "assessment_boundary": "内容完整、时序合理、评价有归属；建议字数非官方门槛。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      ],
+      "remaining_scope": "公众人物、履历、家庭背景与影响力等尚未充分核定。"
+    },
+    {
+      "task_ordinal": 2,
+      "task_member_id": "H04.B17B.T4.02.MEMBER",
+      "title": "交流、处理日常事务",
+      "materials": [
+        {
+          "material_id": "R4C4.T02.MA",
+          "genre": "LISTEN_SCRIPT",
+          "text": "顾客：您好，我想办理图书馆会员，可是手机无法登录。工作人员：您可以先到服务台填写表格，再出示身份证。今天不用在手机上操作。顾客：我没有带身份证，其他材料可以吗？工作人员：这个练习场景规定要带身份证，您可以明天再来。顾客：谢谢，那我明天带证件过来。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T02.MB",
+          "genre": "SERVICE_NOTICE",
+          "text": "虚构社区图书馆会员办理须知：服务时间周一至周五9:00—16:30；现场办理请携带身份证，填写申请表；如材料不全，可补齐后再办理；手机无法登录可向服务台求助。本须知仅用于语言练习，不代表真实机构规定。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T02.MC",
+          "genre": "SCENARIO_CARD",
+          "text": "虚构情境：你想办理会员，手机无法登录，已带身份证但尚未填写表格。服务台可以提供纸质表格；办理结果尚未确认。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        }
+      ],
+      "optional_vocabulary_support": [
+        {
+          "form": "办理",
+          "member_id": "H04.B17A.V1011.MEMBER",
+          "sense_id": "H03.B17A.V1011.SENSE",
+          "route_id": "R4C4.V01011.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "表格",
+          "member_id": "H04.B21A.V1034.MEMBER",
+          "sense_id": "H03.B21A.V1034.SENSE",
+          "route_id": "R4C4.V01034.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "材料",
+          "member_id": "H04.B21A.V1061.MEMBER",
+          "sense_id": "H03.B21A.V1061.SENSE",
+          "route_id": "R4C4.V01061.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "身份证",
+          "member_id": "H04.B21J.V01643.MEMBER",
+          "sense_id": "H03.B21AB.V01643.SENSE",
+          "route_id": "R4C4.V01643.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "无法",
+          "member_id": "H04.B21J.V01782.MEMBER",
+          "sense_id": "H03.B21AE.V01782.SENSE",
+          "route_id": "R4C4.V01782.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "证件",
+          "member_id": "H04.B21J.V01934.MEMBER",
+          "sense_id": "H03.B21AI.V01934.SENSE",
+          "route_id": "R4C4.V01934.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "R4C4.T02.D01.FIX01",
+          "descriptor_ordinal": 1,
+          "descriptor_sha256": "7499adea9229eccb109ed21c578e4c789731e16b96409dd27f7cbcf4911325c7",
+          "modality": "LISTEN",
+          "prior_route_task": "辨认手机无法购票原因、帮助方式及办理步骤",
+          "textbook_route_refs": [
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            },
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T02.MA",
+          "prompt": "听完对话，说明顾客遇到什么困难、现场要做什么、为什么今天没办完及下一步安排。",
+          "reference_points": [
+            "手机无法登录",
+            "填表、出示身份证",
+            "没带身份证",
+            "明天带证件再来"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "不将计划当成办理成功。",
+          "delivery": "FACILITATOR_READ_ALOUD_NOT_RECORDED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T02.D02.FIX01",
+          "descriptor_ordinal": 2,
+          "descriptor_sha256": "0997a63ab36cf06e2c9729a2ee94d75451577c07d6712f0857fcd661521db4c8",
+          "modality": "SPEAK",
+          "prior_route_task": "模拟无法购票或办理手续，说明困难、请求、确认步骤",
+          "textbook_route_refs": [
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            },
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T02.MC",
+          "prompt": "与工作人员进行三轮问答，说明困难、请求帮助，确认需要填写的资料及下一步。",
+          "reference_points": [
+            "无法登录",
+            "已带身份证",
+            "请求纸质表格",
+            "确认后续步骤"
+          ],
+          "evaluation_type": "INTERACTION",
+          "assessment_boundary": "语气礼貌；对方不得编造真实机构规定。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T02.D03.FIX01",
+          "descriptor_ordinal": 3,
+          "descriptor_sha256": "830afeff9fe88fcf5c97a68a7bef423e1db5ca8eb2d5ba53da6ce67faef564ee",
+          "modality": "SPEAK",
+          "prior_route_task": "复述困难起因、帮助经过及尚未确认的结果",
+          "textbook_route_refs": [
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            },
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T02.MA",
+          "prompt": "向朋友复述今天办理会员的起因、经过、结果和下一步计划。",
+          "reference_points": [
+            "办理会员",
+            "工作人员说明流程",
+            "缺证件未办完",
+            "明天再来"
+          ],
+          "evaluation_type": "OPEN_SPEAK",
+          "assessment_boundary": "区分已发生事项与未来计划。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T02.D04.FIX01",
+          "descriptor_ordinal": 4,
+          "descriptor_sha256": "c4acd9a15d8d7e8e651090c17c5eca2fd0a95178f9a03a08277ddf2d6aa02830",
+          "modality": "READ",
+          "prior_route_task": "读挂号对话理解资料要求；另编明确标注虚构的业务须知练习，不能计为教材表格",
+          "textbook_route_refs": [
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T02.MB",
+          "prompt": "周六能否按该须知现场办理？需带什么？材料不足怎么办？手机无法登录向谁求助？",
+          "reference_points": [
+            "不能按所列时间办理",
+            "身份证",
+            "补齐再办",
+            "服务台"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "答案仅依虚构须知，不用于真实办事。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T02.D05.FIX01",
+          "descriptor_ordinal": 5,
+          "descriptor_sha256": "b494a4653364bf66f21e1aef875a95a71dce4350d43594db04a0b8d1f5580d34",
+          "modality": "WRITE",
+          "prior_route_task": "写一段求助经历或服务反馈，说明发生了什么和得到何种帮助",
+          "textbook_route_refs": [
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            }
+          ],
+          "material_id": "R4C4.T02.MC",
+          "prompt": "写一段服务求助留言，说明困难、已准备的材料、希望得到的帮助。",
+          "reference_points": [
+            "办理会员",
+            "手机无法登录",
+            "已带身份证",
+            "请求表格或确认步骤"
+          ],
+          "evaluation_type": "OPEN_WRITE",
+          "assessment_boundary": "诉求明确，不包含真实证件号码。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      ],
+      "remaining_scope": "快递、证件、会员、法律警务、翻译咨询、正式通知或表格等尚未核定。"
+    },
+    {
+      "task_ordinal": 3,
+      "task_member_id": "H04.B17B.T4.03.MEMBER",
+      "title": "日常言语交往",
+      "materials": [
+        {
+          "material_id": "R4C4.T03.MA",
+          "genre": "LISTEN_SCRIPT",
+          "text": "小林：真不好意思，我来晚了，让你等了这么久。小李：没关系，我也刚到。小林：感谢你帮我准备比赛材料。小李：别客气。对了，听说你昨天通过了考试，祝贺你！小林：谢谢，也祝你下周的比赛顺利。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T03.MB",
+          "genre": "CARD_MESSAGE",
+          "text": "小雨：祝贺你顺利完成演出！这段时间你一直认真练习，辛苦了。希望你以后还有更多展示自己的机会。——朋友小安",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T03.MC",
+          "genre": "ROLE_CARD",
+          "text": "情境一：迟到十分钟，向同伴道歉。情境二：同事帮你找回资料，你向他表示感谢。情境三：朋友完成演出，你向她表示祝贺。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        }
+      ],
+      "optional_vocabulary_support": [
+        {
+          "form": "道歉",
+          "member_id": "H04.B21J.V01144.MEMBER",
+          "sense_id": "H03.B21R.V01144.SENSE",
+          "route_id": "R4C4.V01144.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "感谢",
+          "member_id": "H04.B21H.V1233.MEMBER",
+          "sense_id": "H03.B21H.V1233.SENSE",
+          "route_id": "R4C4.V01233.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "客气",
+          "member_id": "H04.B21J.V01432.MEMBER",
+          "sense_id": "H03.B21X.V01432.SENSE",
+          "route_id": "R4C4.V01432.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "祝贺",
+          "member_id": "H04.B21J.V01966.MEMBER",
+          "sense_id": "H03.B21AK.V01966.SENSE",
+          "route_id": "R4C4.V01966.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "R4C4.T03.D01.FIX01",
+          "descriptor_ordinal": 1,
+          "descriptor_sha256": "168796d72558ccf85e9b57d0b31f5ae3fe22b9040a7c912bb17596e12918bb32",
+          "modality": "LISTEN",
+          "prior_route_task": "辨认感谢、回应、祝福及其对象",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            },
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            },
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T03.MA",
+          "prompt": "听对话，指出谁道歉、为何感谢、谁获得祝贺，以及最后的祝愿对象。",
+          "reference_points": [
+            "小林迟到",
+            "小李帮准备比赛材料",
+            "小林通过考试",
+            "小李下周比赛"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "区分道歉、感谢、祝贺、祝愿的对象。",
+          "delivery": "FACILITATOR_READ_ALOUD_NOT_RECORDED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T03.D02.FIX01",
+          "descriptor_ordinal": 2,
+          "descriptor_sha256": "08004465581832830a60efd341fbff0639a50a0d83e5837f29625e2292948bfe",
+          "modality": "SPEAK",
+          "prior_route_task": "模拟获得帮助及朋友结婚，选择适合的感谢、回应、祝福",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            },
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            },
+            {
+              "id": "E04",
+              "lesson": 6,
+              "pdf": 72,
+              "printed": 62,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "6-3",
+              "scope": "挂号手续询问、护士要求填写个人信息，随后准备挂号；表格本身未见于此页"
+            }
+          ],
+          "material_id": "R4C4.T03.MC",
+          "prompt": "完成三组双人对话，分别作出道歉、感谢、祝贺及适当回应。",
+          "reference_points": [
+            "迟到：对不起/不好意思",
+            "帮助：谢谢/感谢",
+            "完成演出：祝贺",
+            "回应符合关系"
+          ],
+          "evaluation_type": "INTERACTION",
+          "assessment_boundary": "接受其他礼貌表达，不要求逐字一致。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T03.D03.FIX01",
+          "descriptor_ordinal": 3,
+          "descriptor_sha256": "bc1191246dcd272920bc8753684168ff7694ba217e6f1c228ee69cc6987b4bf7",
+          "modality": "READ",
+          "prior_route_task": "教材对话提供语言素材；需原创贺卡、道歉信等材料练习，不冒充原教材信件",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            },
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            }
+          ],
+          "material_id": "R4C4.T03.MB",
+          "prompt": "这张卡片是谁写给谁的？为什么写？哪句话表达未来祝愿？",
+          "reference_points": [
+            "小安写给小雨",
+            "祝贺完成演出",
+            "希望以后有更多展示机会"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "不将祝愿解读为已确定的未来结果。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T03.D04.FIX01",
+          "descriptor_ordinal": 4,
+          "descriptor_sha256": "bbcebc01de646cea98d4894acba764a7afeb3ff49ee4e8e25645106d64e56b8b",
+          "modality": "WRITE",
+          "prior_route_task": "写一张祝福贺卡及一则感谢留言，语气与关系适合",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            },
+            {
+              "id": "E03",
+              "lesson": 4,
+              "pdf": 46,
+              "printed": 36,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "4-1",
+              "scope": "手机停机、无法买地铁票，路人主动帮助并获感谢"
+            }
+          ],
+          "material_id": "R4C4.T03.MC",
+          "prompt": "给朋友写一张祝贺卡，并给帮助你的同事写一则感谢留言。",
+          "reference_points": [
+            "明确收件人",
+            "祝贺事项",
+            "感谢具体帮助",
+            "语气符合关系"
+          ],
+          "evaluation_type": "OPEN_WRITE",
+          "assessment_boundary": "区分两种交际目的，避免只写空泛套话。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      ],
+      "remaining_scope": "升学升职比赛鼓励与道歉，以及真实贺卡、喜报和道歉信等文体尚未核定。"
+    },
+    {
+      "task_ordinal": 4,
+      "task_member_id": "H04.B19K.T4.04.MEMBER",
+      "title": "谈论情感话题",
+      "materials": [
+        {
+          "material_id": "R4C4.T04.MA",
+          "genre": "LISTEN_SCRIPT",
+          "text": "姐姐：你觉得朋友之间最重要的是什么？弟弟：我觉得应该互相理解。上周我准备比赛时很着急，朋友耐心地听我说，还鼓励我继续练习。虽然他不能替我解决所有问题，但他的支持让我轻松了一些。姐姐：我也觉得，好的友情不是要求对方事事同意自己。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T04.MB",
+          "genre": "READ_TEXT",
+          "text": "小文和小叶以前是同事。一次工作出了问题，小文很烦恼，小叶先听她解释，然后一起想办法。后来，两个人常交流工作和生活中的事情。小文认为，真正的友情需要互相理解和尊重。她也知道，两个人有不同的看法并不一定会影响感情。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        },
+        {
+          "material_id": "R4C4.T04.MC",
+          "genre": "OPINION_CARD",
+          "text": "讨论观点：朋友之间应互相理解；遇到不同意见时可以先耐心听对方说；支持不等于同意所有决定。你可以赞同、部分赞同或反对，并举真实或虚构例子。",
+          "provenance": "PROJECT_AUTHORED_FICTIONAL_OR_PRACTICE_MATERIAL"
+        }
+      ],
+      "optional_vocabulary_support": [
+        {
+          "form": "感情",
+          "member_id": "H04.B21H.V1229.MEMBER",
+          "sense_id": "H03.B21H.V1229.SENSE",
+          "route_id": "R4C4.V01229.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "互相",
+          "member_id": "H04.B21J.V01301.MEMBER",
+          "sense_id": "H03.B21V.V01301.SENSE",
+          "route_id": "R4C4.V01301.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "理解",
+          "member_id": "H04.B21J.V01461.MEMBER",
+          "sense_id": "H03.B21X.V01461.SENSE",
+          "route_id": "R4C4.V01461.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "耐心",
+          "member_id": "H04.B21J.V01521.MEMBER",
+          "sense_id": "H03.B21AN.V01521.SENSE",
+          "route_id": "R4C4.V01521.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "友情",
+          "member_id": "H04.B21J.V01890.MEMBER",
+          "sense_id": "H03.B21AH.V01890.SENSE",
+          "route_id": "R4C4.V01890.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        },
+        {
+          "form": "支持",
+          "member_id": "H04.B21J.V01939.MEMBER",
+          "sense_id": "H03.B21AI.V01939.SENSE",
+          "route_id": "R4C4.V01939.BASE",
+          "role": "OPTIONAL_VOCABULARY_SUPPORT"
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "R4C4.T04.D01.FIX01",
+          "descriptor_ordinal": 1,
+          "descriptor_sha256": "1d9d748c9f84fef2a9bb2caf4582987c5f784532f8baf974f9286d70ef91e1f7",
+          "modality": "LISTEN",
+          "prior_route_task": "听懂人物对婚姻、理解和支持的看法，区分希望与事实",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            }
+          ],
+          "material_id": "R4C4.T04.MA",
+          "prompt": "听完对话，弟弟认为什么最重要？朋友如何帮助他？是否替他解决了所有问题？姐姐的看法是什么？",
+          "reference_points": [
+            "互相理解",
+            "耐心听、鼓励练习",
+            "没有",
+            "友情不要求事事同意"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "区分实际帮助与人物观点。",
+          "delivery": "FACILITATOR_READ_ALOUD_NOT_RECORDED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T04.D02.FIX01",
+          "descriptor_ordinal": 2,
+          "descriptor_sha256": "ad2180cab314022f60b821d289634e9b37e60ffba8579ab5d6711413d5336182",
+          "modality": "SPEAK",
+          "prior_route_task": "询问同伴对友情或爱情的看法，回答并说明理由",
+          "textbook_route_refs": [
+            {
+              "id": "E02",
+              "lesson": 9,
+              "pdf": 108,
+              "printed": 98,
+              "type": "DIALOGUE_AND_AUDIO_MARKER",
+              "audio": "9-3",
+              "scope": "两人谈论婚姻、性格、共同爱好及希望；音频未播放"
+            },
+            {
+              "id": "E05",
+              "lesson": 9,
+              "pdf": 115,
+              "printed": 105,
+              "type": "TEXTBOOK_ACTIVITY",
+              "scope": "比较爱情或友情观，小组交流、代表介绍；不少于120字观点短文"
+            }
+          ],
+          "material_id": "R4C4.T04.MC",
+          "prompt": "询问同伴对友情的看法、理由和一个例子，再回答同伴的类似问题。",
+          "reference_points": [
+            "提出问题",
+            "表达立场",
+            "给出理由或例子",
+            "回应不同意见"
+          ],
+          "evaluation_type": "INTERACTION",
+          "assessment_boundary": "不以赞同特定观点为正确答案。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T04.D03.FIX01",
+          "descriptor_ordinal": 3,
+          "descriptor_sha256": "8af1a483577d5cee5306ae08f05d786179462a438e01d376d633aa332f898a46",
+          "modality": "SPEAK",
+          "prior_route_task": "介绍同伴讨论内容或人物经历与感受",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            },
+            {
+              "id": "E05",
+              "lesson": 9,
+              "pdf": 115,
+              "printed": 105,
+              "type": "TEXTBOOK_ACTIVITY",
+              "scope": "比较爱情或友情观，小组交流、代表介绍；不少于120字观点短文"
+            }
+          ],
+          "material_id": "R4C4.T04.MC",
+          "prompt": "用一段口头介绍表达你对友情、亲情或理想的看法，结合一个明确标注真实或虚构的经历。",
+          "reference_points": [
+            "选定主题",
+            "交代经历",
+            "说明看法和理由"
+          ],
+          "evaluation_type": "OPEN_SPEAK",
+          "assessment_boundary": "不要求公开私密经历；评价表达，不评价情感立场。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T04.D04.FIX01",
+          "descriptor_ordinal": 4,
+          "descriptor_sha256": "e2b730e62f307ff4b6d5bb8bd8aa32c431210c577d6401436d16ca8318e1f544",
+          "modality": "READ",
+          "prior_route_task": "辨认人物如何由同事变为朋友，区分友情与婚姻关系",
+          "textbook_route_refs": [
+            {
+              "id": "E01",
+              "lesson": 9,
+              "pdf": 110,
+              "printed": 100,
+              "type": "NARRATIVE",
+              "scope": "同事相识、性格评价、出差及婚姻关系；阅读题可核对相识过程"
+            }
+          ],
+          "material_id": "R4C4.T04.MB",
+          "prompt": "小文和小叶原来是什么关系？遇到问题时小叶怎样帮助？小文如何理解友情？",
+          "reference_points": [
+            "同事",
+            "先听解释，再一起想办法",
+            "互相理解和尊重；不同意见不必然影响感情"
+          ],
+          "evaluation_type": "FACT_SLOTS",
+          "assessment_boundary": "不能推断两人存在爱情关系。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        },
+        {
+          "id": "R4C4.T04.D05.FIX01",
+          "descriptor_ordinal": 5,
+          "descriptor_sha256": "ea63cc8c4169499e89b94b3d5ada8f734efe5c20e850196c4368c6fc27828f0c",
+          "modality": "WRITE",
+          "prior_route_task": "按教材要求写不少于120字爱情或友情观点短文",
+          "textbook_route_refs": [
+            {
+              "id": "E05",
+              "lesson": 9,
+              "pdf": 115,
+              "printed": 105,
+              "type": "TEXTBOOK_ACTIVITY",
+              "scope": "比较爱情或友情观，小组交流、代表介绍；不少于120字观点短文"
+            }
+          ],
+          "material_id": "R4C4.T04.MC",
+          "prompt": "写一段关于友情的观点短文（建议120字以上，可选其他情感主题），介绍观点、理由和例子。",
+          "reference_points": [
+            "主题明确",
+            "观点与理由相连",
+            "有具体例子",
+            "区分意见与事实"
+          ],
+          "evaluation_type": "OPEN_WRITE",
+          "assessment_boundary": "120字沿教材活动建议，非官方评分门槛；不同合理观点均可。",
+          "delivery": "TEXT_OR_INTERACTION_NOT_EXECUTED",
+          "status": "AUTHORED_NOT_EXECUTED"
+        }
+      ],
+      "remaining_scope": "亲情、理想的完整应用及独立评价尚未核定。"
+    }
+  ],
+  "counts": {
+    "tasks": 4,
+    "descriptor_fixtures": 19,
+    "materials": 12,
+    "optional_vocab_routes": 20,
+    "modality_counts": {
+      "LISTEN": 4,
+      "SPEAK": 7,
+      "READ": 4,
+      "WRITE": 4
+    },
+    "cumulative_descriptor_fixtures_with_prior_task25_26": 26,
+    "total_syllabus_descriptors": 139,
+    "qualified_descriptors_added": 0,
+    "executed_learner_tasks": 0
+  },
+  "methodology": {
+    "id": "M09.3",
+    "lesson": "从已定位描述到可执行素材、提示、参考要点和开放评价边界；听力脚本不冒充音频；允许跨技能复用素材但分别记录施测方式；问答与独立陈述分开；补充真实文体形态的虚构须知和贺卡；内容评价与观点/隐私分开；词汇支持仅作可选，不规定必须使用。"
+  },
+  "limitations": [
+    "19项原创练习尚未独立语义验收、实际施测或录音。教材证据仅继承已有路径，不增加核定量。",
+    "与已有任务25/26的7项候选合计26/139描述有具体素材练习；不等于完整考纲子主题覆盖或能力验收。",
+    "50义项HOLD、296教材位置及正式发布仍未完成。"
+  ]
+}
