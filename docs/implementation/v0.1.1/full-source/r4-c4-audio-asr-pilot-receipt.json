@@ -1,0 +1,324 @@
+{
+  "task": "R4-C4",
+  "stage": "ACTUAL_CPU_ASR_LESSON01_PILOT",
+  "status": "BOUNDED_CONTENT_ALIGNMENT_NOT_LISTENING_QUALIFICATION",
+  "parent_ref": "ff5c0359f1b25ddf3925c4b0d42ebc700ece6020",
+  "source_pins": {
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_transcript_sha256": "00c95584cc911c3c864ed5fed2f058da0a255cd6a513882ecbaf735733ab5dbb",
+    "execution_script_sha256": "c9bf0212fc85d7d120cb80fec8837b3066acb63ff955389678e52a09a6cfdb9c"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "counts": {
+    "available_tracks": 77,
+    "technically_decoded": 77,
+    "asr_executed": 8,
+    "content_anchor_aligned_candidates": 4,
+    "word_level_holds": 4,
+    "ordered_content_anchor_matches": 12,
+    "human_listening_accepted": 0,
+    "remaining_tracks_not_asr_processed": 69,
+    "audio_seconds": 270.404,
+    "asr_processing_seconds": 62.896
+  },
+  "records": [
+    {
+      "lesson": 1,
+      "track": 1,
+      "filename": "1-1.mp3",
+      "audio_sha256": "79e25087598924ee6b10276bc2ffbbfe50f4057dbc554bea2014d1b22d85ab02",
+      "drive_file_id": "1wjNE8NDGYLTAtjExyF13eCUQswl7RrhZ",
+      "pdf_page": 12,
+      "printed_page": 2,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "TEXT_DIALOGUE_OR_READING",
+      "duration_seconds": 29.082,
+      "asr_elapsed_seconds": 5.326,
+      "segment_count": 7,
+      "raw_segment_digest": "a5f1d59c50c006d6d51e4e4723eb607dd83621f2f21936dc9aedfa57106710ed",
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "学生证",
+          "recognized_anchor": "學生證",
+          "segment_start_seconds": 12.9,
+          "segment_end_seconds": 18.02
+        },
+        {
+          "textbook_anchor": "下周一开始上课",
+          "recognized_anchor": "下週一開始上課",
+          "segment_start_seconds": 12.9,
+          "segment_end_seconds": 18.02
+        },
+        {
+          "textbook_anchor": "任何问题",
+          "recognized_anchor": "任何問題",
+          "segment_start_seconds": 23.58,
+          "segment_end_seconds": 28.62
+        }
+      ],
+      "observed_asr_errors": [
+        "通知书被识别为同知书",
+        "证件被识别为政界",
+        "在网上被识别为再往上"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 2,
+      "filename": "1-2.mp3",
+      "audio_sha256": "4fd43010b48120ce3c872aa13db5a8319b17322c99a079e510f7bf168a2b1fa3",
+      "drive_file_id": "11DZEc9iiv-TO0QakObdl6eBY4PFl_209",
+      "pdf_page": 12,
+      "printed_page": 2,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "VOCABULARY_LIST",
+      "duration_seconds": 21.35,
+      "asr_elapsed_seconds": 3.88,
+      "segment_count": 13,
+      "raw_segment_digest": "98ea82ded56d351ba907f09a2b346a768e1cb042e9f726d45e53f8832187361c",
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "签证被识别为牵政",
+        "证件被识别为政见",
+        "证被识别为政"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 3,
+      "filename": "1-3.mp3",
+      "audio_sha256": "1941b29950f3c6620d3d025005e67b2c427f84c78e1f38b6b476cc81c70d84df",
+      "drive_file_id": "1crgFrgow7kDBblyFGst5-wFoQTVGgLUH",
+      "pdf_page": 14,
+      "printed_page": 4,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "TEXT_DIALOGUE_OR_READING",
+      "duration_seconds": 38.382,
+      "asr_elapsed_seconds": 8.687,
+      "segment_count": 7,
+      "raw_segment_digest": "36901cc7033ea3cc960552d1f9dc461c6409626d5a64e8d743cf270799c3658d",
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "图书馆",
+          "recognized_anchor": "圖書館",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 9.08
+        },
+        {
+          "textbook_anchor": "申请奖学金",
+          "recognized_anchor": "申請獎學金",
+          "segment_start_seconds": 15.96,
+          "segment_end_seconds": 21.52
+        },
+        {
+          "textbook_anchor": "经济压力",
+          "recognized_anchor": "經濟壓力",
+          "segment_start_seconds": 30.6,
+          "segment_end_seconds": 35.0
+        }
+      ],
+      "observed_asr_errors": [
+        "食堂被识别为时堂",
+        "方便极了被识别为方便及了"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 4,
+      "filename": "1-4.mp3",
+      "audio_sha256": "65db82636130157c6720abcc6768214d7dfdd1a77a2787f577d1b39b0a8d052f",
+      "drive_file_id": "12PZfOrjy7pvC6z_KY-xGVpUoq_uBLQLe",
+      "pdf_page": 14,
+      "printed_page": 4,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "VOCABULARY_LIST",
+      "duration_seconds": 32.713,
+      "asr_elapsed_seconds": 5.902,
+      "segment_count": 16,
+      "raw_segment_digest": "234b5b007b1ef5cefb3a429c6bf9d500bfb3788ce1dff90ad9f80611728af2d4",
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "座被识别为做",
+        "申请被识别为生情",
+        "奖学金被识别为讲学精"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 5,
+      "filename": "1-5.mp3",
+      "audio_sha256": "cd8dc34056e9c48ace359d738ec45e199003230910b569729e18d4f1ce03fd5a",
+      "drive_file_id": "1qqxNDtUSyo7obeJkLOf6qju3CZrPKN7i",
+      "pdf_page": 16,
+      "printed_page": 6,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "TEXT_DIALOGUE_OR_READING",
+      "duration_seconds": 36.945,
+      "asr_elapsed_seconds": 8.061,
+      "segment_count": 5,
+      "raw_segment_digest": "afd1c0c55e9f04287afadf10b25d97e01db954cb3c6745aa5396dfe19bb57fe7",
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "中文课程",
+          "recognized_anchor": "中文課程",
+          "segment_start_seconds": 6.68,
+          "segment_end_seconds": 14.28
+        },
+        {
+          "textbook_anchor": "博士研究生",
+          "recognized_anchor": "博士研究生",
+          "segment_start_seconds": 14.28,
+          "segment_end_seconds": 21.36
+        },
+        {
+          "textbook_anchor": "参加校园活动",
+          "recognized_anchor": "參加校園活動",
+          "segment_start_seconds": 21.36,
+          "segment_end_seconds": 29.4
+        }
+      ],
+      "observed_asr_errors": [
+        "本科被识别为本课",
+        "硕士未准确识别",
+        "适应被识别为是隐"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 6,
+      "filename": "1-6.mp3",
+      "audio_sha256": "20ec066844b779939131631338745d698a681019c70f8d5842721a2d42721148",
+      "drive_file_id": "1PyCHpYO7cWSxqRJ8FCkg2fP1pGnscgsi",
+      "pdf_page": 16,
+      "printed_page": 6,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "VOCABULARY_LIST",
+      "duration_seconds": 33.314,
+      "asr_elapsed_seconds": 12.421,
+      "segment_count": 2,
+      "raw_segment_digest": "0aa78671b5bb0ba2cb727dfb0aa8b92c5a6ec2679671cca06e122883504093b2",
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "词汇列表出现多次交流重复，明显偏离教材生词数量",
+        "课程、本科、硕士等未准确识别"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 7,
+      "filename": "1-7.mp3",
+      "audio_sha256": "f0886d7a328d1bcff2ec2455a79121a4803c44509527d0a75bdaa55649aa58ae",
+      "drive_file_id": "1SdSIqZZjbztF_QiGMIamqKORjJhL7ywq",
+      "pdf_page": 18,
+      "printed_page": 8,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "TEXT_DIALOGUE_OR_READING",
+      "duration_seconds": 51.626,
+      "asr_elapsed_seconds": 10.85,
+      "segment_count": 8,
+      "raw_segment_digest": "f96a5b1b45b3c36dc21ef3b58ad3426c66d0285253276d8bed9fbdf8353afcdc",
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "国际贸易方面的知识",
+          "recognized_anchor": "國際貿易方面的知識",
+          "segment_start_seconds": 27.32,
+          "segment_end_seconds": 32.44
+        },
+        {
+          "textbook_anchor": "国际中文教育专业",
+          "recognized_anchor": "國際中文教育專業",
+          "segment_start_seconds": 35.96,
+          "segment_end_seconds": 39.64
+        },
+        {
+          "textbook_anchor": "将来的工作和生活",
+          "recognized_anchor": "將來的工作和生活",
+          "segment_start_seconds": 46.64,
+          "segment_end_seconds": 51.32
+        }
+      ],
+      "observed_asr_errors": [
+        "感兴趣被识别为感性去",
+        "学医被识别为学义",
+        "人名存在同音错误"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 1,
+      "track": 8,
+      "filename": "1-8.mp3",
+      "audio_sha256": "3cee97e5fac6c0a8eecb40a30232b51c2b50a56ed6a21f3d5eef9f146c03b43d",
+      "drive_file_id": "1sxjPEI-MohDlaXogO0_WNX86P990Eqq6",
+      "pdf_page": 18,
+      "printed_page": 8,
+      "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+      "source_type": "VOCABULARY_LIST",
+      "duration_seconds": 26.992,
+      "asr_elapsed_seconds": 7.769,
+      "segment_count": 1,
+      "raw_segment_digest": "4ce81bf427d4f7a1e7628bcf7044fe39ef43630c1b7f7341a4b74ec032ed0437",
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "单段输出大量令重复，明显偏离教材生词数量",
+        "贸易、方面等未准确识别"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "methodology": "M09.3: 实际音频独立识别后对照教材短锚点，不将参考内容作为模型提示；区分课文级定位与逐词音形、声调和发音资格；保留同音错识与重复幻觉。先验证小样本，再选择合适模型或分段策略。",
+  "limitations": [
+    "4轨仅实现有限内容锚点对齐，非逐句全文一致、人工听辨或发音核定。",
+    "4轨生词识别不可靠，不能用语言模型输出补齐为实际音频证据。",
+    "初始PyAV接口不兼容，已改用ffmpeg解码输入；原始完整转写和音频仅在临时目录，不提交GitHub。",
+    "284教材定位缺口、4 P1定向复核、来源权利HOLD保持，未正式发布。"
+  ]
+}
