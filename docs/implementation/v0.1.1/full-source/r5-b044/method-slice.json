@@ -1,0 +1,136 @@
+{
+  "slice_id": "R5-BATCH-044-NAVIGATION",
+  "goal": "六级研究交付跨包精确导航与既有练习消费",
+  "parent": {
+    "revision": "B043 separate level packages",
+    "sha256": "b6f84668efdad475d7b3fb38a693594bfee1a597be069ce25234afc243af3819"
+  },
+  "sources": [
+    {
+      "id": "r5-b033/fresh/snapshot-manifest.json",
+      "sha256": "afec3e90956653709be0383f19d7c0cd787da9d2032e0199f3361a3f0b47d38e",
+      "locator": "Exact source snapshot or existing practice projection"
+    },
+    {
+      "id": "r5-b043/fresh5/manifest.json",
+      "sha256": "35958056d57684ccb55f37cf2e513915554430c0e57506c5ca6fcdf8ae5a5041",
+      "locator": "Exact source snapshot or existing practice projection"
+    },
+    {
+      "id": "r5-b043/fresh6/manifest.json",
+      "sha256": "b6f84668efdad475d7b3fb38a693594bfee1a597be069ce25234afc243af3819",
+      "locator": "Exact source snapshot or existing practice projection"
+    },
+    {
+      "id": "r5-b035/r5-l4-vocab-practice.json",
+      "sha256": "7005dfe5846c228946d90c170083a69e756c91fdbd0d4d7b32332f2f6e5b792f",
+      "locator": "Exact source snapshot or existing practice projection"
+    },
+    {
+      "id": "r5-b031/r5-l4-lesson08-context.json",
+      "sha256": "a11870a58a75c267ce9e3ec1709452a9837e6c234d45ebb30a039e63d16311de",
+      "locator": "Exact source snapshot or existing practice projection"
+    },
+    {
+      "id": "r5-b042/l56-study-routes.json",
+      "sha256": "d96d78a7e53ce3a3ac93be4ef6508c3b9d1bf17611d950e8eb3f245981f03596",
+      "locator": "Exact source snapshot or existing practice projection"
+    }
+  ],
+  "targets": [
+    {
+      "id": "NAV1234"
+    },
+    {
+      "id": "NAV56"
+    },
+    {
+      "id": "NAVLEX"
+    },
+    {
+      "id": "NAVCONTEXT"
+    }
+  ],
+  "records": [
+    {
+      "id": "NAV1234.PROJECTION",
+      "source_id": "r5-b033/fresh/snapshot-manifest.json",
+      "target_id": "NAV1234",
+      "scope": "OPTIONAL_NAVIGATION",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "NAV56.PROJECTION",
+      "source_id": "r5-b042/l56-study-routes.json",
+      "target_id": "NAV56",
+      "scope": "OPTIONAL_NAVIGATION",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "NAVLEX.PROJECTION",
+      "source_id": "r5-b035/r5-l4-vocab-practice.json",
+      "target_id": "NAVLEX",
+      "scope": "EXISTING_PRACTICE_REFERENCE",
+      "status": "CANDIDATE"
+    },
+    {
+      "id": "NAVCONTEXT.PROJECTION",
+      "source_id": "r5-b031/r5-l4-lesson08-context.json",
+      "target_id": "NAVCONTEXT",
+      "scope": "EXISTING_PRACTICE_REFERENCE",
+      "status": "CANDIDATE"
+    }
+  ],
+  "relations": [],
+  "exercises": [],
+  "coverage": [
+    {
+      "name": "member_navigation",
+      "covered": 8833,
+      "denominator": 8833
+    },
+    {
+      "name": "ability_navigation",
+      "covered": 589,
+      "denominator": 589
+    },
+    {
+      "name": "existing_specialized_grammar_navigation",
+      "covered": 410,
+      "denominator": 410
+    }
+  ],
+  "evidence": [
+    {
+      "path": "unified-navigation.json",
+      "sha256": "12d354ec200092819c53f26a54a078893e505ed1301e74c0408f08548bfddf1b",
+      "kind": "NAVIGATION_OR_RUNTIME_RECEIPT"
+    },
+    {
+      "path": "selftest.json",
+      "sha256": "37cab203cabfd8e1754ee2a345dbeee9ddd3a0483be32e5591d9900231f41b58",
+      "kind": "NAVIGATION_OR_RUNTIME_RECEIPT"
+    }
+  ],
+  "exclusions": [
+    "导航索引并非统一正式知识定义或规范导入包；不同来源的同一ID只表示引用身份，不宣称内容版本相同。",
+    "同形不是义项等价；任务支持与题级支持保持原粒度，不作为先修或错误归因。",
+    "词汇与语境练习路由仅引用现有资产，无重复题目新增；原专业、来源、听辨及发布限制不变。",
+    "导航不提供参考答案或听力脚本，详细消费仍使用各原交付包或既有查询。"
+  ],
+  "qualification": {
+    "professional": "NOT_PERFORMED",
+    "learner_effect": "NOT_PERFORMED",
+    "public_release": "HOLD"
+  },
+  "method_patterns": [
+    "P02",
+    "P03",
+    "P04",
+    "P06",
+    "P08",
+    "P09",
+    "P10",
+    "P12"
+  ]
+}
