@@ -1,0 +1,108 @@
+{
+  "policy": "R5-BATCH-01",
+  "status": "ACTIVE_OWNER_DIRECTED",
+  "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
+  "dag_commit": "0c15141d0f1e1259570bee370f2d061f5e035afc",
+  "execution_unit": "批量连续推进；一次触发不等于一个节点。",
+  "batch_budget": {
+    "target_completed_nodes_or_verified_slices": [
+      3,
+      6
+    ],
+    "target_lanes_per_batch": 2,
+    "minimum_when_feasible": "至少一个实际知识交付切片；优先完整节点关闭。不得凑数或重复结构检查。",
+    "duration": "不承诺固定聊天运行时。使用可用执行额度连续推进，耗时确定性程序可交由已授权本地agent或Gateway受控任务执行；不得依赖临时目录作为持久交付。"
+  },
+  "queue": [
+    {
+      "lane": "FOUNDATION_CLOSE",
+      "priority": "P0",
+      "initial": [
+        "R5-L1-GAP",
+        "R5-L2-GAP",
+        "R5-L3-AUDIO"
+      ],
+      "policy": "优先关闭已接近交付的节点；听力按20–40题有效批次。"
+    },
+    {
+      "lane": "LEVEL56_BUILD",
+      "priority": "P0",
+      "initial": [
+        "R5-L5-01",
+        "R5-L6-01"
+      ],
+      "policy": "每批尽量至少一个实质五或六级知识切片；考纲优先，缺教材不阻塞。"
+    },
+    {
+      "lane": "LEVEL4_CONSOLIDATE",
+      "priority": "P0",
+      "initial": [
+        "R5-L4-SEM",
+        "R5-L4-AUDIO",
+        "R5-L4-SOURCE"
+      ],
+      "policy": "增量验收、音频、教材证据限批，不独占执行窗口。"
+    },
+    {
+      "lane": "ROLLING_SOURCE",
+      "priority": "P1",
+      "initial": [
+        "R5-03",
+        "R5-06",
+        "R5-07",
+        "R5-08",
+        "R5-09",
+        "R5-79"
+      ],
+      "policy": "持续处理直接教学价值高的资料，保留全部历史范围。"
+    }
+  ],
+  "loop": [
+    "读取当前main、DAG、最新Issue裁决和批次账本；恢复已完成与未完成精确范围。",
+    "选择可运行且尚有实质增量的任务，优先分级交付与五六级并行。",
+    "真实执行来源阅读、语义构建、练习、代码及必要验证；有独立依赖则继续其他任务。",
+    "按可复核切片提交成果、实际测试及经验，远端回读后更新批次账本；不伪造完整节点关闭。",
+    "继续选择下一可运行任务，直到批次目标及实际资源上限、关键依赖或当前执行边界。"
+  ],
+  "stop_conditions": [
+    "所有可执行任务均已完成或均被实质依赖阻塞。",
+    "必须由Owner提供缺失来源、授权、独立非实施者裁决或资源准入，且无其他独立可执行任务。",
+    "工具/执行额度、资源或确切父版本冲突导致无法安全继续；保存实际已完成成果和下一入口。",
+    "R5完成或Owner明确停止。"
+  ],
+  "non_stop_conditions": [
+    "单个任务完成",
+    "单个任务等待验收",
+    "某份教材或音频缺失",
+    "某个低收益缺口",
+    "常规可自行处理的实施问题"
+  ],
+  "checkpoint_contract": {
+    "path": "docs/implementation/v0.1.1/full-source/r5-batch-ledger.json",
+    "fields": [
+      "batch_id",
+      "parent_sha",
+      "head_sha_or_commit_refs",
+      "node_id",
+      "exact_scope",
+      "actual_deliverable_paths",
+      "result",
+      "validation_receipts",
+      "remaining_scope",
+      "blockers",
+      "next_ready_nodes"
+    ],
+    "rules": [
+      "逐批持久化Git；禁止以计划、启动任务、未确认工具结果作为完成记录。",
+      "并行工作区精确父SHA、非强制更新；发现他人活跃同一范围时跳过或核对，不重复执行。",
+      "外部任务若仍运行只登记真实job ID、实际状态和恢复指令，不计完成；后续重新读取，不自动重启。"
+    ]
+  },
+  "report": "一批结束只给简要成果、实际增量、累计分母、阻塞和需要Owner协助的事项；不为每个小步骤要求指令。",
+  "bounds": [
+    "原50节点/93边、136考纲目标/589描述及原验收边界不改。",
+    "来源权利HOLD及独立验收保持；不宣称正式发布。",
+    "CPU优先；GPU需资源准入且完成立即释放；aliyun-sg仅临时构建，6小时清理/tmp。",
+    "仅v0.1.1，不推进后续版本。"
+  ]
+}
