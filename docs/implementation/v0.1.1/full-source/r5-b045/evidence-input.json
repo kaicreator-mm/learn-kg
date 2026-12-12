@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "STD": {"file":"standard.pdf","sha256":"3ccf1021426a0c60a12d6cbfbb8191529efc7a535f65764517de14d1fe2ee8aa","drive_id":"1nj9albjzRQRmYruk6rErprd8KH3BK2ZR","title":"GF 0025—2021 国际中文教育中文水平等级标准","scope":"PDF7–8（印刷1–2）；前言PDF5；PDF6空白","type":"STANDARD_PARTIAL_VISUAL_READ"},
+    "LISTEN": {"file":"listening.pdf","sha256":"d6537854300b9456aa816106b3c763d481ab93e7c3a96469a2e1c9e59776b220","title":"基于共现网络的HSK听力词汇教学模式构建——以HSK四级听力考试为例","author":"管延增","year":2024,"scope":"PDF1–7关键内容；PDF4表1及图2视觉核实","type":"RESEARCH_SELECTED_SECTIONS"},
+    "GRAM": {"file":"grammar.pdf","sha256":"9f14efbd136641d43e5f3d837a5ef1837ff381ea3b393550760d150542d9f2e7","title":"国际中文语法练习的双重逻辑：目标与方法","author":"王新","year":2024,"scope":"PDF1–5目标与方法相关段落；PDF6参考文献及摘要","type":"RESEARCH_SELECTED_SECTIONS"},
+    "VOCAB": {"file":"vocab.pdf","sha256":"e07d18b55023d2232b174939e3f29a59dab69a832e10a2882126be18d98655cb","title":"语素法和语境法对汉语二语近义聚类词汇习得的适用性研究","author":"王兴隆、亢世勇、王浩学","year":2024,"scope":"PDF1–8关键段落；PDF6表6/7视觉核实","type":"RESEARCH_SELECTED_SECTIONS"}
+  },
+  "claims": [
+    {"id":"R5.045.STD.01","source":"STD","pages":[7],"kind":"SOURCE_FACT","claim":"中文水平以交际任务表现为对象；三等九级，四维基准包括音节、汉字、词汇、语法；交际能力涉及听说读写译。","boundary":"该标准不是新考试大纲的逐项等同映射；不把翻译义务强加到每一道HSK题。"},
+    {"id":"R5.045.STD.02","source":"STD","pages":[7,8],"kind":"SOURCE_FACT","claim":"等级量化表区别本级新增数与截至本级累计数。四级词汇1000/3245、五级1071/4316、六级1140/5456，均为该标准的数值。","boundary":"不得覆盖项目所用考试大纲的不同分母；标准其余章节未穷尽。"},
+    {"id":"R5.045.STD.03","source":"STD","pages":[8],"kind":"SOURCE_FACT","claim":"一级听说读写描述对任务内容、辅助条件、材料及表现均有要求，不仅是词汇量。","boundary":"不把描述中的语速或数量直接当项目练习自动评分阈值。"},
+    {"id":"R5.045.LISTEN.01","source":"LISTEN","pages":[2,3,4,7],"kind":"REPORTED_METHOD","claim":"研究采用32套历史四级听力题文本，分词清洗、词向量、K均值聚类，报告10个主题及711个主题词。","boundary":"作者明确以2015年考试大纲为准；语料频率和共现不构成新考纲成员、义项等价或先修。未复算聚类或频率。"},
+    {"id":"R5.045.LISTEN.02","source":"LISTEN","pages":[5,6,7],"kind":"REPORTED_PROPOSAL","claim":"先基础词汇网络，再主题语境训练，最后按学习数据针对性补救；教学可结合视觉与听觉。","boundary":"教学建议，不将文本或看词答题当作真实听力能力；本文未据所读段落取得可迁移的对照效果量。"},
+    {"id":"R5.045.GRAM.01","source":"GRAM","pages":[2,3,4],"kind":"REPORTED_PROPOSAL","claim":"语法知识理解、形式操练与实际交际应用的目标不同；练习形式应随任务、水平与困难变化。","boundary":"论述性教学设计建议，不是随机对照效应；不把阶段顺序变成必修门槛。"},
+    {"id":"R5.045.GRAM.02","source":"GRAM","pages":[4,5],"kind":"REPORTED_PROPOSAL","claim":"练习数量不是效果代理；结合当前目标与既有知识，关注形式、意义、语境用法。","boundary":"不把文章举例的正确率直接迁移为掌握标准。"},
+    {"id":"R5.045.VOCAB.01","source":"VOCAB","pages":[2,3,5,6],"kind":"REPORTED_RESULT","claim":"73名中级学习者中63名正式实验（语素组31、语境组32）及10名先导；16词线上教学、即时测及三日延时测。表6词义理解得分率语素组56%/46%，语境组68%/56%；表7辨析35%/28%与37%/30%。","boundary":"仅该研究样本、任务、线上条件；并非任意近义词或各级学习者的效果。原始数据未复算。"},
+    {"id":"R5.045.VOCAB.02","source":"VOCAB","pages":[7,8],"kind":"REPORTED_PROPOSAL","claim":"常规语素与语境加工不足以充分支持近义辨析；作者提出跨词语素比较和差异性语境，作为后续研究方向。","boundary":"所提强化方法未在该文进一步实证；项目采用时仅为待验证设计。"}
+  ],
+  "applications":[
+    {"id":"R5.045.APP.LISTEN","claim_ids":["R5.045.LISTEN.01","R5.045.LISTEN.02"],"target_type":"FIXTURE","target_id":"R4C4.T02.D01.FIX01","stages":[{"phase":"PRE_STUDY","action":"可选复习既有支持词义，不显示原题或参考答案。"},{"phase":"ASSESS","action":"实际朗读或播放原题脚本，隐藏脚本和答案；没有真实音频输入则仅记录准备，不计听辨。"},{"phase":"REVIEW","action":"人工复核后按具体错点回看相关词义；不由词形支持自动判定错误成因。"}],"evaluation":"分别记准备、真实听辨材料是否提供、人工复核；不将阅读替代听力。"},
+    {"id":"R5.045.APP.GRAM","claim_ids":["R5.045.GRAM.01","R5.045.GRAM.02"],"target_type":"GRAMMAR","target_id":"H04.B21B.G020.MEMBER","stages":[{"phase":"COMPREHENSION","action":"用既有假设条件阅读题理解假设不等于已发生事实。"},{"phase":"FORM","action":"使用同构式现有专项练习，核对形式和语义。"},{"phase":"TRANSFER","action":"原创场景：周末拟参观展览但天气未知，请用假如表达一个备用安排。"}],"evaluation":"分别人工核对假设形式、条件与安排关系、是否把未知事实写成已发生；允许其他合适表达。"},
+    {"id":"R5.045.APP.VOCAB","claim_ids":["R5.045.VOCAB.01","R5.045.VOCAB.02"],"target_type":"LEXICAL","target_id":"R4.C4.GAP01.01003.PRACTICE","stages":[{"phase":"RECALL","action":"复用原词汇回忆题，不展示目标词。"},{"phase":"MEANING","action":"人工复核目标词常用义及适切语境。"},{"phase":"CONTRAST","action":"原创成对场景：志愿者帮助陌生人；两位恋人相互珍惜。分别选择爱心或爱情并解释语境差别。"},{"phase":"DELAYED_REVIEW","action":"后续用新的平行场景复核辨析，日期由使用者决定，不设已验证最佳间隔。"}],"evaluation":"回忆、理解、辨析分别记账；三日延时是论文实验条件，不硬编码通用复习周期。"}
+  ]
+}
