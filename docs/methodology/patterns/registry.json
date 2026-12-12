@@ -1,0 +1,137 @@
+{
+  "schema": "learn-kg-method-patterns-v1",
+  "patterns": [
+    {
+      "id": "P01",
+      "title": "目标与来源双矩阵",
+      "method_refs": "M01/M09",
+      "action": "实际读取标准、教材并按身份建目标及教学分母；选高频切片",
+      "verification": "目标范围、页行定位及分母",
+      "anti_pattern": "按目录或已有节点数决定完成",
+      "evidence_group": "B19K、R4、R5-BATCH-005/010",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P02",
+      "title": "证据与身份分层",
+      "method_refs": "M01/M02/KCE-001/013",
+      "action": "保留来源ID、字节身份、原字段及规范语义；源声明和项目解释分开",
+      "verification": "实际原字段对账及错误身份拒绝",
+      "anti_pattern": "同哈希虚增独立证据，或覆盖原标签",
+      "evidence_group": "B19J、B21AO/AP、R5-BATCH-007/011",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P03",
+      "title": "有界语义和端点消歧",
+      "method_refs": "M02/M03/L01/L02",
+      "action": "先筛类型角色，再判断义项/子型；不足时补必要主张或HOLD",
+      "verification": "正确端点命中、错误端点不命中",
+      "anti_pattern": "仅凭同形、拼音或编号合并",
+      "evidence_group": "B21AM、R5-BATCH-011/014",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P04",
+      "title": "关系语义和双向消费",
+      "method_refs": "M04/L03",
+      "action": "明确角色、方向和证据；相同知识ID与同形区别；关联不升级先修",
+      "verification": "正反向查询、缺失端点不推测",
+      "anti_pattern": "把共现/课程顺序当因果或先修",
+      "evidence_group": "KCE-004/005/006、R5-BATCH-025/026",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P05",
+      "title": "原始多模态证据",
+      "method_refs": "M09.3/M09.4",
+      "action": "按物理页行和音轨身份清点，视觉与盲识别分开，短锚点复核保留错误",
+      "verification": "字形行定位、音段锚点及未核资格",
+      "anti_pattern": "ASR、字形或短锚点直接授发音/笔顺资格",
+      "evidence_group": "R4-M09.3/4、R5-BATCH-003/004/006/014/015/016",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P06",
+      "title": "任务身份和材料依赖",
+      "method_refs": "M05/M09.5/L04",
+      "action": "任务成员+描述序号定位；保留模态差异，补足材料；原创与源例分开",
+      "verification": "材料完整可消费、同文不同ID保留",
+      "anti_pattern": "文本去重丢失身份，缺材料仍计完整",
+      "evidence_group": "R5-BATCH-005/008/009/010/017",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P07",
+      "title": "专业应用的有界子型",
+      "method_refs": "M02/M05/L04",
+      "action": "以源成员和既有构式绑定辨析、理解、受控产出；单列否定边界",
+      "verification": "实际查询、子型范围、可替代答案",
+      "anti_pattern": "一个例句冒充复合条目全部用法",
+      "evidence_group": "R5-BATCH-012/018/019/020/021/022",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P08",
+      "title": "评价反馈与学习状态",
+      "method_refs": "M05/M06",
+      "action": "分项评价复合行为、模拟隔离、反馈和复测、版本绑定",
+      "verification": "合成验证及实际学习证据分开",
+      "anti_pattern": "参与或复述即掌握、旧成绩静默迁移",
+      "evidence_group": "v0.1.0 D011/D012、R5-BATCH-013/017",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P09",
+      "title": "多维分母与独立资格",
+      "method_refs": "M06/M09",
+      "action": "来源、目标身份、语义深度、应用、专业、学习效果和权利分别结账",
+      "verification": "精确集合与独立验收状态",
+      "anti_pattern": "记录数或SQL成功冒充完成",
+      "evidence_group": "KCE-002/010、R5-BATCH-007/011/021/024",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P10",
+      "title": "人类可读与可恢复",
+      "method_refs": "M07/D014",
+      "action": "精确输入、稳定ID、增量、重建与远端读回；SQLite派生",
+      "verification": "独立目录消费、哈希与FK/完整性",
+      "anti_pattern": "仅留临时工作区或数据库、上传即恢复",
+      "evidence_group": "v0.1.0 D014/DB01、R5-BATCH-006/015/024",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P11",
+      "title": "实质切片及并行隔离",
+      "method_refs": "M07/M09.5",
+      "action": "精确父、独立工作区，检查远端；核心优先，有限失败隔离，复用既有验证",
+      "verification": "实际交付与未关闭节点分别登记",
+      "anti_pattern": "重复审核、重跑无增量、共享目录覆盖",
+      "evidence_group": "B19K/L、R5-BATCH-009/024",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    },
+    {
+      "id": "P12",
+      "title": "经验演进与迁移",
+      "method_refs": "M08/M09",
+      "action": "记录失败原因、动作、验证、限制；已验证机械规则固化，真实后继验证",
+      "verification": "证据引用、迁移试验及反例",
+      "anti_pattern": "把HSK专用schema或局部经验变成普遍规则",
+      "evidence_group": "KCE-001–013、R5-BATCH-001–026（023除外）",
+      "evidence_status": "HSK_OR_HISTORICAL_LOCAL_PRACTICE",
+      "transfer": "UNVERIFIED_OTHER_SUBJECTS"
+    }
+  ]
+}

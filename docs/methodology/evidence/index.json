@@ -1,0 +1,3314 @@
+{
+  "schema": "learn-kg-method-evidence-index-v1",
+  "baseline_ref": "dfcd9139428528aba7bd86405899874736415bc8",
+  "v010": [
+    {
+      "path": "docs/design/graph-database.md",
+      "sha256": "56065cebef4cf7e6d922682d9e9d380b3e19b07459035a3417519b13f7d730cc",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/design/learning-lifecycle-contract.md",
+      "sha256": "72ce985c495c37e431742ab88276ed4f95b83806f496ae6290fe185bcaae53d1",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/design/learning-process-contract.md",
+      "sha256": "635824e989bb7148b19796cf3aadace2b5ae2be33f5accb1b6cd89c83d8fb198",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/design/text-knowledge-package.md",
+      "sha256": "fd48fcc7c725d44d3df7062073d575a73f9fc245bec4579e7bf212613ed79d94",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/implementation/db01/validation-receipt.json",
+      "sha256": "7744cdaedd4f49a23f79eaba947f8a1cd853c7a03be6204a9123852815024c7e",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/implementation/final-gates/RELEASE-LOCAL.md",
+      "sha256": "9e24b63c0bbe629f26231d642ecb173d3ee38c043fa19f7eeb422d2b7c8894d0",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/implementation/g03-hsk-contract-migration/learning-lifecycle-acceptance.md",
+      "sha256": "c28a8f837f0ea8dde1788690d45d3822b50c5511fd73b66fbaccc5f970de2e40",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/implementation/task-execution-contract.md",
+      "sha256": "0bcf76f3374e5ebd169d8177595cb958b16a0c415705a76d7cee4c087f694f6d",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/product/knowledge-quality-contract.md",
+      "sha256": "e3df44d4f03974e5379c4599415a78cef4aaa9bc622743ed00fc89b1af8c7550",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    },
+    {
+      "path": "docs/implementation/v01-second-subject/design.json",
+      "sha256": "9a0a035022ec0b6d7d9b0c18f6a16936ac15f5abdab39971546bbb0b706e812a",
+      "ref": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+      "status": "CONTENT_READ_HISTORICAL_SCOPE_NOT_NEW_ACCEPTANCE"
+    }
+  ],
+  "historical_methodology": {
+    "ref": "dfcd9139428528aba7bd86405899874736415bc8",
+    "path": "docs/methodology/experience-evolution.md",
+    "sha256": "a46a2c672320a5a44bfff5beeb49730a945c61ffec385a74dee956357f913a4d",
+    "sections": [
+      {
+        "line": 1,
+        "heading": "# 经验提炼与方法论维护"
+      },
+      {
+        "line": 3,
+        "heading": "## 三类资产"
+      },
+      {
+        "line": 8,
+        "heading": "## 每批处理"
+      },
+      {
+        "line": 13,
+        "heading": "## 既有经验到方法的追踪"
+      },
+      {
+        "line": 32,
+        "heading": "## B21AM 方法增量"
+      },
+      {
+        "line": 35,
+        "heading": "## B21AN 方法增量"
+      },
+      {
+        "line": 38,
+        "heading": "## B21AO 方法增量"
+      },
+      {
+        "line": 41,
+        "heading": "## B21AP 方法复用"
+      },
+      {
+        "line": 44,
+        "heading": "## B19E–B19G 方法增量"
+      },
+      {
+        "line": 50,
+        "heading": "## B19H 方法增量"
+      },
+      {
+        "line": 54,
+        "heading": "## B19I、B19J 后继方法及经验"
+      },
+      {
+        "line": 61,
+        "heading": "## M09 考纲/课程标准与教材驱动的覆盖规划（Owner 2026-12-05）"
+      },
+      {
+        "line": 71,
+        "heading": "#134 直接证据：[B19J正式收束](https://github.com/kaicreator-mm/learn-kg/issues/134#issuecomment-7437603526)：62种活动来源字节身份对历史库存匹配，基础14/18、研究26/570、真题22/855；新版考纲与等级标准等仍待核对历史直接来源指针。不能推断未匹配=未读，也不能推断匹配=全知识覆盖。当前引入考纲/教材优先级是为改善规划与调度，并非证明已补齐知识。保持 HSK 1–6 主、7–9 辅，不提前开启其他学科或版本。"
+      },
+      {
+        "line": 75,
+        "heading": "## B19L：任务语义补齐与并行成果对账"
+      },
+      {
+        "line": 80,
+        "heading": "### M09.1 从覆盖矩阵生成实际执行计划与处理合同（R4）"
+      },
+      {
+        "line": 94,
+        "heading": "### M09.1 实践增量：R4-L1-01 首包来源与语义对账"
+      },
+      {
+        "line": 104,
+        "heading": "### M09.1 实践增量：描述级知识映射与消费合同"
+      },
+      {
+        "line": 112,
+        "heading": "### M09.1 实践增量：从支持映射反推知识缺口"
+      },
+      {
+        "line": 120,
+        "heading": "### M09.1 实践增量：等级分层、任务消费与源表核验"
+      },
+      {
+        "line": 128,
+        "heading": "### M09.1 实践增量：可复现的表格恢复与真实覆盖分母"
+      },
+      {
+        "line": 134,
+        "heading": "### M09.1 实践增量：考纲与教材双驱动的实际执行偏差纠正"
+      },
+      {
+        "line": 140,
+        "heading": "### M09.1 实践增量：用真实教材语言点校准考纲知识深度"
+      },
+      {
+        "line": 148,
+        "heading": "### M09.1 实践增量：官方公开样张的真实章节处理与活动映射"
+      },
+      {
+        "line": 156,
+        "heading": "### M09.1 实践增量：课程语言点分母、窄范围复用与跨课知识缺口"
+      },
+      {
+        "line": 165,
+        "heading": "### M09.1 实际教材与练习证据联合核验增量（R4-L1-TEXTBOOK-02）"
+      },
+      {
+        "line": 170,
+        "heading": "### M09.1 教材证据入库与候选链恢复（R4-L1-TEXTBOOK-03）"
+      },
+      {
+        "line": 175,
+        "heading": "### M09.1 累计候选链合并与可恢复交付（R4-MERGED）"
+      },
+      {
+        "line": 179,
+        "heading": "### M09.1 实践增量：以真实章课解除语言点不确定性（R4-L1-TEXTBOOK-04 / C05）"
+      },
+      {
+        "line": 187,
+        "heading": "### M09.1 实践增量：复合语言点与阶段学习反馈（R4-L1-TEXTBOOK-05 / C06）"
+      },
+      {
+        "line": 195,
+        "heading": "### M09.1 实践增量：章文纠正目录与义项分离（R4-L1-TEXTBOOK-06 / C07）"
+      },
+      {
+        "line": 203,
+        "heading": "### M09.1 实践增量：教材词汇与等级证据分离、位置及书写能力（R4-L1-TEXTBOOK-07 / C08）"
+      },
+      {
+        "line": 211,
+        "heading": "### M09.1 实践增量：组合词支持、存现语义与跨课复习（R4-L1-TEXTBOOK-08 / C09）"
+      },
+      {
+        "line": 219,
+        "heading": "### M09.1 实践增量：金额单位、评价尺度与购物任务（R4-L1-TEXTBOOK-09 / C10）"
+      },
+      {
+        "line": 225,
+        "heading": "### M09.1 实践增量：动作状态、正反问与意愿（R4-L1-TEXTBOOK-10 / C11）"
+      },
+      {
+        "line": 231,
+        "heading": "### M09.1 实践增量：状态变化、语境表达与领域知识边界（R4-L1-TEXTBOOK-11 / C12）"
+      },
+      {
+        "line": 237,
+        "heading": "### M09.1 实践增量：双宾角色、许可与可行性、订单状态（R4-L1-TEXTBOOK-12 / C13）"
+      },
+      {
+        "line": 243,
+        "heading": "### M09.1 实践增量：完成态、离合词约束与范围量化（R4-L1-TEXTBOOK-13 / C14）"
+      },
+      {
+        "line": 249,
+        "heading": "### M09.1 实践增量：并列语义、旅行安排与扫描缺页处理（R4-L1-TEXTBOOK-14 / C15）"
+      },
+      {
+        "line": 257,
+        "heading": "### M09.1 实践增量：全书附录对账、模拟卷路由与跨级教材接续（R4-L1-APPENDIX / R4-07 / L2 intake）"
+      },
+      {
+        "line": 265,
+        "heading": "### M09.1 实践增量：二级篇章、事件聚焦、兼语角色与书写能力（R4-L2-TEXTBOOK-01）"
+      },
+      {
+        "line": 271,
+        "heading": "### M09.1 实践增量：二级概数、方案选择与定语（R4-L2-TEXTBOOK-02 部分）"
+      },
+      {
+        "line": 275,
+        "heading": "### M09.1 实践增量：二级第2课完整正文与数量语义复用"
+      },
+      {
+        "line": 279,
+        "heading": "### M09.1 实践增量：二级第3课结果、重叠及学习小结"
+      },
+      {
+        "line": 283,
+        "heading": "### M09.1 实践增量：二级第4课经历、因果与名词性指称"
+      },
+      {
+        "line": 287,
+        "heading": "### M09.1 实践增量：二级第5课趋向、参照点与交际角色"
+      },
+      {
+        "line": 291,
+        "heading": "### M09.1 实践增量：二级第6课性质描写、非穷尽列举与方式状语"
+      },
+      {
+        "line": 295,
+        "heading": "### M09.1 实践增量：二级第7课事件触发、状态补语与运动义项"
+      },
+      {
+        "line": 299,
+        "heading": "### M09.1 实践增量：二级第8课比较、让步与跨等级考纲证据"
+      },
+      {
+        "line": 303,
+        "heading": "### M09.1 实践增量：二级第9课否定比较、距离与时量"
+      },
+      {
+        "line": 307,
+        "heading": "### M09.1 实践增量：二级第10课话题谓语、选择与临近事件"
+      },
+      {
+        "line": 311,
+        "heading": "### M09.1 实践增量：二级第11课持续体、最高程度与健康语境"
+      },
+      {
+        "line": 315,
+        "heading": "### M09.1 实践增量：二级第12课差异程度、动作比较与学习小结"
+      },
+      {
+        "line": 319,
+        "heading": "### M09.1 实践增量：二级第13课双宾语、数量差与小幅程度差"
+      },
+      {
+        "line": 323,
+        "heading": "### M09.1 实践增量：二级第14课存现、复合趋向与感叹程度"
+      },
+      {
+        "line": 327,
+        "heading": "### M09.1 实践增量：二级第15课动量、数量阈值与全册双向对账"
+      },
+      {
+        "line": 335,
+        "heading": "### M09.1 实践增量：二级考纲反向对账01"
+      },
+      {
+        "line": 339,
+        "heading": "### M09.1 实践增量：二级考纲反向对账02与有限证据收敛"
+      },
+      {
+        "line": 343,
+        "heading": "### M09.2 实践增量：三级来源准入与教材目录驱动"
+      },
+      {
+        "line": 347,
+        "heading": "### M09.2 实践增量：三级第1课外观印象、不定指与多项定语"
+      },
+      {
+        "line": 351,
+        "heading": "### M09.2 实践增量：三级第2课并列、任指与关联共指"
+      },
+      {
+        "line": 355,
+        "heading": "### M09.2 实践增量：三级第3课程度表达、相对预期与首三课迁移"
+      },
+      {
+        "line": 359,
+        "heading": "### M09.2 实践增量：三级第4课完全否定、属性比较与例外范围"
+      },
+      {
+        "line": 363,
+        "heading": "### M09.2 实践增量：三级第5课程度、逐个量化与事件顺序"
+      },
+      {
+        "line": 367,
+        "heading": "### M09.2 实践增量：第5课归档恢复及第6课预核"
+      },
+      {
+        "line": 371,
+        "heading": "### M09.2 实践增量：三级第6课行动时机、假设及渐变"
+      },
+      {
+        "line": 375,
+        "heading": "### M09.2 实践增量：三级第7课伴随、比较与递进"
+      },
+      {
+        "line": 379,
+        "heading": "### M09.2 实践增量：三级第8课持续义、离合词与相对时间"
+      },
+      {
+        "line": 383,
+        "heading": "### M09.2 实践增量：三级第9课目的、可能补语与双项关联变化"
+      },
+      {
+        "line": 387,
+        "heading": "### M09.2 实践增量：三级第10课处置句、抽象方位及学习反馈"
+      },
+      {
+        "line": 391,
+        "heading": "### M09.2 实践增量：三级第11课选择、推断、处置结果与评价视角"
+      },
+      {
+        "line": 395,
+        "heading": "### M09.2 实践增量：三级第12课天气、范围焦点及借用角色（部分交付）"
+      },
+      {
+        "line": 399,
+        "heading": "### M09.2 实践增量：第12课音频缺口闭合与覆盖去重"
+      },
+      {
+        "line": 403,
+        "heading": "### M09.2 实践增量：三级第13课交往角色、条件与时间重叠"
+      },
+      {
+        "line": 407,
+        "heading": "### M09.2 实践增量：三级第14课被动、承接与安慰语用"
+      },
+      {
+        "line": 411,
+        "heading": "### M09.2 实践增量：三级第15课依据、数量分配、观点与相对时间"
+      },
+      {
+        "line": 417,
+        "heading": "### M09.2 实践增量：三级第16课交替事件、比较差值与概括范围"
+      },
+      {
+        "line": 423,
+        "heading": "### M09.2 实践增量：三级第17课必要条件、递进关系与学习决策"
+      },
+      {
+        "line": 429,
+        "heading": "### M09.2 实践增量：三级第18课概数、时间参照、充分条件与成长经历"
+      },
+      {
+        "line": 435,
+        "heading": "### M09.2 实践增量：三级考纲逆向补齐与宽粒度语义拆分"
+      },
+      {
+        "line": 439,
+        "heading": "### M09.3 实践增量：三级字帖行级证据与字形身份复用"
+      },
+      {
+        "line": 443,
+        "heading": "### M09.3 实践增量：三级字帖第二批与来源异常保真"
+      },
+      {
+        "line": 447,
+        "heading": "### M09.3 实践增量：三级字帖第三批与源读音隔离"
+      },
+      {
+        "line": 451,
+        "heading": "### M09.3 实践增量：三级字帖第四批与跨批续写复核"
+      },
+      {
+        "line": 455,
+        "heading": "### M09.3 实践增量：三级字帖全书行级证据闭环"
+      },
+      {
+        "line": 459,
+        "heading": "### M09.4 实践增量：三级听力多模态来源对账与声学候选索引"
+      },
+      {
+        "line": 463,
+        "heading": "### M09.4 实践增量：三级第1课真实音频盲识别试点"
+      },
+      {
+        "line": 467,
+        "heading": "### M09.4 实践增量：第2课批量识别与局部恢复"
+      },
+      {
+        "line": 471,
+        "heading": "### M09.4 实践增量：第3课重复幻觉与同音歧义控制"
+      },
+      {
+        "line": 475,
+        "heading": "### M09.4 实践增量：第4课问句作用域与共享证据"
+      },
+      {
+        "line": 479,
+        "heading": "### M09.4 实践增量：第5课角色分离、评价范围及动作先后"
+      },
+      {
+        "line": 483,
+        "heading": "### M09.4 实践增量：第6课说话者归属、路径参照与事件计数"
+      },
+      {
+        "line": 487,
+        "heading": "### M09.4 实践增量：第7课比较尺度、金额合计与伴随动作"
+      },
+      {
+        "line": 491,
+        "heading": "### M09.4 实践增量：第8课识别执行与并行状态核对"
+      },
+      {
+        "line": 495,
+        "heading": "### M09.4 实践增量：第9课体育活动、结果可能性与近似频率"
+      },
+      {
+        "line": 499,
+        "heading": "### M09.4 实践增量：第10课学习活动、语义空窗及限定恢复"
+      },
+      {
+        "line": 503,
+        "heading": "### M09.4 实践增量：第11课否定恢复与工作场景角色分离"
+      },
+      {
+        "line": 507,
+        "heading": "### M09.4 实践增量：第12课天气变化、备选行动与来源状态承接"
+      },
+      {
+        "line": 511,
+        "heading": "### M09.4 实践增量：第13课交往语义、跨课词义复用与计划计数"
+      },
+      {
+        "line": 515,
+        "heading": "### M09.4 实践增量：第14课被动关系、学习方式与效果证据分层"
+      },
+      {
+        "line": 519,
+        "heading": "### M09.4 实践增量：第15课临时环境恢复、地点参照与观点归属"
+      },
+      {
+        "line": 523,
+        "heading": "### M09.4 实践增量：第16课交替动作、照顾条件及近似时长"
+      },
+      {
+        "line": 527,
+        "heading": "### M09.4 实践增量：第17课条件限定、状态区分及关键同音待核"
+      },
+      {
+        "line": 531,
+        "heading": "### M09.4 实践增量：第18课节日叙事、相对时间与选项约束推断"
+      },
+      {
+        "line": 535,
+        "heading": "### M09.4 实践增量：三级模拟试卷全量识别与三类题型对账"
+      },
+      {
+        "line": 539,
+        "heading": "### M09.4 实践增量：精确父图谱重放与听力引用累计复核"
+      },
+      {
+        "line": 543,
+        "heading": "### M09.4 实践增量：模拟试卷细粒度词义、构式及等级来源关联"
+      },
+      {
+        "line": 547,
+        "heading": "### M09.4 实践增量：全量听力复听窗口与优先核验队列"
+      }
+    ],
+    "status": "SECTION_INDEX_NOT_REEXECUTED_HISTORICAL_EXPERIMENTS"
+  },
+  "existing_methods": [
+    {
+      "path": "docs/methodology/knowledge-construction.md",
+      "sha256": "5fc5037be34040e20cefd0ae4153948972bae34901120bc0ef1be7213967d48f"
+    },
+    {
+      "path": "docs/methodology/language-knowledge.md",
+      "sha256": "78c07b5e63c8359110819ba41e201889f5fa88294fef39e62b690981947d72bc"
+    },
+    {
+      "path": "docs/methodology/README.md",
+      "sha256": "810c9cae338715f08bb9ab298c18107333464fe21d3644f08f2765a00402578f"
+    }
+  ],
+  "r5": {
+    "ledger_path": "docs/implementation/v0.1.1/full-source/r5-batch-ledger.json",
+    "ledger_sha256": "8d430c0b241523c0f6a26cf5dcbc7a65c6a3ec7a91ff61a56da0aeb40b03e32a",
+    "batches": [
+      {
+        "id": "R5-BATCH-001",
+        "parent_sha": "6edcc102cc5ab8f36fae6715f8e561ed84146ae3",
+        "methodology_delta": "",
+        "slices": [
+          {
+            "node_id": "R5-L5-01",
+            "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 25,
+              "authored_fixtures": 25,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-01-candidate-knowledge.json",
+                "sha256": "34cb5ca00ccf1034a39fc490c71c7a926727229460cc18ca22d408cc91f51a78",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-01-candidate-knowledge.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L6-01",
+            "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 25,
+              "authored_fixtures": 25,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-01-candidate-knowledge.json",
+                "sha256": "96aa7a67b9ec0685b543b2b98be7bed27607e08c94448ca5a94ce2cd23ebc5bd",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-01-candidate-knowledge.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-GAP",
+            "result": "VERIFIED_SYLLABUS_SEMANTIC_SUPPLEMENT_SLICE",
+            "exact_scope": {
+              "source_rows_rechecked": 2,
+              "supplemental_subconstruction_candidates": 1,
+              "existing_construction_reuse": 1,
+              "original_application_cases": 6,
+              "textbook_direct": 76,
+              "textbook_partial": 1,
+              "textbook_hold": 1,
+              "grammar_total": 78,
+              "actual_learners": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-grammar-gap-supplement.json",
+                "sha256": "fa97f6f79c5ed8bfc3ee8ad1ada88d89b02f7583834f7ced7981ae6c4a1de7a7",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-grammar-gap-supplement.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "HSK5–6教材未取得；原创听力仅脚本；独立验收待",
+          "L2教材缺口原状态及字帖音视频待",
+          "L4 4 P1定向结果尚未见；不阻塞其他节点"
+        ]
+      },
+      {
+        "id": "R5-BATCH-002",
+        "parent_sha": "3ea62c9bcdd7a243762eb0ecbf11982e8c5811ed",
+        "methodology_delta": "",
+        "slices": [
+          {
+            "node_id": "R5-L5-02",
+            "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-02-candidate-knowledge.json",
+                "sha256": "6f65cb4ec80fcae222ad8ab9555bd0e310d8477dab934a21a4b6fa1063280490",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-02-candidate-knowledge.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L6-02",
+            "result": "VERIFIED_CANDIDATE_SLICE_NOT_NODE_CLOSURE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-02-candidate-knowledge.json",
+                "sha256": "58ea2b08000e585a0e8b1388a1850e328aa15d5f32366e24532a4847acf9e81e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-02-candidate-knowledge.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L1-GAP",
+            "result": "VERIFIED_SYLLABUS_REUSE_APPLICATION_SLICE",
+            "exact_scope": {
+              "syllabus_rows_rechecked": 5,
+              "existing_constructions_reused": 3,
+              "authored_application_cases": 9,
+              "textbook_points_direct": 37,
+              "textbook_points_partial": 3,
+              "textbook_points_total": 40,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-gap-supplement.json",
+                "sha256": "72b7454dd9ea5dc939d284c4993e21f96a121c48ecd60cb68a200c5c8648d175",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-gap-supplement.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "HSK5–6教材缺失、能力练习无实际音频、独立验收和规范导入待完成",
+          "HSK1教材缺页及听力仍待补；HSK3第8课历史详细收据工具安全检查阻断，不绕过，由本地agent限定处理",
+          "HSK4四项P1定向裁决未见"
+        ]
+      },
+      {
+        "id": "R5-BATCH-003",
+        "parent_sha": "d1981d04af06609678dbedae560834aea2d6efba",
+        "methodology_delta": "",
+        "slices": [
+          {
+            "node_id": "R5-L5-01/02",
+            "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+            "exact_scope": {
+              "task_count": 12,
+              "new_canonical_claims": 12,
+              "sense_routes": 60,
+              "fixture_index": 49
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+                "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L6-01/02",
+            "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+            "exact_scope": {
+              "task_count": 12,
+              "new_canonical_claims": 12,
+              "sense_routes": 60,
+              "fixture_index": 49
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+                "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-GAP",
+            "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+            "exact_scope": {
+              "new_canonical_claims": 2,
+              "new_constructions": 1,
+              "grammar_routes": 2
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-import-receipt.json",
+                "sha256": "013b2b558fa2522583432ea23edc298a91b0f51f43581700d83f214d1c2d9ded",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch003-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ACTUAL_LESSON02_CPU_ASR_BOUNDED_ALIGNMENT",
+            "exact_scope": {
+              "batch_asr_tracks": 7,
+              "batch_content_anchor_aligned": 3,
+              "batch_word_level_holds": 4,
+              "batch_ordered_anchor_matches": 9,
+              "batch_audio_seconds": 239.65,
+              "batch_processing_seconds": 57.025,
+              "cumulative_asr_tracks": 15,
+              "cumulative_content_anchor_aligned": 7,
+              "cumulative_word_level_holds": 8,
+              "cumulative_anchor_matches": 21,
+              "remaining_available_tracks_not_asr_processed": 62,
+              "available_tracks": 77,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson02-audio-receipt.json",
+                "sha256": "aa7f50abac495d886db7dc06269db2d60804ace5ace55bc3ecef4063fecf7a83",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson02-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "L5/6教材缺失与独立验收；L3第8课工具限制；L4四P1待独立裁决、2-7课文轨缺失，8生词轨未核定"
+        ]
+      },
+      {
+        "id": "R5-BATCH-004",
+        "parent_sha": "6ffdba732e77fb03377db04c8cbde736eb55fa4b",
+        "methodology_delta": "",
+        "slices": [
+          {
+            "node_id": "R5-L5-03",
+            "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0,
+              "new_canonical_claims": 6
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-import-receipt.json",
+                "sha256": "3a0ef94316eebbfbdd4dff28a2392f8a7ab2e77844275d3dc766dd10a49b89f9",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-03-candidate-knowledge.json",
+                "sha256": "7a8c0d6fa09c3b05016cd523fe6b808759153657d96f0cdc96144e07cdd5b7ca",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-03-candidate-knowledge.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L6-03",
+            "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0,
+              "new_canonical_claims": 6
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-import-receipt.json",
+                "sha256": "3a0ef94316eebbfbdd4dff28a2392f8a7ab2e77844275d3dc766dd10a49b89f9",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-03-candidate-knowledge.json",
+                "sha256": "1d09799865d6d440e834ab7669fc44c128e07fb0a7f970d2caa2813f3b1a23d6",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-03-candidate-knowledge.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch004-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "BOUNDED_PAIRED_SEGMENTATION_EXPERIMENT_RETAINS_HOLD",
+            "exact_scope": {
+              "tracks_reprocessed": 2,
+              "new_tracks_processed": 0,
+              "distinct_reference_words": 15,
+              "baseline_distinct_exact_matches": 5,
+              "segmented_distinct_exact_matches": 12,
+              "speech_window_candidates": 30,
+              "ordered_window_exact_matches": 20,
+              "baseline_processing_seconds": 16.887999999999998,
+              "segmented_processing_seconds": 53.97,
+              "human_listening_accepted": 0,
+              "cumulative_asr_tracks": 15,
+              "word_track_holds": 8
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-vocab-seg-receipt.json",
+                "sha256": "9760de0a2876dae9d3ca9ecde99d25d02f5bc6440b8f113b9d717611664bdf74",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-vocab-seg-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "HSK5–6教材缺失、独立资格及真实音频/学习者待；L3第8课历史工具限制；L4四P1待定向裁决，生词ASR仍不足"
+        ]
+      },
+      {
+        "id": "R5-BATCH-005",
+        "parent_sha": "67428360135d738be0f955772a67476515fadb85",
+        "methodology_delta": "M09.5: 文本哈希不是跨级描述身份；按任务成员+描述序号保留205不同文本哈希对应206成员。字帖按物理行、Unicode字形与拼音源标签分别登记。",
+        "slices": [
+          {
+            "node_id": "R5-L5-04",
+            "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0,
+              "new_canonical_claims": 6
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-import-receipt.json",
+                "sha256": "3189a03ad3310b22ec42676d6146f93de81e315dc7864a8cdf35c06a637061fa",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l56-task-descriptor-coverage-receipt.json",
+                "sha256": "94e48b0d54187ccf76b7a922eea7d36a726d8e96e92bb84be059112cb12cde1a",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-04-candidate-knowledge.json",
+                "sha256": "780db8b1685d958db56a2e5c8e9835a05c67891c5bc75578a02ce8eb53ea7950",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-04-candidate-knowledge.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L5-05",
+            "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+            "exact_scope": {
+              "tasks": 4,
+              "descriptor_hashes_rechecked": 12,
+              "authored_fixtures": 12,
+              "knowledge_links": 20,
+              "materials": 8,
+              "actual_learners": 0,
+              "independent_qualification": 0,
+              "new_canonical_claims": 4
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-import-receipt.json",
+                "sha256": "3189a03ad3310b22ec42676d6146f93de81e315dc7864a8cdf35c06a637061fa",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l56-task-descriptor-coverage-receipt.json",
+                "sha256": "94e48b0d54187ccf76b7a922eea7d36a726d8e96e92bb84be059112cb12cde1a",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-05-candidate-knowledge.json",
+                "sha256": "98a8aee9ecff16a0c037e6d60df365c6732440789b55ad4896705d9a04d31ed4",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-05-candidate-knowledge.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L6-04",
+            "result": "ACTUAL_CANDIDATE_BUILD_AND_RESEARCH_IMPORT",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptor_hashes_rechecked": 24,
+              "authored_fixtures": 24,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_learners": 0,
+              "independent_qualification": 0,
+              "new_canonical_claims": 6
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-import-receipt.json",
+                "sha256": "3189a03ad3310b22ec42676d6146f93de81e315dc7864a8cdf35c06a637061fa",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l56-task-descriptor-coverage-receipt.json",
+                "sha256": "94e48b0d54187ccf76b7a922eea7d36a726d8e96e92bb84be059112cb12cde1a",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-04-candidate-knowledge.json",
+                "sha256": "43f1dcaf69683946440da0759ee5c8de4ed42ca3a60ba80235586d957a0177be",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-04-candidate-knowledge.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch005-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-GAP",
+            "result": "ACTUAL_COPYBOOK_VISUAL_GLYPH_SLICE",
+            "exact_scope": {
+              "actual_pages": 41,
+              "visually_read_pages": 6,
+              "remaining_pages": 35,
+              "glyph_rows": 47,
+              "continuation_rows": 4,
+              "distinct_glyphs": 36,
+              "exact_character_refs": 47,
+              "new_canonical_records": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-slice01.json",
+                "sha256": "8f09a108d7e5f5c8608fe0f23fba0ed1e78cb91ff16ae271c4e3c6a41ef1f7ff",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-slice01.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "五六级候选练习已覆盖52任务206描述，专项语义及文化事实、语法汉字、教材与独立资格待，不可将候选覆盖视为等级完成。",
+          "L2字帖35页未读、音视频缺口；L1教材缺页；L3第8课工具限制；L4四P1待定向裁决。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-006",
+        "parent_sha": "a01497d62fd25641b0e4a38256fa57d9911675cc",
+        "methodology_delta": "M09.5: 字帖跨页续行不增加字形；全册行首/拼音证据与笔顺、认写资格分开。",
+        "slices": [
+          {
+            "node_id": "R5-L1-GAP",
+            "result": "ACTUAL_RESEARCH_IMPORT_NOT_RELEASED",
+            "exact_scope": {
+              "new_canonical_claims": 3,
+              "reused_constructions": 3,
+              "grammar_member_routes": 5,
+              "existing_application_cases": 9
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch006-import-receipt.json",
+                "sha256": "4e3037aa58ac1a68915637c5757b151795df65c4a532206b9e56cbbe5ed25dd7",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch006-canonical-delta.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-batch006-query-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-GAP",
+            "result": "ALL_COPYBOOK_ROW_HEADS_VISUALLY_INDEXED",
+            "exact_scope": {
+              "actual_pages": 41,
+              "visually_read_pages": 41,
+              "remaining_pages": 0,
+              "new_pages": 35,
+              "new_glyph_rows": 283,
+              "glyph_rows": 330,
+              "continuation_rows": 36,
+              "distinct_glyphs": 205,
+              "exact_character_refs": 330,
+              "new_canonical_records": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-full-receipt.json",
+                "sha256": "f63f6fc14e58eb58629360a40fb271e9df9d65074e1f93c6caad6bcdf167478b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-full-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ACTUAL_LESSON03_CPU_ASR_BOUNDED_ALIGNMENT",
+            "exact_scope": {
+              "batch_asr_tracks": 8,
+              "batch_content_anchor_aligned": 4,
+              "batch_word_level_holds": 4,
+              "batch_ordered_anchor_matches": 12,
+              "batch_audio_seconds": 303.712,
+              "batch_processing_seconds": 74.484,
+              "cumulative_asr_tracks": 23,
+              "cumulative_content_anchor_aligned": 11,
+              "cumulative_word_level_holds": 12,
+              "cumulative_anchor_matches": 33,
+              "remaining_available_tracks_not_asr_processed": 54,
+              "available_tracks": 77,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson03-audio-receipt.json",
+                "sha256": "b47e5912dfa65730ad94117bf545bedd5cd68088b51366edddd0e6083873e4ee",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson03-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "L1缺页及音频语义，L2字帖完整笔顺和音视频专业资格，L3第8课历史工具限制不绕过，L4四P1待定向裁决；L5–6教材及专业深化待。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-007",
+        "parent_sha": "25cc81b33aa07897a2c4bbcc61c8e1feb6efd45c",
+        "methodology_delta": "M09.5: 按正式band分级，保留跨级原标签及共同书写分母；分级查询投影与完整交付区分。",
+        "slices": [
+          {
+            "node_id": "R5-C1",
+            "result": "QUERYABLE_RESEARCH_LEVEL_PROJECTION_NOT_COMPLETE_DELIVERY",
+            "exact_scope": {
+              "vocabulary_members": 300,
+              "reading_character_members": 246,
+              "grammar_members": 70,
+              "topic_members": 50,
+              "task_members": 15,
+              "descriptor_locators": 59,
+              "writing_members": null,
+              "joint_l1_l2_writing_members": 100,
+              "member_rows": 682,
+              "semantic_links": 1314,
+              "unique_semantic_ids": 1275,
+              "copybook2_located_reading_members": 76,
+              "supplement_member_links": 5
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-query-receipt.json",
+                "sha256": "d29e24ae7859f942fe3508f2527562b14b42545c824bb08e6357f468bf8215e9",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-research-query-package.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l12-shared-writing-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C2",
+            "result": "QUERYABLE_RESEARCH_LEVEL_PROJECTION_NOT_COMPLETE_DELIVERY",
+            "exact_scope": {
+              "vocabulary_members": 200,
+              "reading_character_members": 125,
+              "grammar_members": 78,
+              "topic_members": 57,
+              "task_members": 17,
+              "descriptor_locators": 76,
+              "writing_members": null,
+              "joint_l1_l2_writing_members": 100,
+              "member_rows": 478,
+              "semantic_links": 881,
+              "unique_semantic_ids": 847,
+              "copybook2_located_reading_members": 123,
+              "supplement_member_links": 2
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-query-receipt.json",
+                "sha256": "d29e24ae7859f942fe3508f2527562b14b42545c824bb08e6357f468bf8215e9",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-research-query-package.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l12-shared-writing-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C3",
+            "result": "QUERYABLE_RESEARCH_LEVEL_PROJECTION_NOT_COMPLETE_DELIVERY",
+            "exact_scope": {
+              "vocabulary_members": 500,
+              "reading_character_members": 284,
+              "grammar_members": 96,
+              "topic_members": 82,
+              "task_members": 22,
+              "descriptor_locators": 109,
+              "writing_members": 150,
+              "joint_l1_l2_writing_members": null,
+              "member_rows": 1135,
+              "semantic_links": 2167,
+              "unique_semantic_ids": 1986,
+              "copybook2_located_reading_members": 6,
+              "supplement_member_links": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-query-receipt.json",
+                "sha256": "d29e24ae7859f942fe3508f2527562b14b42545c824bb08e6357f468bf8215e9",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-research-query-package.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ACTUAL_LESSON04_CPU_ASR_BOUNDED_ALIGNMENT",
+            "exact_scope": {
+              "batch_asr_tracks": 8,
+              "batch_content_anchor_aligned": 4,
+              "batch_word_level_holds": 4,
+              "batch_ordered_anchor_matches": 12,
+              "batch_audio_seconds": 263.743,
+              "batch_processing_seconds": 59.804,
+              "cumulative_asr_tracks": 31,
+              "cumulative_content_anchor_aligned": 15,
+              "cumulative_word_level_holds": 16,
+              "cumulative_anchor_matches": 45,
+              "remaining_available_tracks_not_asr_processed": 46,
+              "available_tracks": 77,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson04-audio-receipt.json",
+                "sha256": "82b7b5a5f49cacdcb8e8c5d34b217e3a37ee0c3469aebf155aa54fcfe0ef7f2b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson04-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "L1缺页听力、L2馆留字帖定位与音视频资格、L3历史工具限制及听力残余、L4四P1待独立裁决、L5–6教材及专项资格。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-008",
+        "parent_sha": "7add988319eed628d2730a342aef7feab345c518",
+        "methodology_delta": "M09.5: 源描述模态为历史启发式，保留原定位；混合听说要求另记响应方式，书面消息交互不误算口语；源标题序号与规范任务标题分别规范化。",
+        "slices": [
+          {
+            "node_id": "R5-L1-01",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 24,
+              "knowledge_links": 30,
+              "materials": 14,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 8,
+                "SPEAK": 10,
+                "READ": 6
+              },
+              "mixed_listen_respond": 3
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-01-application-candidates.json",
+                "sha256": "69d0a0106671627db96b057606470a82d02a20935766765197c55f8cdcfe77f1",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-01-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-01",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 27,
+              "knowledge_links": 30,
+              "materials": 17,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 8,
+                "SPEAK": 10,
+                "READ": 6,
+                "WRITE": 3
+              },
+              "mixed_listen_respond": 3
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-01-application-candidates.json",
+                "sha256": "a303aa10c71850fb9bdfedd9b578d63513235b854e47b4788e2c96e64b24c6c3",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-01-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L3-01",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 31,
+              "knowledge_links": 30,
+              "materials": 13,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 7,
+                "SPEAK": 11,
+                "READ": 6,
+                "WRITE": 6,
+                "WRITE_MESSAGE": 1
+              },
+              "mixed_listen_respond": 1
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-01-application-candidates.json",
+                "sha256": "648661e347956ed130b61ef5ee5cf208cf6f5880ee8cb35c0ecf857567181369",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-01-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "一级教材缺页、二级音视频资格、三级历史听力工具限制及残余、四级4P1独立验收待；本批原创听力脚本未生成音频，未独立资格。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-009",
+        "parent_sha": "4c8f19e14477178bceea87f608864993b1c17f04",
+        "methodology_delta": "M09.5: 源描述身份按任务成员和序号保留，精确词义复用、跨级标签分账；混合听说和书面消息交互分别登记。复用既有学习者视图合同，按级别和任务成员只读查询；材料依赖显式，角色视图不是访问控制。",
+        "slices": [
+          {
+            "node_id": "R5-L1-02",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 24,
+              "knowledge_links": 30,
+              "materials": 11,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 6,
+                "SPEAK": 13,
+                "READ": 5
+              },
+              "mixed_listen_respond": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-02-application-candidates.json",
+                "sha256": "727b3f6e2cd33219f9944820859012981e46cbf8dc4983e92b9d853e4cc43768",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-02-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-02",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 28,
+              "knowledge_links": 30,
+              "materials": 17,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 7,
+                "SPEAK": 11,
+                "READ": 7,
+                "WRITE": 3
+              },
+              "mixed_listen_respond": 1
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-02-application-candidates.json",
+                "sha256": "40dad95e9e6043e49c2f1e996aadf9dc76acdf58753e6b8e4d7abe1b2ed30eba",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-02-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L3-02",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 30,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 6,
+                "SPEAK": 12,
+                "READ": 6,
+                "WRITE": 6
+              },
+              "mixed_listen_respond": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-02-application-candidates.json",
+                "sha256": "497020b26a30b93159e07b47ad02123038a84c16734760d6498c591f1830521d",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-02-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L123-APP-QUERY",
+            "result": "PASS_READ_ONLY_APPLICATION_QUERY_CROSS_NODE_CONSUMER",
+            "exact_scope": {
+              "tasks": 36,
+              "fixtures": 164,
+              "level_counts": {
+                "1": 48,
+                "2": 55,
+                "3": 61
+              },
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "new_canonical_records": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-application-query-receipt.json",
+                "sha256": "cf1e666ba3477c186016bcaec5bb2b243e50aabb505d820e55c02003abb9fe3b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l123_application_query.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-application-query-receipt.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-application-query-example.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "听力为脚本未生成或播放音频；实际学习者执行0；未独立专业核定；照片及正式图片题证据仍缺。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-010",
+        "parent_sha": "a28212c68de4501a079046c2e9970a1723982d85",
+        "methodology_delta": "M09.5: 按原考纲描述及技能分母生成原创应用，低级文化任务不增加考纲未要求的写作；跨级、跨批次按任务成员与描述序号精确合并，不得用文本哈希去重不同考纲身份。",
+        "slices": [
+          {
+            "node_id": "R5-L1-03",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 3,
+              "descriptors": 11,
+              "knowledge_links": 15,
+              "materials": 6,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 3,
+                "SPEAK": 5,
+                "READ": 3
+              }
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-03-application-candidates.json",
+                "sha256": "b9b0f9cd399b7b42e5d0af45114d9f5e8d7979bae3ff4676b2e9ab7d7fd49a0d",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1-03-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L2-03",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 5,
+              "descriptors": 21,
+              "knowledge_links": 25,
+              "materials": 11,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 5,
+                "SPEAK": 9,
+                "READ": 5,
+                "WRITE": 2
+              }
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-03-application-candidates.json",
+                "sha256": "fa386612ccebfcb4daf2ca220545a1426aa4a18c135e0b055b8f707dbc613314",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l2-03-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L3-03",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 6,
+              "descriptors": 30,
+              "knowledge_links": 30,
+              "materials": 12,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 6,
+                "SPEAK": 12,
+                "READ": 6,
+                "WRITE": 6
+              }
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-03-application-candidates.json",
+                "sha256": "8ab71f7366f9e76512e360d30cd2925559c24584dcf1e616c5517f414ca50f5f",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-03-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L3-04",
+            "result": "ACTUAL_SOURCE_VERIFIED_APPLICATION_CANDIDATE_SLICE",
+            "exact_scope": {
+              "tasks": 4,
+              "descriptors": 18,
+              "knowledge_links": 20,
+              "materials": 8,
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "modalities": {
+                "LISTEN": 4,
+                "SPEAK": 8,
+                "READ": 4,
+                "WRITE": 2
+              }
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-04-application-candidates.json",
+                "sha256": "43cb96f7cf488ba2c64fa30ae89b69f923abe1ff96e8f695f311f8df3651435e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l3-04-application-candidates.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L123-APP-QUERY-FULL",
+            "result": "PASS_READ_ONLY_APPLICATION_QUERY_CROSS_NODE_CONSUMER",
+            "exact_scope": {
+              "tasks": 54,
+              "fixtures": 244,
+              "level_counts": {
+                "1": 59,
+                "2": 76,
+                "3": 109
+              },
+              "actual_audio": 0,
+              "actual_learner_executions": 0,
+              "independent_qualification": 0,
+              "new_canonical_records": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-application-full-query-receipt.json",
+                "sha256": "29832b6bc6cb723867244643ea7b954b56bef0a16c305ac6c1f53752184e8394",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1to6-descriptor-coverage-local-receipt.json",
+                "sha256": "1a423825f7283207653b94a4f1c656fc7b728c4bb98efc8a14d32207de174c0c",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l123_application_query_full.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-application-full-query-receipt.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l1to6-descriptor-coverage-local-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "听力为脚本未生成或播放音频；实际学习者执行0；未独立专业核定；照片及正式图片题证据仍缺。",
+          "描述覆盖对账回执生成时BATCH-009/010尚未持久化（NOT_DURABLE状态），以本提交为持久化依据。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-011",
+        "parent_sha": "b919b9dd27d35a9c9b72e52ba3bdeb4b75103e07",
+        "methodology_delta": "M09.5: 同形编号或同字异读不自动合并，需独立义项证据；原固定格式证据不足维持HOLD；成员索引按band精确对账，未映射成员显式入排除清单，不冒充完整。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "LOCAL_RESEARCH_PROJECTION_NOT_COMPLETE_DELIVERY_WITH_SPECIALIZED_GRAMMAR_CANDIDATES",
+            "exact_scope": {
+              "members": 1717,
+              "vocabulary": 1000,
+              "reading": 441,
+              "writing": 150,
+              "grammar": 95,
+              "tasks": 30,
+              "descriptor_locators": 139,
+              "semantic_links": 3725,
+              "unmapped_or_hold_members": 0,
+              "specialized_grammar_cases": 8,
+              "grammar_source_rows": 8,
+              "original_examples": 16
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-specialized-grammar-candidates.json",
+                "sha256": "b3bbf04d99f0f7287760bc4634c06678a6e195e6fa21cab222b02673e349b1a7",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-research-member-index.json",
+                "sha256": "bbe631b87f7af2d5d7abca0f45ff8a54a5bd372643a9695b9b9b1b343abc02b4",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-specialized-grammar-candidates.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-research-member-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "LOCAL_RESEARCH_PROJECTION_NOT_COMPLETE_DELIVERY_WITH_SPECIALIZED_GRAMMAR_CANDIDATES",
+            "exact_scope": {
+              "members": 2281,
+              "vocabulary": 1600,
+              "reading": 431,
+              "writing": 150,
+              "grammar": 71,
+              "tasks": 28,
+              "descriptor_locators": 109,
+              "semantic_links": 5478,
+              "unmapped_or_hold_members": 3,
+              "specialized_grammar_cases": 8,
+              "grammar_source_rows": 8,
+              "original_examples": 16
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-specialized-grammar-candidates.json",
+                "sha256": "9203cfe2657a245115ac812abd2d45d97f86d2962bc16f727732d79faa500875",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-research-member-index.json",
+                "sha256": "369af07f39a5b6b6fe2880fa889f8ca8a682bf1206e043a6ed5537cf4ff1eb34",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-specialized-grammar-candidates.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-research-member-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "LOCAL_RESEARCH_PROJECTION_NOT_COMPLETE_DELIVERY_WITH_SPECIALIZED_GRAMMAR_CANDIDATES",
+            "exact_scope": {
+              "members": 2440,
+              "vocabulary": 1800,
+              "reading": 413,
+              "writing": 150,
+              "grammar": 52,
+              "tasks": 24,
+              "descriptor_locators": 97,
+              "semantic_links": 6034,
+              "unmapped_or_hold_members": 2,
+              "specialized_grammar_cases": 8,
+              "grammar_source_rows": 8,
+              "original_examples": 16
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-specialized-grammar-candidates.json",
+                "sha256": "a8ed7599d8347a709bfe1a8cab44774fb37492e4d4d54af5043031c724a1dff6",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-research-member-index.json",
+                "sha256": "a4bddc8af3af95123c774d948f5b00a6096a4559da7af2f3ade6a67109257a2c",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-specialized-grammar-candidates.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-research-member-index.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "5个UNMAPPED/HOLD成员保留原状（五级：称1/称2同形不自动合并、X是它Y也是它HOLD；六级：乘2/散同形不自动合并），需独立义项证据。",
+          "专项语法辨析及例句为原创候选，未独立专业验收；成员索引为研究投影非完整交付。",
+          "源权利HOLD状态不变，不授予公开发布；音频与实际学习者执行仍缺。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-012",
+        "parent_sha": "be0eb0aa2717d0936ada9f0608df188442661f8c",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史24成员无重叠。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 16,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application02-receipt.json",
+                "sha256": "9915cf081469512fdb0a82e5447214375decede0d62987b82c79626eddb604c1",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application02.json",
+                "sha256": "46ec52900c68863b1d0c825e48744b2b80f8b34c71c774930f9fbd58ddca8518",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application02.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 16,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application02-receipt.json",
+                "sha256": "9915cf081469512fdb0a82e5447214375decede0d62987b82c79626eddb604c1",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application02.json",
+                "sha256": "046f02fd4d6fd7abc01b6b4597bda2abe99bbc1cdaf73fb12cea9a14413ee7b0",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application02.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 16,
+              "grammar_denominator": 52
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application02-receipt.json",
+                "sha256": "9915cf081469512fdb0a82e5447214375decede0d62987b82c79626eddb604c1",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application02.json",
+                "sha256": "439858901ac973313a36ff2c88a27eb0f458b4122ad0c33c658dda8e5e21b60e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application02.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "5个原未映射或HOLD成员不变；新增应用候选未独立核定；L4四P1仍待，L3听力历史工具限制不绕过，五六级教材缺失。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-013",
+        "parent_sha": "e9b618a736f860f9e77931c5a4308871f26c5f4a",
+        "methodology_delta": "M09.5: 复用统一反馈语义，跨级任务按成员身份绑定；听说混合响应独立证据、模拟隔离、分级复习和准确目录版本绑定。；四级5-4词表双次顺序精确匹配单列文本证据，不授发音资格。",
+        "slices": [
+          {
+            "node_id": "R5-D1234",
+            "result": "ACTUAL_UNIFIED_SIMULATED_REVIEW_LOOP_SCOPE_NOT_DELIVERY_CLOSURE",
+            "exact_scope": {
+              "levels": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "fixtures": 383,
+              "simulated_feedback": 383,
+              "real_learner_attempts": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "sha256": "e5050d29f48dab11ba6f651ca36fb2b5ff16f5701a57bba214f3f987aa64482f",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_learning_loop.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-example.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "ACTUAL_UNIFIED_SIMULATED_REVIEW_LOOP_SCOPE_NOT_DELIVERY_CLOSURE",
+            "exact_scope": {
+              "levels": [
+                5
+              ],
+              "fixtures": 109,
+              "simulated_feedback": 109,
+              "real_learner_attempts": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "sha256": "e5050d29f48dab11ba6f651ca36fb2b5ff16f5701a57bba214f3f987aa64482f",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_learning_loop.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-example.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "ACTUAL_UNIFIED_SIMULATED_REVIEW_LOOP_SCOPE_NOT_DELIVERY_CLOSURE",
+            "exact_scope": {
+              "levels": [
+                6
+              ],
+              "fixtures": 97,
+              "simulated_feedback": 97,
+              "real_learner_attempts": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "sha256": "e5050d29f48dab11ba6f651ca36fb2b5ff16f5701a57bba214f3f987aa64482f",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_learning_loop.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-receipt.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-learning-loop-example.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ACTUAL_LESSON05_CPU_ASR_BOUNDED_ALIGNMENT",
+            "exact_scope": {
+              "batch_asr_tracks": 8,
+              "batch_content_anchor_aligned": 4,
+              "batch_word_level_holds": 4,
+              "batch_word_list_ordered_exact_text_candidates": 1,
+              "batch_ordered_anchor_matches": 12,
+              "batch_audio_seconds": 311.13,
+              "batch_processing_seconds": 78.645,
+              "cumulative_asr_tracks": 39,
+              "cumulative_content_anchor_aligned": 19,
+              "cumulative_word_level_holds": 20,
+              "cumulative_anchor_matches": 57,
+              "remaining_available_tracks_not_asr_processed": 38,
+              "available_tracks": 77,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson05-audio-receipt.json",
+                "sha256": "678d9715bde474a601ef3bd224ef74110dcc3bbab2de0a86eed3f2e41eefe2b8",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson05-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "四级剩余38轨未转写，20生词轨维持发音HOLD；三级历史工具限制不绕过；四级4P1、5个未映射/HOLD、五六级教材及专业核定待。",
+          "统一学习闭环仅模拟测试，未取得真实学习者观察。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-014",
+        "parent_sha": "c7bb63254ad418c01954898756fed9fc8f4da859",
+        "methodology_delta": "M09.5: 实际教材语境与既有增补义精确关联，不重复增加覆盖计数；词表无释义不得用作同形义项资格，保留负结果。",
+        "slices": [
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ACTUAL_LESSON06_CPU_ASR_BOUNDED_ALIGNMENT",
+            "exact_scope": {
+              "batch_asr_tracks": 8,
+              "batch_content_anchor_aligned": 4,
+              "batch_word_level_holds": 4,
+              "batch_word_list_ordered_exact_text_candidates": 0,
+              "batch_ordered_anchor_matches": 12,
+              "batch_audio_seconds": 293.672,
+              "batch_processing_seconds": 58.646,
+              "cumulative_asr_tracks": 47,
+              "cumulative_content_anchor_aligned": 23,
+              "cumulative_word_level_holds": 24,
+              "cumulative_anchor_matches": 69,
+              "remaining_available_tracks_not_asr_processed": 30,
+              "available_tracks": 77,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-audio-receipt.json",
+                "sha256": "bc8499e97e899ef1bfe4ce97d778254c4388fbea13a3107ee5f7a461357e1571",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-SEM",
+            "result": "DIRECT_CONTEXT_WITNESS_RECONCILIATION",
+            "exact_scope": {
+              "existing_scoped_endpoints_corroborated": 7,
+              "distinct_members": 6,
+              "pages_read": 4,
+              "new_canonical_records": 0,
+              "formal_mapping_changes": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-semantic-witness.json",
+                "sha256": "5e92052384c6598eba71a8117dd4a7ecd0efdbd727078ee7f97ce9111bcce900",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-semantic-witness.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5/C6",
+            "result": "ACTUAL_SECONDARY_SOURCE_READ_NEGATIVE_RESULT",
+            "exact_scope": {
+              "checked_gaps": 5,
+              "matched_secondary_row_references": 7,
+              "resolved": 0,
+              "unmapped_or_hold": 5
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-lexical-gap-source-probe-receipt.json",
+                "sha256": "fc0eee990c7f9c78a65e62086f4c6cc7ea025a90e7044243444a12a00bced349",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-lexical-gap-source-probe-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "四级30轨未转写及24生词发音HOLD；四P1未独立裁决；三级历史工具限制；五六级教材缺失、5个语义缺口；真实学习者0。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-015",
+        "parent_sha": "ce5db8484b663ccc69e2f0a6bf6b8dd40b2da649",
+        "methodology_delta": "M09.4/M09.5: 现有库存全量ASR与语义/发音资格独立；1–4级可重建查询包以精确内容及来源引用作为消费边界，不依赖5–6级。",
+        "slices": [
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_REBUILT_INTERNAL_QUERY_PREFLIGHT_NOT_ACCEPTED_DELIVERY",
+            "exact_scope": {
+              "members": 4112,
+              "semantic_links": 8235,
+              "tasks": 84,
+              "exercise_descriptors": 383,
+              "files_verified": 29,
+              "real_learner_attempts": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json",
+                "sha256": "2780c5eed45f5a408742552085806a93b2968a1002377466b79022cb9f97d762",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/build-r5-d1234-delivery-preflight.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-research-manifest.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-semantic-content-index.jsonl",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C4",
+            "result": "ACTUAL_CANONICAL_ENDPOINT_CONTENT_PROJECTION",
+            "exact_scope": {
+              "base_semantic_ids": 3564,
+              "scoped_supplement_ids": 48,
+              "new_canonical_records": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-rebuild-receipt.json",
+                "sha256": "2780c5eed45f5a408742552085806a93b2968a1002377466b79022cb9f97d762",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-semantic-content-index.jsonl",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ALL_77_AVAILABLE_TRACKS_ASR_COMPLETE_NOT_AUDIO_QUALIFIED",
+            "exact_scope": {
+              "batch_asr_tracks": 30,
+              "batch_audio_seconds": 1105.505,
+              "batch_processing_seconds": 235.468,
+              "batch_text_anchor_aligned": 4,
+              "batch_anchor_matches": 12,
+              "batch_text_comparison_pending": 10,
+              "batch_vocabulary_holds": 16,
+              "cumulative_asr_tracks": 77,
+              "available_tracks": 77,
+              "cumulative_content_anchor_aligned": 27,
+              "cumulative_anchor_matches": 81,
+              "cumulative_text_comparison_pending": 10,
+              "cumulative_word_level_holds": 40,
+              "remaining_available_tracks_not_asr_processed": 0,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-remaining-audio-receipt.json",
+                "sha256": "a618f36a41b255209150639dcdfa66387788fdc8f77d90b4b9f0db8618e4d128",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-remaining-audio-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "四级77轨ASR全量完成，10课文仍需逐项精读对齐，40词表发音HOLD；四P1、三级历史工具限制、五六级5个语义缺口及教材缺失；独立交付资格待核。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-016",
+        "parent_sha": "71289225612b6b4a6f6eab55f8a2a7fa49e8504f",
+        "methodology_delta": "M09.4/M09.5: 在全量ASR后按需高分辨率阅读教材正文；短锚点按音段顺序核定，错误及简繁差异保留，不重跑模型、不冒充逐句精确或发音验收。；M09.5: 独立分级查询入口保持原词形及等级歧义；共享认写不重复，反向链接及限定增补作用域可消费，学习者视图与参考答案分离。",
+        "slices": [
+          {
+            "node_id": "R5-L4-AUDIO",
+            "result": "ALL_AVAILABLE_TEXT_TRACKS_CONTEXT_ANCHORED_CANDIDATE",
+            "exact_scope": {
+              "new_text_tracks": 10,
+              "new_ordered_anchors": 30,
+              "cumulative_asr_tracks": 77,
+              "available_tracks": 77,
+              "cumulative_content_anchor_aligned": 37,
+              "cumulative_anchor_matches": 111,
+              "cumulative_text_comparison_pending": 0,
+              "cumulative_word_level_holds": 40,
+              "human_listening_accepted": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-final-text-alignment-receipt.json",
+                "sha256": "2c7c01b4cac89c5bb06792b7aaffddbba143738dac1fa0f7be14ada945f98f56",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-final-text-alignment-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_ACTUAL_READ_ONLY_CONSUMER",
+            "exact_scope": {
+              "members": 4112,
+              "semantic_links": 8235,
+              "tasks": 84,
+              "fixtures": 383,
+              "tests": 13
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-consumer-receipt.json",
+                "sha256": "b3308f2711fdc53cfc0f35552ecce6acf8f8f695057962815077de8db35819c2",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_d1234_query.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-consumer-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "四级37课文轨锚点已对齐，40词表发音及人工听辨仍待；缺失原音频及教材未补齐。",
+          "三级听力历史限制、四P1、五六级5缺口、分级独立专业验收及权利HOLD不变。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-017",
+        "parent_sha": "5bae488109b3787daad1b7b6e81c07e1c8e5e3ea",
+        "methodology_delta": "M09.5: 复合能力分项评价；不把重复陈述、赞同观点或单一标准措辞当成实际交际。补足输入依赖；原题及身份不变，目录版本更新，禁止将旧成绩静默迁移。",
+        "slices": [
+          {
+            "node_id": "R5-C1",
+            "result": "IMPLEMENTER_CORRECTED_CANDIDATE_NOT_INDEPENDENT_ACCEPTANCE",
+            "exact_scope": {
+              "corrected_fixtures": 3,
+              "fixture_ids": [
+                "R5.L1.T06.D01",
+                "R5.L1.T06.D02",
+                "R5.L1.T06.D03"
+              ],
+              "new_descriptor_members": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction-receipt.json",
+                "sha256": "247fc06822722052b0b3ab62ad187dad69b23d72e44f52100bf76f63a92aff8a",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l123_focused_overlay.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C2",
+            "result": "IMPLEMENTER_CORRECTED_CANDIDATE_NOT_INDEPENDENT_ACCEPTANCE",
+            "exact_scope": {
+              "corrected_fixtures": 4,
+              "fixture_ids": [
+                "R5.L2.T06.D01",
+                "R5.L2.T06.D02",
+                "R5.L2.T06.D03",
+                "R5.L2.T08.D01"
+              ],
+              "new_descriptor_members": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction-receipt.json",
+                "sha256": "247fc06822722052b0b3ab62ad187dad69b23d72e44f52100bf76f63a92aff8a",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l123_focused_overlay.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C3",
+            "result": "IMPLEMENTER_CORRECTED_CANDIDATE_NOT_INDEPENDENT_ACCEPTANCE",
+            "exact_scope": {
+              "corrected_fixtures": 3,
+              "fixture_ids": [
+                "R5.L3.T03.D01",
+                "R5.L3.T01.D03",
+                "R5.L3.T03.D05"
+              ],
+              "new_descriptor_members": 0
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction-receipt.json",
+                "sha256": "247fc06822722052b0b3ab62ad187dad69b23d72e44f52100bf76f63a92aff8a",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l123_focused_overlay.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_CORRECTION_ACTUAL_CONSUMERS",
+            "exact_scope": {
+              "updated_fixtures": 10,
+              "six_level_loop_tests": 19,
+              "level1234_query_tests": 13,
+              "mixed_separate_point_tests": 8,
+              "old_state_rejected": true
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction-receipt.json",
+                "sha256": "247fc06822722052b0b3ab62ad187dad69b23d72e44f52100bf76f63a92aff8a",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_learning_loop_v2.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_d1234_query_v2.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l123-focused-correction-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "十项候选修正仍待独立专业核定；二级图片菜单未完整；三级听力历史限制、四级40生词发音HOLD和四P1、五六级语义及教材缺口保持。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-018",
+        "parent_sha": "4dbf346197487e6fbc1abeb99c5eea6ab462a11a",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史48成员无重叠；同一复合原表模式的不同成员与子型保留身份，不以文字重复推断全面覆盖。；专项练习目录与589能力描述分母分账，阅读材料完整可消费，填空约束目标构式而非唯一语义答案。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 24,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application03-receipt.json",
+                "sha256": "f5e3a296842f8670822c24f6e526abc76735a00516508261ae8e998366440694",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-receipt.json",
+                "sha256": "72db077f4032b8d95752e6262dcb3b0f1e5d9add154ab7ed9c780b0fdb5ef18b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application03.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 24,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application03-receipt.json",
+                "sha256": "f5e3a296842f8670822c24f6e526abc76735a00516508261ae8e998366440694",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-receipt.json",
+                "sha256": "72db077f4032b8d95752e6262dcb3b0f1e5d9add154ab7ed9c780b0fdb5ef18b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application03.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 24,
+              "grammar_denominator": 52
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application03-receipt.json",
+                "sha256": "f5e3a296842f8670822c24f6e526abc76735a00516508261ae8e998366440694",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-receipt.json",
+                "sha256": "72db077f4032b8d95752e6262dcb3b0f1e5d9add154ab7ed9c780b0fdb5ef18b",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application03.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "专项语法应用为限定子型原创候选，未独立专业验收；5个未映射/HOLD成员、四级四P1及40词表发音HOLD、三级听力历史限制、五六级教材缺口均保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-019",
+        "parent_sha": "6c314a7b3accda5f79e579edb88925b6fb68887b",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史72成员无重叠；同一复合原表模式的不同成员与子型保留身份，不以文字重复推断全面覆盖。；近似量、双重否定、主谓短语补语与复合副词的语义适用边界明示；增量目录逐条回读保持历史120练习和72成员查询内容不变。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 32,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application04-receipt.json",
+                "sha256": "4044b17390f6dd04d852635c4595ad82bcffc157dccc97a1b9ff0b41c7f4d7ff",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v2-receipt.json",
+                "sha256": "8fe7c9b9f984cf169fe699f77ddf179791c505a42b693c6d3db591691d83ff78",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application04.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v2.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 32,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application04-receipt.json",
+                "sha256": "4044b17390f6dd04d852635c4595ad82bcffc157dccc97a1b9ff0b41c7f4d7ff",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v2-receipt.json",
+                "sha256": "8fe7c9b9f984cf169fe699f77ddf179791c505a42b693c6d3db591691d83ff78",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application04.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v2.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 32,
+              "grammar_denominator": 52
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application04-receipt.json",
+                "sha256": "4044b17390f6dd04d852635c4595ad82bcffc157dccc97a1b9ff0b41c7f4d7ff",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v2-receipt.json",
+                "sha256": "8fe7c9b9f984cf169fe699f77ddf179791c505a42b693c6d3db591691d83ff78",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application04.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v2.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "专项语法应用为限定子型原创候选，未独立专业验收；历史5个未映射/HOLD成员、四级四P1及40词表发音HOLD、三级听力历史限制、五六级教材缺口均保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-020",
+        "parent_sha": "2e5e610d52de98cae4bf74e1295095020315eec1",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史96成员无重叠；同一复合原表模式的不同成员与子型保留身份，不以文字重复推断全面覆盖。；处置、被动、致使角色分离，区分条件必要性与充分性；多项状语及口语固定格式保留语境约束。增量目录96成员、168练习逐条保持不变。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 40,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application05-receipt.json",
+                "sha256": "113bfac34b63720e9313531520fb02af519ff8671b21d3ef8329579d829f4411",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v3-receipt.json",
+                "sha256": "35340217ee193cb0eb9cf4d3cf4108b12262f4d698320270c47f97ddbdc44775",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application05.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v3.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 40,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application05-receipt.json",
+                "sha256": "113bfac34b63720e9313531520fb02af519ff8671b21d3ef8329579d829f4411",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v3-receipt.json",
+                "sha256": "35340217ee193cb0eb9cf4d3cf4108b12262f4d698320270c47f97ddbdc44775",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application05.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v3.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 40,
+              "grammar_denominator": 52
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application05-receipt.json",
+                "sha256": "113bfac34b63720e9313531520fb02af519ff8671b21d3ef8329579d829f4411",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v3-receipt.json",
+                "sha256": "35340217ee193cb0eb9cf4d3cf4108b12262f4d698320270c47f97ddbdc44775",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application05.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v3.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "专项语法应用为限定子型原创候选，未独立专业验收；历史5个未映射/HOLD成员、四级四P1及40词表发音HOLD、三级听力历史限制、五六级教材缺口均保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-021",
+        "parent_sha": "5cf0e0d1bb9dade702281f4228da6d0c708e4be7",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史120成员无重叠；同一复合原表模式的不同成员与子型保留身份，不以文字重复推断全面覆盖。；构词前后缀、量词和口语语气按具体子型限定；对六级原表52个成员ID进行精确集合对账，不能用分母完成替代全部用法资格；历史120成员216练习逐条保持不变。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 48,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application06-receipt.json",
+                "sha256": "ce46a7bf1592e9d8439a3f7f85c262e3278d234a6c42afacb7fc1b03d9d3d545",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v4-receipt.json",
+                "sha256": "885f61aa0980d8d1a20ff6e3c3ee992ae2c24951aa1a32b17fe80a915b07216e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application06.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v4.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 8,
+              "new_exercises": 16,
+              "cumulative_specialized_members": 48,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application06-receipt.json",
+                "sha256": "ce46a7bf1592e9d8439a3f7f85c262e3278d234a6c42afacb7fc1b03d9d3d545",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v4-receipt.json",
+                "sha256": "885f61aa0980d8d1a20ff6e3c3ee992ae2c24951aa1a32b17fe80a915b07216e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application06.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v4.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C6",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 12,
+              "new_exercises": 24,
+              "cumulative_specialized_members": 52,
+              "grammar_denominator": 52
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-application06-receipt.json",
+                "sha256": "ce46a7bf1592e9d8439a3f7f85c262e3278d234a6c42afacb7fc1b03d9d3d545",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v4-receipt.json",
+                "sha256": "885f61aa0980d8d1a20ff6e3c3ee992ae2c24951aa1a32b17fe80a915b07216e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l6-grammar-application06.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v4.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "六级52/52仅选定子型应用候选覆盖，不代表全部子型及专业资格；四五级仍有70个成员未覆盖；历史5个未映射/HOLD成员、四级四P1及40词表发音HOLD、三级听力历史限制、五六级教材缺口保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-022",
+        "parent_sha": "804f342302951b68ab5ca3ff08fe7d8366d86e68",
+        "methodology_delta": "M09.5: 精确原表身份绑定已有构式，单一对比扩展为理解和受控产出两类练习；保留限定子型与否定边界；与历史148成员无重叠；同一复合原表模式的不同成员与子型保留身份，不以文字重复推断全面覆盖。；量词、频率、程度、消息来源、推测与受限选择均按语境限定；精确区分源行未覆盖与无语义映射阻塞；历史148成员272练习逐条保持不变。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 12,
+              "new_exercises": 24,
+              "cumulative_specialized_members": 60,
+              "grammar_denominator": 95
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l45-grammar-application07-receipt.json",
+                "sha256": "07eca9e60443ae14fbe7f252136a22f5afddc043ba4c0dfd0741671c2fc15480",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v5-receipt.json",
+                "sha256": "d472dd6d4222f72f65b7d4eae1f847cdb135687b092cf53a7406b1fb11c283d4",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-grammar-application07.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v5.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-C5",
+            "result": "VERIFIED_RESEARCH_APPLICATION_SLICE_WITH_QUERY",
+            "exact_scope": {
+              "new_grammar_members": 12,
+              "new_exercises": 24,
+              "cumulative_specialized_members": 60,
+              "grammar_denominator": 71
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l45-grammar-application07-receipt.json",
+                "sha256": "07eca9e60443ae14fbe7f252136a22f5afddc043ba4c0dfd0741671c2fc15480",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l456-grammar-query-v5-receipt.json",
+                "sha256": "d472dd6d4222f72f65b7d4eae1f847cdb135687b092cf53a7406b1fb11c283d4",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l5-grammar-application07.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_l456_grammar_query_v5.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "四级35、五级11成员未覆盖，五级其中1成员无语义映射保留HOLD；六级已全成员限定子型候选覆盖，不授全部子型及独立专业资格；历史5个未映射/HOLD成员、四级四P1及40词表发音HOLD、三级听力历史限制、五六级教材缺口保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-024",
+        "parent_sha": "5e534e04c22ea57183410baae35a1c0a1ca2a0d5",
+        "methodology_delta": "M09.5: 将已验证的精确内容版本与修正overlay及四级专项投影交付为标准库离线可运行包，独立目录实测，归档远端逐字节回读；与原工作区和高等级数据解耦。",
+        "slices": [
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_PORTABLE_INTERNAL_RESEARCH_DELIVERY_NOT_FORMAL_ACCEPTANCE",
+            "exact_scope": {
+              "status": "PASS_STANDALONE_INTERNAL_RESEARCH_PACKAGE",
+              "base_tests": 13,
+              "grammar_members": 60,
+              "grammar_exercises": 112,
+              "members": 4112,
+              "tasks": 84,
+              "ability_fixtures": 383,
+              "semantic_links": 8235,
+              "verified_files": 37,
+              "qualification": "NONE"
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-portable-receipt.json",
+                "sha256": "b35519edb2d3f0e12c74cc98c5de3484683f9cd6059cc577f9214c887fed74ea",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/build-r5-d1234-portable.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_d1234_portable.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-portable-readme.md",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-portable-manifest.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-portable-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "BATCH-023独立保留未验证/未提交，未重新执行受限构建；不纳入本次包。",
+          "独立专业与交付资格未授予，历史来源及发音HOLD保留。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-025",
+        "parent_sha": "b3c084a096ba5e93703fb1c8ef170d912ea62d0a",
+        "methodology_delta": "M09.5: 现有精确成员及Sense标识建立词义—练习双向查询；共享知识ID与同形不同身份分离，未绑定不推测，复习导航不升级为先修或评价点归因。",
+        "slices": [
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_ACTUAL_EXACT_STUDY_NAVIGATION",
+            "exact_scope": {
+              "members": 4112,
+              "ability_fixtures": 383,
+              "explicit_support_links": 2095,
+              "fixtures_with_support": 373,
+              "fixtures_without_support": 10,
+              "cross_grade_exact_knowledge_ids": 4,
+              "grammar_exercises": 112
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-study-routes-receipt.json",
+                "sha256": "bb2255cf284c92662303cac001ed4a7f68f68933baa39d839642c4967c175634",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_d1234_study_routes.py",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-study-routes.md",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-d1234-study-routes-receipt.json",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "BATCH-023未验证/未提交，独立隔离。",
+          "10四级练习缺显式词义支持；独立专业及交付资格、历史来源和发音HOLD保持。"
+        ]
+      },
+      {
+        "id": "R5-BATCH-026",
+        "parent_sha": "f14e39df950108c60a4c8abd0505e7d3c16577ad",
+        "methodology_delta": "M09.5: 用原练习正文或任务提示短锚点与考纲词义原身份绑定；不跨义项猜测，不将低级词汇重归级，不将可选支持当作先修或测评因果。",
+        "slices": [
+          {
+            "node_id": "R5-C4",
+            "result": "IMPLEMENTER_CONTEXT_BOUND_CANDIDATES",
+            "exact_scope": {
+              "newly_linked_fixtures": 10,
+              "new_candidate_links": 40,
+              "level4_link_candidates": 28,
+              "lower_level_link_candidates": 12
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-study-support-receipt.json",
+                "sha256": "a635d50e3f16f7abc62e8383b77d1a4a58b03d5ca93a07eb9fb531ba03e14e5e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-study-support-candidates.json",
+                "current_tree_present": true
+              },
+              {
+                "path": "docs/implementation/v0.1.1/full-source/build-r5-l4-study-support.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          },
+          {
+            "node_id": "R5-D1234",
+            "result": "PASS_OPTIONAL_SUPPORT_CANDIDATE_OVERLAY",
+            "exact_scope": {
+              "fixtures_with_support": 383,
+              "total_links": 2135,
+              "original_links_unchanged": 2095
+            },
+            "receipts": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5-l4-study-support-receipt.json",
+                "sha256": "a635d50e3f16f7abc62e8383b77d1a4a58b03d5ca93a07eb9fb531ba03e14e5e",
+                "current_tree_present": true
+              }
+            ],
+            "deliverables": [
+              {
+                "path": "docs/implementation/v0.1.1/full-source/r5_d1234_study_routes_v2.py",
+                "current_tree_present": true
+              }
+            ],
+            "node_closed": false
+          }
+        ],
+        "blockers": [
+          "BATCH-023未验证/未提交保持隔离；40新增可选词义支持仅候选，非正式关系。",
+          "独立专业与交付资格、教材来源和发音历史HOLD保持。"
+        ]
+      }
+    ]
+  },
+  "uncommitted_exclusions": [
+    {
+      "batch": "R5-BATCH-023",
+      "state": "NOT_VERIFIED_NOT_COMMITTED",
+      "counted": false
+    }
+  ],
+  "limitations": [
+    "历史证据按固定版本定位及原收据索引，不重新宣称执行全部历史实验。",
+    "当前树不存在的历史路径保留原父版本和账本哈希，待按历史提交恢复；存在路径不自动证明原收据字节仍相同。",
+    "独立专业、真实学习效果及其他学科迁移未验证。"
+  ]
+}
