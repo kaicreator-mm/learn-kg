@@ -4040,18 +4040,110 @@
         "R5-D1234"
       ],
       "methodology_delta": "将增量回归测试参数化为前后真实清单差集，从实际评价集合自动计算覆盖，不再硬编码每批数量；复用已验证构建器、加载器、CLI。区分未展示、未验证、待核实；活动时间、合作范围等事实必须在本题材料明确给出，不借其他题答案补推。"
+    },
+    {
+      "batch_id": "R5-BATCH-041",
+      "parent_sha": "b6649115058ff061339973f0fe7258dd59e9013f",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-C5",
+          "exact_scope": {
+            "level": 5,
+            "tasks": 9,
+            "updated_fixtures": 32,
+            "review_points": 92,
+            "cumulative_focused_fixtures": 109,
+            "content_refinement_complete": true,
+            "new_fixtures": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b041/rubric-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/overlay-config.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/focused-rubrics06.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/review-overlay-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/selftest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/r5-b041-receipt.json",
+            "docs/methodology/evidence/r5-b041.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b041/r5-b041-receipt.json",
+              "sha256": "c37cf3f8cd9046e16294c7c7f3367455082d25190a61b59e8f17a140ea992912"
+            }
+          ],
+          "result": "PASS_L56_FOCUSED_REVIEW_CONTENT_COMPLETE",
+          "remaining_scope": [
+            "原创人工评价候选，非官方评分；未授独立专业、听辨或实际学习效果资格。",
+            "修订材料仅为原创候选，不声称教材原文。",
+            "仅人工评价；真实学习者0；旧目录账本不自动迁移。五级25–28任务依考纲仅听说读，不添加写作义务。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-C6",
+          "exact_scope": {
+            "level": 6,
+            "tasks": 5,
+            "updated_fixtures": 20,
+            "review_points": 58,
+            "cumulative_focused_fixtures": 97,
+            "content_refinement_complete": true,
+            "new_fixtures": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b041/rubric-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/overlay-config.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/focused-rubrics06.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/review-overlay-manifest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/selftest.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b041/r5-b041-receipt.json",
+            "docs/methodology/evidence/r5-b041.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b041/r5-b041-receipt.json",
+              "sha256": "c37cf3f8cd9046e16294c7c7f3367455082d25190a61b59e8f17a140ea992912"
+            }
+          ],
+          "result": "PASS_L56_FOCUSED_REVIEW_CONTENT_COMPLETE",
+          "remaining_scope": [
+            "原创人工评价候选，非官方评分；未授独立专业、听辨或实际学习效果资格。",
+            "修订材料仅为原创候选，不声称教材原文。",
+            "仅人工评价；真实学习者0；旧目录账本不自动迁移。五级25–28任务依考纲仅听说读，不添加写作义务。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "五六级206项评价细化全部完成；五级1无语义映射成员；四级280教材定位缺口；专业/发音/发布权利与真实学习效果资格保持。"
+      ],
+      "next_ready_nodes": [
+        "R5-06",
+        "R5-08",
+        "R5-L4-SEM",
+        "R5-L4-SOURCE",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234",
+        "R5-C5",
+        "R5-C6"
+      ],
+      "methodology_delta": "以真实未覆盖集合确定最后批次，按考纲描述符关闭内容建设而非机械补齐四模态；五级25–28无写作描述符，保留其听说读范围。题内事实显式绑定，区分问题类型和材料缺口。复用构建器、加载器、参数化差集回归，内容完备与专业资格、真实学习效果分别记账。"
     }
   ],
   "next_ready_candidates": [
-    "R5-C5",
-    "R5-C6",
     "R5-06",
     "R5-08",
     "R5-L4-SEM",
     "R5-L4-SOURCE",
     "R5-L4-AUDIO",
     "R5-L3-AUDIO",
-    "R5-D1234"
+    "R5-D1234",
+    "R5-C5",
+    "R5-C6"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,
