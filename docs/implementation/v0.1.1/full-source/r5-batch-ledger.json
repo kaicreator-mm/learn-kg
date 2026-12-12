@@ -2911,6 +2911,76 @@
         "R5-L4-AUDIO"
       ],
       "methodology_delta": "M09.5: 用原练习正文或任务提示短锚点与考纲词义原身份绑定；不跨义项猜测，不将低级词汇重归级，不将可选支持当作先修或测评因果。"
+    },
+    {
+      "batch_id": "R5-BATCH-027",
+      "parent_sha": "6e37d5064af924aaa58cc9cb84096c7f59e842d7",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-SOURCE",
+          "exact_scope": {
+            "new_printed_page_witnesses": 10,
+            "mismatches": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/m10-application/r5-l4-page-witness.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/m10-application/r5-m10-new-slice-preflight-receipt.json",
+              "sha256": "0696d3c1c6366e68b57fd80383f2f975e258b0f2391b66a428734722ce8a19ff"
+            }
+          ],
+          "result": "PASS_NEW_SOURCE_LOCATOR_WITNESSES",
+          "remaining_scope": [
+            "仅源定位确认，不授听力发音资格。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-M10",
+          "exact_scope": {
+            "completed_subtasks": 6,
+            "patterns": 12,
+            "anti_patterns": 12,
+            "historical_batch_refs": 25,
+            "new_real_slice": 1,
+            "negative_cases_rejected": 4
+          },
+          "actual_deliverable_paths": [
+            "docs/methodology/M10-closure.md",
+            "docs/methodology/README.md",
+            "docs/implementation/v0.1.1/full-source/task-dag-r5-m10.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/m10-application/r5-m10-new-slice-preflight-receipt.json",
+              "sha256": "0696d3c1c6366e68b57fd80383f2f975e258b0f2391b66a428734722ce8a19ff"
+            }
+          ],
+          "result": "COMPLETE_SCOPED_METHODOLOGY_IMPLEMENTATION",
+          "remaining_scope": [
+            "跨学科迁移、真实学习成效及独立专业资格未验证。"
+          ],
+          "node_closed": true
+        }
+      ],
+      "blockers": [
+        "B023隔离；历史来源及发音HOLD保持；此前受限历史回放未重试。"
+      ],
+      "next_ready_nodes": [
+        "R5-C4",
+        "R5-D1234",
+        "R5-C1",
+        "R5-C2",
+        "R5-C3",
+        "R5-C5",
+        "R5-L3-AUDIO",
+        "R5-L4-SEM",
+        "R5-L4-AUDIO"
+      ],
+      "methodology_delta": "将已推断的物理页到印刷页偏移与真实逐页目视观察分开；只用直接观察确认源定位，不重复ASR或提升语音资格。"
     }
   ],
   "next_ready_candidates": [
