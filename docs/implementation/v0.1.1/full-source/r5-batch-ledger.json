@@ -3441,6 +3441,65 @@
         "R5-D1234"
       ],
       "methodology_delta": "M10/P02/P03/P09/P10/P11：内容冻结版本与恢复执行版本分离，验证恢复成果后构建新的交付快照；同步独立专业裁决时，以研究查询投影的精确变化范围检验，不回写历史包、不扩大原映射资格。"
+    },
+    {
+      "batch_id": "R5-BATCH-034",
+      "parent_sha": "b7c90fd9f46b89ff70c394bf570fd376fe8b401a",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-SOURCE",
+          "exact_scope": {
+            "syllabus_vocabulary_members": 1000,
+            "canonical_textbook_baseline": 704,
+            "inherited_direct_candidates": 12,
+            "new_direct_candidates": 2,
+            "related_only_not_counted": 3,
+            "effective_direct_location_candidates": 718,
+            "remaining_without_aligned_location_candidates": 282,
+            "canonical_members_changed": 0,
+            "reused_authored_practice": 5
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b034/r5-l4-gap-witness-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b034/build-r5-l4-gap-witness04.py",
+            "docs/implementation/v0.1.1/full-source/r5-b034/r5-l4-gap-witness04.json",
+            "docs/implementation/v0.1.1/full-source/r5-b034/r5_l4_source_gap_query.py",
+            "docs/implementation/v0.1.1/full-source/r5-b034/query-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b034/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b034/r5-b034-receipt.json",
+            "docs/methodology/evidence/r5-b034.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b034/r5-b034-receipt.json",
+              "sha256": "140d297e6235f6d9adc0e4a7a8142e6b977dd18298c7b713f4c89cb170fd0030"
+            }
+          ],
+          "result": "PASS_GAP_WITNESS_AND_FULL_COVERAGE_QUERY",
+          "remaining_scope": [
+            "实施者视觉见证，仅研究候选；不宣称独立专业资格。",
+            "来源定位覆盖不等于语义深度、全部义项或实际学习效果；未改变规范知识库。",
+            "本次仅核对所选5成员，其他教材页不宣称穷尽。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "四级282个教材定位缺口保留；五级1无映射成员、来源/专业/发音/发布资格保持。B023/B030执行阻塞已解除。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-SOURCE",
+        "R5-L4-SEM",
+        "R5-C5",
+        "R5-C6",
+        "R5-06",
+        "R5-08",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234"
+      ],
+      "methodology_delta": "从原来源缺口集合反向选择目标，按完整词形、语境和历史义项三重对齐；区分课文、语言点例句和近义组合，已有练习复用而非重复生成。"
     }
   ],
   "next_ready_candidates": [
