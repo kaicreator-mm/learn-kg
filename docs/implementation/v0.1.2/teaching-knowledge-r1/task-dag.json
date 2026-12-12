@@ -1,0 +1,88 @@
+{
+  "version": "0.1.2",
+  "status": "ENTRY_READY_AFTER_011_SCOPED_FREEZE_PREPARATION_ONLY",
+  "parent_issue": 130,
+  "baseline": {
+    "tag": "v0.1.1-internal-research",
+    "accepted_product_head": "f4c23db3d16ff4cdf3118ec4b0623e44fe6228d6",
+    "freeze_manifest": "docs/implementation/v0.1.1/full-source/r5-b050/version-freeze.json"
+  },
+  "scope": "通用语言教学知识与HSK1–6专业教学知识，继承语义关系和条件推理；暂不开发App、课程系统、生产学习状态、自动评分或训练模型。",
+  "legacy_relation_candidate": {
+    "issue": 132,
+    "head": "2bad0870bfb2e2340519e4f5e04e2d5fbc485867",
+    "tree": "f400465d29dab8456c01b0d8a1f858be539d225e",
+    "status": "T04_P1_IMPLEMENTED_PENDING_INDEPENDENT_FOCUSED_REVIEW",
+    "relations": 51,
+    "condition_specs": 32,
+    "review_comment": 7371204714
+  },
+  "nodes": [
+    {
+      "id": "T00",
+      "depends_on": [],
+      "deliverable": "从冻结包读取实际教学/语义输入、旧B16及历史P1核定；精确ID、版本、来源、冲突差量对账",
+      "done": "明确复用/修订/HOLD，不将旧7,055记录覆盖53,808记录；#132裁决仅适用其原对象"
+    },
+    {
+      "id": "T01",
+      "depends_on": [],
+      "deliverable": "教学需求与研究目录筛选；优先复用B045/046六篇实际阅读、17候选、6设计和M10；按高频教学问题提取",
+      "done": "覆盖矩阵与来源处理状态；未读、有限读、无相关增量分别记录"
+    },
+    {
+      "id": "T02",
+      "depends_on": [
+        "T01"
+      ],
+      "deliverable": "通用教学方法最小可读合同：目标、对象、先备条件、方法步骤、支持、独立迁移、评价证据、反例、停止条件",
+      "done": "先复用既有K/P/A/E及canonical合同，只有实际消费缺口才扩展"
+    },
+    {
+      "id": "T03",
+      "depends_on": [
+        "T01",
+        "T02"
+      ],
+      "deliverable": "HSK词汇/汉字/语法教学知识、形式意义语境、近义辨析及复习方法",
+      "done": "各核心方法至少有可执行HSK案例和负例；证据定位明确"
+    },
+    {
+      "id": "T04",
+      "depends_on": [
+        "T01",
+        "T02"
+      ],
+      "deliverable": "交际任务、听说读写教学方法和反馈/补救设计；保留真实听辨与文本代理差异",
+      "done": "代表性四模态任务绑定考纲/教材/既有练习；不授自动评分"
+    },
+    {
+      "id": "T05",
+      "depends_on": [
+        "T00",
+        "T02"
+      ],
+      "deliverable": "旧B16关系条件查询迁移与语义证据联动；仅迁移经核定的精确端点与条件",
+      "done": "历史51关系逐项处置、真实正反例、未知拒绝；无自动同义闭包或错误归因"
+    },
+    {
+      "id": "T06",
+      "depends_on": [
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "deliverable": "教学方法查询与实际消费：目标/对象/条件检索、证据/反例展示、代表性任务迁移",
+      "done": "人类可读知识资产+实际确定性查询/导入，辅助与独立表现分离"
+    },
+    {
+      "id": "T07",
+      "depends_on": [
+        "T06"
+      ],
+      "deliverable": "累计独立限定验收与教学知识包交付、方法论更新及0.1.3交接",
+      "done": "只核定新增内容和实际消费，保留未处理研究和真实学习资格"
+    }
+  ],
+  "execution_policy": "T00与T01并行；先核心高频，避免全研究目录作为前置；按真实内容批量推进，阶段完成不扩大分母；有真实来源的核心补缺并行处理。保留原#130/#132/#133历史成果，新的实施在#130明确激活计划后推进。"
+}

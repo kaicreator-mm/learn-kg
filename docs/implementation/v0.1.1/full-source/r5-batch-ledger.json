@@ -1,6 +1,6 @@
 {
   "schema": "R5-BATCH-LEDGER-V1",
-  "status": "ACTIVE_BATCH_CHECKPOINT",
+  "status": "SCOPED_INTERNAL_DELIVERY_FROZEN_LEGACY_SCOPE_OPEN",
   "baseline_head": "0c15141d0f1e1259570bee370f2d061f5e035afc",
   "dag_sha256": "de0502789812608ba641e4b41946fe4f1247774cc714ed98f8c6dd60757b3fda",
   "policy_sha256": "ac252b666f536e926ac9467bf77bea78285b77876be46843157dc756b2f6c193",
@@ -5031,12 +5031,108 @@
         "R5-11"
       ],
       "methodology_delta": "跨页合并单元格分为页首延续与页尾新组，按几何边界加双向邻页显式证据解析，未列明空白格拒绝；三级分母与父级分母同时校验，保留独立HOLD。"
+    },
+    {
+      "batch_id": "R5-BATCH-050",
+      "parent_sha": "f4c23db3d16ff4cdf3118ec4b0623e44fe6228d6",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-11",
+          "exact_scope": {
+            "workgroup": "Z05",
+            "disposition": "ACCEPT_SCOPED_INTERNAL_DELIVERY",
+            "canonical_records": 53808,
+            "archive_files": 243,
+            "review_comment": 7661143437,
+            "full_source_completion": false
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b050/version-freeze.json",
+            "docs/implementation/v0.1.1/full-source/r5-b050/residual-handoff.json",
+            "ROADMAP.md",
+            "docs/implementation/v0.1.2/teaching-knowledge-r1/task-dag.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b050/version-freeze.json",
+              "sha256": "aa09c3c9aa7995a9a0116a291fb21d1d85d7d3023cb1a0c372dd50844ebeb471"
+            }
+          ],
+          "result": "FROZEN_SCOPED_INTERNAL_DELIVERY",
+          "remaining_scope": [
+            {
+              "id": "H01",
+              "scope": "全部源资料实质处理及1515组详细证据回连；未核不等于未读",
+              "owner": "#134 retains legacy obligations; #130 coordinates teaching-source intake",
+              "versions": [
+                "0.1.2",
+                "0.1.3",
+                "0.1.4",
+                "0.1.6",
+                "0.1.7",
+                "0.1.9"
+              ],
+              "evidence": "r5-b048/current-source-ledger.jsonl",
+              "status": "OPEN"
+            },
+            {
+              "id": "H02",
+              "scope": "L4 280教材定位、L5/6教材缺源、L1缺页、L2语法/字帖残余",
+              "owner": "#134 legacy tracker; source-backed corrections only",
+              "versions": [
+                "0.1.2",
+                "0.1.7",
+                "0.1.9"
+              ],
+              "status": "OPEN"
+            },
+            {
+              "id": "H03",
+              "scope": "5上级未映射/HOLD、7–9语义/描述符深化与T026父级HOLD",
+              "owner": "#134 legacy tracker; #130 relation migration and future corrections",
+              "versions": [
+                "0.1.2",
+                "0.1.7",
+                "0.1.9"
+              ],
+              "status": "OPEN"
+            },
+            {
+              "id": "H04",
+              "scope": "L3听力收据/独立听辨、L4发音与缺失音频、认写及媒体真实资格",
+              "owner": "#134 legacy tracker; multimodal successor",
+              "versions": [
+                "0.1.6"
+              ],
+              "status": "OPEN"
+            },
+            {
+              "id": "H05",
+              "scope": "研究和标准/历史考试资料、权利、专业与真实学习/正式评分资格",
+              "owner": "successor teaching, evaluation and governance versions; #134 legacy ledger",
+              "versions": [
+                "0.1.2",
+                "0.1.3",
+                "0.1.4",
+                "0.1.5",
+                "0.1.6",
+                "0.1.7",
+                "0.1.8",
+                "0.1.9"
+              ],
+              "status": "OPEN"
+            }
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [],
+      "next_ready_nodes": [],
+      "methodology_delta": "实际独立裁决绑定精确版本冻结；原完整范围未完成义务继续跟踪，不重打包、不重复验收，后继按教学目标消费。"
     }
   ],
-  "next_ready_candidates": [
-    "R5-10",
-    "R5-11"
-  ],
+  "next_ready_candidates": [],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,
   "current_research_manifest_sha256": "666aa8dc57c1df271b62f72ea91202b7bd28fdbe3898947d06d709125690ff88"
