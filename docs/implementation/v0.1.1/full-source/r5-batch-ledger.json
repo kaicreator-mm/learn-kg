@@ -3094,10 +3094,63 @@
         "R5-L3-AUDIO"
       ],
       "methodology_delta": "M10/P02/P03/P07: 来源成员与构式是多对一或多对多身份；应用按源成员与限定子型生成稳定ID，而不是构式ID唯一化；共享构式保持原身份，内容近似的练习不能视为独立教学深度证据。覆盖完成与可执行差集耗尽分开，保留隔离和缺映射成员。"
+    },
+    {
+      "batch_id": "R5-BATCH-031",
+      "parent_sha": "221eca73885361add6b03e0c7b8916c60c5ad854",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-SEM",
+          "exact_scope": {
+            "new_matched_context_witnesses": 7,
+            "existing_scoped_context_corroborated": 1,
+            "authored_practice": 8,
+            "new_canonical_records": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5-l4-lesson08-context-input.json",
+            "docs/implementation/v0.1.1/full-source/r5-b031/build-r5-l4-lesson08-context.py",
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5-l4-lesson08-context.json",
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5_l4_context_query.py",
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5-l4-context-query-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5-b031-method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b031/r5-b031-receipt.json",
+            "docs/methodology/evidence/r5-b031.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b031/r5-b031-receipt.json",
+              "sha256": "3e01bc4482120599716593006e643ef540a36c280994deef27d9cf51b2974633"
+            }
+          ],
+          "result": "PASS_NEW_TEXTBOOK_CONTEXT_PRACTICE_SLICE",
+          "remaining_scope": [
+            "正文短锚点由实施者直接目视读取，未授独立专业资格；无自动文本识别或听辨声明。",
+            "仅补充既有义项的语境与应用，不增加正式Sense或扩大已有上下文限定。",
+            "与七批历史上下文成员无重叠不表示与所有其他教材索引或早期见证无重叠。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "B030仓库固化未完成；B023隔离，历史来源及发音HOLD保持。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-SEM",
+        "R5-L4-SOURCE",
+        "R5-C5",
+        "R5-C6",
+        "R5-06",
+        "R5-08",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234"
+      ],
+      "methodology_delta": "M10/P03/P05/P07: 将教材直接语境、既有Sense和独立限定Claim分别标记；当正文只支持语境时复用Claim而非强行扩展词义，新增原创辨析练习不作为原教材证据。复用已验证页码，语境补证无需重新ASR；覆盖分母与原索引/历史候选独立。"
     }
   ],
   "next_ready_candidates": [
-    "R5-D1234",
     "R5-L4-SEM",
     "R5-L4-SOURCE",
     "R5-C5",
@@ -3105,7 +3158,8 @@
     "R5-06",
     "R5-08",
     "R5-L4-AUDIO",
-    "R5-L3-AUDIO"
+    "R5-L3-AUDIO",
+    "R5-D1234"
   ],
   "note": "仅初始化批量执行入口，未声称新增知识、执行或验收。",
   "current_research_records": 53808,
