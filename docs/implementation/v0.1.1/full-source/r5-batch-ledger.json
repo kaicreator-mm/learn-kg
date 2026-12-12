@@ -3500,15 +3500,99 @@
         "R5-D1234"
       ],
       "methodology_delta": "从原来源缺口集合反向选择目标，按完整词形、语境和历史义项三重对齐；区分课文、语言点例句和近义组合，已有练习复用而非重复生成。"
+    },
+    {
+      "batch_id": "R5-BATCH-035",
+      "parent_sha": "002cef9ac2c542257d8d73d5aeb6fb4d35422515",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-SOURCE",
+          "exact_scope": {
+            "new_direct_candidates": 2,
+            "related_only": 1,
+            "effective_direct_location_candidates": 720,
+            "remaining_missing": 280
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b035/build-r5-l4-vocab-practice.py",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5-l4-vocab-practice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5_l4_vocab_practice_query.py",
+            "docs/implementation/v0.1.1/full-source/r5-b035/query-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5-b035-receipt.json",
+            "docs/methodology/evidence/r5-b035.md"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b035/r5-b035-receipt.json",
+              "sha256": "a995ed3bb2f56e85307a93263029e78b9cab097499dbaa4e9c86497ed8f10de7"
+            }
+          ],
+          "result": "PASS_SOURCE_GAP_AND_EXISTING_PRACTICE_CONSUMER",
+          "remaining_scope": [
+            "既有原创练习的执行投影，结构与展示检查通过，未逐项独立专业复核。",
+            "回忆与辨析分开，其他合适答案人工复核，不自动判错或授予掌握资格。",
+            "教材题干证据不作为原创练习或答案；来源定位候选不改变规范映射。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-C4",
+          "exact_scope": {
+            "existing_practice_projection": 297,
+            "original_gap_members": 296,
+            "prompt_repairs": 3,
+            "new_authored_practices": 0,
+            "real_learner_attempts": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-b035/build-r5-l4-vocab-practice.py",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5-l4-vocab-practice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5_l4_vocab_practice_query.py",
+            "docs/implementation/v0.1.1/full-source/r5-b035/query-receipt.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/method-slice.json",
+            "docs/implementation/v0.1.1/full-source/r5-b035/r5-b035-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-b035/r5-b035-receipt.json",
+              "sha256": "a995ed3bb2f56e85307a93263029e78b9cab097499dbaa4e9c86497ed8f10de7"
+            }
+          ],
+          "result": "PASS_TWO_STAGE_PRACTICE_PRESENTATION",
+          "remaining_scope": [
+            "既有原创练习的执行投影，结构与展示检查通过，未逐项独立专业复核。",
+            "回忆与辨析分开，其他合适答案人工复核，不自动判错或授予掌握资格。",
+            "教材题干证据不作为原创练习或答案；来源定位候选不改变规范映射。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "四级280来源定位缺口；五级1无映射成员；专业/发音/权利及实际学习效果资格保留。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-SEM",
+        "R5-C5",
+        "R5-C6",
+        "R5-06",
+        "R5-08",
+        "R5-L4-SOURCE",
+        "R5-L4-AUDIO",
+        "R5-L3-AUDIO",
+        "R5-D1234"
+      ],
+      "methodology_delta": "已有两批附录索引与剩余282缺口交集0，先核历史阅读页再选综合练习；把题干中已给定的独立词形与待填答案、专名组成分开。边际补证收益低时并行落实既有练习消费。回忆、辨析、人工复核分阶段展示，检测目标字直接泄露，保持源身份及人工评价边界。"
     }
   ],
   "next_ready_candidates": [
-    "R5-L4-SOURCE",
     "R5-L4-SEM",
     "R5-C5",
     "R5-C6",
     "R5-06",
     "R5-08",
+    "R5-L4-SOURCE",
     "R5-L4-AUDIO",
     "R5-L3-AUDIO",
     "R5-D1234"
