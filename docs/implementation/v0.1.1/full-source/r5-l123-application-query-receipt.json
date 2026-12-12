@@ -1,0 +1,67 @@
+{
+  "status": "PASS_READ_ONLY_APPLICATION_QUERY",
+  "counts": {
+    "1": {
+      "tasks": 12,
+      "descriptors": 48,
+      "modalities": {
+        "LISTEN": 14,
+        "SPEAK": 23,
+        "READ": 11
+      }
+    },
+    "2": {
+      "tasks": 12,
+      "descriptors": 55,
+      "modalities": {
+        "LISTEN": 15,
+        "SPEAK": 21,
+        "READ": 13,
+        "WRITE": 6
+      }
+    },
+    "3": {
+      "tasks": 12,
+      "descriptors": 61,
+      "modalities": {
+        "LISTEN": 13,
+        "SPEAK": 23,
+        "READ": 12,
+        "WRITE": 12,
+        "WRITE_MESSAGE": 1
+      }
+    }
+  },
+  "tests": [
+    "all_36_task_routes",
+    "all_164_exact_identities",
+    "all_164_learner_reference_isolation",
+    "all_164_facilitator_reference",
+    "all_164_reverse_hash_lookup",
+    "all_8_mixed_listen_respond",
+    "message_dependency_and_written_mode",
+    "scope_limitations",
+    "sqlite_integrity",
+    "level_1_coverage",
+    "level_2_coverage",
+    "level_3_coverage"
+  ],
+  "source_pins": {
+    "r5-l1-01-application-candidates.json": "69d0a0106671627db96b057606470a82d02a20935766765197c55f8cdcfe77f1",
+    "r5-l2-01-application-candidates.json": "a303aa10c71850fb9bdfedd9b578d63513235b854e47b4788e2c96e64b24c6c3",
+    "r5-l3-01-application-candidates.json": "648661e347956ed130b61ef5ee5cf208cf6f5880ee8cb35c0ecf857567181369",
+    "r5-l1-02-application-candidates.json": "727b3f6e2cd33219f9944820859012981e46cbf8dc4983e92b9d853e4cc43768",
+    "r5-l2-02-application-candidates.json": "40dad95e9e6043e49c2f1e996aadf9dc76acdf58753e6b8e4d7abe1b2ed30eba",
+    "r5-l3-02-application-candidates.json": "497020b26a30b93159e07b47ad02123038a84c16734760d6498c591f1830521d"
+  },
+  "catalog_count": 164,
+  "unique_tasks": 36,
+  "actual_learner_executions": 0,
+  "new_canonical_records": 0,
+  "qualification": "NONE",
+  "methodology": "M09.5: 复用既有学习者视图合同，按级别和任务成员查询；混合听说及短信响应模式明确，材料依赖显式。",
+  "limitations": [
+    "仅展示和查询适配，不实现自动评分、实际音频或学习者记录；角色视图不是访问控制。",
+    "照片及正式图片题证据仍缺；不得据此授完整能力资格。"
+  ]
+}
