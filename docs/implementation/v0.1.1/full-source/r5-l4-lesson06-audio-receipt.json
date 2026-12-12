@@ -1,0 +1,349 @@
+{
+  "task": "R5-L4-AUDIO",
+  "status": "ACTUAL_LESSON06_CPU_ASR_BOUNDED_ALIGNMENT",
+  "source_pins": {
+    "prior_receipt_sha256": "678d9715bde474a601ef3bd224ef74110dcc3bbab2de0a86eed3f2e41eefe2b8",
+    "technical_inventory_sha256": "74a3ca8ea899a38436d491e0505d34255e764e11069d94b89bb32fdd1a969f82",
+    "textbook_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+    "temporary_raw_sha256": "2d369a96d7e66cd011ba403fe033ef3af3af37dd006307528eb60c90ce103a18",
+    "execution_script_sha256": "75690d18c874af6998d9c07a545b6aebc26f8b0eb50e9797d370875eea505cbc"
+  },
+  "model": "Systran/faster-whisper-tiny",
+  "model_files": {
+    "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+  },
+  "settings": {
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "language": "zh",
+    "beam_size": 3,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "temperature": 0.0,
+    "reference_prompt": null,
+    "decoder": "ffmpeg mono float32 16kHz",
+    "initial_failure": "PyAV 19.1.0 av.open metadata_errors unsupported; bypassed using already validated ffmpeg decode"
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.2",
+    "av": "19.1.0",
+    "tokenizers": "0.23.3"
+  },
+  "counts": {
+    "batch_asr_tracks": 8,
+    "batch_content_anchor_aligned": 4,
+    "batch_word_level_holds": 4,
+    "batch_word_list_ordered_exact_text_candidates": 0,
+    "batch_ordered_anchor_matches": 12,
+    "batch_audio_seconds": 293.672,
+    "batch_processing_seconds": 58.646,
+    "cumulative_asr_tracks": 47,
+    "cumulative_content_anchor_aligned": 23,
+    "cumulative_word_level_holds": 24,
+    "cumulative_anchor_matches": 69,
+    "remaining_available_tracks_not_asr_processed": 30,
+    "available_tracks": 77,
+    "human_listening_accepted": 0
+  },
+  "records": [
+    {
+      "lesson": 6,
+      "track": 1,
+      "filename": "6-1.mp3",
+      "audio_sha256": "564c3ff6dc6b52f0c2f16e75a814c5f153026cb0fc119ea4184fa9e5d07f33b2",
+      "drive_file_id": "1OPRc9lNYMu3xNy-wp7w44nVB7NcmGQ-s",
+      "duration_seconds": 46.506,
+      "asr_elapsed_seconds": 7.975,
+      "segment_count": 15,
+      "raw_segment_digest": "4321533fd0b16e8331c12df39f8ccf5b4a5baea99fd0eba8ab7a14dec89d47f1",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 70,
+        "printed_page": 60,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "身体不舒服",
+          "recognized_anchor": "身体不舒服",
+          "segment_start_seconds": 2.0,
+          "segment_end_seconds": 4.0
+        },
+        {
+          "textbook_anchor": "去医院检查一下",
+          "recognized_anchor": "去医院检查一下",
+          "segment_start_seconds": 19.0,
+          "segment_end_seconds": 22.0
+        },
+        {
+          "textbook_anchor": "帮你翻译",
+          "recognized_anchor": "帮你翻译",
+          "segment_start_seconds": 34.4,
+          "segment_end_seconds": 35.94
+        }
+      ],
+      "observed_asr_errors": [
+        "咳得误识可得"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 2,
+      "filename": "6-2.mp3",
+      "audio_sha256": "8dcfc07b6534a109860ed8ba2d38cd011c792dd6250bd627151b1069199e8530",
+      "drive_file_id": "1QD-EgPsS6F2DwjFm8dRzbm-g_sPPpYYr",
+      "duration_seconds": 18.947,
+      "asr_elapsed_seconds": 3.611,
+      "segment_count": 10,
+      "raw_segment_digest": "c952fcf37309b2fd4a2f2985aa8ae1d4a72b5f977de011c0659f037b48df4c61",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 70,
+        "printed_page": 60,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "咳嗽误识咳嗓",
+        "部分重复朗读合并"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 3,
+      "filename": "6-3.mp3",
+      "audio_sha256": "2658102d5ea594247804978f391be004f8552f2c73ea882482568fdcf685f4a5",
+      "drive_file_id": "1viwICVpkWTQwlurgwa7zdPpQ85FQJJNN",
+      "duration_seconds": 41.386,
+      "asr_elapsed_seconds": 11.018,
+      "segment_count": 7,
+      "raw_segment_digest": "42fb77fcd15d298c1e4537381f1b9cc99b530730f28ab6519d942615f2f68409",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 72,
+        "printed_page": 62,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "外国朋友生病了",
+          "recognized_anchor": "外國朋友生病了",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 9.0
+        },
+        {
+          "textbook_anchor": "家庭地址",
+          "recognized_anchor": "家庭地址",
+          "segment_start_seconds": 9.0,
+          "segment_end_seconds": 19.0
+        },
+        {
+          "textbook_anchor": "护照去挂号",
+          "recognized_anchor": "护照去挂号",
+          "segment_start_seconds": 24.0,
+          "segment_end_seconds": 28.34
+        }
+      ],
+      "observed_asr_errors": [
+        "姓名误识性命",
+        "大厅误识大听"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 4,
+      "filename": "6-4.mp3",
+      "audio_sha256": "a9e3e76db4f68a35754b5c2eb4317c38601690cb77d219b6bb01969fb89d2d9d",
+      "drive_file_id": "1pfy31gXOeODCmhJGL_Im6B_qyr6Hw0bX",
+      "duration_seconds": 25.869,
+      "asr_elapsed_seconds": 4.078,
+      "segment_count": 18,
+      "raw_segment_digest": "c06c1816921fd0fd52dfd738167dac06f0799e357acfc5940c03e2343c96c238",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 72,
+        "printed_page": 62,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "护士误识故事",
+        "国籍误识国际",
+        "大厅误识大庭"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 5,
+      "filename": "6-5.mp3",
+      "audio_sha256": "85d86a863a50af0de9bea86836d289b419991307ab58a54b3150931a3c37e65c",
+      "drive_file_id": "1GDTUDRE6UeGv6ka5f9BkRJ3XglmDWvh6",
+      "duration_seconds": 56.276,
+      "asr_elapsed_seconds": 12.424,
+      "segment_count": 5,
+      "raw_segment_digest": "84b36784deb3fc9d20a1c71f3ffee8f7f175435f75506e22ea6761fdb306e98a",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 74,
+        "printed_page": 64,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "检查结果出来后",
+          "recognized_anchor": "检查结果出来后",
+          "segment_start_seconds": 17.16,
+          "segment_end_seconds": 26.36
+        },
+        {
+          "textbook_anchor": "体温降下来",
+          "recognized_anchor": "体温降下来",
+          "segment_start_seconds": 26.36,
+          "segment_end_seconds": 35.36
+        },
+        {
+          "textbook_anchor": "身体不那么难受了",
+          "recognized_anchor": "身体不那么难受了",
+          "segment_start_seconds": 41.36,
+          "segment_end_seconds": 55.36
+        }
+      ],
+      "observed_asr_errors": [
+        "力气误识厉气",
+        "按时误识暗时",
+        "出了一身汗误识处理深汉"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 6,
+      "filename": "6-6.mp3",
+      "audio_sha256": "ae66db98efda1d3a7917e817ff993eab274a903ba41bc7fca78acd2ae315b3df",
+      "drive_file_id": "1vtPfxMnMx2ed5b4k60ZmH8ealrBoD3pU",
+      "duration_seconds": 35.814,
+      "asr_elapsed_seconds": 5.43,
+      "segment_count": 2,
+      "raw_segment_digest": "e4e54346f4f6d9849d3693b83018035d14d50283c7ed8991d2188ddce02383a6",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 74,
+        "printed_page": 64,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "偶尔误识歐爾",
+        "身误识深",
+        "降误识將",
+        "打针误识打真",
+        "难受误识藍獸"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 7,
+      "filename": "6-7.mp3",
+      "audio_sha256": "2b06b3eb49c7842bdc209f358a0735ea558774cbcec18249706d95df93bc63d3",
+      "drive_file_id": "1Cueh7Vlfd2aseR6oydd4hXX7ZFa2Bs-V",
+      "duration_seconds": 49.797,
+      "asr_elapsed_seconds": 10.396,
+      "segment_count": 8,
+      "raw_segment_digest": "13728601cbbcce23238bd7c5f4fc0ed5bcf849b8d5bf17c9891f8f1e91406674",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 76,
+        "printed_page": 66,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "TEXT_BODY"
+      },
+      "short_anchor_matches": [
+        {
+          "textbook_anchor": "看病的过程",
+          "recognized_anchor": "看病的過程",
+          "segment_start_seconds": 0.0,
+          "segment_end_seconds": 10.0
+        },
+        {
+          "textbook_anchor": "国际部的收费比较高",
+          "recognized_anchor": "國際部的收費比較高",
+          "segment_start_seconds": 20.0,
+          "segment_end_seconds": 23.0
+        },
+        {
+          "textbook_anchor": "合适的治疗方法",
+          "recognized_anchor": "合適的治療方法",
+          "segment_start_seconds": 37.0,
+          "segment_end_seconds": 42.0
+        }
+      ],
+      "observed_asr_errors": [
+        "语言误识與研",
+        "普通部误识普通步",
+        "一步一步误识一部一部"
+      ],
+      "disposition": "CONTENT_ANCHORS_ALIGNED_CANDIDATE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    },
+    {
+      "lesson": 6,
+      "track": 8,
+      "filename": "6-8.mp3",
+      "audio_sha256": "ed619b028c80893ffa1a2ebe0e10f22a4a957340d93bc803dfd08a890e3ba935",
+      "drive_file_id": "1bCpE4PnebUjh33GckUYwxhq9HqDutVKb",
+      "duration_seconds": 19.077,
+      "asr_elapsed_seconds": 3.714,
+      "segment_count": 15,
+      "raw_segment_digest": "3db6603e3ade224256e38d5c2cd9b7ad3705c003457740d7577c65609e52edef",
+      "textbook": {
+        "volume": "4A",
+        "pdf_page": 76,
+        "printed_page": 66,
+        "source_sha256": "5c903efa408e5378632c3fbe25b19b5d6d2768a0e1abda1a7df2f44f97781c68",
+        "source_type": "VOCABULARY_LIST"
+      },
+      "short_anchor_matches": [],
+      "observed_asr_errors": [
+        "部、步误识不",
+        "通的重复合并"
+      ],
+      "disposition": "HOLD_WORD_LEVEL_ASR_UNRELIABLE",
+      "human_listening": "NOT_PERFORMED",
+      "pronunciation_qualification": "NONE"
+    }
+  ],
+  "methodology": "M09.4/M09.5: 继续复用已验证的课文级无提示ASR；以实读教材课文和轨号定位，保留词表及课文错识，锚点匹配不等同完整语义核定。",
+  "limitations": [
+    "人工听辨和逐词发音资格均为0；24生词轨保持HOLD，未新增正式音频关系。",
+    "原音频及完整转写不上传GitHub。"
+  ]
+}

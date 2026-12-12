@@ -1800,13 +1800,116 @@
         "R5-C6"
       ],
       "methodology_delta": "M09.5: 复用统一反馈语义，跨级任务按成员身份绑定；听说混合响应独立证据、模拟隔离、分级复习和准确目录版本绑定。；四级5-4词表双次顺序精确匹配单列文本证据，不授发音资格。"
+    },
+    {
+      "batch_id": "R5-BATCH-014",
+      "parent_sha": "c7bb63254ad418c01954898756fed9fc8f4da859",
+      "head_sha_or_commit_refs": "SELF_COMMIT_BY_GIT_HISTORY",
+      "slices": [
+        {
+          "node_id": "R5-L4-AUDIO",
+          "exact_scope": {
+            "batch_asr_tracks": 8,
+            "batch_content_anchor_aligned": 4,
+            "batch_word_level_holds": 4,
+            "batch_word_list_ordered_exact_text_candidates": 0,
+            "batch_ordered_anchor_matches": 12,
+            "batch_audio_seconds": 293.672,
+            "batch_processing_seconds": 58.646,
+            "cumulative_asr_tracks": 47,
+            "cumulative_content_anchor_aligned": 23,
+            "cumulative_word_level_holds": 24,
+            "cumulative_anchor_matches": 69,
+            "remaining_available_tracks_not_asr_processed": 30,
+            "available_tracks": 77,
+            "human_listening_accepted": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-audio-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-audio-receipt.json",
+              "sha256": "bc8499e97e899ef1bfe4ce97d778254c4388fbea13a3107ee5f7a461357e1571"
+            }
+          ],
+          "result": "ACTUAL_LESSON06_CPU_ASR_BOUNDED_ALIGNMENT",
+          "remaining_scope": [
+            "人工听辨和逐词发音资格均为0；24生词轨保持HOLD，未新增正式音频关系。",
+            "原音频及完整转写不上传GitHub。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-L4-SEM",
+          "exact_scope": {
+            "existing_scoped_endpoints_corroborated": 7,
+            "distinct_members": 6,
+            "pages_read": 4,
+            "new_canonical_records": 0,
+            "formal_mapping_changes": 0
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-semantic-witness.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-l4-lesson06-semantic-witness.json",
+              "sha256": "5e92052384c6598eba71a8117dd4a7ecd0efdbd727078ee7f97ce9111bcce900"
+            }
+          ],
+          "result": "DIRECT_CONTEXT_WITNESS_RECONCILIATION",
+          "remaining_scope": [
+            "7项为既有研究端点的教材语境回读，不新增语义映射、独立验收或正式教材覆盖计数。",
+            "保留原四P1及全部HOLD。"
+          ],
+          "node_closed": false
+        },
+        {
+          "node_id": "R5-C5/C6",
+          "exact_scope": {
+            "checked_gaps": 5,
+            "matched_secondary_row_references": 7,
+            "resolved": 0,
+            "unmapped_or_hold": 5
+          },
+          "actual_deliverable_paths": [
+            "docs/implementation/v0.1.1/full-source/r5-lexical-gap-source-probe-receipt.json"
+          ],
+          "validation_receipts": [
+            {
+              "path": "docs/implementation/v0.1.1/full-source/r5-lexical-gap-source-probe-receipt.json",
+              "sha256": "fc0eee990c7f9c78a65e62086f4c6cc7ea025a90e7044243444a12a00bced349"
+            }
+          ],
+          "result": "ACTUAL_SECONDARY_SOURCE_READ_NEGATIVE_RESULT",
+          "remaining_scope": [
+            "未证实补充词表版本与当前HSK考纲一致，不能用它替换现行考纲。",
+            "缺少释义或可靠例句，5缺口均未解除。"
+          ],
+          "node_closed": false
+        }
+      ],
+      "blockers": [
+        "四级30轨未转写及24生词发音HOLD；四P1未独立裁决；三级历史工具限制；五六级教材缺失、5个语义缺口；真实学习者0。"
+      ],
+      "next_ready_nodes": [
+        "R5-L4-AUDIO",
+        "R5-D1234",
+        "R5-L3-AUDIO",
+        "R5-L4-SEM",
+        "R5-C4",
+        "R5-C5",
+        "R5-C6"
+      ],
+      "methodology_delta": "M09.5: 实际教材语境与既有增补义精确关联，不重复增加覆盖计数；词表无释义不得用作同形义项资格，保留负结果。"
     }
   ],
   "next_ready_candidates": [
     "R5-L4-AUDIO",
+    "R5-D1234",
     "R5-L3-AUDIO",
     "R5-L4-SEM",
-    "R5-D1234",
     "R5-C4",
     "R5-C5",
     "R5-C6"
