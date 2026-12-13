@@ -124,6 +124,18 @@ def main():
   gap_result=sc.lookup(g,"writing",1,ctx);assert gap_result["status"]=="NO_MATCH" and not gap_result["matches"]
   checks.append({"cell":gap,"journey":"missing_descriptor","goal":g,"context":ctx,"status":gap_result["status"],"result_sha256":tc.payload_hash(gap_result)})
   assert sum(x["status"]=="MATCHED_CANDIDATE" for x in checks)==24
+  # P1: actual target and explicit material unavailability must fail closed.
+  import copy
+  selected=next(x for x in runs if x[0]=="L3:communicative_task")
+  _,g,m,p,mode,_,_=selected
+  ctx={"goal_mode":mode,"material":"LIVE_SPEECH","support_allowed":False,"audience":"ADULT"}
+  rs=copy.deepcopy(records)
+  target=next(x for x in rs if tc.key(x)==tc.key(p))
+  target["material_availability"]="MISSING"
+  result=tc.Sidecar(rs,registry,aux).lookup(g,"communicative_task",3,ctx)
+  assert result["status"]=="HOLD" and not result["matches"]
+  p1_missing={"cell":"L3:communicative_task","goal":g,"context":ctx,"status":result["status"],"result_sha256":tc.payload_hash(result),"mutation":"test-only positive material availability MISSING"}
+
   for c in conns:assert c.execute("pragma query_only").fetchone()==(1,) and c.execute("pragma integrity_check").fetchone()==("ok",) and not c.execute("pragma foreign_key_check").fetchall()
   assert [c.total_changes for c in conns]==before
  finally:im.close()
@@ -135,7 +147,7 @@ def main():
  records.sort(key=tc.key);(out/"skills-records.jsonl").write_text("".join(json.dumps(r,ensure_ascii=False,sort_keys=True)+"\n" for r in records),encoding="utf8")
  ledger.sort(key=lambda r:(r["level"],r["category"]))
  write("coverage-input.json",{"status":"PARTIAL_CANDIDATE_NOT_DEMONSTRATED","fixed_cells":30,"cells":ledger,"general_method_rows":[{"id":"GENERAL:"+c,"category":c,"status":"PARTIAL","method_refs":[r["method"] for r in ledger if r["category"]==c and r["coverage_status"]=="PARTIAL"],"reason":"代表任务设计、独立专业及真实消费见证待定；不推断跨级学习效果。"} for c in CATS],"actual_demonstrated":0})
- receipt={"status":"PASS_TK04_ACTUAL_REGISTRY_AND_QUERY","records":len(records),"kinds":dict(collections.Counter(r["kind"] for r in records)),"fixed_cells":30,"cell_dispositions":dict(collections.Counter(x["coverage_status"] for x in ledger)),"actual_demonstrated":0,"checks":checks,"actual_registry_connections":19,"connections_closed":19,"canonical_mutations":0,"canonical_catalog_sha256":registry.input_pin_sha256,"design_commit":DESIGN,"media_commit":MEDIA,"accepted_contract_base":BASE,"rights":"HOLD","learner_effect":"NOT_TESTED","independent_semantic_judgment":"NOT_RUN","limits":["L3 actual audio decoded in separately pinned media receipt; 5 audio cells HOLD, L1 writing SOURCE_GAP.","Speech and interaction role cards require real live partner/channel; no actual human speech session occurred.","Actual program query, not professional or real learner qualification. TK06 owns actual demonstration receipts."]}
+ receipt={"status":"PASS_TK04_ACTUAL_REGISTRY_AND_QUERY","records":len(records),"kinds":dict(collections.Counter(r["kind"] for r in records)),"fixed_cells":30,"cell_dispositions":dict(collections.Counter(x["coverage_status"] for x in ledger)),"actual_demonstrated":0,"checks":checks,"p1_missing_material_check":p1_missing,"actual_registry_connections":19,"connections_closed":19,"canonical_mutations":0,"canonical_catalog_sha256":registry.input_pin_sha256,"design_commit":DESIGN,"media_commit":MEDIA,"accepted_contract_base":BASE,"rights":"HOLD","learner_effect":"NOT_TESTED","independent_semantic_judgment":"NOT_RUN","limits":["L3 actual audio decoded in separately pinned media receipt; 5 audio cells HOLD, L1 writing SOURCE_GAP.","Speech and interaction role cards require real live partner/channel; no actual human speech session occurred.","Actual program query, not professional or real learner qualification. TK06 owns actual demonstration receipts."]}
  write("validation-receipt.json",receipt)
  print(json.dumps({k:receipt[k] for k in ("status","records","kinds","fixed_cells","cell_dispositions","actual_demonstrated","connections_closed","canonical_mutations")}|{"query_checks":len(checks)},ensure_ascii=False))
 if __name__=="__main__":main()
