@@ -1,0 +1,448 @@
+{
+  "context": {
+    "audience": "ADULT",
+    "goal_mode": "UNDERSTAND",
+    "material": "TEXT",
+    "support_allowed": false
+  },
+  "dependency": {
+    "kind": "Source",
+    "owner": "EVIDENCE",
+    "package_id": "evidence",
+    "stable_id": "H04.B13.SOURCE.ABILITY",
+    "version": "0.1.1-hsk-task-topic-b13"
+  },
+  "records": [
+    {
+      "applicability": "Context comparison candidate only",
+      "claim_summary": "Bounded vocabulary study; this is an interface fixture.",
+      "conflicting_evidence_refs": [],
+      "evidence_kind": "STUDY_REPORT",
+      "kind": "Evidence",
+      "layer": "HSK_PEDAGOGY",
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "method": "Historical selected study report",
+      "outcome_limit": "No project effect test",
+      "owner": "TEST",
+      "package_id": "teaching",
+      "population": "Historical middle level study participants",
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "NONE",
+      "reading_scope": "Historical B045 selected sections",
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "source_id": "B045.VOCAB",
+      "source_ref": {
+        "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+        "expected_id": "R5.045.VOCAB.01",
+        "json_pointer": "/claims/7",
+        "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+        "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+      },
+      "stable_id": "TK.TEST.E",
+      "status": "CANDIDATE",
+      "version": "0.1.2-teaching-r1"
+    },
+    {
+      "audience": [
+        "ADULT"
+      ],
+      "category": "vocabulary",
+      "conditions": [
+        {
+          "field": "goal_mode",
+          "op": "EQ",
+          "value": "UNDERSTAND"
+        }
+      ],
+      "contraindications": [
+        {
+          "field": "support_allowed",
+          "op": "EQ",
+          "value": true
+        }
+      ],
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.E",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "general_goal_id": "GENERAL:vocabulary",
+      "goal_refs": [
+        {
+          "kind": "Sense",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.B01.L1f0e9472f3a1bbf1.SENSE",
+          "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+        }
+      ],
+      "independent_transfer": "New context without clues",
+      "kind": "Method",
+      "layer": "HSK_PEDAGOGY",
+      "levels": [
+        1
+      ],
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "negative_case_refs": [
+        {
+          "kind": "ApplicationCase",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.N",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "observation_criteria": [
+        "Explain the contrast"
+      ],
+      "owner": "TEST",
+      "package_id": "teaching",
+      "positive_case_refs": [
+        {
+          "kind": "ApplicationCase",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "prerequisites": [],
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "SCOPED_RESEARCH_CANDIDATE",
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "stable_id": "TK.TEST.M",
+      "status": "CANDIDATE",
+      "steps": [
+        {
+          "action": "Compare meanings",
+          "material": "Original exercise"
+        }
+      ],
+      "stop_criteria": [
+        "Missing source or mismatch"
+      ],
+      "support_steps": [
+        {
+          "action": "Review prior clue",
+          "material": "Practice"
+        }
+      ],
+      "version": "0.1.2-teaching-r1"
+    },
+    {
+      "case_type": "POSITIVE",
+      "category": "vocabulary",
+      "conditions": [],
+      "contraindication": "Not for missing source",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.E",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "expected_observation": [
+        "Explain independently"
+      ],
+      "goal_refs": [
+        {
+          "kind": "Sense",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.B01.L1f0e9472f3a1bbf1.SENSE",
+          "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+        }
+      ],
+      "independent_task": "Explain new situation",
+      "kind": "ApplicationCase",
+      "layer": "HSK_PEDAGOGY",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "material_availability": "AVAILABLE",
+      "material_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TEST",
+        "package_id": "teaching",
+        "stable_id": "TK.TEST.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "modality": "TEXT",
+      "observation_rubric": [
+        "Compare meaning without hint"
+      ],
+      "origin": "DESIGN_NOT_EFFECT",
+      "owner": "TEST",
+      "package_id": "teaching",
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "SCOPED_RESEARCH_CANDIDATE",
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "stable_id": "TK.TEST.P",
+      "status": "CANDIDATE",
+      "support_task": "Review clue",
+      "version": "0.1.2-teaching-r1"
+    },
+    {
+      "case_type": "NEGATIVE",
+      "category": "vocabulary",
+      "conditions": [],
+      "contraindication": "Hint remains visible",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.E",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "expected_observation": [
+        "Explain independently"
+      ],
+      "goal_refs": [
+        {
+          "kind": "Sense",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.B01.L1f0e9472f3a1bbf1.SENSE",
+          "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+        }
+      ],
+      "independent_task": "Do not use cue to judge transfer",
+      "kind": "ApplicationCase",
+      "layer": "HSK_PEDAGOGY",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "material_availability": "AVAILABLE",
+      "material_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TEST",
+        "package_id": "teaching",
+        "stable_id": "TK.TEST.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "modality": "TEXT",
+      "observation_rubric": [
+        "Compare meaning without hint"
+      ],
+      "origin": "DESIGN_NOT_EFFECT",
+      "owner": "TEST",
+      "package_id": "teaching",
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "SCOPED_RESEARCH_CANDIDATE",
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "stable_id": "TK.TEST.N",
+      "status": "CANDIDATE",
+      "support_task": "Check cue",
+      "version": "0.1.2-teaching-r1"
+    },
+    {
+      "disposition": "HOLD",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.E",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "kind": "RelationDisposition",
+      "layer": "HSK_PEDAGOGY",
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "new_refs": [],
+      "old_payload_sha256": "a50e7b974c485c6364b89674f917d4c942d514da5382718234cd89d7579bbef7",
+      "old_ref": {
+        "kind": "Relation",
+        "owner": "H03",
+        "package_id": "chinese",
+        "stable_id": "H03.V012.REL.B09.ANT.001",
+        "version": "0.1.2-hsk-integrated-b16"
+      },
+      "owner": "TEST",
+      "package_id": "teaching",
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "NONE",
+      "reason": "TK05 semantic disposition not performed",
+      "related_old_refs": [
+        {
+          "kind": "Claim",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.V012.CLAIM.B09.ANT.001",
+          "version": "0.1.2-hsk-integrated-b16"
+        },
+        {
+          "kind": "ConditionSpec",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.V012.COND.ANTONYM_IN_DIMENSION.SIZE",
+          "version": "0.1.2-hsk-integrated-b16"
+        }
+      ],
+      "reviewer_subject": "NOT_RUN",
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "semantic_diff": "Pending semantic review",
+      "stable_id": "TK.TEST.D",
+      "status": "HOLD",
+      "version": "0.1.2-teaching-r1"
+    },
+    {
+      "case_refs": [
+        {
+          "kind": "ApplicationCase",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.P",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "ApplicationCase",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.N",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "category": "vocabulary",
+      "consumer_receipt": null,
+      "coverage_status": "PARTIAL",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TEST",
+          "package_id": "teaching",
+          "stable_id": "TK.TEST.E",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "goal_refs": [
+        {
+          "kind": "Sense",
+          "owner": "H03",
+          "package_id": "chinese",
+          "stable_id": "H03.B01.L1f0e9472f3a1bbf1.SENSE",
+          "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+        }
+      ],
+      "independent_semantic_judgment": "NOT_RUN",
+      "input_status": "SOURCE_IDENTIFIED_LIMITED",
+      "kind": "CoverRow",
+      "layer": "HSK_PEDAGOGY",
+      "level": 1,
+      "limitations": [
+        "Representative contract fixture; not professional or learner qualification."
+      ],
+      "owner": "TEST",
+      "package_id": "teaching",
+      "provenance_refs": [
+        {
+          "commit": "a1a3f3f682400dd513b035ef7eddc98ec0f705cd",
+          "expected_id": "R5.045.VOCAB.01",
+          "json_pointer": "/claims/7",
+          "path": "docs/implementation/v0.1.1/full-source/r5-b045/research-evidence.json",
+          "sha256": "68346e43e7516e66c3286cdd590d0c921765057abee52a5f92abcaeee3306fe2"
+        }
+      ],
+      "qualification": "NONE",
+      "reason": "Contract fixture only",
+      "release_authority": "NONE",
+      "required_journeys": [
+        "Positive and negative"
+      ],
+      "rights": "HOLD",
+      "schema_version": "learn-kg-teaching-1",
+      "stable_id": "TK.TEST.C",
+      "status": "CANDIDATE",
+      "version": "0.1.2-teaching-r1"
+    }
+  ],
+  "status": "CONTRACT_FIXTURE_NOT_LEARNER_OR_COVERAGE",
+  "target": {
+    "kind": "Sense",
+    "owner": "H03",
+    "package_id": "chinese",
+    "stable_id": "H03.B01.L1f0e9472f3a1bbf1.SENSE",
+    "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+  }
+}
