@@ -1,0 +1,2 @@
+# LM04 exact-base execution
+Actual frozen prior consumer evaluate/explain, exact accepted 85 records and 49+10 prior pins, source resolution, deterministic evidence projection and typed replay. Seven families/4 core, support, exposure/ties, as-of, delay, error and measurement; whole-subject collision before as-of; no persistent state, oracle access or empirical qualification. consumer/ tests/ and this audit pack only. All substantive attempts recorded; original NOT_RUN #179/7680268061 preserved.
