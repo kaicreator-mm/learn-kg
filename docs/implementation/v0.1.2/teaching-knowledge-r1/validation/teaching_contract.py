@@ -222,8 +222,9 @@ class Sidecar:
     x=check(c["conditions"])
     if x!="MATCHED_CANDIDATE":failures.append(x);continue
     negative=[self.local(n,"ApplicationCase") for n in m["negative_case_refs"]]
-    if not any(self.eligible(n) and n["level"]==level and key(goal) in {key(g) for g in n["goal_refs"]} and all(self.resolve(g)!="HOLD" for g in n["goal_refs"]) and all(self.local(e,"Evidence")["status"]!="HOLD" and not self.local(e,"Evidence")["conflicting_evidence_refs"] for e in n["evidence_refs"]) for n in negative):failures.append("HOLD");continue
-    evidence=[self.local(e,"Evidence") for e in m["evidence_refs"]+c["evidence_refs"]]
+    negative=[n for n in negative if self.eligible(n) and n["level"]==level and key(goal) in {key(g) for g in n["goal_refs"]} and all(self.resolve(g)!="HOLD" for g in n["goal_refs"])]
+    if not negative:failures.append("HOLD");continue
+    evidence=[self.local(e,"Evidence") for e in m["evidence_refs"]+c["evidence_refs"]+[e for n in negative for e in n["evidence_refs"]]]
     for e in evidence:evid[key(e)]=own(e)
     if any(e["status"]=="HOLD" for e in evidence):failures.append("HOLD");continue
     if any(e["conflicting_evidence_refs"] for e in evidence):failures.append("HOLD_CONFLICT");continue
