@@ -1,0 +1,672 @@
+{
+  "actual_human_sessions": 0,
+  "actual_query_replays": [
+    {
+      "cell": "L1:speaking",
+      "journey": "positive",
+      "result_sha256": "8985230fa15bdfbe0fdf1e0936565514832e3b6c0a5901d360d2eaf2cb8ae7ed",
+      "status": "MATCHED_CANDIDATE"
+    },
+    {
+      "cell": "L1:speaking",
+      "journey": "negative",
+      "result_sha256": "ca39bbca836e7ed41d5b3830b770555e74e58ce4633977eae5c87453cd2875af",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "cell": "L1:speaking",
+      "journey": "missing_context",
+      "result_sha256": "9af648e9f99bf59270fdb40a2618e4f49594548b8d3253174a19c29045cd41b1",
+      "status": "HOLD_MISSING_CONTEXT"
+    },
+    {
+      "cell": "L1:speaking",
+      "journey": "wrong_modality",
+      "result_sha256": "ca39bbca836e7ed41d5b3830b770555e74e58ce4633977eae5c87453cd2875af",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "cell": "L3:communicative_task",
+      "journey": "positive",
+      "result_sha256": "74750af30b066bd490ef4ef40c2f0f79490b49b4faca6466933cb169076f8b73",
+      "status": "MATCHED_CANDIDATE"
+    },
+    {
+      "cell": "L3:communicative_task",
+      "journey": "negative",
+      "result_sha256": "3e162cd528136b589b9ed4968411def31fd64bea73ab58c1bf599bfd95906db2",
+      "status": "NOT_APPLICABLE"
+    },
+    {
+      "cell": "L3:communicative_task",
+      "journey": "missing_context",
+      "result_sha256": "9e2dde502b2237b181079c7542ed6b353151d2992a851ed02bc1db3db724930e",
+      "status": "HOLD_MISSING_CONTEXT"
+    },
+    {
+      "cell": "L3:communicative_task",
+      "journey": "wrong_modality",
+      "result_sha256": "3e162cd528136b589b9ed4968411def31fd64bea73ab58c1bf599bfd95906db2",
+      "status": "NOT_APPLICABLE"
+    }
+  ],
+  "actual_spoken_skill": "NOT_TESTED",
+  "bindings": [
+    {
+      "actual_live_preflight": "HOLD",
+      "cell": "L1:speaking",
+      "goal_ref": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_refs": [
+        {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.speaking.N",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "synthetic_workflow_scope": "DESIGN_ONLY"
+    },
+    {
+      "actual_live_preflight": "HOLD",
+      "cell": "L3:communicative_task",
+      "goal_ref": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.communicative_task.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_refs": [
+        {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L3.communicative_task.N",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.communicative_task.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "synthetic_workflow_scope": "DESIGN_ONLY"
+    }
+  ],
+  "candidate_head": "f16fc98718e60b3160b14c1bf42545ecde2a44a9",
+  "canonical_mutations": 0,
+  "connections_closed": 19,
+  "independent_review": "NOT_RUN",
+  "learner_effect": "NOT_TESTED",
+  "limitations": [
+    "Deterministic role handlers and test cases are authored synthetic workflows, not AI or human proficiency evaluations.",
+    "Logical role projections not security isolation; no human speech or physical distribution was observed.",
+    "No modification to original records, coverage, or actual live preflight."
+  ],
+  "persistent_sqlite": false,
+  "release_authority": "NONE",
+  "simulation_case_count": 16,
+  "simulation_cases": [
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "support",
+          "views": {
+            "A": [
+              "name"
+            ],
+            "B": [
+              "name"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "name": "周乐"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "name": "林安"
+          },
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_confirmation",
+          "result": {
+            "A_confirms_B": "周乐",
+            "B_confirms_A": "林安"
+          }
+        }
+      ],
+      "kind": "speaking",
+      "result": {
+        "A_confirms_B": "周乐",
+        "B_confirms_A": "林安"
+      },
+      "stage": "support",
+      "status": "PASS_SYNTHETIC_WORKFLOW",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "name"
+            ],
+            "B": [
+              "name"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "name": "陈雪"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "name": "李文"
+          },
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_confirmation",
+          "result": {
+            "A_confirms_B": "陈雪",
+            "B_confirms_A": "李文"
+          }
+        }
+      ],
+      "kind": "speaking",
+      "result": {
+        "A_confirms_B": "陈雪",
+        "B_confirms_A": "李文"
+      },
+      "stage": "independent",
+      "status": "PASS_SYNTHETIC_WORKFLOW",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "speaking",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_SCAFFOLD_RETAINED",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "speaking",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_PRIVATE_CARD_LEAK",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "name"
+            ],
+            "B": [
+              "name"
+            ]
+          }
+        }
+      ],
+      "kind": "speaking",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_NO_SIMULATED_EXCHANGE",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "speaking",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_MISSING_PRIVATE_CARD",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "support",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "clothes": "灰上衣",
+            "hair": "戴眼镜"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "class": "一班"
+          },
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "count": 2,
+          "event": "simulated_candidate_release"
+        },
+        {
+          "event": "simulated_confirmation",
+          "result": {
+            "criteria": {
+              "class": "一班",
+              "clothes": "灰上衣",
+              "hair": "戴眼镜"
+            },
+            "excluded": [
+              {
+                "mismatched_fields": [
+                  "hair",
+                  "clothes"
+                ],
+                "name": "周同学"
+              }
+            ],
+            "selected": "林同学"
+          }
+        }
+      ],
+      "kind": "communication",
+      "result": {
+        "criteria": {
+          "class": "一班",
+          "clothes": "灰上衣",
+          "hair": "戴眼镜"
+        },
+        "excluded": [
+          {
+            "mismatched_fields": [
+              "hair",
+              "clothes"
+            ],
+            "name": "周同学"
+          }
+        ],
+        "selected": "林同学"
+      },
+      "stage": "support",
+      "status": "PASS_SYNTHETIC_WORKFLOW",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "clothes": "蓝外套",
+            "hair": "短发"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "class": "二班"
+          },
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "count": 2,
+          "event": "simulated_candidate_release"
+        },
+        {
+          "event": "simulated_confirmation",
+          "result": {
+            "criteria": {
+              "class": "二班",
+              "clothes": "蓝外套",
+              "hair": "短发"
+            },
+            "excluded": [
+              {
+                "mismatched_fields": [
+                  "hair",
+                  "clothes"
+                ],
+                "name": "方同学"
+              }
+            ],
+            "selected": "陈同学"
+          }
+        }
+      ],
+      "kind": "communication",
+      "result": {
+        "criteria": {
+          "class": "二班",
+          "clothes": "蓝外套",
+          "hair": "短发"
+        },
+        "excluded": [
+          {
+            "mismatched_fields": [
+              "hair",
+              "clothes"
+            ],
+            "name": "方同学"
+          }
+        ],
+        "selected": "陈同学"
+      },
+      "stage": "independent",
+      "status": "PASS_SYNTHETIC_WORKFLOW",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_SCAFFOLD_RETAINED",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_PRIVATE_CARD_LEAK",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        }
+      ],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_NO_SIMULATED_EXCHANGE",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        }
+      ],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_EARLY_CANDIDATES",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        }
+      ],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_ANSWER_LEAK",
+      "synthetic": true
+    },
+    {
+      "events": [],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_MISSING_PRIVATE_CARD",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "clothes": "蓝外套",
+            "hair": "短发"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "class": "二班"
+          },
+          "from": "A",
+          "to": "B"
+        }
+      ],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_MISSING_CANDIDATES",
+      "synthetic": true
+    },
+    {
+      "events": [
+        {
+          "event": "simulated_private_distribution",
+          "stage": "independent",
+          "views": {
+            "A": [
+              "class"
+            ],
+            "B": [
+              "clothes",
+              "hair"
+            ]
+          }
+        },
+        {
+          "event": "simulated_request",
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "clothes": "蓝外套",
+            "hair": "短发"
+          },
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_request",
+          "from": "B",
+          "to": "A"
+        },
+        {
+          "event": "simulated_response",
+          "fields": {
+            "class": "二班"
+          },
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "count": 2,
+          "event": "simulated_candidate_release"
+        }
+      ],
+      "kind": "communication",
+      "result": null,
+      "stage": "independent",
+      "status": "HOLD_AMBIGUOUS_OR_NO_RESULT",
+      "synthetic": true
+    }
+  ],
+  "source_design_sha256": "94bde01dea3f72d8f4c0e7851b6eb6beb66cfdadb13214f23cb5bc21f6ee0ba2",
+  "status": "PASS_SYNTHETIC_PRODUCT_EXPERIMENT_NOT_ACTUAL_SPEECH"
+}
