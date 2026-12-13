@@ -134,6 +134,38 @@ class RealConsumerTests(unittest.TestCase):
             self.assertEqual(self.x.explain(req,tamper)["evaluation_state"],"REJECT_INVALID_INPUT")
         req["response"]["extra"]="unbound"
         self.check_ob(req,"REJECT_INVALID_INPUT","UNKNOWN",False)
+    def test_explain_strict_types_and_refusal(self):
+        t=next(t for t in self.tasks if t["role"]=="INDEPENDENT")
+        for support,number in (("INDEPENDENT",1),("ASSISTED",0)):
+            req=self.req(t,support=support)
+            valid=self.x.evaluate(req)
+            self.assertEqual(self.x.explain(req,valid)["status"],"EVALUATED")
+            forged=copy.deepcopy(valid);forged["independent_credit"]=number
+            self.assertEqual(self.x.explain(req,forged)["evaluation_state"],"REJECT_INVALID_INPUT")
+            self.assertEqual(self.x.explain(req,forged)["reason"],"invalid observation shape or encoding")
+        req=self.req(t);req["task_ref"]["owner"]="wrong"
+        refused=self.x.evaluate(req)
+        self.assertEqual(self.x.explain(req,refused),refused)
+        for k,v in (("independent_credit",0),("reason",None),("learner_effect",False),("response_outcome",1)):
+            forged=copy.deepcopy(refused);forged[k]=v
+            self.assertEqual(self.x.explain(req,forged)["reason"],"invalid observation shape or encoding")
+        self.assertEqual(self.x.explain(req,None)["reason"],"invalid observation shape or encoding")
+    def test_unicode_response_refusal(self):
+        t=next(t for t in self.tasks if t["role"]=="INDEPENDENT")
+        req=self.req(t);slot=t["response_slots"][0]
+        for text in (chr(0xd800),chr(0xdfff),"中文"+chr(0xd800)):
+            q=copy.deepcopy(req);q["response"][slot]=text
+            ob=self.x.evaluate(q)
+            self.assertEqual(ob["evaluation_state"],"REJECT_INVALID_INPUT")
+            self.assertNotIn("response_sha256",ob)
+            self.assertEqual(self.x.explain(q,ob),ob)
+        q=copy.deepcopy(req);q["response"][slot]="中文"+chr(0x20000)
+        self.check_ob(q,"HOLD","UNKNOWN",False)
+        q=copy.deepcopy(req);q["response"][slot]=[1]
+        self.check_ob(q,"REJECT_INVALID_INPUT","UNKNOWN",False)
+        q=copy.deepcopy(req);q["context"]["audience"]=chr(0xd800)
+        self.check_ob(q,"REJECT_INVALID_INPUT","UNKNOWN",False)
+        self.check_ob(req,"EVALUATED","CORRECT",True)
     def test_coverage_no_unearned_promotion(self):
         got=self.x.coverage()
         self.assertEqual(got["fixed_denominator"],24)

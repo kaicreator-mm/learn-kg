@@ -140,14 +140,19 @@ class CurriculumConsumer:
         # values, independent fixtures, or any scoring rule.
         return copy.deepcopy({"status":"READY","task_ref":c.own(t),"role":t["role"],"stimulus":t["stimulus"],"prompt":t["prompt"],"response_slots":t["response_slots"],"support_allowed":t["support_allowed"],"modality":t["modality"],"learner_effect":"NOT_TESTED"})
     def evaluate(self,request):
-        try:c.validate_response(request);t=self._task(request["task_ref"])
-        except (ValueError,KeyError,TypeError,ValidationError):return refusal("invalid response or task identity")
+        try:
+            c.validate_response(request)
+            # Strict UTF-8 serialization before producing a hash or observation.
+            canonical(request)
+            response_hash=c.digest(canonical(request["response"]))
+            t=self._task(request["task_ref"])
+        except (ValueError,KeyError,TypeError,ValidationError,RecursionError):return refusal("invalid response or task identity")
         r=self._require().local(t["rubric_ref"],"Rubric")
         rule=self._require().rule_for(c.own(t),c.own(r),t["role"])
         support=request["support_state"]
         def result(state,reason,outcome="UNKNOWN",slots=None):
             ob=dict(task_ref=c.own(t),rubric_ref=c.own(r),role=t["role"],
-                response_sha256=c.digest(canonical(request["response"])),
+                response_sha256=response_hash,
                 response_outcome=outcome,support_state=support,evaluation_state=state,
                 independent_credit=state=="EVALUATED" and outcome=="CORRECT" and support=="INDEPENDENT" and t["role"]!="SUPPORT",
                 slots=slots or [],reason=reason,source_refs=copy.deepcopy(t["provenance"]),learner_effect="NOT_TESTED")
@@ -171,9 +176,20 @@ class CurriculumConsumer:
         if outcome=="PARTIAL" and not rule["partial_allowed"]:return result("HOLD","partial not permitted by task rubric")
         return result("EVALUATED","bounded task and role observation",outcome,outcomes)
     def explain(self,request,observation):
-        # Re-evaluate exact request, not arbitrary caller-supplied observation.
+        # Validate before exact typed comparison: Python bool == int is not
+        # JSON identity. A refusal has no fabricated task or hash.
+        try:
+            if not isinstance(observation,dict):raise ValueError("observation object required")
+            if "task_ref" in observation:
+                c.validate_observation(observation)
+            else:
+                if set(observation)!={"evaluation_state","response_outcome","independent_credit","reason","learner_effect"}:raise ValueError("invalid refusal shape")
+                if observation["evaluation_state"] not in ("HOLD","REJECT_INVALID_INPUT") or observation["response_outcome"]!="UNKNOWN" or observation["independent_credit"] is not False or type(observation["reason"]) is not str or not observation["reason"] or observation["learner_effect"]!="NOT_TESTED":raise ValueError("invalid refusal fields")
+            supplied=canonical(observation)
+        except (ValueError,KeyError,TypeError,ValidationError,RecursionError):
+            return refusal("invalid observation shape or encoding")
         actual=self.evaluate(request)
-        if actual!=observation:return refusal("observation differs from exact request")
+        if canonical(actual)!=supplied:return refusal("observation differs from exact request")
         if "task_ref" not in actual:return copy.deepcopy(actual)
         return copy.deepcopy({"status":actual["evaluation_state"],"task_ref":actual["task_ref"],"rubric_ref":actual["rubric_ref"],"role":actual["role"],"response_sha256":actual["response_sha256"],"response_outcome":actual["response_outcome"],"support_state":actual["support_state"],"independent_credit":actual["independent_credit"],"slots":actual["slots"],"reason":actual["reason"],"source_refs":actual["source_refs"],"learner_effect":"NOT_TESTED"})
     def coverage(self):
