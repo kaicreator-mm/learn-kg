@@ -1,0 +1,301 @@
+{
+  "version": "0.1.3",
+  "revision": "R1",
+  "status": "FROZEN_PLANNING_CHECKPOINT_NOT_LIVE_ADMISSION",
+  "parent_issue": 133,
+  "pinned_standard": "933c4fd3e0e1b9f1a73ed6a9b552077baaf5376c",
+  "integration": "version/v0.1.3-curriculum-r1",
+  "baseline": "dd060678ef74ee190cec90d981b14c672a62b142",
+  "predecessor": "09a425973996d3a42a4e63f45177b533b5d602c2",
+  "product": {
+    "freeze": "#133/7670953562",
+    "head": "ee67b3639cd9a26c28cfeaa6e650aafd54369e1d"
+  },
+  "architecture": {
+    "freeze": "#133/7671211431",
+    "head": "dd060678ef74ee190cec90d981b14c672a62b142",
+    "review": "#133/7671169671",
+    "P2_01_owner": "CT02"
+  },
+  "fixed": {
+    "coverage_rows": 24,
+    "core_cells": [
+      "L1:FORM",
+      "L1:GRAMMAR",
+      "L2:CONTROLLED_TEXT_PRODUCTION",
+      "L3:READING"
+    ],
+    "min_core_units": 3,
+    "min_core_families": 4,
+    "min_core_task_identities": 12,
+    "roles": [
+      "SUPPORT",
+      "INDEPENDENT",
+      "TRANSFER"
+    ],
+    "extensions": "L4–6 each at least one eligible family when source available, CT01 exact eligibility/selection before authoring",
+    "prior_coverage": "48+8 unchanged",
+    "legacy": "H01–H05 OPEN"
+  },
+  "topology": {
+    "nodes": 7,
+    "edges": 8,
+    "roots": [
+      "CT00",
+      "CT02"
+    ],
+    "parallel_lanes": "CT00/CT02 separate; CT04/CT05 separate author/implementation contexts; CT06 converges",
+    "sf_planning_feedback": "NOT_APPLICABLE"
+  },
+  "tasks": [
+    {
+      "id": "CT00",
+      "title": "冻结资产恢复与历史任务适用性对账",
+      "lane": "intake",
+      "depends_on": [],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/intake/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "实际恢复 B049 canonical 与冻结 teaching Consumer，建立历史 73/54/189/3/589/410/615/206 家族和当前 136 任务、5 上级排除的输入账本；每项可追溯原身份、分母、重叠、REUSE/ADAPT/HOLD/NOT_APPLICABLE及理由。缺失实际来源保留明确未核分母及查找证据，不能虚构单项 ID。只准源资格与候选映射，不代替 CT01 选题。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "真实固定归档/27 pins、19 包/53808 canonical、476 teaching、实际身份查询，关闭19连接、零变更、无持久SQLite；核对实际来源与原分母、错误身份拒绝。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER + CPU validation",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT01",
+      "title": "课程目标与24格覆盖范围核定",
+      "lane": "scope",
+      "depends_on": [
+        "CT00"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/scope/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "冻结24格（6级×FORM/GRAMMAR/READING/CONTROLLED_TEXT_PRODUCTION）的逐格目标、来源、适用/缺失/不适用及选择理由；四核心格 L1 FORM/L1 GRAMMAR/L2 CONTROLLED_TEXT_PRODUCTION/L3 READING 不变；L4–6 各级至少一可用高价值 family 若有合格来源，逐级记录实际证据及未达原因；精确目标、方法/案例和扩展family ID在内容生成前锁定；H01/H05相关实际材料，继承其他遗留。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "24唯一行、来源定位/完整五元ref/条件/状态、与CT00输入回连，四核心未可用则HOLD而不是缩减；独立核定目标选择及新读研究内容，非目录代证据。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT02",
+      "title": "课程数据合同、通用教学流程及验证器",
+      "lane": "contract",
+      "depends_on": [],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/contract/",
+        "docs/implementation/v0.1.3/curriculum-r1/common/",
+        "docs/implementation/v0.1.3/curriculum-r1/validation/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "定义 Unit/Task/Rubric/Flow 四类，严格 manifest、版本、五元引用、来源锁及跨包解析；P2-01：family key=(curriculum package/version, owner, family_id)，Unit显式拥有family定义且唯一、闭合、Task必须属于唯一对应Unit/family，SUPPORT/INDEPENDENT/TRANSFER各自精确Task；Rubric实际定义有唯一owner作用域construct key、goal绑定，不伪装typed ref；每task精确ref+role对应独立rubric规则条目/可接受值，禁止跨role刺激/答案复用。定义通用流程、support provenance/outcome/refusal、呈现与评分隔离。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "实际 schema/validator 和 representative valid/invalid tests；wrong family owner/version, duplicate/phantom construct, wrong role, missing rule, task/rubric mismatch, cross-use refusal；独立核定 P2关闭资格，冻结合同后才准 CT03。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER + CPU validation",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT03",
+      "title": "HSK 教学单元、原创任务与量规",
+      "lane": "content",
+      "depends_on": [
+        "CT01",
+        "CT02"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/content/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "3个连贯核心单元/4个不同family/至少12个不同SUPPORT/INDEPENDENT/TRANSFER task；遵守CT01扩展选择。每个目标/知识/方法/来源/条件精确绑定；L1双目标主题诚实，不造先修或同课；任务刺激实质不同，支持与独立区分，rubric按具体task角色绑定；原创内容不复制受限原题/答案。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "实际合同验证、全新增ref闭合、独立语义核定、任务与量规映射及迁移差异，缺源/核心不足如实HOLD；不以自编预测当oracle。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT04",
+      "title": "独立评价与迁移参考预期",
+      "lane": "reference",
+      "depends_on": [
+        "CT03"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/reference/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "非CT03内容作者及CT05 evaluator作者独立编制输入与预期，先封存精确 task/rubric 定义和参考数据哈希，不读取候选 evaluator 输出；每核心及可用扩展family的正确/错误/部分(适用时)/未知/辅助正确/可接受变体(适用时)/独立迁移正反，非适用理由独立裁决。参考资产仅测试用，不进入评分数据。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "独立参考语义/绑定/分母/来源/role provenance；封存哈希、可复现；独立非作者核定适用性与预期，不能自证评测。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER independent non-implementer of CT03/CT05",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT05",
+      "title": "联合消费者、任务呈现与确定性评价",
+      "lane": "consumer",
+      "depends_on": [
+        "CT02",
+        "CT03"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/consumer/",
+        "docs/implementation/v0.1.3/curriculum-r1/tests/"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "复用真实冻结Consumer（不改旧schema/importer），新包unit/present/evaluate/explain/coverage；整批一次open，严格identity、材料/条件/状态、按task+role规则评估、辅助和正确分离，未知/open/HOLD不造评分；prompt不泄露答案；不读取CT04预期作为实现或运行时评分输入；自有开发fixture与独立oracle分开。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "实际CPU真实输入联合消费、受影响测试和pre-PR解析；错误版本/owner/kind、family/rubric/role、未知支持、缺材料、拒绝、prompt泄漏、关闭/只读。CT04独立oracle对照归CT06汇合。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER + CPU validation",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    },
+    {
+      "id": "CT06",
+      "title": "累计联合验证、交付与经验",
+      "lane": "release",
+      "depends_on": [
+        "CT04",
+        "CT05"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.3/curriculum-r1/release/",
+        "docs/implementation/v0.1.3/curriculum-r1/experience/",
+        "docs/implementation/v0.1.3/curriculum-r1/manifest.json"
+      ],
+      "forbidden_scope": [
+        "all paths outside owned write set",
+        "frozen 0.1.2 and earlier branches/tags/assets, L1/L2/planning artifacts, old canonical/importer/DB01/IF01/teaching schema",
+        "unauthorized source text/audio, persistent SQLite, app or learner state, official scoring, model training",
+        "other task write sets; independent expected answers not consumed by evaluator"
+      ],
+      "acceptance": "统一新包manifest及固定pin、24格实际投影、独立预期对照、真实恢复收据、课程覆盖与遗留义务、版本交接及实际经验；核心不足HOLD，扩展缺源独立记录。原48+8及42未达、H01–H05和rights/learner/official边界保留。",
+      "required_gates": [
+        "applicable exact-SHA pre-PR fast checks",
+        "task-owned validation",
+        "independent review PASS on current candidate",
+        "native dependencies and accepted serialized Claim",
+        "exact merge/readback before closure"
+      ],
+      "validation_owner": "实际 fresh restore＋独立参考全适用用例匹配、三核心单元/四family/12task及扩展、19关闭/53808与476不变、零持久SQLite、确定性重复、精确独立累计验收；不重跑历史完整矩阵。",
+      "review_policy": "required",
+      "review_rationale": "semantic/provenance/contract or cumulative delivery integrity",
+      "risk": "high",
+      "executor": "WEB_BUILDER + independent reviewer/CPU validator",
+      "agent_freedom": "F1_BOUNDED_IMPLEMENTATION",
+      "L3": "compact task-local contract/negative fixtures; no extra architecture research absent material UNKNOWN",
+      "branch_strategy": "JIT independent; no branch before current admitted dispatch",
+      "merge_target": "version/v0.1.3-curriculum-r1",
+      "status": "TODO"
+    }
+  ]
+}
