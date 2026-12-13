@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "properties": {
+    "task_ref": {
+      "type": "object",
+      "properties": {
+        "package_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "kind": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "owner": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "stable_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "kind",
+        "owner",
+        "stable_id"
+      ],
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "support_state": {
+      "enum": [
+        "ASSISTED",
+        "INDEPENDENT",
+        "UNKNOWN"
+      ]
+    },
+    "context": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "task_ref",
+    "response",
+    "support_state",
+    "context"
+  ],
+  "additionalProperties": false
+}

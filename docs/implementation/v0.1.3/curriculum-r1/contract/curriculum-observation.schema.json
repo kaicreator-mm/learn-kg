@@ -1,0 +1,209 @@
+{
+  "type": "object",
+  "properties": {
+    "task_ref": {
+      "type": "object",
+      "properties": {
+        "package_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "kind": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "owner": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "stable_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "kind",
+        "owner",
+        "stable_id"
+      ],
+      "additionalProperties": false
+    },
+    "rubric_ref": {
+      "type": "object",
+      "properties": {
+        "package_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "kind": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "owner": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "stable_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "kind",
+        "owner",
+        "stable_id"
+      ],
+      "additionalProperties": false
+    },
+    "role": {
+      "enum": [
+        "SUPPORT",
+        "INDEPENDENT",
+        "TRANSFER"
+      ]
+    },
+    "response_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "response_outcome": {
+      "enum": [
+        "CORRECT",
+        "INCORRECT",
+        "PARTIAL",
+        "UNKNOWN"
+      ]
+    },
+    "support_state": {
+      "enum": [
+        "ASSISTED",
+        "INDEPENDENT",
+        "UNKNOWN"
+      ]
+    },
+    "evaluation_state": {
+      "enum": [
+        "EVALUATED",
+        "HOLD",
+        "REJECT_INVALID_INPUT"
+      ]
+    },
+    "independent_credit": {
+      "type": "boolean"
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "slot_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.-]+$"
+          },
+          "outcome": {
+            "enum": [
+              "CORRECT",
+              "INCORRECT",
+              "PARTIAL",
+              "UNKNOWN"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "slot_id",
+          "outcome",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "commit": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin": {
+            "enum": [
+              "SOURCE",
+              "RESEARCH",
+              "DESIGN"
+            ]
+          }
+        },
+        "required": [
+          "commit",
+          "path",
+          "sha256",
+          "locator",
+          "expected_id",
+          "origin"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "learner_effect": {
+      "enum": [
+        "NOT_TESTED"
+      ]
+    }
+  },
+  "required": [
+    "task_ref",
+    "rubric_ref",
+    "role",
+    "response_sha256",
+    "response_outcome",
+    "support_state",
+    "evaluation_state",
+    "independent_credit",
+    "slots",
+    "reason",
+    "source_refs",
+    "learner_effect"
+  ],
+  "additionalProperties": false
+}

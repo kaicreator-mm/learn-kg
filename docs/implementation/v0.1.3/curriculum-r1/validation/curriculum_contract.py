@@ -155,3 +155,24 @@ def load_package(root,manifest,expected_pins,external,provenance):
         rows.extend(batch)
     if len(rows)!=manifest["record_count"]: raise ValueError("record count mismatch")
     return Contract(rows,external,provenance)
+
+# Bounded observable wire; no learner state, official score or numeric mastery.
+RESPONSE=obj({"task_ref":REF,"response": {"type":"object","additionalProperties":{"type":"string"}},"support_state":enum(*SUPPORT),"context":{"type":"object"} })
+SLOT_OBSERVATION=obj({"slot_id":ID,"outcome":enum(*OUTCOMES),"reason":S})
+OBSERVATION=obj({"task_ref":REF,"rubric_ref":REF,"role":enum(*ROLES),"response_sha256":HEX,
+                 "response_outcome":enum(*OUTCOMES),"support_state":enum(*SUPPORT),
+                 "evaluation_state":enum("EVALUATED","HOLD","REJECT_INVALID_INPUT"),
+                 "independent_credit":{"type":"boolean"},"slots":array(SLOT_OBSERVATION,0),
+                 "reason":S,"source_refs":array(SOURCE),"learner_effect":enum("NOT_TESTED")})
+def validate_response(request):
+    Draft202012Validator(RESPONSE).validate(request)
+    return request
+def validate_observation(result):
+    Draft202012Validator(OBSERVATION).validate(result)
+    if result["evaluation_state"]!="EVALUATED" and result["response_outcome"]!="UNKNOWN":
+        raise ValueError("refusal cannot imply response outcome")
+    if result["independent_credit"] and not (result["evaluation_state"]=="EVALUATED" and result["response_outcome"]=="CORRECT" and result["support_state"]=="INDEPENDENT" and result["role"] in ("INDEPENDENT","TRANSFER")):
+        raise ValueError("independent credit violates support/role/evaluation boundary")
+    if len({s["slot_id"] for s in result["slots"]})!=len(result["slots"]):
+        raise ValueError("duplicate observation slot")
+    return result
