@@ -176,6 +176,20 @@ def main():
   match=adapter.lookup(typ,a,b,ctx);conflict=choose([match,match],[]);assert_shape(conflict);assert conflict["query_status"]=="HOLD_CONFLICT"
   assert choose([match],["HOLD"])==result("HOLD")
   assert choose([match],["HOLD_MISSING_CONTEXT"])==result("HOLD_MISSING_CONTEXT")
+  # Each supported shape exercises the complete adapter's conflict path using
+  # controlled duplicate enumeration of an actual candidate, not a corpus conflict.
+  shape_checks=[]
+  for typ2 in TYPES:
+   e=next(e for e in entries if e["new_ref"]["kind"]=="Relation" and e["details"]["relation_type"]==typ2)
+   x,y=e["endpoint_refs"];context={cl["field"]:cl["value"] for q in e["condition_refs"] for cl in records[key(q)]["clauses"]}
+   pair=(typ2,adapter.pair(typ2,x,y));original=list(adapter.pairs[pair]);assert len(original)==1
+   try:
+    adapter.pairs[pair]=original+original
+    c=adapter.lookup(typ2,x,y,context);assert_shape(c);assert c["query_status"]=="HOLD_CONFLICT"
+   finally:adapter.pairs[pair]=original
+   n=adapter.lookup(typ2,x,x,context);assert_shape(n);assert n["query_status"]=="NO_MATCH"
+   shape_checks.append({"relation_type":typ2,"actual_relation_ref":e["new_ref"],"conflict_test_only_duplicate_enumeration":c,"no_self_inference":n})
+
   # Simulate a held disposition on actual migrated row; no source/registry mutation.
   import copy
   held=copy.deepcopy(migration);next(x for x in held["entries"] if x["new_ref"]==first["new_ref"])["disposition"]="HOLD"
@@ -190,7 +204,7 @@ def main():
  assert not im.connections
  sidecar.sort(key=tc.key);(out/"relation-dispositions.jsonl").write_text("".join(json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(",",":"))+"\n" for x in sidecar),encoding="utf8")
  write("migration-index.json",migration)
- receipt={"status":"PASS_TK05_ACTUAL_SCOPED_RELATION_MIGRATION","canonical_catalog_sha256":registry.input_pin_sha256,"relations":51,"claims":51,"condition_specs":32,"distinct_endpoints":86,"dispositions":{"REUSE":125,"REVISE":9,"HOLD":0},"relation_types":TYPES,"symmetric_reverse":25,"ordered_reverse":26,"extra_condition_claim_identities_verified":len(expanded_claims),"provenance_path_sha_pairs":len(provenance),"provenance_pointer_checks":len(pointer_checks),"actual_relation_checks":len(checks),"checks":checks,"historical_positive_differential":51,"synthetic_branch_checks":{"conflict":conflict,"valid_plus_held":result("HOLD"),"valid_plus_missing":result("HOLD_MISSING_CONTEXT"),"held_disposition":h},"unsupported_type":v,"records":len(sidecar),"canonical_mutations":0,"connections_closed":19,"rights":"HOLD","qualification":"RESEARCH_ONLY","independent_review":"NOT_RUN","limits":["No new relation activation outside fixed 51, no inverse materialization or transitive closure.","9 changed shared conditions add actual verified claim backlinks and provenance only; extra claims not promoted by relation query.","Historical candidate status retained; no professional/learner/official qualification.","Conflict branch uses duplicate actual positive result as test-only competing result; no corpus conflict claim."]}
+ receipt={"status":"PASS_TK05_ACTUAL_SCOPED_RELATION_MIGRATION","canonical_catalog_sha256":registry.input_pin_sha256,"relations":51,"claims":51,"condition_specs":32,"distinct_endpoints":86,"dispositions":{"REUSE":125,"REVISE":9,"HOLD":0},"relation_types":TYPES,"symmetric_reverse":25,"ordered_reverse":26,"extra_condition_claim_identities_verified":len(expanded_claims),"provenance_path_sha_pairs":len(provenance),"provenance_pointer_checks":len(pointer_checks),"actual_relation_checks":len(checks),"checks":checks,"historical_positive_differential":51,"per_type_conflict_and_no_inference_checks":shape_checks,"synthetic_branch_checks":{"conflict":conflict,"valid_plus_held":result("HOLD"),"valid_plus_missing":result("HOLD_MISSING_CONTEXT"),"held_disposition":h},"unsupported_type":v,"records":len(sidecar),"canonical_mutations":0,"connections_closed":19,"rights":"HOLD","qualification":"RESEARCH_ONLY","independent_review":"NOT_RUN","limits":["No new relation activation outside fixed 51, no inverse materialization or transitive closure.","9 changed shared conditions add actual verified claim backlinks and provenance only; extra claims not promoted by relation query.","Historical candidate status retained; no professional/learner/official qualification.","Conflict branch uses duplicate actual positive result as test-only competing result; no corpus conflict claim."]}
  write("validation-receipt.json",receipt)
- print(json.dumps({k:v for k,v in receipt.items() if k not in ("checks","synthetic_branch_checks","limits","unsupported_type")},ensure_ascii=False))
+ print(json.dumps({k:v for k,v in receipt.items() if k not in ("checks","synthetic_branch_checks","limits","unsupported_type","per_type_conflict_and_no_inference_checks")},ensure_ascii=False))
 if __name__=="__main__":main()
