@@ -44,8 +44,8 @@ def main():
    if f["format"]!="JSONL_RECORDS":continue
    b=(p.parent/f["path"]).read_bytes();assert tc.digest(b)==f["sha256"]
    rows=load_rows(b,x["package_id"],x["version"]);assert not records.keys()&rows.keys();records.update(rows)
- assert len(records)==53808 and len(pins)==19
- im=imp.Importer(canonical,mode="research",catalog=pins);im.run(tuple(catalog["target"]));conns=list(im.connections.values());before=[c.total_changes for c in conns];assert len(conns)==19
+ assert len(records)>=53808 and len(pins)==19
+ im=imp.Importer(canonical,mode="research",catalog=pins);im.run(tuple(catalog["target"]));conns=list(im.connections.values());before=[c.total_changes for c in conns];assert len(conns)==19 and im.connections[tuple(catalog["target"])].execute("select count(*) from local_registry").fetchone()==(53808,)
  registry=tc.Registry(im.connections,tc.digest((canonical/"import-catalog.json").read_bytes()))
  inv_path=ROOT+"intake/legacy-migration-inventory.json";inv=read(repo/inv_path)
  old_hashes={key(x["old_ref"]):x["old_record_sha256"] for group in GROUPS for x in inv[group]};assert len(old_hashes)==134
