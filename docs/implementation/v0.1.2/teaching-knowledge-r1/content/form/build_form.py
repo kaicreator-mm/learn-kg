@@ -6,7 +6,7 @@ import json,sys,pathlib,sqlite3,collections
 P=pathlib.Path
 ROOT="docs/implementation/v0.1.2/teaching-knowledge-r1/"
 BASE="b0b7b7e4ad36bddcf9ecbdf485513c7969b4ecf7"
-DESIGN="a8e354a31e38a69e897e18c4498a7b4991c9e9bb"
+DESIGN="1ee30eab973e7dc5facdee80e2fa2332395322ce"
 CATS=("vocabulary","characters","grammar")
 def main():
  canonical,repo,out=map(P,sys.argv[1:]);out.mkdir(exist_ok=True)
