@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "files": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "count": {
+            "maximum": 9007199254740991,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "count"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "input_pins": {
+      "additionalProperties": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[A-Za-z0-9_.-]+$"
+      },
+      "type": "object"
+    },
+    "package_id": {
+      "const": "learner-evidence"
+    },
+    "predecessor": {
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "const": "75eb10e5508b3a55aef6128209a905770c21b409"
+        },
+        "manifest_sha256": {
+          "const": "60ed6329c9eb03571764cbfe219882d3e8e52f1c4ab0a46c1f97366743c56cf8"
+        },
+        "tree": {
+          "const": "0936295776495973921bc48e009979ace7d5e5b3"
+        }
+      },
+      "required": [
+        "commit",
+        "tree",
+        "manifest_sha256"
+      ],
+      "type": "object"
+    },
+    "record_count": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "rights": {
+      "const": "HOLD"
+    },
+    "schema_version": {
+      "const": "learn-kg-learner-evidence-1"
+    },
+    "version": {
+      "const": "0.1.4-learner-r1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "package_id",
+    "version",
+    "predecessor",
+    "input_pins",
+    "files",
+    "record_count",
+    "rights"
+  ],
+  "type": "object"
+}

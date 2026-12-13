@@ -1,0 +1,2 @@
+# LM01 exact-base contract
+Instantiate frozen L2 static record, manifest and synthetic event/query/snapshot contracts, common policy and M1–M5 rules/cases; strict typed validation, exact binding and external resolver interfaces, global collision and as-of partition helpers. No consumer, real evidence generation, state inference, historical claim migration, or independent oracle. Write contract/common/validation and audit-only pack.

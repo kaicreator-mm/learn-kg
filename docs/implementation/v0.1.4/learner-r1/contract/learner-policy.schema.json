@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "delay_seconds": {
+      "const": 86400
+    },
+    "freshness_seconds": {
+      "const": 604800
+    },
+    "learner_effect": {
+      "const": "NOT_TESTED"
+    },
+    "minimum_novel_correct_stimuli": {
+      "const": 2
+    },
+    "policy_ref": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "owner": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "package_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "version": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "kind",
+        "owner",
+        "stable_id"
+      ],
+      "type": "object"
+    },
+    "qualification": {
+      "const": "DESIGN_ONLY"
+    },
+    "schema_version": {
+      "const": "learn-kg-learner-evidence-policy-1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy_ref",
+    "delay_seconds",
+    "freshness_seconds",
+    "minimum_novel_correct_stimuli",
+    "qualification",
+    "learner_effect"
+  ],
+  "type": "object"
+}
