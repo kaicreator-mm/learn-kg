@@ -72,7 +72,7 @@ def main():
    ar=trim(source["representative_goal_refs"][0]);nav=aux.get(ar);member=nav["task_member_id"];memb=members[member]
    g=dict(package_id=cat["target"][0],version=cat["target"][1],kind="SourceMembership",owner=memb["owner"],stable_id=member)
    assert registry.get(g)=="CANDIDATE"
-   fields={v["name"]:v["value"] for v in memb["raw_fields"]};assert int(fields["level"])==l and fields["task_title"].split("、")[-1]==d["task_title"],(cell,fields)
+   fields={v["name"]:v["value"] for v in memb["raw_fields"]};assert int(fields["level"])==l and (fields["task_title"].split("、",1)[1] if fields["task_title"].startswith("一、") else fields["task_title"])==d["task_title"],(cell,fields)
    if c!="communicative_task":
     fx=fixtures[nav["fixture_id"]];assert fx["fixture_id"]==nav["fixture_id"] and fx["task_member_id"]==member and fx["level"]==l and fx["descriptor_sha256"]==nav["descriptor_sha256"]
     assert fx["modality"]=={"listening":"LISTEN","speaking":"SPEAK","reading":"READ","writing":"WRITE"}[c]
