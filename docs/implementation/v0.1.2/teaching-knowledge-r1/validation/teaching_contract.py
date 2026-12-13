@@ -88,7 +88,7 @@ class Aux:
   # Map key is an identity only when actual pointer selects that exact object.
   ids={v[k] for k in ("id","stable_id","fixture_id","task_member_id","member_id") if isinstance(v.get(k),str)}
   last=r["json_pointer"].rsplit("/",1)[-1].replace("~1","/").replace("~0","~")
-  if r["expected_id"] not in ids and not (last==r["expected_id"] and not last.isdigit()):raise ValueError("artifact identity mismatch")
+  if r["expected_id"] not in ids and not (not ids and last==r["expected_id"] and not last.isdigit()):raise ValueError("artifact identity mismatch")
   return v
 def validate_record(r):Draft202012Validator(schema()).validate(r)
 class Sidecar:
@@ -152,7 +152,20 @@ class Sidecar:
     self.aux.get(receipt)
     if (receipt["commit"],receipt["path"],receipt["sha256"],receipt["json_pointer"]) not in self.verified_coverage_receipts:raise ValueError("consumer receipt not independently verified")
     if not r["goal_refs"] or not r["evidence_refs"] or not {"POSITIVE","NEGATIVE"}<={c["case_type"] for c in cases}:raise ValueError("incomplete demonstration")
-    if not any(c["case_type"]=="POSITIVE" and c["status"]=="CANDIDATE" and c["qualification"]=="SCOPED_RESEARCH_CANDIDATE" and c["material_availability"]=="AVAILABLE" and (r["category"] not in ("listening","speaking") or c["modality"]=={"listening":"ACTUAL_AUDIO_REQUIRED","speaking":"LIVE_SPEECH_REQUIRED"}[r["category"]]) for c in cases):raise ValueError("no eligible positive case")
+    if any(self.resolve(g)=="HOLD" for g in r["goal_refs"]) or any(self.local(e,"Evidence")["status"]=="HOLD" or self.local(e,"Evidence")["conflicting_evidence_refs"] for e in r["evidence_refs"]):raise ValueError("held goal or evidence cannot demonstrate coverage")
+    goals={key(g) for g in r["goal_refs"]}
+    def ready_case(c):
+     method=self.local(c["method_ref"],"Method")
+     ev=[self.local(e,"Evidence") for e in c["evidence_refs"]+method["evidence_refs"]]
+     return self.eligible(c) and self.eligible(method) and all(self.eligible(self.local(p,"Method")) for p in method["prerequisites"]) and goals&{key(g) for g in c["goal_refs"]} and all(self.resolve(g)!="HOLD" for g in c["goal_refs"]+method["goal_refs"]) and all(e["status"]!="HOLD" and not e["conflicting_evidence_refs"] for e in ev)
+    pos=[c for c in cases if c["case_type"]=="POSITIVE" and ready_case(c) and c["material_availability"]=="AVAILABLE" and (r["category"] not in ("listening","speaking") or c["modality"]=={"listening":"ACTUAL_AUDIO_REQUIRED","speaking":"LIVE_SPEECH_REQUIRED"}[r["category"]])]
+    neg=[c for c in cases if c["case_type"]=="NEGATIVE" and ready_case(c)]
+    if not any(key(p["method_ref"])==key(n["method_ref"]) and {key(g) for g in p["goal_refs"]}&{key(g) for g in n["goal_refs"]}&goals for p in pos for n in neg):raise ValueError("no eligible positive/negative pair")
+    # The external verifier is the trust boundary, not an arbitrary row assertion.
+    witness=self.aux.get(receipt)
+    if witness.get("coverage_id")!=r["stable_id"] or witness.get("category")!=r["category"] or witness.get("level")!=r["level"] or witness.get("positive_status")!="MATCHED_CANDIDATE" or witness.get("negative_status") not in ("NOT_APPLICABLE","HOLD","HOLD_MISSING_CONTEXT","HOLD_CONFLICT"):raise ValueError("consumer receipt scope mismatch")
+    if not any(witness.get("positive_case_ref")==own(p) and witness.get("negative_case_ref")==own(n) and key(p["method_ref"])==key(n["method_ref"]) for p in pos for n in neg):raise ValueError("consumer receipt case mismatch")
+    if r["category"] in ("listening","speaking") and witness.get("actual_modality")!={"listening":"ACTUAL_AUDIO","speaking":"LIVE_SPEECH"}[r["category"]]:raise ValueError("actual modality receipt missing")
    elif r["consumer_receipt"] is not None:self.aux.get(r["consumer_receipt"])
  def check_cycles(self):
   visiting=set();done=set()
@@ -189,7 +202,7 @@ class Sidecar:
   failures=[];matches=[];evid={}
   for m in sorted(methods,key=key):
    for e in m["evidence_refs"]:evid[key(e)]=e
-   if not self.eligible(m) or any(self.resolve(x)=="HOLD" for x in m["goal_refs"]):failures.append("HOLD");continue
+   if not self.eligible(m) or any(self.resolve(x)=="HOLD" for x in m["goal_refs"]) or any(not self.eligible(self.local(x,"Method")) for x in m["prerequisites"]):failures.append("HOLD");continue
    if m["prerequisites"] and context.get("prerequisite_observed") is not True:failures.append("HOLD_MISSING_CONTEXT" if context.get("prerequisite_observed") is None else "NOT_APPLICABLE");continue
    if context.get("audience") is None:failures.append("HOLD_MISSING_CONTEXT");continue
    if context["audience"] not in m["audience"]:failures.append("NOT_APPLICABLE");continue
@@ -209,7 +222,7 @@ class Sidecar:
     x=check(c["conditions"])
     if x!="MATCHED_CANDIDATE":failures.append(x);continue
     negative=[self.local(n,"ApplicationCase") for n in m["negative_case_refs"]]
-    if not any(n["level"]==level and key(goal) in {key(g) for g in n["goal_refs"]} for n in negative):failures.append("HOLD");continue
+    if not any(self.eligible(n) and n["level"]==level and key(goal) in {key(g) for g in n["goal_refs"]} and all(self.resolve(g)!="HOLD" for g in n["goal_refs"]) and all(self.local(e,"Evidence")["status"]!="HOLD" and not self.local(e,"Evidence")["conflicting_evidence_refs"] for e in n["evidence_refs"]) for n in negative):failures.append("HOLD");continue
     evidence=[self.local(e,"Evidence") for e in m["evidence_refs"]+c["evidence_refs"]]
     for e in evidence:evid[key(e)]=own(e)
     if any(e["status"]=="HOLD" for e in evidence):failures.append("HOLD");continue

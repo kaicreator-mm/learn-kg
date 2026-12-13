@@ -104,6 +104,24 @@ def main():
    r=clone(records);r[1]["status"]="HOLD";self.reject(lambda:side(r))
   def test_unverified_coverage_receipt(self):
    r=clone(records);r[5].update(coverage_status="DEMONSTRATED",consumer_receipt=a,independent_semantic_judgment="SCOPED_ACCEPTED");self.reject(lambda:side(r))
+  def test_coverage_witness_and_hold_isolation(self):
+   # Explicitly test-only verified witness; does not establish actual coverage.
+   with tempfile.TemporaryDirectory() as td:
+    root=P(td);commit="a"*40
+    witness={"id":"TEST.RECEIPT","coverage_id":records[5]["stable_id"],"category":"vocabulary","level":1,"positive_status":"MATCHED_CANDIDATE","negative_status":"NOT_APPLICABLE","positive_case_ref":ref(records[2]),"negative_case_ref":ref(records[3])}
+    write(root/"witness.json",witness)
+    rr={"commit":commit,"path":"witness.json","sha256":tc.digest((root/"witness.json").read_bytes()),"json_pointer":"","expected_id":"TEST.RECEIPT"}
+    verified=[(commit,rr["path"],rr["sha256"],"")]
+    ar=tc.Aux({**aux.roots,commit:root})
+    r=clone(records);r[5].update(coverage_status="DEMONSTRATED",consumer_receipt=rr,independent_semantic_judgment="SCOPED_ACCEPTED")
+    def run(rs):return tc.Sidecar(rs,reg,ar,old,verified_coverage_receipts=verified)
+    self.assertEqual(run(r).records[tc.key(r[5])]["qualification"],"NONE")
+    held=clone(r);held[1].update(status="HOLD",qualification="NONE");self.reject(lambda:run(held))
+    held=clone(r);held[0]["status"]="HOLD";self.reject(lambda:run(held))
+    held=clone(r);held[3].update(status="HOLD",qualification="NONE");self.reject(lambda:run(held))
+    wrong=clone(r);wrong[5]["consumer_receipt"]=a;self.reject(lambda:run(wrong))
+  def test_held_negative_cannot_support_match(self):
+   r=clone(records);r[3].update(status="HOLD",qualification="NONE");self.status("HOLD",rs=r)
   def test_old_hash(self):
    r=clone(records);r[4]["old_payload_sha256"]="0"*64;self.reject(lambda:side(r))
   def test_old_hold_not_upgrade(self):
