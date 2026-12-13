@@ -1,0 +1,1216 @@
+{
+  "$defs": {
+    "ApplicationCase": {
+      "additionalProperties": false,
+      "properties": {
+        "case_type": {
+          "enum": [
+            "POSITIVE",
+            "NEGATIVE"
+          ]
+        },
+        "category": {
+          "enum": [
+            "vocabulary",
+            "characters",
+            "grammar",
+            "listening",
+            "speaking",
+            "reading",
+            "writing",
+            "communicative_task"
+          ]
+        },
+        "conditions": {
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "contraindication": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "evidence_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "expected_observation": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "goal_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "independent_task": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "ApplicationCase"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "GENERAL_PEDAGOGY",
+            "LANGUAGE_PEDAGOGY",
+            "HSK_PEDAGOGY",
+            "SUBJECT_REF"
+          ]
+        },
+        "learner_effect": {
+          "enum": [
+            "NOT_TESTED"
+          ]
+        },
+        "level": {
+          "maximum": 6,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "material_availability": {
+          "enum": [
+            "AVAILABLE",
+            "MISSING",
+            "UNKNOWN"
+          ]
+        },
+        "material_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "method_ref": {
+          "$ref": "#/$defs/typed"
+        },
+        "modality": {
+          "enum": [
+            "TEXT",
+            "ACTUAL_AUDIO_REQUIRED",
+            "LIVE_SPEECH_REQUIRED",
+            "HANDWRITING",
+            "KEYBOARD",
+            "TEXT_PROXY"
+          ]
+        },
+        "observation_rubric": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "origin": {
+          "enum": [
+            "DESIGN_NOT_EFFECT",
+            "SOURCE_BOUND_DESIGN"
+          ]
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "enum": [
+            "teaching"
+          ]
+        },
+        "provenance_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "qualification": {
+          "enum": [
+            "NONE",
+            "SCOPED_RESEARCH_CANDIDATE"
+          ]
+        },
+        "rights": {
+          "enum": [
+            "HOLD"
+          ]
+        },
+        "schema_version": {
+          "enum": [
+            "learn-kg-teaching-1"
+          ]
+        },
+        "stable_id": {
+          "pattern": "^TK\\.[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "support_task": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "version": {
+          "enum": [
+            "0.1.2-teaching-r1"
+          ]
+        }
+      },
+      "required": [
+        "stable_id",
+        "schema_version",
+        "package_id",
+        "version",
+        "owner",
+        "status",
+        "qualification",
+        "rights",
+        "layer",
+        "provenance_refs",
+        "limitations",
+        "kind",
+        "method_ref",
+        "category",
+        "level",
+        "goal_refs",
+        "case_type",
+        "conditions",
+        "material_refs",
+        "material_availability",
+        "modality",
+        "support_task",
+        "independent_task",
+        "expected_observation",
+        "contraindication",
+        "observation_rubric",
+        "evidence_refs",
+        "origin",
+        "learner_effect"
+      ],
+      "type": "object"
+    },
+    "CoverRow": {
+      "additionalProperties": false,
+      "properties": {
+        "case_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "category": {
+          "enum": [
+            "vocabulary",
+            "characters",
+            "grammar",
+            "listening",
+            "speaking",
+            "reading",
+            "writing",
+            "communicative_task"
+          ]
+        },
+        "consumer_receipt": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/aux"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverage_status": {
+          "enum": [
+            "NOT_STARTED",
+            "SOURCE_GAP",
+            "PARTIAL",
+            "HOLD",
+            "DEMONSTRATED"
+          ]
+        },
+        "evidence_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "goal_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "independent_semantic_judgment": {
+          "enum": [
+            "NOT_RUN",
+            "HOLD",
+            "SCOPED_ACCEPTED"
+          ]
+        },
+        "input_status": {
+          "enum": [
+            "SOURCE_IDENTIFIED_LIMITED",
+            "SOURCE_GAP"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "CoverRow"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "GENERAL_PEDAGOGY",
+            "LANGUAGE_PEDAGOGY",
+            "HSK_PEDAGOGY",
+            "SUBJECT_REF"
+          ]
+        },
+        "level": {
+          "maximum": 6,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "enum": [
+            "teaching"
+          ]
+        },
+        "provenance_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "qualification": {
+          "enum": [
+            "NONE",
+            "SCOPED_RESEARCH_CANDIDATE"
+          ]
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "release_authority": {
+          "enum": [
+            "NONE"
+          ]
+        },
+        "required_journeys": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "rights": {
+          "enum": [
+            "HOLD"
+          ]
+        },
+        "schema_version": {
+          "enum": [
+            "learn-kg-teaching-1"
+          ]
+        },
+        "stable_id": {
+          "pattern": "^TK\\.[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "version": {
+          "enum": [
+            "0.1.2-teaching-r1"
+          ]
+        }
+      },
+      "required": [
+        "stable_id",
+        "schema_version",
+        "package_id",
+        "version",
+        "owner",
+        "status",
+        "qualification",
+        "rights",
+        "layer",
+        "provenance_refs",
+        "limitations",
+        "kind",
+        "category",
+        "level",
+        "goal_refs",
+        "input_status",
+        "required_journeys",
+        "case_refs",
+        "evidence_refs",
+        "coverage_status",
+        "reason",
+        "consumer_receipt",
+        "independent_semantic_judgment",
+        "release_authority"
+      ],
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "claim_summary": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "conflicting_evidence_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "evidence_kind": {
+          "enum": [
+            "SOURCE_FACT",
+            "STUDY_REPORT",
+            "PROFESSIONAL_DISPOSITION",
+            "PROJECT_DESIGN",
+            "SYNTHETIC_OBSERVATION"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "Evidence"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "GENERAL_PEDAGOGY",
+            "LANGUAGE_PEDAGOGY",
+            "HSK_PEDAGOGY",
+            "SUBJECT_REF"
+          ]
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "method": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "outcome_limit": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "enum": [
+            "teaching"
+          ]
+        },
+        "population": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "provenance_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "qualification": {
+          "enum": [
+            "NONE",
+            "SCOPED_RESEARCH_CANDIDATE"
+          ]
+        },
+        "reading_scope": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "rights": {
+          "enum": [
+            "HOLD"
+          ]
+        },
+        "schema_version": {
+          "enum": [
+            "learn-kg-teaching-1"
+          ]
+        },
+        "source_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_ref": {
+          "$ref": "#/$defs/aux"
+        },
+        "stable_id": {
+          "pattern": "^TK\\.[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "version": {
+          "enum": [
+            "0.1.2-teaching-r1"
+          ]
+        }
+      },
+      "required": [
+        "stable_id",
+        "schema_version",
+        "package_id",
+        "version",
+        "owner",
+        "status",
+        "qualification",
+        "rights",
+        "layer",
+        "provenance_refs",
+        "limitations",
+        "kind",
+        "source_id",
+        "source_ref",
+        "evidence_kind",
+        "reading_scope",
+        "claim_summary",
+        "applicability",
+        "population",
+        "method",
+        "outcome_limit",
+        "conflicting_evidence_refs"
+      ],
+      "type": "object"
+    },
+    "Method": {
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "items": {
+            "enum": [
+              "CHILD",
+              "ADOLESCENT",
+              "ADULT"
+            ]
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "category": {
+          "enum": [
+            "vocabulary",
+            "characters",
+            "grammar",
+            "listening",
+            "speaking",
+            "reading",
+            "writing",
+            "communicative_task"
+          ]
+        },
+        "conditions": {
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "contraindications": {
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "evidence_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "general_goal_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "goal_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "independent_transfer": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "Method"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "GENERAL_PEDAGOGY",
+            "LANGUAGE_PEDAGOGY",
+            "HSK_PEDAGOGY",
+            "SUBJECT_REF"
+          ]
+        },
+        "levels": {
+          "items": {
+            "maximum": 6,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "negative_case_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "observation_criteria": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "enum": [
+            "teaching"
+          ]
+        },
+        "positive_case_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "prerequisites": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "provenance_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "qualification": {
+          "enum": [
+            "NONE",
+            "SCOPED_RESEARCH_CANDIDATE"
+          ]
+        },
+        "rights": {
+          "enum": [
+            "HOLD"
+          ]
+        },
+        "schema_version": {
+          "enum": [
+            "learn-kg-teaching-1"
+          ]
+        },
+        "stable_id": {
+          "pattern": "^TK\\.[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "steps": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "material": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "action",
+              "material"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "stop_criteria": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "support_steps": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "material": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "action",
+              "material"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "version": {
+          "enum": [
+            "0.1.2-teaching-r1"
+          ]
+        }
+      },
+      "required": [
+        "stable_id",
+        "schema_version",
+        "package_id",
+        "version",
+        "owner",
+        "status",
+        "qualification",
+        "rights",
+        "layer",
+        "provenance_refs",
+        "limitations",
+        "kind",
+        "category",
+        "goal_refs",
+        "general_goal_id",
+        "levels",
+        "audience",
+        "prerequisites",
+        "conditions",
+        "contraindications",
+        "steps",
+        "support_steps",
+        "independent_transfer",
+        "observation_criteria",
+        "positive_case_refs",
+        "negative_case_refs",
+        "stop_criteria",
+        "evidence_refs"
+      ],
+      "type": "object"
+    },
+    "RelationDisposition": {
+      "additionalProperties": false,
+      "properties": {
+        "disposition": {
+          "enum": [
+            "REUSE",
+            "REVISE",
+            "HOLD"
+          ]
+        },
+        "evidence_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "kind": {
+          "enum": [
+            "RelationDisposition"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "GENERAL_PEDAGOGY",
+            "LANGUAGE_PEDAGOGY",
+            "HSK_PEDAGOGY",
+            "SUBJECT_REF"
+          ]
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "new_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "old_payload_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "old_ref": {
+          "$ref": "#/$defs/typed"
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "enum": [
+            "teaching"
+          ]
+        },
+        "provenance_refs": {
+          "items": {
+            "$ref": "#/$defs/aux"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "qualification": {
+          "enum": [
+            "NONE",
+            "SCOPED_RESEARCH_CANDIDATE"
+          ]
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "related_old_refs": {
+          "items": {
+            "$ref": "#/$defs/typed"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "reviewer_subject": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "rights": {
+          "enum": [
+            "HOLD"
+          ]
+        },
+        "schema_version": {
+          "enum": [
+            "learn-kg-teaching-1"
+          ]
+        },
+        "semantic_diff": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "stable_id": {
+          "pattern": "^TK\\.[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "version": {
+          "enum": [
+            "0.1.2-teaching-r1"
+          ]
+        }
+      },
+      "required": [
+        "stable_id",
+        "schema_version",
+        "package_id",
+        "version",
+        "owner",
+        "status",
+        "qualification",
+        "rights",
+        "layer",
+        "provenance_refs",
+        "limitations",
+        "kind",
+        "old_ref",
+        "old_payload_sha256",
+        "related_old_refs",
+        "new_refs",
+        "disposition",
+        "reason",
+        "semantic_diff",
+        "evidence_refs",
+        "reviewer_subject"
+      ],
+      "type": "object"
+    },
+    "aux": {
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        },
+        "expected_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "json_pointer": {
+          "pattern": "^(|/.*)$",
+          "type": "string"
+        },
+        "path": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "commit",
+        "path",
+        "sha256",
+        "json_pointer",
+        "expected_id"
+      ],
+      "type": "object"
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "goal_mode"
+              ]
+            },
+            "op": {
+              "enum": [
+                "EQ"
+              ]
+            },
+            "value": {
+              "enum": [
+                "RECOGNIZE",
+                "UNDERSTAND",
+                "PRODUCE",
+                "INTERACT",
+                "TRANSFER"
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "op",
+            "value"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "material"
+              ]
+            },
+            "op": {
+              "enum": [
+                "EQ"
+              ]
+            },
+            "value": {
+              "enum": [
+                "TEXT",
+                "ACTUAL_AUDIO",
+                "LIVE_SPEECH",
+                "HANDWRITING",
+                "KEYBOARD",
+                "TEXT_PROXY"
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "op",
+            "value"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "support_allowed"
+              ]
+            },
+            "op": {
+              "enum": [
+                "EQ"
+              ]
+            },
+            "value": {
+              "enum": [
+                true,
+                false
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "op",
+            "value"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "prerequisite_observed"
+              ]
+            },
+            "op": {
+              "enum": [
+                "EQ"
+              ]
+            },
+            "value": {
+              "enum": [
+                true,
+                false
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "op",
+            "value"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "audience"
+              ]
+            },
+            "op": {
+              "enum": [
+                "EQ"
+              ]
+            },
+            "value": {
+              "enum": [
+                "CHILD",
+                "ADOLESCENT",
+                "ADULT"
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "op",
+            "value"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "typed": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "stable_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "kind",
+        "owner",
+        "stable_id"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Method"
+    },
+    {
+      "$ref": "#/$defs/ApplicationCase"
+    },
+    {
+      "$ref": "#/$defs/Evidence"
+    },
+    {
+      "$ref": "#/$defs/RelationDisposition"
+    },
+    {
+      "$ref": "#/$defs/CoverRow"
+    }
+  ]
+}
