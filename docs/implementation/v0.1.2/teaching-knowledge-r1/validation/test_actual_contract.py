@@ -25,7 +25,7 @@ def bootstrap(canonical,artifact_root):
  e=next(x for x in evidence["inherited_claim_dispositions"] if x["id"]=="R5.045.VOCAB.01")["ref"]
  a={k:e[k] for k in ("commit","path","sha256","json_pointer","expected_id")}
  aux=tc.Aux({a["commit"]:artifact_root})
- registry=tc.Registry(im.connections)
+ registry=tc.Registry(im.connections,tc.digest((canonical/"import-catalog.json").read_bytes()))
  assert registry.get(goal)=="CANDIDATE" and registry.get(dep) in ("CANDIDATE","HOLD")
  return im,registry,aux,old,goal,dep,a,inventory
 def fixture(goal,a,inventory):
@@ -104,22 +104,45 @@ def main():
    r=clone(records);r[1]["status"]="HOLD";self.reject(lambda:side(r))
   def test_unverified_coverage_receipt(self):
    r=clone(records);r[5].update(coverage_status="DEMONSTRATED",consumer_receipt=a,independent_semantic_judgment="SCOPED_ACCEPTED");self.reject(lambda:side(r))
+  def verified_witness(self,root,rs,positive=None,negative=None,goal=g,pc=ctx,nc=None):
+   # Test-only, generated from actual deterministic consumer output; not actual teaching qualification.
+   if nc is None:nc={**ctx,"support_allowed":True}
+   positive=positive or rs[2];negative=negative or rs[3];m=rs[1];row=rs[5]
+   sc=side(rs);pr=sc.lookup(goal,row["category"],row["level"],pc);nr=sc.lookup(goal,row["category"],row["level"],nc)
+   witness={"id":"TEST.RECEIPT","coverage_id":row["stable_id"],"category":row["category"],"level":row["level"],"binding_version":"TK02-COVERAGE-WITNESS-2","payload_sha256":sc.coverage_payload_sha256(row),"goal_ref":goal,"method_ref":ref(m),"positive_status":pr["status"],"negative_status":nr["status"],"positive_case_ref":ref(positive),"negative_case_ref":ref(negative),"positive_context":pc,"negative_context":nc,"positive_result_sha256":tc.payload_hash(pr),"negative_result_sha256":tc.payload_hash(nr)}
+   commit="a"*40;write(root/"witness.json",witness)
+   rr={"commit":commit,"path":"witness.json","sha256":tc.digest((root/"witness.json").read_bytes()),"json_pointer":"","expected_id":"TEST.RECEIPT"}
+   verified=[(commit,rr["path"],rr["sha256"],"")];ar=tc.Aux({**aux.roots,commit:root})
+   r=clone(rs);r[5].update(coverage_status="DEMONSTRATED",consumer_receipt=rr,independent_semantic_judgment="SCOPED_ACCEPTED")
+   return r,lambda xs:tc.Sidecar(xs,reg,ar,old,verified_coverage_receipts=verified)
   def test_coverage_witness_and_hold_isolation(self):
-   # Explicitly test-only verified witness; does not establish actual coverage.
    with tempfile.TemporaryDirectory() as td:
-    root=P(td);commit="a"*40
-    witness={"id":"TEST.RECEIPT","coverage_id":records[5]["stable_id"],"category":"vocabulary","level":1,"positive_status":"MATCHED_CANDIDATE","negative_status":"NOT_APPLICABLE","positive_case_ref":ref(records[2]),"negative_case_ref":ref(records[3])}
-    write(root/"witness.json",witness)
-    rr={"commit":commit,"path":"witness.json","sha256":tc.digest((root/"witness.json").read_bytes()),"json_pointer":"","expected_id":"TEST.RECEIPT"}
-    verified=[(commit,rr["path"],rr["sha256"],"")]
-    ar=tc.Aux({**aux.roots,commit:root})
-    r=clone(records);r[5].update(coverage_status="DEMONSTRATED",consumer_receipt=rr,independent_semantic_judgment="SCOPED_ACCEPTED")
-    def run(rs):return tc.Sidecar(rs,reg,ar,old,verified_coverage_receipts=verified)
+    r,run=self.verified_witness(P(td),records)
     self.assertEqual(run(r).records[tc.key(r[5])]["qualification"],"NONE")
     held=clone(r);held[1].update(status="HOLD",qualification="NONE");self.reject(lambda:run(held))
     held=clone(r);held[0]["status"]="HOLD";self.reject(lambda:run(held))
     held=clone(r);held[3].update(status="HOLD",qualification="NONE");self.reject(lambda:run(held))
     wrong=clone(r);wrong[5]["consumer_receipt"]=a;self.reject(lambda:run(wrong))
+  def test_p1_stale_witness_same_ids(self):
+   with tempfile.TemporaryDirectory() as td:
+    r,run=self.verified_witness(P(td),records)
+    self.assertEqual(run(r).lookup(g,"vocabulary",1,ctx)["status"],"MATCHED_CANDIDATE")
+    changed=clone(r);changed[2]["conditions"]=[{"field":"goal_mode","op":"EQ","value":"PRODUCE"}]
+    self.assertEqual(lookup(rs=changed[:5]+[records[5]])["status"],"NOT_APPLICABLE")
+    self.assertEqual(changed[5]["consumer_receipt"],r[5]["consumer_receipt"])
+    self.assertRaisesRegex(ValueError,"stale coverage witness payload",lambda:run(changed))
+    changed=clone(r);changed[0]["claim_summary"]+=" changed evidence";self.assertRaisesRegex(ValueError,"stale coverage witness payload",lambda:run(changed))
+  def test_p1_orphan_positive_fresh_witness(self):
+   with tempfile.TemporaryDirectory() as td:
+    rs=clone(records);orphan={**clone(rs[2]),"stable_id":"TK.TEST.ORPHAN"};rs.append(orphan);rs[5]["case_refs"].append(ref(orphan))
+    r,run=self.verified_witness(P(td),rs,positive=orphan)
+    self.assertEqual([c["stable_id"] for x in lookup(rs=rs)["matches"] for c in x["cases"]],["TK.TEST.P"])
+    self.assertRaisesRegex(ValueError,"witness case not executable",lambda:run(r))
+  def test_p1_negative_context_must_refuse(self):
+   with tempfile.TemporaryDirectory() as td:
+    # Different but still successful context cannot be a negative witness.
+    r,run=self.verified_witness(P(td),records,nc={**ctx,"prerequisite_observed":True})
+    self.assertRaisesRegex(ValueError,"consumer receipt scope mismatch",lambda:run(r))
   def test_held_negative_cannot_support_match(self):
    r=clone(records);r[3].update(status="HOLD",qualification="NONE");self.status("HOLD",rs=r)
   def test_old_hash(self):

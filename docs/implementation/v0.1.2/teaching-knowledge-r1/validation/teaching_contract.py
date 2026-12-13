@@ -42,6 +42,7 @@ def strict_json(b):
   return d
  return json.loads(b,object_pairs_hook=pairs,parse_constant=lambda x: (_ for _ in ()).throw(ValueError("nonfinite: "+x)))
 def digest(b):return hashlib.sha256(b).hexdigest()
+def payload_hash(v):return digest(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(",",":"),allow_nan=False).encode("utf-8"))
 def key(r):return tuple(r[k] for k in KEYS)
 def own(r):return {k:r[k] for k in KEYS}
 def inside(root,p):
@@ -51,7 +52,8 @@ def inside(root,p):
  return v
 class Registry:
  """Use actual read-only imported per-package connection, not stable-id-only index."""
- def __init__(self,connections):self.connections=connections
+ def __init__(self,connections,input_pin_sha256=None):
+  self.connections=connections;self.input_pin_sha256=input_pin_sha256
  def get(self,r):
   if set(r)!=set(KEYS) or not all(isinstance(r[k],str) and r[k] for k in KEYS):return None
   p=(r["package_id"],r["version"]); db=self.connections.get(p)
@@ -98,8 +100,12 @@ class Sidecar:
    validate_record(r);k=key(r)
    if k in self.records or any(x["stable_id"]==r["stable_id"] for x in self.records.values()):raise ValueError("duplicate sidecar identity")
    self.records[k]=r
-  for r in self.records.values():self.check(r)
+  # Validate dependencies and executable records before coverage replays lookup.
+  for r in self.records.values():
+   if r["kind"]!="CoverRow":self.check(r)
   self.check_cycles()
+  for r in self.records.values():
+   if r["kind"]=="CoverRow":self.check(r)
  def resolve(self,r,kind=None,sidecar=False):
   if kind and r["kind"]!=kind:raise ValueError("wrong reference kind")
   v=self.records.get(key(r))
@@ -110,6 +116,16 @@ class Sidecar:
   return s
  def local(self,r,kind):
   self.resolve(r,kind,True);return self.records[key(r)]
+ def coverage_payload_sha256(self,row):
+  """Conservative content binding: all executable records + selected row, immutable canonical catalog.
+  Exclude only coverage self-attestation fields to avoid receipt/hash circularity.
+  Registry pin must be derived by caller from actual verified frozen catalog, not a row claim.
+  """
+  pin=self.registry.input_pin_sha256
+  if not isinstance(pin,str) or not re.fullmatch(r"[a-f0-9]{64}",pin):raise ValueError("missing verified canonical input pin")
+  content=[r for _,r in sorted(self.records.items()) if r["kind"]!="CoverRow"]
+  row_payload={k:v for k,v in row.items() if k not in ("consumer_receipt","coverage_status","independent_semantic_judgment")}
+  return payload_hash({"binding_version":"TK02-COVERAGE-WITNESS-2","schema_sha256":payload_hash(schema()),"canonical_catalog_sha256":pin,"row":row_payload,"records":content})
  def check(self,r):
   for p in r["provenance_refs"]:self.aux.get(p)
   if r["status"]=="HOLD" and r["qualification"]!="NONE":raise ValueError("HOLD qualification")
@@ -164,7 +180,19 @@ class Sidecar:
     # The external verifier is the trust boundary, not an arbitrary row assertion.
     witness=self.aux.get(receipt)
     if witness.get("coverage_id")!=r["stable_id"] or witness.get("category")!=r["category"] or witness.get("level")!=r["level"] or witness.get("positive_status")!="MATCHED_CANDIDATE" or witness.get("negative_status") not in ("NOT_APPLICABLE","HOLD","HOLD_MISSING_CONTEXT","HOLD_CONFLICT"):raise ValueError("consumer receipt scope mismatch")
-    if not any(witness.get("positive_case_ref")==own(p) and witness.get("negative_case_ref")==own(n) and key(p["method_ref"])==key(n["method_ref"]) for p in pos for n in neg):raise ValueError("consumer receipt case mismatch")
+    if witness.get("binding_version")!="TK02-COVERAGE-WITNESS-2" or witness.get("payload_sha256")!=self.coverage_payload_sha256(r):raise ValueError("stale coverage witness payload")
+    goal=witness.get("goal_ref")
+    if not isinstance(goal,dict) or set(goal)!=set(KEYS) or not all(isinstance(v,str) for v in goal.values()) or key(goal) not in goals or self.registry.get(goal)!="CANDIDATE":raise ValueError("coverage witness goal mismatch")
+    pairs=[(p,n) for p in pos for n in neg if witness.get("positive_case_ref")==own(p) and witness.get("negative_case_ref")==own(n) and key(p["method_ref"])==key(n["method_ref"]) and key(goal) in {key(g) for g in p["goal_refs"]}&{key(g) for g in n["goal_refs"]}]
+    if len(pairs)!=1:raise ValueError("consumer receipt case/goal mismatch")
+    p,n=pairs[0];m=self.local(p["method_ref"],"Method")
+    if witness.get("method_ref")!=own(m) or own(p) not in m["positive_case_refs"] or own(n) not in m["negative_case_refs"]:raise ValueError("witness case not executable by method")
+    pc,nc=witness.get("positive_context"),witness.get("negative_context")
+    if not isinstance(pc,dict) or not isinstance(nc,dict) or pc==nc:raise ValueError("witness context mismatch")
+    if any(nc.get(c["field"])!=c["value"] for c in n["conditions"]):raise ValueError("negative case context mismatch")
+    pr=self.lookup(goal,r["category"],r["level"],pc);nr=self.lookup(goal,r["category"],r["level"],nc)
+    if pr["status"]!="MATCHED_CANDIDATE" or nr["status"]!=witness["negative_status"] or nr["matches"] or not any(own(x["method"])==own(m) and any(own(c)==own(p) for c in x["cases"]) for x in pr["matches"]):raise ValueError("witness does not match current executable lookup")
+    if witness.get("positive_result_sha256")!=payload_hash(pr) or witness.get("negative_result_sha256")!=payload_hash(nr):raise ValueError("witness consumer result mismatch")
     if r["category"] in ("listening","speaking") and witness.get("actual_modality")!={"listening":"ACTUAL_AUDIO","speaking":"LIVE_SPEECH"}[r["category"]]:raise ValueError("actual modality receipt missing")
    elif r["consumer_receipt"] is not None:self.aux.get(r["consumer_receipt"])
  def check_cycles(self):
