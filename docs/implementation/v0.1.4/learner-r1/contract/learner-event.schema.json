@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "properties": {
+        "available_at": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "ATTEMPT"
+        },
+        "occurred_at": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "prior_exposure": {
+          "enum": [
+            "NONE_REPORTED",
+            "EXPOSED",
+            "UNKNOWN"
+          ]
+        },
+        "request": {
+          "additionalProperties": false,
+          "properties": {
+            "context": {
+              "type": "object"
+            },
+            "response": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "support_state": {
+              "enum": [
+                "ASSISTED",
+                "INDEPENDENT",
+                "UNKNOWN"
+              ]
+            },
+            "task_ref": {
+              "additionalProperties": false,
+              "properties": {
+                "kind": {
+                  "pattern": "^[A-Za-z0-9_.-]+$",
+                  "type": "string"
+                },
+                "owner": {
+                  "pattern": "^[A-Za-z0-9_.-]+$",
+                  "type": "string"
+                },
+                "package_id": {
+                  "pattern": "^[A-Za-z0-9_.-]+$",
+                  "type": "string"
+                },
+                "stable_id": {
+                  "pattern": "^[A-Za-z0-9_.-]+$",
+                  "type": "string"
+                },
+                "version": {
+                  "pattern": "^[A-Za-z0-9_.-]+$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "package_id",
+                "version",
+                "kind",
+                "owner",
+                "stable_id"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "task_ref",
+            "response",
+            "support_state",
+            "context"
+          ],
+          "type": "object"
+        },
+        "subject_id": {
+          "pattern": "^SYNTHETIC[.][A-Za-z0-9_-]+$",
+          "type": "string"
+        },
+        "task_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "event_id",
+        "subject_id",
+        "occurred_at",
+        "available_at",
+        "task_ref",
+        "kind",
+        "request",
+        "prior_exposure"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "available_at": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "EXPOSURE"
+        },
+        "occurred_at": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "subject_id": {
+          "pattern": "^SYNTHETIC[.][A-Za-z0-9_-]+$",
+          "type": "string"
+        },
+        "task_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "event_id",
+        "subject_id",
+        "occurred_at",
+        "available_at",
+        "task_ref",
+        "kind"
+      ],
+      "type": "object"
+    }
+  ]
+}
