@@ -1,0 +1,2 @@
+# LM00 exact-base execution
+Restore accepted predecessor with explicit manifest, actual frozen Consumer and auxiliary/archived bytes. Verify 49 files, 10 aux, 35 records, 53808 canonical, 476 teaching, 21 presentations, 19 connections closed. Re-read 12 historical files, exact 854 records and B22A 15 policies; disposition each with exact locator, select only bounded anchors and related exact dependencies; no source requalification or old scoring matrix. Write intake/ and this audit pack only. No runtime changes. No real learner.

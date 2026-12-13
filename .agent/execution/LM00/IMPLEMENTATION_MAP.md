@@ -1,0 +1,2 @@
+# Exact base map
+Read frozen v0.1.3 curriculum-r1/release/verify_delivery.py, manifest.json, consumer/curriculum_runtime.py; L1 l1-intake.json and L2 architecture-l2.md. Retrieve old-tag pinned records and original archive member. Add intake/reconcile.py, historical-dispositions.jsonl, selected-evidence.json, restore-receipt.json, README.md. Audit-only pack excluded from package. No other path changes.
