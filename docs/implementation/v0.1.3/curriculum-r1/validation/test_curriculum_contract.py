@@ -58,6 +58,18 @@ class Test(unittest.TestCase):
     def test_overlap(self):
         self.rows[4]["rules"][0]["slots"][0]["known_wrong"]=[" 0 "]
         with self.assertRaises(ValueError): self.check()
+    def test_cross_role_complete_vector_reuse(self):
+        self.rows[4]["rules"][1]["slots"][0]["accepted"]=[" 0 "]
+        with self.assertRaisesRegex(ValueError,"cross-role complete answer vector reuse"): self.check()
+    def test_cross_role_shared_token_not_full_vector(self):
+        for i,t in enumerate(self.rows[1:4]):
+            t["response_slots"].append("y")
+            self.rows[4]["rules"][i]["slots"].append(dict(slot_id="y",accepted=["shared"],known_wrong=["bad2"]))
+        self.check()
+        # Renaming the slot cannot disguise a reused complete answer vector.
+        self.rows[2]["response_slots"][0]="z"
+        self.rows[4]["rules"][1]["slots"][0].update(slot_id="z",accepted=["0"])
+        with self.assertRaisesRegex(ValueError,"cross-role complete answer vector reuse"): self.check()
     def test_bad_source(self):
         with self.assertRaises(ValueError): c.Contract(self.rows,lambda x:self.priors.get(c.key(x)),lambda x:False)
     def test_hold_material(self):

@@ -21,6 +21,35 @@ class TestObservation(unittest.TestCase):
         self.r.update(evaluation_state="HOLD",independent_credit=False)
         with self.assertRaises(ValueError): c.validate_observation(self.r)
         self.r["response_outcome"]="UNKNOWN"
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r["slots"][0]["outcome"]="UNKNOWN"
+        c.validate_observation(self.r)
+        self.r["slots"]=[]
+        c.validate_observation(self.r)
+    def test_empty_evaluated_rejected(self):
+        self.r["slots"]=[]
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r["independent_credit"]=False
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+    def test_credit_contradiction_rejected(self):
+        self.r["slots"][0]["outcome"]="INCORRECT"
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r["independent_credit"]=False
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r["response_outcome"]="INCORRECT"
+        c.validate_observation(self.r)
+    def test_mixed_slots(self):
+        self.r["slots"].append(dict(slot_id="y",outcome="INCORRECT",reason="fixture"))
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r.update(response_outcome="PARTIAL",independent_credit=False)
+        c.validate_observation(self.r)
+        self.r["response_outcome"]="INCORRECT"
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+    def test_unknown_not_evaluated(self):
+        self.r.update(response_outcome="UNKNOWN",independent_credit=False)
+        self.r["slots"][0]["outcome"]="UNKNOWN"
+        with self.assertRaises(ValueError): c.validate_observation(self.r)
+        self.r["evaluation_state"]="HOLD"
         c.validate_observation(self.r)
     def test_support_role(self):
         self.r["role"]="SUPPORT"

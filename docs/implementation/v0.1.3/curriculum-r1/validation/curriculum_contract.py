@@ -132,6 +132,12 @@ class Contract:
                     a=[norm(v,rubric["normalization"]) for v in s["accepted"]]
                     b=[norm(v,rubric["normalization"]) for v in s["known_wrong"]]
                     if "" in a+b or len(set(a+b))!=len(a+b): raise ValueError("overlapping or empty normalized answers")
+            # Different roles require distinguishable complete accepted-answer
+            # vectors. Compare normalized value sets, not author-selected slot IDs.
+            # Shared tokens in otherwise distinct vectors are permitted.
+            vectors=[tuple(sorted(tuple(sorted(norm(v,rubric["normalization"]) for v in slot["accepted"]))
+                                  for slot in rule["slots"])) for rule in rules]
+            if len(set(vectors))!=len(vectors): raise ValueError("cross-role complete answer vector reuse")
     def rule_for(self,task_ref,rubric_ref,role):
         t=self.local(task_ref,"Task"); r=self.local(rubric_ref,"Rubric")
         if t["rubric_ref"]!=rubric_ref or t["role"]!=role: raise ValueError("cross-task/role rubric request")
@@ -169,8 +175,18 @@ def validate_response(request):
     return request
 def validate_observation(result):
     Draft202012Validator(OBSERVATION).validate(result)
-    if result["evaluation_state"]!="EVALUATED" and result["response_outcome"]!="UNKNOWN":
-        raise ValueError("refusal cannot imply response outcome")
+    outcomes=[slot["outcome"] for slot in result["slots"]]
+    if result["evaluation_state"]!="EVALUATED":
+        if result["response_outcome"]!="UNKNOWN" or any(x!="UNKNOWN" for x in outcomes):
+            raise ValueError("refusal requires unknown aggregate and empty or unknown-only slots")
+    else:
+        if not outcomes or any(x not in ("CORRECT","INCORRECT") for x in outcomes):
+            raise ValueError("evaluated observation requires nonempty determinate slot evidence")
+        expected=("CORRECT" if all(x=="CORRECT" for x in outcomes)
+                  else "INCORRECT" if all(x=="INCORRECT" for x in outcomes)
+                  else "PARTIAL")
+        if result["response_outcome"]!=expected:
+            raise ValueError("aggregate contradicts slot evidence")
     if result["independent_credit"] and not (result["evaluation_state"]=="EVALUATED" and result["response_outcome"]=="CORRECT" and result["support_state"]=="INDEPENDENT" and result["role"] in ("INDEPENDENT","TRANSFER")):
         raise ValueError("independent credit violates support/role/evaluation boundary")
     if len({s["slot_id"] for s in result["slots"]})!=len(result["slots"]):
