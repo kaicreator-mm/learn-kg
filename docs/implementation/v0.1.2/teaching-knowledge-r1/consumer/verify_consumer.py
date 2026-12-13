@@ -76,8 +76,10 @@ def main():
   finally:c.audio=aud
   media_missing={"status":v["status"],"result_sha256":tc.payload_hash(v),"test_only":"actual decoded audio availability removed"}
   # Real registry dependency path, wrong connection and typed endpoint rejection.
-  dep=next(dict(zip(tc.KEYS,k)) for k,r in sorted(c.payloads.items()) if k[:2]!=("chinese","0.1.1-hsk-integrated-r5-batch032-candidate") and r["status"]=="CANDIDATE" and c.registry.get(dict(zip(tc.KEYS,k)))=="CANDIDATE")
-  require(c.canonical_record(dep)["status"]=="CANDIDATE","real dependency identity")
+  # TK00 accepted exact Source witness; dependency source status is not a teaching-candidate status.
+  dep={"kind":"Source","owner":"EVIDENCE","package_id":"evidence","stable_id":"H04.B13.SOURCE.ABILITY","version":"0.1.1-hsk-task-topic-b13"}
+  dep_status=c.registry.get(dep)
+  require(dep_status is not None and c.canonical_record(dep)["status"]==dep_status and c.canonical_record(dep)["record"]==c.payloads[tc.key(dep)],"real dependency identity")
   wrong_dep={**dep,"package_id":"chinese","version":"0.1.1-hsk-integrated-r5-batch032-candidate"}
   require(c.canonical_record(wrong_dep)["status"]=="REJECT_INVALID_REF","wrong dependency connection")
   target=representatives["vocabulary"]
@@ -139,7 +141,7 @@ def main():
   require(len(general)==8,"general denominator")
   # No current rows promoted by self-authored evidence.
   require(all(r["coverage_status"]!="DEMONSTRATED" and r["consumer_receipt"] is None for r in matrix.values()),"unexpected promotion")
-  receipt={"status":"PASS_TECHNICAL_CONSUMER_CORE_LIVE_OBSERVATION_HOLD","input_manifest_sha256":sha(package/"manifest.json"),"source_lock_sha256":sha(package/"consumer/source-lock.json"),"canonical_catalog_sha256":c.registry.input_pin_sha256,"records":len(c.rows),"kinds":dict(kinds),"teaching_checks":checks,"relation_checks":rel,"actual_extra_relations_no_match":len(extra_checked),"extra_claim_identities":len(extra_claims),"actual_dependency_ref":dep,"wrong_dependency_connection_rejected":True,"invalid_goal_checks":invalid,"source_refusals":refused,"missing_audio_refusal":media_missing,"actual_audio":c.audio,"representatives":representatives,"actual_material_ready_candidates":len(witnesses),"live_execution_hold":len(live),"independent_witnesses":0,"demonstrated_cells":0,"core_gate":"HOLD_LIVE_SPEECH_AND_COMMUNICATION_OBSERVATION_AND_INDEPENDENT_WITNESS","rights":"HOLD","learner_effect":"NOT_TESTED"}
+  receipt={"status":"PASS_TECHNICAL_CONSUMER_CORE_LIVE_OBSERVATION_HOLD","input_manifest_sha256":sha(package/"manifest.json"),"source_lock_sha256":sha(package/"consumer/source-lock.json"),"canonical_catalog_sha256":c.registry.input_pin_sha256,"records":len(c.rows),"kinds":dict(kinds),"teaching_checks":checks,"relation_checks":rel,"actual_extra_relations_no_match":len(extra_checked),"extra_claim_identities":len(extra_claims),"actual_dependency_ref":dep,"actual_dependency_status":dep_status,"wrong_dependency_connection_rejected":True,"invalid_goal_checks":invalid,"source_refusals":refused,"missing_audio_refusal":media_missing,"actual_audio":c.audio,"representatives":representatives,"actual_material_ready_candidates":len(witnesses),"live_execution_hold":len(live),"independent_witnesses":0,"demonstrated_cells":0,"core_gate":"HOLD_LIVE_SPEECH_AND_COMMUNICATION_OBSERVATION_AND_INDEPENDENT_WITNESS","rights":"HOLD","learner_effect":"NOT_TESTED"}
   coverage_doc={"status":"FIXED_48_PLUS_8_NOT_QUALIFIED","denominator":{"hsk_cells":48,"general_rows":8},"counts":{"PARTIAL":42,"HOLD":5,"SOURCE_GAP":1,"DEMONSTRATED":0},"cells":coverage,"general_rows":general,"core_gate":receipt["core_gate"],"limitations":["Live design and declared query are not witnessed live speech or distribution.","Material-ready candidates are not independent coverage verdicts or learner attempts."]}
   witness_doc={"status":"CANDIDATES_ONLY_NOT_VERIFIED","candidate_count":len(witnesses),"witnesses":witnesses,"live_observation_holds":live,"independent_verified_count":0,"release_authority":"NONE"}
  receipt.update(c.closed_receipt);require(c.closed_receipt=={"connections_closed":19,"canonical_mutations":0,"persistent_sqlite":False},"close")

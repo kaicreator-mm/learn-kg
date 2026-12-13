@@ -157,7 +157,7 @@ class Consumer:
  def relation(self,typ,from_ref,to_ref,context):
   return self.relations.lookup(typ,from_ref,to_ref,context)
  def canonical_record(self,ref):
-  if not isinstance(ref,dict) or set(ref)!=set(self.tc.KEYS):return {"status":"REJECT_INVALID_REF","record":None}
+  if not isinstance(ref,dict) or set(ref)!=set(self.tc.KEYS) or not all(isinstance(ref[k],str) and ref[k] for k in self.tc.KEYS):return {"status":"REJECT_INVALID_REF","record":None}
   st=self.registry.get(ref);r=self.payloads.get(self.tc.key(ref))
   if st is None or r is None or r["status"]!=st:return {"status":"REJECT_INVALID_REF","record":None}
   return {"status":st,"record":r}
