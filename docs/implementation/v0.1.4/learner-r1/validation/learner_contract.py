@@ -256,7 +256,12 @@ def validate_snapshot(s,policy):
             if t["observation_sha256"] is not None or t["status"]=="EVALUATED":fail("observation absent")
         else:
             if digest(ob)!=t["observation_sha256"] or ob["evaluation_state"]!=t["status"]:fail("observation hash or state mismatch")
-            if "task_ref" in ob and not eq(ob["task_ref"],t["declared_task_ref"]):fail("observation task identity")
+            if "task_ref" in ob:
+                if not eq(ob["task_ref"],t["declared_task_ref"]):fail("observation task identity")
+                # A full typed known-task refusal still records a possible encounter.
+                # Do not drop it from the conservative exposure ledger on HOLD/REJECT.
+                if t["kind"]!="ATTEMPT" or t["stimulus_sha256"] is None or t["novelty"]=="NOT_APPLICABLE":fail("known-task observation missing stimulus identity")
+            elif t["stimulus_sha256"] is not None or t["novelty"]!="NOT_APPLICABLE":fail("unresolved refusal cannot claim stimulus identity")
             if ob["evaluation_state"]=="EVALUATED":
                 if "task_ref" not in ob or ob["response_outcome"] not in OUT:fail("invalid evaluated observation")
                 unique([v["slot_id"] for v in ob["slots"]],"observation slot")

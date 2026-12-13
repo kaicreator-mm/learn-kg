@@ -138,6 +138,51 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(BAD):c.validate_snapshot(bad,POLICY)
         bad=copy.deepcopy(s);bad["novel_correct_stimuli"]=s["independent_stimuli"]["CORRECT"];bad["multi_stimulus"]="LIMITED_CONSISTENT_MULTI_STIMULUS"
         with self.assertRaises(BAD):c.validate_snapshot(bad,POLICY)
+    def known_refusal_trace(self,status="HOLD",event_id="H",time=1):
+        t=self.fixture_trace(event_id,time)
+        ob=t["observation"];ob.update(evaluation_state=status,response_outcome="UNKNOWN",independent_credit=False,slots=[],reason="known task refusal fixture")
+        t.update(status=status,observation_sha256=c.digest(ob),reason="known task refusal fixture")
+        return t
+    def exposure_snapshot(self,first_status="HOLD"):
+        s=self.cold();s["query"]=self.query(3)
+        h=self.known_refusal_trace(first_status)
+        a=self.fixture_trace("I",2,novelty="PREVIOUS_OR_REPEATED")
+        b=self.fixture_trace("T",3,role="TRANSFER")
+        s["trace"]=[h,a,b];s["audit"]["hold" if first_status=="HOLD" else "reject"]=1
+        s["content_counts"]=[dict(support_state="INDEPENDENT",role="INDEPENDENT",outcome="CORRECT",count=1),dict(support_state="INDEPENDENT",role="TRANSFER",outcome="CORRECT",count=1)]
+        s["independent_counts"]["CORRECT"]=2;s["independent_credit"]=2
+        s["evidence_class"]="INDEPENDENT_MULTIPLE";s["consistency"]="ALL_CORRECT"
+        s["independent_stimuli"]["CORRECT"]=sorted({a["stimulus_sha256"],b["stimulus_sha256"]})
+        s["novel_correct_stimuli"]=[b["stimulus_sha256"]]
+        s["transfer_counts"]["CORRECT"]=1;s["transfer_novel_counts"]["CORRECT"]=1
+        s["last_independent_at"]=3;s["age_seconds"]=0;s["freshness"]="WITHIN_WINDOW"
+        s["last_exposure_at"]=3;s["exposure_age_seconds"]=0
+        s["measurement"]["observed_independent_correct"]=2;s["measurement"]["observed_independent_determinate"]=2
+        return s
+    def test_known_typed_refusal_retains_exposure(self):
+        for state in ("HOLD","REJECT_INVALID_INPUT"):
+            with self.subTest(state=state):
+                s=self.exposure_snapshot(state);c.validate_snapshot(s,POLICY)
+                bad=copy.deepcopy(s);bad["trace"][0]["stimulus_sha256"]=None;bad["trace"][0]["novelty"]="NOT_APPLICABLE"
+                bad["trace"][1]["novelty"]="NOVEL_DECLARED";bad["novel_correct_stimuli"]=bad["independent_stimuli"]["CORRECT"];bad["multi_stimulus"]="LIMITED_CONSISTENT_MULTI_STIMULUS"
+                with self.assertRaisesRegex(ValueError,"known-task observation missing stimulus identity"):c.validate_snapshot(bad,POLICY)
+                bad=copy.deepcopy(s);bad["trace"][0]["novelty"]="NOT_APPLICABLE"
+                with self.assertRaises(BAD):c.validate_snapshot(bad,POLICY)
+                bad=copy.deepcopy(s);bad["trace"][1]["novelty"]="NOVEL_DECLARED"
+                bad["novel_correct_stimuli"]=bad["independent_stimuli"]["CORRECT"];bad["multi_stimulus"]="LIMITED_CONSISTENT_MULTI_STIMULUS"
+                with self.assertRaises(BAD):c.validate_snapshot(bad,POLICY)
+    def test_unresolved_and_unavailable_refusal_controls(self):
+        s=self.cold();s["query"]=self.query(1)
+        t=self.known_refusal_trace("REJECT_INVALID_INPUT")
+        ob=dict(evaluation_state="REJECT_INVALID_INPUT",response_outcome="UNKNOWN",independent_credit=False,reason="unresolved task",learner_effect="NOT_TESTED")
+        t.update(observation=ob,observation_sha256=c.digest(ob),stimulus_sha256=None,novelty="NOT_APPLICABLE")
+        s["trace"]=[t];s["audit"]["reject"]=1;c.validate_snapshot(s,POLICY)
+        bad=copy.deepcopy(s);bad["trace"][0]["stimulus_sha256"]="a"*64;bad["trace"][0]["novelty"]="NOVEL_DECLARED";bad["last_exposure_at"]=1;bad["exposure_age_seconds"]=0
+        with self.assertRaisesRegex(ValueError,"unresolved refusal cannot claim stimulus identity"):c.validate_snapshot(bad,POLICY)
+        u=self.fixture_trace("U",2);u.update(status="NOT_AVAILABLE_AS_OF",observation=None,observation_sha256=None,novelty="NOT_APPLICABLE")
+        s["trace"].append(u);s["audit"]["unavailable"]=1;c.validate_snapshot(s,POLICY)
+        bad=copy.deepcopy(s);bad["trace"][1]["novelty"]="NOVEL_DECLARED"
+        with self.assertRaises(BAD):c.validate_snapshot(bad,POLICY)
     def test_manifest_and_pin_path(self):
         rr=common();files=[]
         for p in (P/"common").glob("*.jsonl"):files.append(dict(path=str(p.relative_to(P)),sha256=c.sha(p),count=len(rows(p))))
