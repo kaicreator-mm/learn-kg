@@ -41,6 +41,14 @@ def qualified(c,enable=True):
   r=byid[cell["coverage_ref"]["stable_id"]]
   cell.update(coverage_status=r["coverage_status"],independent_semantic_judgment=r["independent_semantic_judgment"],consumer_receipt=r["consumer_receipt"])
   if r["coverage_status"]=="DEMONSTRATED":cell["qualification_scope"]="MATERIAL_READY_AND_ACTUAL_PROGRAM_CONSUMPTION_NOT_LEARNER_EXECUTION"
+  # P2-01: keep prior successful run distinct from current material readiness.
+  if cell["id"]=="L3:listening" and c.audio is None:
+   cell["historical_preflight"]={k:cell[k] for k in ("preflight_status","actual_material_modality","positive_status")}
+   context={"audience":"ADULT","goal_mode":"UNDERSTAND","material":"ACTUAL_AUDIO","support_allowed":False}
+   pre=c.execution_preflight(cell["goal_ref"],"listening",3,context)
+   if pre["status"]!="HOLD" or pre["actual_modality"] is not None or pre["query"]["status"]!="HOLD":raise ValueError("absent audio not refused")
+   cell.update(preflight_status=pre["status"],actual_material_modality=pre["actual_modality"],positive_status=pre["query"]["status"],execution_boundary="CURRENT_ACTUAL_AUDIO_UNAVAILABLE",current_material_reason=pre["query"]["reason"])
+
  counts=collections.Counter(r["coverage_status"] for r in byid.values())
  if len(byid)!=48 or len(baseline["general_rows"])!=8:raise ValueError("coverage denominator")
  baseline.update(status="SCOPED_INDEPENDENT_SUBSET_CORE_HOLD",counts={k:counts[k] for k in ("PARTIAL","HOLD","SOURCE_GAP","DEMONSTRATED")},approved_receipts=receipts,unavailable_approved_receipts=unavailable,core_gate="HOLD_LIVE_SPEECH_AND_COMMUNICATION_OBSERVATION_AND_INDEPENDENT_WITNESS",release_authority="NONE",rights="HOLD",learner_effect="NOT_TESTED")
