@@ -74,7 +74,10 @@ class RealConsumerTests(unittest.TestCase):
                 self.check_ob(req,"HOLD","UNKNOWN",False)
                 req=self.req(t);del req["response"][t["response_slots"][0]]
                 self.check_ob(req,"HOLD","UNKNOWN",False)
-                self.check_ob(self.req(t,support="UNKNOWN"),"HOLD","UNKNOWN",False)
+                if t["role"]=="SUPPORT":
+                    self.check_ob(self.req(t,support="UNKNOWN"),"HOLD","UNKNOWN",False)
+                else:
+                    self.check_ob(self.req(t,support="UNKNOWN"),"EVALUATED","CORRECT",False)
     def test_all_accepted_variants_and_trim(self):
         n=0
         for t in self.tasks:
@@ -166,6 +169,55 @@ class RealConsumerTests(unittest.TestCase):
         q=copy.deepcopy(req);q["context"]["audience"]=chr(0xd800)
         self.check_ob(q,"REJECT_INVALID_INPUT","UNKNOWN",False)
         self.check_ob(req,"EVALUATED","CORRECT",True)
+    def test_unknown_support_orthogonal_to_content(self):
+        # Generic development probes from actual task/rule contracts, not CT04.
+        from unittest.mock import patch
+        counts={"determinate":0,"partial":0,"support_held":0}
+        for t in self.tasks:
+            rule=self.task_rule(t)
+            with self.subTest(task=t["stable_id"]):
+                req=self.req(t,support="UNKNOWN")
+                wrong={s["slot_id"]:s["known_wrong"][0] for s in rule["slots"]}
+                if t["role"]=="SUPPORT":
+                    self.check_ob(req,"HOLD","UNKNOWN",False)
+                    self.check_ob(self.req(t,wrong,support="UNKNOWN"),"HOLD","UNKNOWN",False)
+                    self.check_ob(self.req(t,support="INDEPENDENT"),"HOLD","UNKNOWN",False)
+                    self.check_ob(self.req(t,support="ASSISTED"),"EVALUATED","CORRECT",False)
+                    counts["support_held"]+=1
+                else:
+                    good=self.check_ob(req,"EVALUATED","CORRECT",False)
+                    self.assertEqual(self.x.explain(req,good)["support_state"],"UNKNOWN")
+                    self.check_ob(self.req(t,wrong,support="UNKNOWN"),"EVALUATED","INCORRECT",False)
+                    counts["determinate"]+=2
+                    self.check_ob(self.req(t,support="ASSISTED"),"EVALUATED","CORRECT",False)
+                    self.check_ob(self.req(t,support="INDEPENDENT"),"EVALUATED","CORRECT",True)
+                    if rule["partial_allowed"]:
+                        mixed=copy.deepcopy(wrong)
+                        mixed[rule["slots"][0]["slot_id"]]=rule["slots"][0]["accepted"][0]
+                        q=self.req(t,mixed,support="UNKNOWN")
+                        self.check_ob(q,"EVALUATED","PARTIAL",False)
+                        # Exercise generic refusal for a rubric that disallows
+                        # mixed evidence; no persisted or accepted rule mutation.
+                        modified=dict(rule,partial_allowed=False)
+                        with patch.object(self.x._contract,"rule_for",return_value=modified):
+                            self.check_ob(q,"HOLD","UNKNOWN",False)
+                        counts["partial"]+=1
+                for value in ("","__unlisted_support_probe__"):
+                    q=copy.deepcopy(req);q["response"][t["response_slots"][0]]=value
+                    self.check_ob(q,"HOLD","UNKNOWN",False)
+                q=copy.deepcopy(req);del q["response"][t["response_slots"][0]]
+                self.check_ob(q,"HOLD","UNKNOWN",False)
+                q=copy.deepcopy(req);q["response"]["extra"]="unbound"
+                # Mandatory SUPPORT role gate may refuse before slot shape.
+                self.check_ob(q,"HOLD" if t["role"]=="SUPPORT" else "REJECT_INVALID_INPUT","UNKNOWN",False)
+                q=copy.deepcopy(req);q["task_ref"]["owner"]="invalid"
+                self.check_ob(q,"REJECT_INVALID_INPUT","UNKNOWN",False)
+                for k,v in (("material_available",False),("goal_mode","WRONG"),("audience","CHILD"),("material","ACTUAL_AUDIO"),("support_allowed",not t["support_allowed"])):
+                    q=copy.deepcopy(req);q["context"][k]=v
+                    self.check_ob(q,"HOLD","UNKNOWN",False)
+                q=copy.deepcopy(req);del q["context"]["goal_mode"]
+                self.check_ob(q,"HOLD","UNKNOWN",False)
+        self.assertEqual(counts,{"determinate":28,"partial":12,"support_held":7})
     def test_coverage_no_unearned_promotion(self):
         got=self.x.coverage()
         self.assertEqual(got["fixed_denominator"],24)

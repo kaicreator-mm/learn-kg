@@ -159,7 +159,9 @@ class CurriculumConsumer:
             return c.validate_observation(ob)
         st,reason=self._gate(t,request["context"])
         if st!="READY":return result(st,reason)
-        if support=="UNKNOWN":return result("HOLD","unknown support observation")
+        # Unknown support provenance is orthogonal to determinate content.
+        # SUPPORT practice still requires the declared assistance observation.
+        # The result credit gate already requires INDEPENDENT support.
         if t["role"]=="SUPPORT" and support!="ASSISTED":return result("HOLD","support role requires assisted observation")
         response=request["response"];keys=set(response);expected=set(t["response_slots"])
         if keys-expected:return result("REJECT_INVALID_INPUT","unexpected response slots")
