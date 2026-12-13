@@ -1,0 +1,681 @@
+{
+  "archive": {
+    "disposition": "ADAPT_ERROR_OBSERVATION_BOUNDARIES_ONLY; DECISION_POLICIES_DEFER_0.1.5",
+    "member": "canonical/docs/implementation/v0.1.1/full-source/b22a-learning-strategies.json",
+    "member_sha256": "32f2deb6d8a995f0b65b0505059e0fb68df0407623cf12be2c1dc1c0e67896ca",
+    "read_policies": 15,
+    "selected_ids": [
+      "CHAR_MIX",
+      "CHAR_BLUR",
+      "SYNTAX_AVOID"
+    ],
+    "sha256": "2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d"
+  },
+  "historical_commit": "c88b85a4c5a76b685eac800e4ede926bb72e1e2b",
+  "manifests": {
+    "foundation-r3": {
+      "declared_records": 1585,
+      "path": "knowledge/v0.1.0/foundation-r3/learning-core.manifest.json",
+      "sha256": "17f3bf2e25f6d70f53d90beed651d752843541e350824bd3c53f360dc67740d5",
+      "version": "0.1.0-foundation-candidate-3"
+    },
+    "measurement-r4": {
+      "declared_records": 653,
+      "path": "knowledge/v0.1.0/measurement-r4/learning-core.manifest.json",
+      "sha256": "6cd783b13b28b1eb10cfe4aa8a1e587154808e92cb9283ca8cb5e744c127f40f",
+      "version": "0.1.0-measurement-candidate-4"
+    },
+    "trace-adaptation-resources-r1": {
+      "declared_records": 1323,
+      "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/learning-core.manifest.json",
+      "sha256": "3c77b6a960a939d05b7deeed36c513ab450866e265583e07bf51345051d59a85",
+      "version": "0.1.0-trace-adaptation-resources-candidate-1"
+    }
+  },
+  "predecessor": {
+    "actual_consumer_restore_this_round": "NOT_RUN; predecessor actual receipt inherited",
+    "commit": "75eb10e5508b3a55aef6128209a905770c21b409",
+    "counts": {
+      "boundary_cases": 2,
+      "canonical_target": 53808,
+      "core_families": 4,
+      "core_tasks": 12,
+      "core_units": 3,
+      "coverage_cells": 24,
+      "curriculum_records": 35,
+      "families": 7,
+      "flow": 1,
+      "not_applicable": 7,
+      "reference_cases": 70,
+      "rubrics": 7,
+      "tasks": 21,
+      "teaching_records": 476,
+      "units": 6
+    },
+    "file_pins_verified": 49,
+    "freeze": "#133/7676829349",
+    "groups": {
+      "CT.FAM.L1.FORM": [
+        {
+          "construct_key": "CT.FAM.L1.FORM.CONSTRUCT",
+          "goal_ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U7231",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L1.FORM.CONSTRUCT",
+          "goal_ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U7231",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L1.FORM.CONSTRUCT",
+          "goal_ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U7231",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L1.GRAMMAR": [
+        {
+          "construct_key": "CT.FAM.L1.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B02.G02",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.GRAMMAR.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L1.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B02.G02",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.GRAMMAR.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L1.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B02.G02",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.GRAMMAR.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L2.WRITE": [
+        {
+          "construct_key": "CT.FAM.L2.WRITE.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "KEYBOARD",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L2.WRITE.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L2.WRITE.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "KEYBOARD",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L2.WRITE.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L2.WRITE.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "KEYBOARD",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L2.WRITE.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L3.READ": [
+        {
+          "construct_key": "CT.FAM.L3.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L3.READ.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L3.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L3.READ.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L3.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L3.READ.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L4.GRAMMAR": [
+        {
+          "construct_key": "CT.FAM.L4.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G001",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L4.GRAMMAR.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L4.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G001",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L4.GRAMMAR.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L4.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G001",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L4.GRAMMAR.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L5.READ": [
+        {
+          "construct_key": "CT.FAM.L5.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L5.READ.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L5.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L5.READ.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L5.READ.CONSTRUCT",
+          "goal_ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L5.READ.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "CT.FAM.L6.GRAMMAR": [
+        {
+          "construct_key": "CT.FAM.L6.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G017",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "SUPPORT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L6.GRAMMAR.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L6.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G017",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "INDEPENDENT",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L6.GRAMMAR.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "construct_key": "CT.FAM.L6.GRAMMAR.CONSTRUCT",
+          "goal_ref": {
+            "kind": "Construction",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.G017",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "modality": "TEXT",
+          "role": "TRANSFER",
+          "task": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L6.GRAMMAR.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ]
+    },
+    "manifest_sha256": "60ed6329c9eb03571764cbfe219882d3e8e52f1c4ab0a46c1f97366743c56cf8",
+    "tree": "0936295776495973921bc48e009979ace7d5e5b3"
+  },
+  "qualification": "HISTORICAL_CANDIDATES_NOT_MIGRATED",
+  "read_files": [
+    {
+      "count": 84,
+      "kinds": {
+        "Case": 84
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-00.jsonl",
+      "sha256": "37746f80e9aea908917e53a76050e5358c6ede89a36e7fe90d4773feb59a0a97"
+    },
+    {
+      "count": 84,
+      "kinds": {
+        "Case": 84
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-01.jsonl",
+      "sha256": "02ca203448f432ca708b08dcb456777c068fb3281cc04d16b8a6416c82e5957d"
+    },
+    {
+      "count": 80,
+      "kinds": {
+        "Case": 67,
+        "Claim": 13
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-02.jsonl",
+      "sha256": "ef62d586dbffa43013775ba4951213971037871508be266605cc52f049c4de23"
+    },
+    {
+      "count": 56,
+      "kinds": {
+        "Claim": 56
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-03.jsonl",
+      "sha256": "c9010b42d6d8cc77c697e22fce48a4c0c40356287b218ba099cd4e033cb9ed90"
+    },
+    {
+      "count": 57,
+      "kinds": {
+        "Claim": 57
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-04.jsonl",
+      "sha256": "888c659859c042e4772d049f1b28f5885f15cc130f1508c03610d614db1222ea"
+    },
+    {
+      "count": 76,
+      "kinds": {
+        "Claim": 9,
+        "CompositionSpec": 3,
+        "ConditionSpec": 6,
+        "Element": 11,
+        "Locator": 47
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-05.jsonl",
+      "sha256": "30564032e418093e201c788d897ef782b445d5901c2de5faccbf226d4138b837"
+    },
+    {
+      "count": 73,
+      "kinds": {
+        "Locator": 31,
+        "ModelSpec": 11,
+        "PolicySpec": 3,
+        "Relation": 28
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-06.jsonl",
+      "sha256": "96da40f0f09439ac79262fc8840a45d39ef1771d7faa360bc6fccf1ed091d827"
+    },
+    {
+      "count": 91,
+      "kinds": {
+        "Relation": 35,
+        "Requirement": 31,
+        "Topic": 25
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-07.jsonl",
+      "sha256": "b91f966b68dbcb9caa7bcfa4d688c400d1a18bf4bcc1b5c9dc3f4690767dbd38"
+    },
+    {
+      "count": 52,
+      "kinds": {
+        "Topic": 14,
+        "Validation": 38
+      },
+      "package": "measurement-r4",
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-08.jsonl",
+      "sha256": "c518c053b0722ccf9fb7298490a2ef14840d7508a1d01695d6eb1c451527f896"
+    },
+    {
+      "count": 58,
+      "kinds": {
+        "Case": 58
+      },
+      "package": "foundation-r3",
+      "path": "knowledge/v0.1.0/foundation-r3/K02/records-00.jsonl",
+      "sha256": "73b4c20888b0dc17a9146d2289c28364eaf729477b244248013fb37d50ba8d48"
+    },
+    {
+      "count": 62,
+      "kinds": {
+        "Case": 62
+      },
+      "package": "foundation-r3",
+      "path": "knowledge/v0.1.0/foundation-r3/K03/records-00.jsonl",
+      "sha256": "31d00057939c5da37479b167fabc72e434a107bcbe6900e08f93e3e0fbc01e4f"
+    },
+    {
+      "count": 81,
+      "kinds": {
+        "Case": 81
+      },
+      "package": "trace-adaptation-resources-r1",
+      "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+      "sha256": "a874e7712f19f63c754b834d724c59ee2535af93b1b6bf3bf61d6caca9c72485"
+    }
+  ],
+  "read_records": 854,
+  "selected_boundary_anchors": [
+    {
+      "boundary": "不把单一表现或分数当作构念的无误差读数。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 72,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-02.jsonl",
+      "sha256": "ef62d586dbffa43013775ba4951213971037871508be266605cc52f049c4de23",
+      "stable_id": "K09.01.01.R4.S01",
+      "status": "CANDIDATE"
+    },
+    {
+      "boundary": "高信度并不说明目标构念正确或可以外推。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 10,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-03.jsonl",
+      "sha256": "c9010b42d6d8cc77c697e22fce48a4c0c40356287b218ba099cd4e033cb9ed90",
+      "stable_id": "K09.02.02.D4.03",
+      "status": "HOLD"
+    },
+    {
+      "boundary": "X=T+e公式不能从单次观测分解个人真分数和误差。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 18,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-03.jsonl",
+      "sha256": "c9010b42d6d8cc77c697e22fce48a4c0c40356287b218ba099cd4e033cb9ed90",
+      "stable_id": "K09.02.03.R4.S01",
+      "status": "CANDIDATE"
+    },
+    {
+      "boundary": "无效/缺失与错题须按预定义政策处理；不与IRT b混用。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 32,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-03.jsonl",
+      "sha256": "c9010b42d6d8cc77c697e22fce48a4c0c40356287b218ba099cd4e033cb9ed90",
+      "stable_id": "K09.03.01.D4.03",
+      "status": "HOLD"
+    },
+    {
+      "boundary": "模型的潜在属性、滑失和猜测概率须校准，不是个人实际心理原因。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 8,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-04.jsonl",
+      "sha256": "888c659859c042e4772d049f1b28f5885f15cc130f1508c03610d614db1222ea",
+      "stable_id": "K09.05.01.R4.S01",
+      "status": "CANDIDATE"
+    },
+    {
+      "boundary": "高模型置信、人工一致都不自动证明效度或公平。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Claim",
+      "line": 37,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-04.jsonl",
+      "sha256": "888c659859c042e4772d049f1b28f5885f15cc130f1508c03610d614db1222ea",
+      "stable_id": "K09.06.03.D4.03",
+      "status": "HOLD"
+    },
+    {
+      "boundary": "c不是某次实际猜测事件；概率正确不证实模型拟合。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "ModelSpec",
+      "line": 37,
+      "path": "knowledge/v0.1.0/measurement-r4/K09/records-06.jsonl",
+      "sha256": "96da40f0f09439ac79262fc8840a45d39ef1771d7faa360bc6fccf1ed091d827",
+      "stable_id": "K09.04.02.MODEL.01",
+      "status": "CANDIDATE"
+    },
+    {
+      "boundary": "历史叙述例 NOT_RUN，不作为当前反事实条件或可执行预期。",
+      "disposition": "ADAPT_AS_HISTORICAL_BOUNDED_INPUT_NOT_EMPIRICAL_REQUALIFICATION",
+      "kind": "Case",
+      "line": 1,
+      "path": "knowledge/v0.1.0/trace-adaptation-resources-r1/K10/records-00.jsonl",
+      "sha256": "a874e7712f19f63c754b834d724c59ee2535af93b1b6bf3bf61d6caca9c72485",
+      "stable_id": "K10.01.01.CASE.01:counterexample",
+      "status": "HISTORICAL"
+    }
+  ],
+  "source_pdf_read": "NOT_RUN"
+}
