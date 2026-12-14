@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "items": {
+    "additionalProperties": false,
+    "properties": {
+      "event_id": {
+        "pattern": "^[A-Za-z0-9_.-]+$",
+        "type": "string"
+      },
+      "task_ref": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "owner": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "package_id": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "stable_id": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "version": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "package_id",
+          "version",
+          "kind",
+          "owner",
+          "stable_id"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "event_id",
+      "task_ref"
+    ],
+    "type": "object"
+  },
+  "type": "array"
+}
