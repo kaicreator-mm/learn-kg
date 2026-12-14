@@ -1,0 +1,1764 @@
+{
+  "actual_explain_calls": 95,
+  "actual_tamper_checks": 3,
+  "applicable_steps": 97,
+  "auxiliary_pins": 10,
+  "base": "1c1527450e548bdfa1bba9e188be18728c96002f",
+  "canonical": 53808,
+  "case_count": 21,
+  "categories": {
+    "T01": {
+      "applicable": 7,
+      "passed": 7
+    },
+    "T02": {
+      "applicable": 3,
+      "passed": 3
+    },
+    "T03": {
+      "applicable": 16,
+      "passed": 16
+    },
+    "T04": {
+      "applicable": 34,
+      "passed": 34
+    },
+    "T05": {
+      "applicable": 10,
+      "passed": 10
+    },
+    "T06": {
+      "applicable": 14,
+      "passed": 14
+    },
+    "T07": {
+      "applicable": 3,
+      "passed": 3
+    },
+    "T08": {
+      "applicable": 18,
+      "passed": 18
+    },
+    "T09": {
+      "applicable": 14,
+      "passed": 14
+    },
+    "T10": {
+      "applicable": 17,
+      "passed": 17
+    },
+    "T11": {
+      "applicable": 9,
+      "passed": 9
+    },
+    "T12": {
+      "applicable": 28,
+      "passed": 28
+    },
+    "T13": {
+      "applicable": 8,
+      "passed": 8
+    },
+    "T14": {
+      "applicable": 13,
+      "passed": 13
+    }
+  },
+  "close": {
+    "canonical_mutations": 0,
+    "connections_closed": 19,
+    "persistent_sqlite": false
+  },
+  "curriculum": 35,
+  "failed_steps": [],
+  "learner_effect": "NOT_TESTED",
+  "learner_records": 85,
+  "not_applicable": [
+    {
+      "case_id": "F01",
+      "category": "T04",
+      "condition": "PARTIAL",
+      "family_id": "CT.FAM.L1.FORM",
+      "reason": "all three frozen rubric roles one slot and partial not permitted; no partial denominator",
+      "roles": [
+        {
+          "partial_allowed": false,
+          "role": "SUPPORT",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "partial_allowed": false,
+          "role": "INDEPENDENT",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "partial_allowed": false,
+          "role": "TRANSFER",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "rubric_ref": {
+        "kind": "Rubric",
+        "owner": "CT03",
+        "package_id": "curriculum",
+        "stable_id": "CT.FAM.L1.FORM.RUBRIC",
+        "version": "0.1.3-curriculum-r1"
+      },
+      "rubric_sha256": "e571c656371f6190c0be3fea917cd1f4096de36752c6bd031349616ec00631ca"
+    },
+    {
+      "case_id": "F01",
+      "category": "T10",
+      "condition": "PARTIAL",
+      "family_id": "CT.FAM.L1.FORM",
+      "reason": "all three frozen rubric roles one slot and partial not permitted; no partial denominator",
+      "roles": [
+        {
+          "partial_allowed": false,
+          "role": "SUPPORT",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "partial_allowed": false,
+          "role": "INDEPENDENT",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          }
+        },
+        {
+          "partial_allowed": false,
+          "role": "TRANSFER",
+          "slots": [
+            "position"
+          ],
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "rubric_ref": {
+        "kind": "Rubric",
+        "owner": "CT03",
+        "package_id": "curriculum",
+        "stable_id": "CT.FAM.L1.FORM.RUBRIC",
+        "version": "0.1.3-curriculum-r1"
+      },
+      "rubric_sha256": "e571c656371f6190c0be3fea917cd1f4096de36752c6bd031349616ec00631ca"
+    }
+  ],
+  "official": "NONE",
+  "package_pins": 49,
+  "passed_cases": 21,
+  "passed_steps": 97,
+  "predecessor": "75eb10e5508b3a55aef6128209a905770c21b409",
+  "predecessor_manifest_sha256": "60ed6329c9eb03571764cbfe219882d3e8e52f1c4ab0a46c1f97366743c56cf8",
+  "profile": "LM05_ACTUAL_SEALED_JOINT",
+  "results": [
+    {
+      "actual_sha256": "5c39b39c89ee84f105c0b47e17d4d83afb5910b7443e5f64f9c347ae6bc1a102",
+      "case_id": "F01",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "5c39b39c89ee84f105c0b47e17d4d83afb5910b7443e5f64f9c347ae6bc1a102",
+      "explain": "PASS",
+      "explain_sha256": "5c39b39c89ee84f105c0b47e17d4d83afb5910b7443e5f64f9c347ae6bc1a102",
+      "input_sha256": "cbb22d67c2971587f6aec2dc43e624264bc13e15e6427e4cf57fd67d16accb9a",
+      "status": "PASS",
+      "step_id": "F01.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8aaac4533f16b44009c325ad43c142c8083ae2b4b78110bf11e3140a26d350db",
+      "case_id": "F01",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "3dd8321ac5af57db9e789f672173ef26eccb90834141674f4162ecdf979ba513",
+      "explain": "PASS",
+      "explain_sha256": "8aaac4533f16b44009c325ad43c142c8083ae2b4b78110bf11e3140a26d350db",
+      "input_sha256": "126945e3f696630b93ebe45a64613d7c06d3234e8fb6b23bb0ab74f14c021c7b",
+      "status": "PASS",
+      "step_id": "F01.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9c51cde3c39541313fa7a1542d22c3e3743d5e8234eb252d68246a466babff2f",
+      "case_id": "F01",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "6bae383998e6e7e599a44d237c221510c0362094109e62a9c28eb8104ca8332e",
+      "explain": "PASS",
+      "explain_sha256": "9c51cde3c39541313fa7a1542d22c3e3743d5e8234eb252d68246a466babff2f",
+      "input_sha256": "66b20caded9f3cf469b5b8fc9373b5f5c88879bcc1b99905bc629fbe1136fff6",
+      "status": "PASS",
+      "step_id": "F01.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "a8f8a7651b8511f03e9a15a48f8b574bb4fc5e8d98b6e9c5bd3f210dac39e43a",
+      "case_id": "F01",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "0d310e164802382333d8965917bfa7d3c4e6ebb1db87d61a32c3853274babf1a",
+      "explain": "PASS",
+      "explain_sha256": "a8f8a7651b8511f03e9a15a48f8b574bb4fc5e8d98b6e9c5bd3f210dac39e43a",
+      "input_sha256": "6564702efa081bd7738cf5a2b014b741964faa966ec84ebde5d53ed338ce9a42",
+      "status": "PASS",
+      "step_id": "F01.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "ee01d51d71feee9264b4945fd8df1c59f18bda6a54c8b5fd568bffddac6c67da",
+      "case_id": "F01",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "9ad2ae575629eb55e84edac320f049924c8248d95c6dd88f585e00b773ff1463",
+      "explain": "PASS",
+      "explain_sha256": "ee01d51d71feee9264b4945fd8df1c59f18bda6a54c8b5fd568bffddac6c67da",
+      "input_sha256": "a1a865d3ddba3119373fc0fed17c99dc57892016fbcbf1e7d864260fb41b59d4",
+      "status": "PASS",
+      "step_id": "F01.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9e73f12db2c71504d9254b89faf669591f5d3c87aebff4d9bba47c4facbe572b",
+      "case_id": "F01",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "f1900b7de7dabdeb2624ffbf4c1ed5332b6a84a1045b485a0d723252e948095a",
+      "explain": "PASS",
+      "explain_sha256": "9e73f12db2c71504d9254b89faf669591f5d3c87aebff4d9bba47c4facbe572b",
+      "input_sha256": "7ccb95b198983af3e88d5c64d7be412814557a472fed85299f56d69a6600a858",
+      "status": "PASS",
+      "step_id": "F01.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "5bb4ee6c35350ed01175b65c126612ec446296b40f7c920c0dd9256b4c1e3c0e",
+      "case_id": "F01",
+      "categories": [
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d1c251eab19bf2015fd6cfcc193d5c6f4d2e1abbafd2b9ca82ab9a196e6cfae8",
+      "explain": "PASS",
+      "explain_sha256": "5bb4ee6c35350ed01175b65c126612ec446296b40f7c920c0dd9256b4c1e3c0e",
+      "input_sha256": "fb6d8f844891ec73b008df07d5b43f59ddf8c41585d3d05bfe698111f36736e0",
+      "status": "PASS",
+      "step_id": "F01.delay_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "b3ea52793cf63741e30ae4877763020f12188a3f6d821bc7b4e1752ba45e246b",
+      "case_id": "F01",
+      "categories": [
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "92e0ffa79bd02d1b141e22487992c4f49f4f5673864837a4a084eefb74b4fa0c",
+      "explain": "PASS",
+      "explain_sha256": "b3ea52793cf63741e30ae4877763020f12188a3f6d821bc7b4e1752ba45e246b",
+      "input_sha256": "b18d3cfe9a7c9a3cd6ea76b75fc614fde9c269c820f45fb0fb76d4c7cc76a139",
+      "status": "PASS",
+      "step_id": "F01.delay_correct",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f91f06ea04a1f34fa598179e96a344c40c3e4e22d5724c637f00fe7508da4fe5",
+      "case_id": "F01",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "873531fd23591785774ed3342ce7528e5ec0ac69c26cfa66c3cebff01a471b03",
+      "explain": "PASS",
+      "explain_sha256": "f91f06ea04a1f34fa598179e96a344c40c3e4e22d5724c637f00fe7508da4fe5",
+      "input_sha256": "a97a3ac6ebb9e8d358e3478d04af8808844111764bfa515edd2665621be498d3",
+      "status": "PASS",
+      "step_id": "F01.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f98b59fc66f714dae7f919a9cadede213e5470f928eea7427ab2d1ff5d8b0bc2",
+      "case_id": "F02",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "f98b59fc66f714dae7f919a9cadede213e5470f928eea7427ab2d1ff5d8b0bc2",
+      "explain": "PASS",
+      "explain_sha256": "f98b59fc66f714dae7f919a9cadede213e5470f928eea7427ab2d1ff5d8b0bc2",
+      "input_sha256": "1968158019db94be36e4087e812eb60b41c1a722f4b5e595b1377617c4348014",
+      "status": "PASS",
+      "step_id": "F02.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "b556666e07c05a4061e74d2dfd36c4faf1305f3002007e53b342201f3e8dd347",
+      "case_id": "F02",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "08056305c149fc8284dba73ed23801a5daa59879c7db492dc43dd88bc150a2aa",
+      "explain": "PASS",
+      "explain_sha256": "b556666e07c05a4061e74d2dfd36c4faf1305f3002007e53b342201f3e8dd347",
+      "input_sha256": "6dc08f19ecac312d234cdb4292abbe9bdf816f4e9ef6da39a93a32d71b1dace8",
+      "status": "PASS",
+      "step_id": "F02.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "fe28b78c5ac1bb6ba232e1d92f6d315a9a28b451f3c21c7f6752c15b438e7341",
+      "case_id": "F02",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "5fd4c1244ec51d966f7d259aed66c3c7aa07aa039a039bdbab172eb1212cd09e",
+      "explain": "PASS",
+      "explain_sha256": "fe28b78c5ac1bb6ba232e1d92f6d315a9a28b451f3c21c7f6752c15b438e7341",
+      "input_sha256": "7390615b3fbb8e10964d39ce0c811a07745b04826f47d8fe30a309ec0d80e2c1",
+      "status": "PASS",
+      "step_id": "F02.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8cd02edb0eaf5f7679775f1b40daf2aa0e15fc9aceeb79bee5efb85260478339",
+      "case_id": "F02",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "feec3cc874bd4a7ae67f3d8bce730c8cd7404b2753088feea0f8cb6a013d247e",
+      "explain": "PASS",
+      "explain_sha256": "8cd02edb0eaf5f7679775f1b40daf2aa0e15fc9aceeb79bee5efb85260478339",
+      "input_sha256": "77cdd60fb61a051ef47274d6fbc338c5cc69ff3b84d182a490a8630cb247dbdb",
+      "status": "PASS",
+      "step_id": "F02.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "ede9564296cf9203c5af042fa34ff7e7c33a29b391643861bf5044e6f31c41af",
+      "case_id": "F02",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "700e18c4c2686f53d6038fb2ea5af87b93ee5b1c1c1fe72befaad44458dbc76c",
+      "explain": "PASS",
+      "explain_sha256": "ede9564296cf9203c5af042fa34ff7e7c33a29b391643861bf5044e6f31c41af",
+      "input_sha256": "7b0355f38d05b793db4f4bc165a679af1251a5009a3915789fd13c1821ed7674",
+      "status": "PASS",
+      "step_id": "F02.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "441c5557d2ae71b388c861e86d0becd7ef2c2af4d9d2053b3a6064054fd6dba1",
+      "case_id": "F02",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "3a952f5fb7496e1bd78f5dc17d52fa09f5a01764a7c8bc8dae5d22f0f7912e2c",
+      "explain": "PASS",
+      "explain_sha256": "441c5557d2ae71b388c861e86d0becd7ef2c2af4d9d2053b3a6064054fd6dba1",
+      "input_sha256": "246cc9c59216d4a6b4fda87980e47374a709d001299e0693749c005d012fd591",
+      "status": "PASS",
+      "step_id": "F02.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "e6a76317a8a9550ceefc29e144f7da2462511ab3843817519a07ddf9d47e0b49",
+      "case_id": "F02",
+      "categories": [
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d2c1f5d36bc5f6427beafa661806bddc70d024e14cf89d5fcf7b9127838a6565",
+      "explain": "PASS",
+      "explain_sha256": "e6a76317a8a9550ceefc29e144f7da2462511ab3843817519a07ddf9d47e0b49",
+      "input_sha256": "c8224f42644f9ca9866b64f313c0e317d1a21033ac95192d36aadc3346f6e842",
+      "status": "PASS",
+      "step_id": "F02.delay_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "b9d7436b96a34848931c556d5491e32188ebc885ecaa28048d18608a0af5dca4",
+      "case_id": "F02",
+      "categories": [
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "09ff4976aaa77db26a42f1b56e277d96c3762ec965ec3519b08a6245e2c4ac0f",
+      "explain": "PASS",
+      "explain_sha256": "b9d7436b96a34848931c556d5491e32188ebc885ecaa28048d18608a0af5dca4",
+      "input_sha256": "e0371fa860a575143e596b04f0ca3498da9397b97fce9602819273020c55058f",
+      "status": "PASS",
+      "step_id": "F02.delay_correct",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "0b7c164f50f73181c673d081c06634045fbfc65743c9e15943b4688349938e62",
+      "case_id": "F02",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "b1da5685a576da2a641abff39ad46656b6e8e69fa68901eb1c92e890dacaf282",
+      "explain": "PASS",
+      "explain_sha256": "0b7c164f50f73181c673d081c06634045fbfc65743c9e15943b4688349938e62",
+      "input_sha256": "9b1d8e304989149bbde5e5f7053e93d5469fb8270c53f88c44538af5b536c7f0",
+      "status": "PASS",
+      "step_id": "F02.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "b9ce147ea07be7dd5bf2f716e8f0d81e1034182a2e74315785bbd5b58db17e04",
+      "case_id": "F02",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "371993e94f5bd414db2999c1f360ed7f437da05eae72ba94d932d09daf9c9ff7",
+      "explain": "PASS",
+      "explain_sha256": "b9ce147ea07be7dd5bf2f716e8f0d81e1034182a2e74315785bbd5b58db17e04",
+      "input_sha256": "6c97e045957a390cdbc8d1602f4dcec86a3caf0c26e7cfd8984341e4f30c678b",
+      "status": "PASS",
+      "step_id": "F02.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "48a25916ebdc8f6ac74543141a65c9295896f89d72c77b009c68651b89a42d62",
+      "case_id": "F03",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "48a25916ebdc8f6ac74543141a65c9295896f89d72c77b009c68651b89a42d62",
+      "explain": "PASS",
+      "explain_sha256": "48a25916ebdc8f6ac74543141a65c9295896f89d72c77b009c68651b89a42d62",
+      "input_sha256": "c325de46c3a7ec48ba05431bcc1c817a8445cb0309199559e0ede9670fdffd1d",
+      "status": "PASS",
+      "step_id": "F03.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "ef6795a8158de7ccbcbf32ab6b7114ed76cd0c34f574a19542717f27fd0f7bdb",
+      "case_id": "F03",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "81e3ea52246a968cee9a068801b1f2807d1c21386be969f35f0aea26661d9a7c",
+      "explain": "PASS",
+      "explain_sha256": "ef6795a8158de7ccbcbf32ab6b7114ed76cd0c34f574a19542717f27fd0f7bdb",
+      "input_sha256": "f61dfba8c1f3d71c2d2f930b650a772b28768042d0a776ff13b3d148c02fdb19",
+      "status": "PASS",
+      "step_id": "F03.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "a66bb141685b6ec05a88df8739125d0f7f791803c89359d06419dc19103e98bf",
+      "case_id": "F03",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "e5974530a49357aae82d2d4bc8f8f2081d5639fa4bc3a0c829922af134a37b0e",
+      "explain": "PASS",
+      "explain_sha256": "a66bb141685b6ec05a88df8739125d0f7f791803c89359d06419dc19103e98bf",
+      "input_sha256": "3911b11e85f85612d783ce67c3a6b8d899252d27ea78fb31848eb52a7adca531",
+      "status": "PASS",
+      "step_id": "F03.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c965230c5c49ac015bcdf2ea7fdbf3731764b5cd803f36a5634fe166d49cb0c6",
+      "case_id": "F03",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "21caf94922b7c5f423606acff890493a068e1252ca9dbec03e775c1a1455845b",
+      "explain": "PASS",
+      "explain_sha256": "c965230c5c49ac015bcdf2ea7fdbf3731764b5cd803f36a5634fe166d49cb0c6",
+      "input_sha256": "0304c4c881249851eca7f969776c0b3051245304555a9e8ced2474bb57a709b4",
+      "status": "PASS",
+      "step_id": "F03.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "e3861fa21b6808376d7d5db8d6e8d06e4e0ac823ea3e96cdb04a0ba2e104eda3",
+      "case_id": "F03",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "cd451164a18f480b468ea48f6c69777f5f981fe6af2b9c8c643163eadd48ae2e",
+      "explain": "PASS",
+      "explain_sha256": "e3861fa21b6808376d7d5db8d6e8d06e4e0ac823ea3e96cdb04a0ba2e104eda3",
+      "input_sha256": "9a93ef594297353d143fb5ea730d419035c144c93e4a119a082a0edf91b2a91b",
+      "status": "PASS",
+      "step_id": "F03.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "1d8f8fd16f0fce6bf5aabd49bceb1b6f9661ceee78083dd495bfa269b294dcc7",
+      "case_id": "F03",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "7af93b8c96ecb2b7c13482d2bd7a43e8afeef3f5471f397aae182c7f7aa55ef5",
+      "explain": "PASS",
+      "explain_sha256": "1d8f8fd16f0fce6bf5aabd49bceb1b6f9661ceee78083dd495bfa269b294dcc7",
+      "input_sha256": "f81381baa2e6107874ef94f688538e2e183bc741a31a4776ae1ea15c91e7b2cc",
+      "status": "PASS",
+      "step_id": "F03.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f997afc54d201b1f72d3275b16fcb1e099a2d9f918f1222a5c28af6602e554ea",
+      "case_id": "F03",
+      "categories": [
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "22847a585716689d73c6f3e725d5b1d3590115c4e669196ec69b64f63d9caaf6",
+      "explain": "PASS",
+      "explain_sha256": "f997afc54d201b1f72d3275b16fcb1e099a2d9f918f1222a5c28af6602e554ea",
+      "input_sha256": "5483ee709d700dbb906268fdbd655f9b9bca4f5c27b999530bc5a8f09211aa34",
+      "status": "PASS",
+      "step_id": "F03.delay_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "dc004ffe90099a9a3171300ba5ebe33bbfec8538335f98aeaecdfe3e1cd8326c",
+      "case_id": "F03",
+      "categories": [
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "21544ceb83aecd6fc2bd50acab1058890e2165a68bcd5d3457539cf260acaa49",
+      "explain": "PASS",
+      "explain_sha256": "dc004ffe90099a9a3171300ba5ebe33bbfec8538335f98aeaecdfe3e1cd8326c",
+      "input_sha256": "4135efae1a65ea6b7f96838be5a18fece83b4dd5e8129f006f3b987659388906",
+      "status": "PASS",
+      "step_id": "F03.delay_correct",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9bc063f269b58eebe794a38276b6ef332c78bc5de139e1f073a31f3a423e9a24",
+      "case_id": "F03",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "28f31c383783cc5dc623c50361f1a830eb27f8ced635fc98073f1d55ae4cd45d",
+      "explain": "PASS",
+      "explain_sha256": "9bc063f269b58eebe794a38276b6ef332c78bc5de139e1f073a31f3a423e9a24",
+      "input_sha256": "5bc64961a50c3063c6eecaba12423d7b65c1c4264386fee6de993ce59ce61071",
+      "status": "PASS",
+      "step_id": "F03.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "af3f65ff7e3ce5de05152b5a0f9b6c57442c198ab1128f5f18c65b2629bbe62c",
+      "case_id": "F03",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "53942a3425fd57585adbf37b7e7830f4987f606efd18e68127a544e65c9bd94a",
+      "explain": "PASS",
+      "explain_sha256": "af3f65ff7e3ce5de05152b5a0f9b6c57442c198ab1128f5f18c65b2629bbe62c",
+      "input_sha256": "ea0e5b04cfc10ecf03c502515787fa12b892caf3ec1820a59453e408286a739c",
+      "status": "PASS",
+      "step_id": "F03.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "457ceb05752bac1d2dcd1ebbc94fe78f2c27e0397b22140ebce0d3536ec10aa6",
+      "case_id": "F04",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "457ceb05752bac1d2dcd1ebbc94fe78f2c27e0397b22140ebce0d3536ec10aa6",
+      "explain": "PASS",
+      "explain_sha256": "457ceb05752bac1d2dcd1ebbc94fe78f2c27e0397b22140ebce0d3536ec10aa6",
+      "input_sha256": "0bc667fa67a0cd07ddbc82f70c55739e89de1d0e93d952d529404c64ff9a77d6",
+      "status": "PASS",
+      "step_id": "F04.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8416a741d2387ca2c7e65063214235ff13339974a5229bcc3ff4ac1bec956498",
+      "case_id": "F04",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "770de934f7e6b5251acdeb4a69fd83b114a1b159fed2b031fa757aa9d1394ecf",
+      "explain": "PASS",
+      "explain_sha256": "8416a741d2387ca2c7e65063214235ff13339974a5229bcc3ff4ac1bec956498",
+      "input_sha256": "e6fb6963a5d904ba2c318cad55a7e4cc047de3f7d7ea17a3e5ea1e7c79fd7fdd",
+      "status": "PASS",
+      "step_id": "F04.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c7b5c92d2dac5238d97d667233f9b9d25e82ad4f91d0a32bd8e3c29823d319d7",
+      "case_id": "F04",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "3cd5159830bf98f5b87ddc8ccc4369e4ff4e41019f2b6da12583092d1ffb66e4",
+      "explain": "PASS",
+      "explain_sha256": "c7b5c92d2dac5238d97d667233f9b9d25e82ad4f91d0a32bd8e3c29823d319d7",
+      "input_sha256": "af25480d65fdea606b2e1bcf0bb74eaf3b4632aec01519d1888929e27deca2f8",
+      "status": "PASS",
+      "step_id": "F04.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "38cf13526219028d741bd7798ca0a38099cd2f97cb62abf5956e78157437079b",
+      "case_id": "F04",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "31e97b81475591960c9762daefaefc3b04353f7e9ad3f47cb7175b6601217c2a",
+      "explain": "PASS",
+      "explain_sha256": "38cf13526219028d741bd7798ca0a38099cd2f97cb62abf5956e78157437079b",
+      "input_sha256": "4822929ec71a6eb4dfdd39c083c383c6957a255b7789d2902594833bfab2700e",
+      "status": "PASS",
+      "step_id": "F04.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "82559853c5e367094fadca71fa5a45774bad65124ce3885186d63bbb2a48eb24",
+      "case_id": "F04",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "f6014fbd2597ae60503b8edd3474c53d4ba7928f0462dd1bdaacedb2d875dff1",
+      "explain": "PASS",
+      "explain_sha256": "82559853c5e367094fadca71fa5a45774bad65124ce3885186d63bbb2a48eb24",
+      "input_sha256": "52fcbfcb4c4bf72038fcb9d57ca823ef0491e684083a06f7236ad9a6460b62e2",
+      "status": "PASS",
+      "step_id": "F04.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "678a256732aa67b35d04d44cfe47a446cbfbb3e93deb9e8619a63476cd9bc56a",
+      "case_id": "F04",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "03dda3ca9d71fe6b17d9af978d985821ccf780464e3f0eb119a0b9cb872a8792",
+      "explain": "PASS",
+      "explain_sha256": "678a256732aa67b35d04d44cfe47a446cbfbb3e93deb9e8619a63476cd9bc56a",
+      "input_sha256": "29388eed000189cf4f4d6a21b5dbebac7db10d5fdc98afb71d41a2db10e276ed",
+      "status": "PASS",
+      "step_id": "F04.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "0bcd52697bf6e4138b8b87006c407b660507f9d3a7f137076969b4d33f09da4f",
+      "case_id": "F04",
+      "categories": [
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d64b149402f33442b03601424fecdd45e65c8b61f72ef8cf058a06bbae231dd9",
+      "explain": "PASS",
+      "explain_sha256": "0bcd52697bf6e4138b8b87006c407b660507f9d3a7f137076969b4d33f09da4f",
+      "input_sha256": "122247238389eecddd51e4335da422108682edd035c2fce3515d7105724e5471",
+      "status": "PASS",
+      "step_id": "F04.delay_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c65d59fdb1633ac04648dff34f8509ab53a3ccc748a56a92b3e26796b127fd64",
+      "case_id": "F04",
+      "categories": [
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "f5cbaf0d9231d9f2c99a9af27f2dc7d9870b88a2033611dee1fb90f2cfe608ad",
+      "explain": "PASS",
+      "explain_sha256": "c65d59fdb1633ac04648dff34f8509ab53a3ccc748a56a92b3e26796b127fd64",
+      "input_sha256": "db22bf464453fbb16bef6f2dde1f4f983a8e19ca4b6d60fb9f2cdb0cb487ff79",
+      "status": "PASS",
+      "step_id": "F04.delay_correct",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f5adb0f12384feccb516c2cc9d2a467c5fa87502fb2caaf0476751c8fa2ff90f",
+      "case_id": "F04",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d2849f07158b4e5aa1446b6557673620dd8cf1fb08a413de7dd6d2be560a3783",
+      "explain": "PASS",
+      "explain_sha256": "f5adb0f12384feccb516c2cc9d2a467c5fa87502fb2caaf0476751c8fa2ff90f",
+      "input_sha256": "5f1d93574a12bdd555637ddeb000a150bdb00e96b4a91bab72997d2005f4fc6a",
+      "status": "PASS",
+      "step_id": "F04.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "b0c63c05aaae0fb9786039f3ddd3b56e484029d283e554c4eb7c5b4ed3a76ab8",
+      "case_id": "F04",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "428a71ebe332ecb8abb006d3568a2cb3c12dd719f5a6d6ad8ca43246d6bb056b",
+      "explain": "PASS",
+      "explain_sha256": "b0c63c05aaae0fb9786039f3ddd3b56e484029d283e554c4eb7c5b4ed3a76ab8",
+      "input_sha256": "2859aa36d0775eb568e09194c0ef0fcc80a15757d2845c662949891b44f54bf1",
+      "status": "PASS",
+      "step_id": "F04.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9ce120777b868a727c1131b60b52401552acb194f34da5e433f06a9bf3ac29ff",
+      "case_id": "F05",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "9ce120777b868a727c1131b60b52401552acb194f34da5e433f06a9bf3ac29ff",
+      "explain": "PASS",
+      "explain_sha256": "9ce120777b868a727c1131b60b52401552acb194f34da5e433f06a9bf3ac29ff",
+      "input_sha256": "2afc130582e83724de222f012e7d87acb9decd730f98946d73344d114376f204",
+      "status": "PASS",
+      "step_id": "F05.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "d3445d6a90763d7db6db2ad6372e4905e07c135fe7c4d574c49db7f8d9b3b2b3",
+      "case_id": "F05",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "9c587dc1ea038be1341b2ffb35b4a0b0bbb07bffcc2a2022cf9b9bbee429a62f",
+      "explain": "PASS",
+      "explain_sha256": "d3445d6a90763d7db6db2ad6372e4905e07c135fe7c4d574c49db7f8d9b3b2b3",
+      "input_sha256": "86b2e48dcefedb1f37d6b2d4be85ecf1516a61fda20879db39ea1adc70aeb86f",
+      "status": "PASS",
+      "step_id": "F05.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "32904171fae730df51e86c2bc3531c7eb34e3d852d62a7639096d60c636bb2ca",
+      "case_id": "F05",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "cc791a6cc4e24272f0c52083668b72c8c3da9dd4cc8f82fec75c1b0b277115e1",
+      "explain": "PASS",
+      "explain_sha256": "32904171fae730df51e86c2bc3531c7eb34e3d852d62a7639096d60c636bb2ca",
+      "input_sha256": "387c283f9bcf169eda624aed106476d141a76713f075468f40f56711bc055029",
+      "status": "PASS",
+      "step_id": "F05.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9c1d858fdf74333f46c3bcb55824de2d647a0fc8f165df95424ddd3cc1ceccfd",
+      "case_id": "F05",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "bd31c66888f9209717d874a88785237e1b35216e41815fa73deb4b3101c35d8f",
+      "explain": "PASS",
+      "explain_sha256": "9c1d858fdf74333f46c3bcb55824de2d647a0fc8f165df95424ddd3cc1ceccfd",
+      "input_sha256": "64f6aa140bc706efa015e8b145820b341b56fa959165723429e74c6cd60efa77",
+      "status": "PASS",
+      "step_id": "F05.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "6494b96be312b1bb95ba5e27050f192d0893e811a83a619c7ec00f93d375e788",
+      "case_id": "F05",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "79abaa64fc1c538c59e92796904239ed52ce5c3e1e9e7857721e86e1e2bbd102",
+      "explain": "PASS",
+      "explain_sha256": "6494b96be312b1bb95ba5e27050f192d0893e811a83a619c7ec00f93d375e788",
+      "input_sha256": "a0429be602d58c38ee836a25c2e1d0cf45ef78d80a91ce2f2fbee06783892611",
+      "status": "PASS",
+      "step_id": "F05.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "3080356ae2497afe8176a56e4e22ea2fddaa85d78bf9ed4f792e2ac9b1c8de7f",
+      "case_id": "F05",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "e2dd499fd0d038edc67a50501efe24e4694b7e5dd5b609ee49e18d1814999a15",
+      "explain": "PASS",
+      "explain_sha256": "3080356ae2497afe8176a56e4e22ea2fddaa85d78bf9ed4f792e2ac9b1c8de7f",
+      "input_sha256": "7b1980477d8c3b7b47fe826ee873c74ab92b92a88347ca4e0364a7ea0210c914",
+      "status": "PASS",
+      "step_id": "F05.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9547d1bf3b8f88ccd1014c67dd4eafe94604ee660941c96c67d2bffc4c3fbfaa",
+      "case_id": "F05",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "a5c293a8aaa94c901c1377a7e7bf1c2c6db3a9c8e8c3958a4adf67254f74aa8c",
+      "explain": "PASS",
+      "explain_sha256": "9547d1bf3b8f88ccd1014c67dd4eafe94604ee660941c96c67d2bffc4c3fbfaa",
+      "input_sha256": "05a4e1bd93219746a7ec1fa90184c714c42d92b5124232e4f61922eed4428c2f",
+      "status": "PASS",
+      "step_id": "F05.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "9696d48d420d3855208a814349211578102e3f2fd8851eaf666c39d80487341f",
+      "case_id": "F05",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "5079a39067b9831475796f5f92bb3a5e4b94c7098e223f3d4dd32aa9e048bf60",
+      "explain": "PASS",
+      "explain_sha256": "9696d48d420d3855208a814349211578102e3f2fd8851eaf666c39d80487341f",
+      "input_sha256": "866b1bf238bd0c29786ed9ec6bef52069641cd18c02ed344c0d21bc280ddae7f",
+      "status": "PASS",
+      "step_id": "F05.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "1491ea19fcab1144a3459079045a7d1c77a37adb833f1ec0c90f665818a3547b",
+      "case_id": "F06",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "1491ea19fcab1144a3459079045a7d1c77a37adb833f1ec0c90f665818a3547b",
+      "explain": "PASS",
+      "explain_sha256": "1491ea19fcab1144a3459079045a7d1c77a37adb833f1ec0c90f665818a3547b",
+      "input_sha256": "b21ca5eda395320c405661c8e71ead6f1c12dc01d47fb111b1c0fe4bd6b74df2",
+      "status": "PASS",
+      "step_id": "F06.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8915a1670aa8c1f0403550e3bf0a2a7e18a4188163e3e41213f1ec800be16004",
+      "case_id": "F06",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "fed42591c69fcffd8b5284eea2e292b61942e023c012f2b2230645fd7acf1243",
+      "explain": "PASS",
+      "explain_sha256": "8915a1670aa8c1f0403550e3bf0a2a7e18a4188163e3e41213f1ec800be16004",
+      "input_sha256": "3a19077222268664df40c761c809f45fd30735a217dc58488ea687e8a64f628e",
+      "status": "PASS",
+      "step_id": "F06.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "0d529e209a55817a5231288fdfd8c2ec69f764d8ef480e967836792c0241e584",
+      "case_id": "F06",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "bd7068e67966e13a7236b036d03b0bcc73ad259d6c7fe65f3ed4f271d15fdfb8",
+      "explain": "PASS",
+      "explain_sha256": "0d529e209a55817a5231288fdfd8c2ec69f764d8ef480e967836792c0241e584",
+      "input_sha256": "c148dd07be886d14378dbff16719bc7975d0c508ae3148c7621d1b0cd19b0522",
+      "status": "PASS",
+      "step_id": "F06.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8f8636c32556a79ab19c0bd6d1e22decc3d4af68d6aa39e186e8cbaee0914974",
+      "case_id": "F06",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "2b12e84c2282c0b47357a3632c8d6070baa93ef0b88d6bac4dc6493198c88fad",
+      "explain": "PASS",
+      "explain_sha256": "8f8636c32556a79ab19c0bd6d1e22decc3d4af68d6aa39e186e8cbaee0914974",
+      "input_sha256": "1ba7efebe126871396aebf53381f8e4de8c711071d54edf0f8b5bbb0f57082ab",
+      "status": "PASS",
+      "step_id": "F06.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "d6909ed35f7d2ba26ae99340ba9384a393e6ef520b40359b67dc81402f916038",
+      "case_id": "F06",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "4c5549a5f8f1890cc266d77559e238bcf20517f3974d9f908ae32a246ec80374",
+      "explain": "PASS",
+      "explain_sha256": "d6909ed35f7d2ba26ae99340ba9384a393e6ef520b40359b67dc81402f916038",
+      "input_sha256": "6f417de2d38b708198dc992cc64a7350f753e6b2133a8a73aada76e12d227b14",
+      "status": "PASS",
+      "step_id": "F06.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "46bd7351a0e2e8bafb3db1a72b956d5233c85482dfa04a7bf4c2d4f82d64008f",
+      "case_id": "F06",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "6165c8ce56d45f5eee34f9757814f8ade1d544cef74d5618245efe36ff285c3e",
+      "explain": "PASS",
+      "explain_sha256": "46bd7351a0e2e8bafb3db1a72b956d5233c85482dfa04a7bf4c2d4f82d64008f",
+      "input_sha256": "91975ce9230a1f67066a056ef52ebacf7374794a395705cd9dedf883ef19636a",
+      "status": "PASS",
+      "step_id": "F06.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "0a2186b8c6c7221bc0fb817cbc8f9b1b3af07b9371a7f418dac78fad9c673fd4",
+      "case_id": "F06",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "429371905cff935a0b55b58599998e4662a1363ce5542361511f4eee643b5548",
+      "explain": "PASS",
+      "explain_sha256": "0a2186b8c6c7221bc0fb817cbc8f9b1b3af07b9371a7f418dac78fad9c673fd4",
+      "input_sha256": "d24847223562f50eee79eecd9f9fcd723dbfd2bbff153dce4c1d4c48cf156ca5",
+      "status": "PASS",
+      "step_id": "F06.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c6fee699c5d1d0e614e7979a0246c90b3af0101ac940f60894f846cca4db9df2",
+      "case_id": "F06",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "63730737b34ac89e51f2ceaea913a06959562f3e62f05334adfe76568f630153",
+      "explain": "PASS",
+      "explain_sha256": "c6fee699c5d1d0e614e7979a0246c90b3af0101ac940f60894f846cca4db9df2",
+      "input_sha256": "ca0cf4f745017b78e3195fa4b5928b0eeb063ca6c05c82cadb61bae78b2954b7",
+      "status": "PASS",
+      "step_id": "F06.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "7461a9f105c740815cba8e3125cdbe1be9e4d16c73bb6b7ac0bc338d200bd851",
+      "case_id": "F07",
+      "categories": [
+        "T01",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "7461a9f105c740815cba8e3125cdbe1be9e4d16c73bb6b7ac0bc338d200bd851",
+      "explain": "PASS",
+      "explain_sha256": "7461a9f105c740815cba8e3125cdbe1be9e4d16c73bb6b7ac0bc338d200bd851",
+      "input_sha256": "1be21eed9494026206e07ae3d679f162493896f7b534c5d1db91707b7c617462",
+      "status": "PASS",
+      "step_id": "F07.cold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "e46589ea3a4e62be07dff1cb4b2b65f238031e35cbf755eea00194dc531b1056",
+      "case_id": "F07",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "9ff775c24123ab808acc966f1e461d283fe9e2a57d7fa78fd8961e94c394542e",
+      "explain": "PASS",
+      "explain_sha256": "e46589ea3a4e62be07dff1cb4b2b65f238031e35cbf755eea00194dc531b1056",
+      "input_sha256": "a60641a1307dddfe76937d7f0c176aae5c61097fdac7c749af93516d92bdc279",
+      "status": "PASS",
+      "step_id": "F07.support",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "da6405128c7a19e5c5397246934e35a4acaad0e240e5305d622f3aafa153d38b",
+      "case_id": "F07",
+      "categories": [
+        "T04",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "0e6056419f8884863720eb83060d42359152ff5a282acf804f5f86074299f670",
+      "explain": "PASS",
+      "explain_sha256": "da6405128c7a19e5c5397246934e35a4acaad0e240e5305d622f3aafa153d38b",
+      "input_sha256": "4b4dbdb35e3dfee4124a21786c748a133ed3c5cf147979e6ae2a51db8539412b",
+      "status": "PASS",
+      "step_id": "F07.first",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "0905b4494587a13c7bc39d179024a7ab280e886df605e54f58442a4d08bf8ef5",
+      "case_id": "F07",
+      "categories": [
+        "T03"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "2d96d96e4e2b8b6606800d0bd26c5e5e676ee1a7cb2025da50805050f7412c9f",
+      "explain": "PASS",
+      "explain_sha256": "0905b4494587a13c7bc39d179024a7ab280e886df605e54f58442a4d08bf8ef5",
+      "input_sha256": "9df06d379d6572e8aea904ede55e95f543f77bfd6786ccd22ccf087f0b0ed957",
+      "status": "PASS",
+      "step_id": "F07.unknown",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "5562e85ffcc9a03b518d42a9eb0299cd3729105cd862d99feaf2fb494c978d5d",
+      "case_id": "F07",
+      "categories": [
+        "T05",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "4492d8053f57385d8f9deb6980244f23d62fb2fbd27217aa6e5767cf60716a9c",
+      "explain": "PASS",
+      "explain_sha256": "5562e85ffcc9a03b518d42a9eb0299cd3729105cd862d99feaf2fb494c978d5d",
+      "input_sha256": "2e89efe30ccb2b40119e08b03c99d13d88c59a89767d63585830083a8f94ed0d",
+      "status": "PASS",
+      "step_id": "F07.repeat",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "bd6e2704ce42e5b576e99dff6fe9bb09051729e4c5f596980ba67b400532fd05",
+      "case_id": "F07",
+      "categories": [
+        "T08",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d76e2efca2cccb29a6bbc2d50678f0cf911069bd0dab7b5dd6b1ce5c1710b936",
+      "explain": "PASS",
+      "explain_sha256": "bd6e2704ce42e5b576e99dff6fe9bb09051729e4c5f596980ba67b400532fd05",
+      "input_sha256": "169fb759c7987ae312f62c265e9028f969f7dc993212953f1d363248e2b77a5c",
+      "status": "PASS",
+      "step_id": "F07.transfer",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c14c27ef00ff5b82adeef441dba770c66f8cd26cc97e6c7a6f55031e833d17ab",
+      "case_id": "F07",
+      "categories": [
+        "T04",
+        "T08",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "2b8be6309702e87467b2813c0452b6a98e339d390b8790d70244069bc2f75e0b",
+      "explain": "PASS",
+      "explain_sha256": "c14c27ef00ff5b82adeef441dba770c66f8cd26cc97e6c7a6f55031e833d17ab",
+      "input_sha256": "fb17711234eec1214291b570dd9be9e613a2c8a397467a2cdc60a909eb55d46d",
+      "status": "PASS",
+      "step_id": "F07.known_wrong",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "875f9795d886ea0d4d1fcff191e2cf5863c7492a67291595f00fa024b8e01155",
+      "case_id": "F07",
+      "categories": [
+        "T04",
+        "T10",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "a38c56934a112e399b006a8fe69ecf7608e2a8d425c49d9f124da4830c0091d5",
+      "explain": "PASS",
+      "explain_sha256": "875f9795d886ea0d4d1fcff191e2cf5863c7492a67291595f00fa024b8e01155",
+      "input_sha256": "544f3c0957e3ede64e37d57f294c966577dae97c9326cba0dd6805223c40daeb",
+      "status": "PASS",
+      "step_id": "F07.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "a4027158db9f6d90abb22644e22dbb0bc5e7adc946c4090e90cca681fed9091c",
+      "case_id": "FIRST01",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "25ad06a1c2f56cb0cbfb8eb794d935ee573dd9d60e36fe101fa6c028069a260e",
+      "explain": "PASS",
+      "explain_sha256": "a4027158db9f6d90abb22644e22dbb0bc5e7adc946c4090e90cca681fed9091c",
+      "input_sha256": "48ed2ef23c60fd9ae02d43e8814bdb79799fa9651fb1030b4371f4907404893c",
+      "status": "PASS",
+      "step_id": "FIRST01.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "6615ed9b3e120a62a186301afc9138ef4f8f30ef110559840ecb084b614267ca",
+      "case_id": "FIRST02",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "6e996fb21e6d038d5a35798e270f45f90cbffe4b62717071d431b65e9111e452",
+      "explain": "PASS",
+      "explain_sha256": "6615ed9b3e120a62a186301afc9138ef4f8f30ef110559840ecb084b614267ca",
+      "input_sha256": "29832a8851d7825c2cab0367cc1a1cd20ce9a9559e947e3014c894211cf850c4",
+      "status": "PASS",
+      "step_id": "FIRST02.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "dc908afb82a0fc0c7b163e80b6f965c7d59df8e36f00adb902829d8dd0460769",
+      "case_id": "FIRST02",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "b1cce7e559650a17e68d61e50442f2ccdb7f743599cff2fbab4edbceb208ace8",
+      "explain": "PASS",
+      "explain_sha256": "dc908afb82a0fc0c7b163e80b6f965c7d59df8e36f00adb902829d8dd0460769",
+      "input_sha256": "8a3f1d3ad867eb779212fd2d228fdfdac5704fd5f5f7dc309223b9174bdf570e",
+      "status": "PASS",
+      "step_id": "FIRST02.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "cf6577ffa990e46c7b089e3d3b31f25304d0e85712276efa6d59aa5272c3a9ef",
+      "case_id": "FIRST03",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "65a8a3440871c13f5ccc077f4e870c642747a8b4a2b2b0ad3aa4cfc5de51cd67",
+      "explain": "PASS",
+      "explain_sha256": "cf6577ffa990e46c7b089e3d3b31f25304d0e85712276efa6d59aa5272c3a9ef",
+      "input_sha256": "d74117c45bfe2221257711994ac4eb9e5c1bb7347067fe4dc9c11c22f866dfa1",
+      "status": "PASS",
+      "step_id": "FIRST03.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "3e8dd2a0981706d0cbc602afd91c5a7dcb58b54dbf39f8e3d6cef02b81e68f73",
+      "case_id": "FIRST03",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "f6be1b1e04949b49710be09ace308d1705aeba466953cc193cd7d21209ddf664",
+      "explain": "PASS",
+      "explain_sha256": "3e8dd2a0981706d0cbc602afd91c5a7dcb58b54dbf39f8e3d6cef02b81e68f73",
+      "input_sha256": "4dfa92e08d7a69564402809b1c74645ebd7dab448d3748607f1f2115234bdf1e",
+      "status": "PASS",
+      "step_id": "FIRST03.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "5741a367c61031abb6b188d585b5b6d2da267e33fa571d9a21691e8583fabcea",
+      "case_id": "FIRST04",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "00f77367df76bf5077621e88415b3816bb58f63b1287136eb0283e482cea2c19",
+      "explain": "PASS",
+      "explain_sha256": "5741a367c61031abb6b188d585b5b6d2da267e33fa571d9a21691e8583fabcea",
+      "input_sha256": "75b2d64558c16a02e9c121913091c2460c4966e75a39ee88b873db943452b4fd",
+      "status": "PASS",
+      "step_id": "FIRST04.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f41a44ab0e4a7df55caf4461a04a3d7c9e55fe6fac0218748fbbdf14ff81c094",
+      "case_id": "FIRST04",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "981bf4de09c1b34b3952d84a155cd8147b02612e95a9177bd73ee72eb4328db9",
+      "explain": "PASS",
+      "explain_sha256": "f41a44ab0e4a7df55caf4461a04a3d7c9e55fe6fac0218748fbbdf14ff81c094",
+      "input_sha256": "91f3570a317a880154102e66b524213943d6669969a08982388d3b4f1e8af2ab",
+      "status": "PASS",
+      "step_id": "FIRST04.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "d00120726a91a3f004849e8fdcf82d7e3f54a1e3250867bd2f5bbbb329aec84b",
+      "case_id": "FIRST05",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "4fe12ec2158f6795fc964c727e4c8bd6bd63a3e71bc696b1a76d0d9f421cadad",
+      "explain": "PASS",
+      "explain_sha256": "d00120726a91a3f004849e8fdcf82d7e3f54a1e3250867bd2f5bbbb329aec84b",
+      "input_sha256": "8e9cfa07456f54a4969c48366a8e86f4e00e61451ca1cad5de7cd8b1f0f82c47",
+      "status": "PASS",
+      "step_id": "FIRST05.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "e3ec547060b70f7f3f22118b12d59f3793223d63dddee796726f8ea566df655d",
+      "case_id": "FIRST05",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "c3367420eca8514506a1d20c6fcf0ca46ea679f2e5d4fa948aeb10ab06655800",
+      "explain": "PASS",
+      "explain_sha256": "e3ec547060b70f7f3f22118b12d59f3793223d63dddee796726f8ea566df655d",
+      "input_sha256": "e54f1f63fdcc87d900c31093114da0c23ac2cbaf7b43bc9d6a289d3ca621d78c",
+      "status": "PASS",
+      "step_id": "FIRST05.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "acd00113c0fc103f074a44e24c995b5ed5efb00223493e75e18bbe7727923ecc",
+      "case_id": "FIRST06",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "80e26e77660230f2fc40409c19f2d68f658d2db124d91a448ab8b4ad1c55d4a6",
+      "explain": "PASS",
+      "explain_sha256": "acd00113c0fc103f074a44e24c995b5ed5efb00223493e75e18bbe7727923ecc",
+      "input_sha256": "42ed5e59cfb04e0b589cdc9a801fc9acfeaaffa193ecbffa40f62909901f1b35",
+      "status": "PASS",
+      "step_id": "FIRST06.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "225c44c3ab04d3af8951aef291adad6655cca95f8727e8c3a13bc5ab5a790791",
+      "case_id": "FIRST06",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "a54a3e4f570d4e5da7585d6b2dd5825ca087e9ecdd7035a67eb87c8e699e934e",
+      "explain": "PASS",
+      "explain_sha256": "225c44c3ab04d3af8951aef291adad6655cca95f8727e8c3a13bc5ab5a790791",
+      "input_sha256": "6df4183aca75248e1f5f4baeb3c770cb49f7536b82f9b44c22b5a9f2cdccb83c",
+      "status": "PASS",
+      "step_id": "FIRST06.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "56c98c33e7bb5e0cb129586823c474b4af8314d11fe3d8c150db3f1177f68dec",
+      "case_id": "FIRST07",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "27450977b19e20adc114881d602f079983b1faf0c414197058aaf15b69c87fad",
+      "explain": "PASS",
+      "explain_sha256": "56c98c33e7bb5e0cb129586823c474b4af8314d11fe3d8c150db3f1177f68dec",
+      "input_sha256": "d99c218c64a381a5186cb9fb97f633f6fe57c70f200b8d3dea87cd48755b7b35",
+      "status": "PASS",
+      "step_id": "FIRST07.incorrect",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "4c3a67ab330d3da1dd4b81b0eca49997b0870a0ed851919fa89cddca81ac664e",
+      "case_id": "FIRST07",
+      "categories": [
+        "T04",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "3b9b07ea4f7403a11cb7b4e7b492a08f14fbe3d16b8612b1b4b47baf98a00b83",
+      "explain": "PASS",
+      "explain_sha256": "4c3a67ab330d3da1dd4b81b0eca49997b0870a0ed851919fa89cddca81ac664e",
+      "input_sha256": "2fc78f907ae01cfe32d98bed035c90428f729ce05d89ea917eb61c0429ad96ff",
+      "status": "PASS",
+      "step_id": "FIRST07.partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "48eae75f157f0eff6c2a4791c91fff1af95b8c5eacfd0c7349d458553f34bbb8",
+      "case_id": "B01",
+      "categories": [
+        "T02",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "b1d6a1799d2ef89fd122d4cd9e57a5919ebb42d3aaedb47f2f682492b58a50c5",
+      "explain": "PASS",
+      "explain_sha256": "48eae75f157f0eff6c2a4791c91fff1af95b8c5eacfd0c7349d458553f34bbb8",
+      "input_sha256": "51edd5c36002f670bed561af449fa2cd494ed9512d22d82647eeed696f6788f7",
+      "status": "PASS",
+      "step_id": "B01.hold",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "598a598d37518e58115fb9edae40140ef3426da4b7e33360c0862a420090c358",
+      "case_id": "B01",
+      "categories": [
+        "T02",
+        "T12",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "d9e208f97d65cc6824fde7bb9be17a990da07ab6f9f8cf8a14c7380a298b2a05",
+      "explain": "PASS",
+      "explain_sha256": "598a598d37518e58115fb9edae40140ef3426da4b7e33360c0862a420090c358",
+      "input_sha256": "159de2a2de0159855782d6e07bed4dec6a0c5d05a235f3845c35079dbd0a193d",
+      "status": "PASS",
+      "step_id": "B01.typed_refusal",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "7c7f3de29cdf78ce9ac4a82b1fa9051aed6f8f49de06405cf10c4762e2a3f33b",
+      "case_id": "B01",
+      "categories": [
+        "T02",
+        "T03",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "3ca4ebc83e7d0de3f47f3391d0eec853218d92196dd1ea4a00561b654cd89970",
+      "explain": "PASS",
+      "explain_sha256": "7c7f3de29cdf78ce9ac4a82b1fa9051aed6f8f49de06405cf10c4762e2a3f33b",
+      "input_sha256": "6bdb2fe1f10bbf75110b7f13dfacac88aeb44cdaf513b4c300bd68f58e42a0ed",
+      "status": "PASS",
+      "step_id": "B01.repeat_after_refusal",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "53d25add8d974d9df9a64b68b19e4538cb414a35d206f940c7eec4902c236d9b",
+      "case_id": "B01",
+      "categories": [
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "533240eefb3e09020a64217337a0c9460028b4198bcb58f09ef1b49054c1a2a5",
+      "explain": "PASS",
+      "explain_sha256": "53d25add8d974d9df9a64b68b19e4538cb414a35d206f940c7eec4902c236d9b",
+      "input_sha256": "69c90a9a49fad858d0878f902d904ea5b0e1f7672616ca04e513e7ad549ad0b1",
+      "status": "PASS",
+      "step_id": "B01.unknown_identity",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "65853db25a25541be65c2320f7fc399e8940a3e1dbc522c5837133c8af62b28c",
+      "case_id": "B02",
+      "categories": [
+        "T06",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "51321fa5adbaaaf55d004e18a9bc99aa6fd3b8e2e418031401d45bf26172d960",
+      "explain": "PASS",
+      "explain_sha256": "65853db25a25541be65c2320f7fc399e8940a3e1dbc522c5837133c8af62b28c",
+      "input_sha256": "5e5e95e2a776f70b025ba879c757ee84ae8563aa4d99d8e923b43e1b4aa4ced1",
+      "status": "PASS",
+      "step_id": "B02.before_availability",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "57d7cb6190a23b41679c38db84de081e538fd85ab04b46485ae2e0628a25a2cc",
+      "case_id": "B02",
+      "categories": [
+        "T06",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "db477afdc95b5e7b6c079909b66213ccc679275be33e132f4af900d5212bdc04",
+      "explain": "PASS",
+      "explain_sha256": "57d7cb6190a23b41679c38db84de081e538fd85ab04b46485ae2e0628a25a2cc",
+      "input_sha256": "6ffaf9928a0ba3dcbd3bac50f0250aa474268dccb1fcbccc8da43620485d1bdb",
+      "status": "PASS",
+      "step_id": "B02.after_availability",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8930406eefde755736e2dd9bdbe008275dd1c54ae3f6d08e815e4ef11d0ec3d0",
+      "case_id": "B02",
+      "categories": [
+        "T06",
+        "T10"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "994ef54ae66727614fbc05dd1c2e4c98b96e780221d99f3cda0a40f2756be32c",
+      "explain": "PASS",
+      "explain_sha256": "8930406eefde755736e2dd9bdbe008275dd1c54ae3f6d08e815e4ef11d0ec3d0",
+      "input_sha256": "1a5bd8ba075905f2476e93a66ae30bc0a47461b505e981fe3e27cfe3c3b88a8a",
+      "status": "PASS",
+      "step_id": "B02.delay_ties",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "20b20477f97ac8df27d4629f9815d4b73a8ef2c4e7b76004ec04931ab960f127",
+      "case_id": "B02",
+      "categories": [
+        "T10",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "13288c11dd1c65168d2614cd84a591f8a68d9e30729bd4535402324846cf8798",
+      "explain": "PASS",
+      "explain_sha256": "20b20477f97ac8df27d4629f9815d4b73a8ef2c4e7b76004ec04931ab960f127",
+      "input_sha256": "0c752e40ea024a61b7aea7a85d652d5167d1c7fa4ffb0c24f4205c03f0d86f72",
+      "status": "PASS",
+      "step_id": "B02.freshness_edge",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "5df3d3b0f9c5edd410fa00284fcdb48535fb3ab247fa27ed6606e7daa85ad2ab",
+      "case_id": "B02",
+      "categories": [
+        "T10",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "a0914451ae87958cadb13ea7bf46088b3fc74ef87182bffd98d64329e74a3956",
+      "explain": "PASS",
+      "explain_sha256": "5df3d3b0f9c5edd410fa00284fcdb48535fb3ab247fa27ed6606e7daa85ad2ab",
+      "input_sha256": "fb0dd8362ee5cd85bf6c343859cec2b831636d6a5a687296f84c26d7968b91cd",
+      "status": "PASS",
+      "step_id": "B02.freshness_outside",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8c049b4c7341b0a8a46d7bb3a870e4700c61004dcbe00c0f69380a084108d13f",
+      "case_id": "B03",
+      "categories": [
+        "T05",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "4fceb19e7c3c56c70ae8cb9815b439339a844774372b1b3a82d8c4e89d3dcdfe",
+      "explain": "NOT_APPLICABLE",
+      "input_sha256": "8046dcd407845806b6fa0ba9b31c918ee2194c02c6e2212ca2e218cfc6b2e94f",
+      "status": "PASS",
+      "step_id": "B03.future_conflict",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "8c049b4c7341b0a8a46d7bb3a870e4700c61004dcbe00c0f69380a084108d13f",
+      "case_id": "B03",
+      "categories": [
+        "T05",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "4fceb19e7c3c56c70ae8cb9815b439339a844774372b1b3a82d8c4e89d3dcdfe",
+      "explain": "NOT_APPLICABLE",
+      "input_sha256": "e413c11149b0ea558779e71f2c7b06dcdce3e6df6a4ce780db2d367ffd4b129f",
+      "status": "PASS",
+      "step_id": "B03.malformed_conflict",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "44f237b27404ea8a1dc9f0b5ac6103e05bcab3d5a8e15ed0b5684608eab48b57",
+      "case_id": "B03",
+      "categories": [
+        "T04",
+        "T05",
+        "T07",
+        "T12"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "2ac8f652a29938ec614ff07ba1c9a036f4f44f3a7c84a376739ab36d5d509048",
+      "explain": "PASS",
+      "explain_sha256": "44f237b27404ea8a1dc9f0b5ac6103e05bcab3d5a8e15ed0b5684608eab48b57",
+      "input_sha256": "a2e281ad7394219559c97122d4785e0ad264079fc80ccc08cb8ff3deeb75a3b6",
+      "status": "PASS",
+      "step_id": "B03.other_subject_binding",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "33fa707963bbf33d22faff7f05520a98a51422a0f7fd5058649a28d10b594dc3",
+      "case_id": "B03",
+      "categories": [
+        "T07",
+        "T13"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "89c2a7e711f5898fc344d70845438079ba4b047c0a1b22de4f257784b19e6c63",
+      "explain": "PASS",
+      "explain_sha256": "33fa707963bbf33d22faff7f05520a98a51422a0f7fd5058649a28d10b594dc3",
+      "input_sha256": "e51d6e61528491353443e94f4902523370c49946f92d9197cca886a61cc5494f",
+      "status": "PASS",
+      "step_id": "B03.other_binding",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "117ac7c2f6a8cdaf485c38cc8ff99a7badaeff6671a11fa11584ca9a49b45643",
+      "case_id": "B04",
+      "categories": [
+        "T07",
+        "T11",
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "17bfde22fc159c183d9e19963a4efc557680c7ea4d84111befc747e043af4896",
+      "explain": "PASS",
+      "explain_sha256": "117ac7c2f6a8cdaf485c38cc8ff99a7badaeff6671a11fa11584ca9a49b45643",
+      "input_sha256": "efaff10774e624cf791fcb2c593e56a0f94f481a120e5ccab5c8e73f6495c0d2",
+      "status": "PASS",
+      "step_id": "B04.malformed",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "case_id": "B05",
+      "categories": [
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "c0c235943517b55074fa13933a6d6f381c0ee0d7e303a3f9e1cc50c096ab1ef1",
+      "explain": "PASS",
+      "explain_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "input_sha256": "efa70bf4ae9d09e7f44864ed76be4526ac54cbf9096e4292af3ea034506a3d46",
+      "status": "PASS",
+      "step_id": "B05.forged_event_hash",
+      "tamper": "PASS",
+      "tamper_sha256": "8ee3032b22176b53472f806ed538f6004a9e32dcfe17276d364048b29327a9a6"
+    },
+    {
+      "actual_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "case_id": "B05",
+      "categories": [
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "c0c235943517b55074fa13933a6d6f381c0ee0d7e303a3f9e1cc50c096ab1ef1",
+      "explain": "PASS",
+      "explain_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "input_sha256": "efa70bf4ae9d09e7f44864ed76be4526ac54cbf9096e4292af3ea034506a3d46",
+      "status": "PASS",
+      "step_id": "B05.coerced_credit",
+      "tamper": "PASS",
+      "tamper_sha256": "2db3c11dad51a7bcce3487d2d201d1d9cdf4bf517a092e6486adc499685660fa"
+    },
+    {
+      "actual_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "case_id": "B05",
+      "categories": [
+        "T14"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "c0c235943517b55074fa13933a6d6f381c0ee0d7e303a3f9e1cc50c096ab1ef1",
+      "explain": "PASS",
+      "explain_sha256": "c8cbe31b160d303ed081f80a7fdd53b69bd495ce4911227f6aa48c73db46769f",
+      "input_sha256": "efa70bf4ae9d09e7f44864ed76be4526ac54cbf9096e4292af3ea034506a3d46",
+      "status": "PASS",
+      "step_id": "B05.forged_observation_hash",
+      "tamper": "PASS",
+      "tamper_sha256": "2db3c11dad51a7bcce3487d2d201d1d9cdf4bf517a092e6486adc499685660fa"
+    },
+    {
+      "actual_sha256": "121b56bb54928d0ffdf468949f62709245944b16b8b2cfe8e10f8aa6cf409f3a",
+      "case_id": "B06",
+      "categories": [
+        "T09",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "b2a41ce08f3fbd6cd4083391e343f8addedca09e22ff2c7a206521a1efce2fa5",
+      "explain": "PASS",
+      "explain_sha256": "121b56bb54928d0ffdf468949f62709245944b16b8b2cfe8e10f8aa6cf409f3a",
+      "input_sha256": "7042d4ff058f5b8947fe49a6ed2748158c0b23a5b47fb4bce0b30e03a8ea4e9d",
+      "status": "PASS",
+      "step_id": "B06.not_available",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "ea86c0ec871bae1ae7ec93e0ad8565f211ef7c7dc6da4937b46e87291fcb7829",
+      "case_id": "B06",
+      "categories": [
+        "T09",
+        "T11"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "af361cf6340fae4db708f32821eec1bc157bd116586ee2c6d9db22c833000e97",
+      "explain": "PASS",
+      "explain_sha256": "ea86c0ec871bae1ae7ec93e0ad8565f211ef7c7dc6da4937b46e87291fcb7829",
+      "input_sha256": "bdde50709452fb48544fb8a4775291efdf56c0c2571c811bcf079afc5bba7a8b",
+      "status": "PASS",
+      "step_id": "B06.later_available",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "73be764c00f60482584fa7da59af6fed894d2771719d8952b83c4a3584f0a3fa",
+      "case_id": "B07",
+      "categories": [
+        "T03",
+        "T06"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "05b9eb71ce2a07453b880d95ccdc490c85585c466294b48765a3a53343c60d41",
+      "explain": "PASS",
+      "explain_sha256": "73be764c00f60482584fa7da59af6fed894d2771719d8952b83c4a3584f0a3fa",
+      "input_sha256": "f1a5eb153ac3957cc21f03c48edc14867ab737a37640f325bc656db144bdcf1f",
+      "status": "PASS",
+      "step_id": "B07.unknown_wrong_partial",
+      "tamper": "NOT_APPLICABLE"
+    },
+    {
+      "actual_sha256": "f0b1ce29cd81b51d1f3052c69f82181701256d9ba4550ca9926216b45039080e",
+      "case_id": "B07",
+      "categories": [
+        "T06",
+        "T09"
+      ],
+      "comparison": "PASS",
+      "expected_sha256": "fc3424ff5db8b5150a3e5ecfcda6f3746aa64623d7a9a883b18c58ca468b16b0",
+      "explain": "PASS",
+      "explain_sha256": "f0b1ce29cd81b51d1f3052c69f82181701256d9ba4550ca9926216b45039080e",
+      "input_sha256": "061e959f491dafcc6518f8e7d6408097faa19a8457ae87f91a8c4b49015b6813",
+      "status": "PASS",
+      "step_id": "B07.declared_prior_exposure",
+      "tamper": "NOT_APPLICABLE"
+    }
+  ],
+  "rights": "HOLD",
+  "saved_handles_verified": 19,
+  "seal_sha256": "39762ae05a3a62e86d9e1996bf53f550a4cf7f043c05f96b146725321ec3da50",
+  "selected_history_files": 14,
+  "status": "PASS",
+  "teaching": 476
+}

@@ -1,0 +1,9 @@
+# 0.1.4 bounded internal research delivery candidate
+
+Use exact integrated source tree and original 0.1.1 archive SHA, ten auxiliary and fourteen selected historical inputs. Root manifest.json is byte-identical to the accepted LM02 payload manifest (85 records, six JSONL files); it does not contain a release approval. release/candidate-manifest.json separately binds every owned source/content/reference/runtime/receipt/experience file and actual external inputs; excludes its own bytes and JIT audit pack. Reference is an independent synthetic oracle, never a runtime dependency; only joint comparator consumes it. Use original frozen source tree and actual external file paths by commit; no user-facing answer key. Source ownership/rights remain HOLD, learner NOT_TESTED, official NONE; no actual learner, calibrated mastery, recommendation, speech or public release.
+
+From learner-r1:
+```
+PYTHONDONTWRITEBYTECODE=1 python3 release/verify_delivery.py ARCHIVE AUX_ROOT HISTORY_ROOT OUT_REPORT
+```
+Verifies exact delivery pins and payload manifest, then restores actual runtime using explicit root manifest, checks 85 records/21 tasks and actual connection closure; executes unchanged sealed comparator and requires byte equality to the committed actual comparison and negative receipt. All 97 unique applicable steps, 21 cases, 14 overlapping categories, two N/A, 95 explain calls and 3 tamper checks, 19 actual close/zero mutation. Actual first and second new processes byte-identical; exact candidate clean replay still required prior to independent review. Later acceptance lives in exact Issue/merge receipts, never by rewriting immutable candidate manifest. Historical experience partial PR183 remains separate, not a dependency on this package; current task attempts indexed with evidence and limits. See residual-handoff.json for inherited and deferred scope.
