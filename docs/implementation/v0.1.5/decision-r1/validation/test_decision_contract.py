@@ -65,7 +65,7 @@ class Tests(unittest.TestCase):
  def test_options(self):
   h="1"*64
   ref=dict(package_id="decision-knowledge",version="0.1.5-decision-r1",owner="DP02",kind="ActionRecipe",stable_id="DP.RECIPE.TEST")
-  o=dict(action_kind="TASK",purpose="PRACTICE",task_ref=t2,role="INDEPENDENT",modality="TEXT",recipe_ref=ref,stimulus_sha256=h,task_seconds=20,feedback_seconds=0,total_seconds=20,expected_observation="INDEPENDENT",novelty="UNKNOWN")
+  o=dict(action_kind="TASK",purpose="PRACTICE",task_ref=t2,role="INDEPENDENT",modality="TEXT",recipe_ref=ref,stimulus_sha256=h,task_seconds=20,feedback_seconds=0,total_seconds=20,support_intent="UNAIDED",expected_observation="INDEPENDENT",novelty="UNKNOWN")
   x=dec(status="SUGGESTED",reason_code="PRACTICE",query_sha256=h,context_sha256=h,events_sha256=h,disclosures_sha256=h,policy_sha256=h,binding_sha256=h,snapshot_sha256=h,state_summary=dict(evidence_class="INDEPENDENT_SINGLE",consistency="ALL_CORRECT",freshness="WITHIN_WINDOW",multi_stimulus="NOT_ESTABLISHED"),options=[o],no_action=False,expected_observation=True)
   d.validate_decision(x,ctx())
   for v in (dict(x,options=[dict(o,total_seconds=21)]),dict(x,options=[dict(o,role="SUPPORT")]),dict(x,snapshot_sha256=None),dict(x,options=[o,o])):
@@ -80,4 +80,57 @@ class Tests(unittest.TestCase):
   for v in (dict(m,record_count=24),dict(m,input_pins={}),dict(m,files=[dict(m["files"][0],sha256="0"*64)])):
    with self.assertRaises(Exception):d.load_package(d.ROOT,v,pins,lambda r:None,verified,False)
   with self.assertRaises(ValueError):d.load_package(d.ROOT,m,pins,lambda r:None,lambda x:False,False)
+def recipe_fixture():
+ # Exact predecessor task identity; synthetic DP02-shaped recipe for contract checks only.
+ task=next(lc.strict_json(l) for l in (P.parents[1]/"v0.1.3/curriculum-r1/content/tasks.jsonl").read_bytes().splitlines() if lc.eq(lc.own(lc.strict_json(l)),t2))
+ scope=next(r for r in read(P.parents[1]/"v0.1.3/curriculum-r1/scope/coverage-scope.json")["rows"] if r["selected"] and r["family_id"]==b["family_id"])
+ rule=next(lc.strict_json(l) for l in (d.ROOT/"common/rules.jsonl").read_bytes().splitlines())
+ return dict(schema_version="learn-kg-decision-1",package_id="decision-knowledge",version="0.1.5-decision-r1",stable_id="DP.RECIPE.FIXTURE",owner="DP02",status="CANDIDATE",rights="HOLD",qualification="DESIGN_ONLY",provenance=rule["provenance"],limitations=["Synthetic developer fixture, no new actual observation."],kind="ActionRecipe",topic="CORRECTION_FEEDBACK",family_id=b["family_id"],goal_ref=b["goal_ref"],binding_ref=lc.own(b),method_ref=scope["method_ref"],case_ref=scope["case_ref"],task_ref=t2,task_sha256=lc.digest(task),stimulus_sha256=lc.digest(task["stimulus"]),role=task["role"],modality=task["modality"],conditions=["Test only"],action_kind="TASK",feedback_template="Recheck the requested criterion.",allowed_observations=["INDEPENDENT","ASSISTED"],feedback_only={"cost_seconds":30,"expected_observation":"NO_OBSERVATION"},non_disclosure_guard=True)
+def proposed(o,**changes):
+ h="1"*64
+ return dec(status="SUGGESTED",reason_code="KNOWN_WRONG",query_sha256=h,context_sha256=h,events_sha256=h,disclosures_sha256=h,policy_sha256=h,binding_sha256=h,snapshot_sha256=h,state_summary=dict(evidence_class="INDEPENDENT_SINGLE",consistency="ALL_INCORRECT",freshness="WITHIN_WINDOW",multi_stimulus="NOT_ESTABLISHED"),options=[o],feedback=[dict(target_ref=b["goal_ref"],event_id="E",slot_id="SLOT",outcome="INCORRECT",process_hint="Recheck the requested criterion.",causal_status="UNKNOWN",alternative_ids=[])],no_action=False,expected_observation=o["expected_observation"]!="NO_OBSERVATION")|changes
+def task_option(r,**kw):
+ return dict(action_kind="TASK",purpose="CORRECTION",task_ref=r["task_ref"],role=r["role"],modality=r["modality"],recipe_ref=lc.own(r),stimulus_sha256=r["stimulus_sha256"],task_seconds=20,feedback_seconds=30,total_seconds=50,support_intent="ASSISTED",expected_observation="ASSISTED",novelty="REPEATED")|kw
+class FocusedG2(unittest.TestCase):
+ def test_assisted_non_support_role(self):
+  r=recipe_fixture();self.assertNotEqual(r["role"],"SUPPORT");d.validate_record(r)
+  o=task_option(r);res=lambda ref:r if lc.eq(ref,lc.own(r)) else None
+  d.validate_decision(proposed(o),ctx(),res)
+  for permission in ("DENY","UNKNOWN"):
+   with self.assertRaises(ValueError):d.validate_decision(proposed(o),ctx(support_permission=permission),res)
+  with self.assertRaises(ValueError):d.validate_decision(proposed(o),None,res)
+  for bad in (dict(o,expected_observation="INDEPENDENT"),dict(o,support_intent="UNAIDED"),dict(o,novelty="NOVEL_CANDIDATE"),dict(o,purpose="FADING_CHECK",feedback_seconds=0,total_seconds=20)):
+   with self.assertRaises(ValueError):d.validate_decision(proposed(bad),ctx(),res)
+  with self.assertRaises(ValueError):d.validate_decision(proposed(o),ctx(),lambda ref:dict(r,allowed_observations=["INDEPENDENT"]))
+  unaided=dict(o,support_intent="UNAIDED",expected_observation="INDEPENDENT",novelty="REPEATED")
+  d.validate_decision(proposed(unaided),ctx(support_permission="DENY"),res)
+  with self.assertRaises(ValueError):d.validate_record(dict(r,role="SUPPORT"))
+  d.validate_record(dict(r,role="SUPPORT",allowed_observations=["ASSISTED"]))
+ def test_early_context_output(self):
+  r=recipe_fixture();o=task_option(r);x=proposed(o);res=lambda ref:r
+  for c in (ctx(intent="STOP"),ctx(intent="HELP"),ctx(remaining_seconds=0),ctx(remaining_seconds=None),ctx(goal_state="CONFLICT"),ctx(priority="UNKNOWN"),ctx(goal_mode=None)):
+   with self.assertRaises(ValueError):d.validate_decision(x,c,res)
+   status,reason=d.early_status(c);d.validate_decision(dec(status=status,reason_code=reason),c)
+  d.validate_decision(dec(status="STOP",reason_code="EXPLICIT_STOP"),ctx(intent="STOP",goal_state="CONFLICT",remaining_seconds=None))
+  with self.assertRaises(Exception):d.validate_decision(dec(),ctx(intent="STOP",remaining_seconds=True))
+  with self.assertRaises(ValueError):d.validate_decision(dec(),ctx())
+  other=dict(o,support_intent="UNAIDED",expected_observation="INDEPENDENT")
+  choice=proposed(o,status="CHOICE_REQUIRED",reason_code="CHOICE",options=[o,other],no_action=True,expected_observation=False)
+  d.validate_decision(choice,ctx(),res)
+ def test_stop_session_no_feedback(self):
+  r=recipe_fixture();o=task_option(r,action_kind="STOP_SESSION",purpose="STOP_SESSION",task_ref=None,role=None,modality=None,recipe_ref=None,stimulus_sha256=None,task_seconds=0,feedback_seconds=0,total_seconds=0,support_intent="NOT_APPLICABLE",expected_observation="NO_OBSERVATION",novelty="NOT_APPLICABLE")
+  x=proposed(o,reason_code="STOP_SESSION",no_action=True,feedback=[])
+  d.validate_decision(x,ctx())
+  for bad in (dict(x,motivation="ENCOURAGEMENT"),dict(x,feedback=proposed(o)["feedback"]),dict(x,options=[dict(o,recipe_ref=lc.own(r))])):
+   with self.assertRaises(ValueError):d.validate_decision(bad,ctx())
+ def test_feedback_only_recipe(self):
+  r=recipe_fixture();o=task_option(r,action_kind="FEEDBACK_ONLY",task_ref=None,role=None,modality=None,stimulus_sha256=None,task_seconds=0,feedback_seconds=30,total_seconds=30,support_intent="NOT_APPLICABLE",expected_observation="NO_OBSERVATION",novelty="NOT_APPLICABLE")
+  x=proposed(o);res=lambda ref:r if lc.eq(ref,lc.own(r)) else None
+  d.validate_decision(x,ctx(remaining_seconds=30),res)
+  with self.assertRaises(ValueError):d.validate_decision(x,ctx(remaining_seconds=29),res)
+  for bad in (dict(o,recipe_ref=None),dict(o,recipe_ref=dict(lc.own(r),kind="StrategyRule")),dict(o,recipe_ref=dict(lc.own(r),stable_id="OTHER")),dict(o,feedback_seconds=0,total_seconds=0)):
+   with self.assertRaises(ValueError):d.validate_decision(proposed(bad),ctx(),res)
+  for bad_res in (None,lambda ref:None,lambda ref:dict(r,feedback_only=None),lambda ref:dict(r,provenance=[])):
+   with self.assertRaises(Exception):d.validate_decision(x,ctx(),bad_res)
+  with self.assertRaises(ValueError):d.validate_decision(x,ctx(goal_ref=dict(b["goal_ref"],stable_id="OTHER")),res)
 if __name__=="__main__":unittest.main(verbosity=2)

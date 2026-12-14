@@ -74,17 +74,28 @@ def validate_record(r):
  check("record",r);need(r["provenance"] and r["limitations"],"source/limit required")
  if r["kind"]=="ActionRecipe":
   need(r["owner"]=="DP02" and r["task_ref"]["kind"]=="Task" and r["binding_ref"]["kind"]=="ConstructBinding","recipe identity")
-  need(r["expected_observation"]==("ASSISTED" if r["role"]=="SUPPORT" else "INDEPENDENT"),"role support")
+  allowed=r["allowed_observations"]
+  need(allowed and len(set(allowed))==len(allowed),"observation alternatives")
+  need(allowed==["ASSISTED"] if r["role"]=="SUPPORT" else "INDEPENDENT" in allowed,"role support alternatives")
  return r
-def validate_decision(d,context=None):
+def validate_decision(d,context=None,recipe_resolver=None):
  check("decision",d);need(d["predecessor_sha"]==BASE and d["predecessor_manifest_sha256"]==BASE_MANIFEST,"prior pin")
  need(d["reason_code"] in POLICY["reason_codes"],"reason code")
  st=d["status"];options=d["options"]
+ if context is not None:
+  validate_context(context)
+  early=early_status(context)
+  if early is not None and st!="REJECTED":
+   need((st,d["reason_code"])==early,"early context/result mismatch")
+  elif early is None:
+   need(st not in ("STOP","HELP") or d["reason_code"] not in ("EXPLICIT_STOP","ZERO_BUDGET","HELP_REQUESTED"),"unsupported early status")
  need(d["no_action"] is (st!="SUGGESTED" or (len(options)==1 and options[0]["action_kind"]=="STOP_SESSION")),"no-action boundary")
  need(d["expected_observation"] is (st=="SUGGESTED" and any(o["expected_observation"]!="NO_OBSERVATION" for o in options)),"observation boundary")
  if st=="SUGGESTED":need(len(options)==1,"single suggestion")
  elif st=="CHOICE_REQUIRED":need(len(options)>=2,"multiple choices")
  else:need(not options and not d["feedback"] and d["motivation"]=="NONE","non-action has no task or feedback")
+ if any(o["action_kind"]=="STOP_SESSION" for o in options) and st=="SUGGESTED":
+  need(not d["feedback"] and d["motivation"]=="NONE","stop-session no feedback/motivation")
  if options:
   need(all(d[k] is not None for k in ("query_sha256","context_sha256","events_sha256","disclosures_sha256","policy_sha256","binding_sha256","snapshot_sha256","state_summary")),"untrusted suggestion")
  seen=set()
@@ -94,11 +105,27 @@ def validate_decision(d,context=None):
   need(cost is not None and cost==o["total_seconds"],"invalid total")
   if o["action_kind"]=="TASK":
    need(all(o[k] is not None for k in ("task_ref","recipe_ref","role","modality","stimulus_sha256")) and o["task_seconds"]>0,"task option missing identity")
-   need(o["expected_observation"]==("ASSISTED" if o["role"]=="SUPPORT" else "INDEPENDENT"),"support observation mismatch")
-   if context:need(o["role"]!="SUPPORT" or context["support_permission"]=="ALLOW","support forbidden")
-  else:need(all(o[k] is None for k in ("task_ref","role","modality","stimulus_sha256")) and o["task_seconds"]==0 and o["expected_observation"]=="NO_OBSERVATION","non-task cannot observe")
-  if o["action_kind"]=="STOP_SESSION":need(o["purpose"]=="STOP_SESSION" and o["total_seconds"]==0,"stop-session cost")
-  if o["action_kind"]=="FEEDBACK_ONLY":need(o["purpose"]=="CORRECTION","feedback-only purpose")
+   need(o["support_intent"] in ("UNAIDED","ASSISTED"),"task support intent")
+   assisted=o["support_intent"]=="ASSISTED"
+   need(o["expected_observation"]==("ASSISTED" if assisted else "INDEPENDENT"),"support observation mismatch")
+   need(o["role"]!="SUPPORT" or assisted,"support role requires assistance")
+   if assisted:
+    need(o["novelty"]!="NOVEL_CANDIDATE","assisted is not novel independent evidence")
+    need(context is not None and context["support_permission"]=="ALLOW","support forbidden")
+    need(o["purpose"] in ("CORRECTION","PRACTICE","REVIEW"),"assisted cannot be an independent probe")
+   need(o["recipe_ref"]["kind"]=="ActionRecipe" and o["recipe_ref"]["package_id"]=="decision-knowledge" and o["recipe_ref"]["version"]=="0.1.5-decision-r1" and o["recipe_ref"]["owner"]=="DP02","recipe type")
+   if recipe_resolver is not None:
+    r=recipe_resolver(o["recipe_ref"]);need(r is not None,"recipe unresolved");validate_record(r)
+    need(lc.eq(lc.own(r),o["recipe_ref"]) and all(lc.eq(r[k],o[k]) for k in ("task_ref","role","modality","stimulus_sha256")) and o["expected_observation"] in r["allowed_observations"],"task recipe mismatch")
+  else:need(all(o[k] is None for k in ("task_ref","role","modality","stimulus_sha256")) and o["task_seconds"]==0 and o["expected_observation"]=="NO_OBSERVATION" and o["support_intent"]=="NOT_APPLICABLE" and o["novelty"]=="NOT_APPLICABLE","non-task cannot observe")
+  if o["action_kind"]=="STOP_SESSION":need(o["purpose"]=="STOP_SESSION" and o["total_seconds"]==0 and o["recipe_ref"] is None,"stop-session cost")
+  if o["action_kind"]=="FEEDBACK_ONLY":
+   need(o["purpose"]=="CORRECTION" and o["recipe_ref"] is not None and recipe_resolver is not None,"feedback-only explicit recipe")
+   ref=o["recipe_ref"];need(ref["kind"]=="ActionRecipe" and ref["package_id"]=="decision-knowledge" and ref["version"]=="0.1.5-decision-r1" and ref["owner"]=="DP02","feedback recipe type")
+   r=recipe_resolver(ref);need(r is not None,"feedback recipe unresolved");validate_record(r)
+   need(lc.eq(lc.own(r),ref) and r["feedback_only"]=={"cost_seconds":30,"expected_observation":"NO_OBSERVATION"},"feedback-only recipe authority")
+   need(all(lc.eq(f["target_ref"],r["goal_ref"]) for f in d["feedback"]),"feedback goal mismatch")
+   if context is not None:need(lc.eq(r["goal_ref"],context["goal_ref"]),"feedback context goal")
   if o["purpose"]=="CORRECTION":need(o["feedback_seconds"]==30 and d["feedback"],"correction cost/feedback")
   else:need(o["feedback_seconds"]==0,"unrelated feedback cost")
  return d

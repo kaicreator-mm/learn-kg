@@ -1,0 +1,2 @@
+# Focused G2
+Fix only SUPPORT_ROLE_CONFLATION, NO_ACTION_CONTEXT_GUARD, FEEDBACK_ONLY_RECIPE_BINDING. Preserve G1 tests and exact prior scope.

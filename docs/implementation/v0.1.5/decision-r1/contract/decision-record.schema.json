@@ -518,6 +518,15 @@
         "action_kind": {
           "const": "TASK"
         },
+        "allowed_observations": {
+          "items": {
+            "enum": [
+              "ASSISTED",
+              "INDEPENDENT"
+            ]
+          },
+          "type": "array"
+        },
         "binding_ref": {
           "additionalProperties": false,
           "properties": {
@@ -591,15 +600,32 @@
           },
           "type": "array"
         },
-        "expected_observation": {
-          "enum": [
-            "ASSISTED",
-            "INDEPENDENT"
-          ]
-        },
         "family_id": {
           "pattern": "^[A-Za-z0-9_.-]+$",
           "type": "string"
+        },
+        "feedback_only": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "cost_seconds": {
+                  "const": 30
+                },
+                "expected_observation": {
+                  "const": "NO_OBSERVATION"
+                }
+              },
+              "required": [
+                "cost_seconds",
+                "expected_observation"
+              ],
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "feedback_template": {
           "minLength": 1,
@@ -961,7 +987,8 @@
         "conditions",
         "action_kind",
         "feedback_template",
-        "expected_observation",
+        "allowed_observations",
+        "feedback_only",
         "non_disclosure_guard"
       ],
       "type": "object"
