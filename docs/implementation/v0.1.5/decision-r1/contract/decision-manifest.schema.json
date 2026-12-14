@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "files": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "count": {
+            "maximum": 9007199254740991,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "path": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "count"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "input_pins": {
+      "additionalProperties": {
+        "pattern": "^[a-f0-9]{64}$",
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "package_id": {
+      "const": "decision-knowledge"
+    },
+    "predecessor": {
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "tree": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "commit",
+        "tree",
+        "manifest_sha256"
+      ],
+      "type": "object"
+    },
+    "record_count": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "rights": {
+      "const": "HOLD"
+    },
+    "schema_version": {
+      "const": "learn-kg-decision-manifest-1"
+    },
+    "version": {
+      "const": "0.1.5-decision-r1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "package_id",
+    "version",
+    "predecessor",
+    "input_pins",
+    "files",
+    "record_count",
+    "rights"
+  ],
+  "type": "object"
+}

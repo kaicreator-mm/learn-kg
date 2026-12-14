@@ -1,0 +1,1613 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "properties": {
+        "action_kinds": {
+          "items": {
+            "enum": [
+              "TASK",
+              "FEEDBACK_ONLY",
+              "STOP_SESSION"
+            ]
+          },
+          "type": "array"
+        },
+        "condition": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "const": "StrategyRule"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "negative_boundary": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "enum": [
+            "DP01",
+            "DP02"
+          ]
+        },
+        "package_id": {
+          "const": "decision-knowledge"
+        },
+        "precedence": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "provenance": {
+          "items": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "expected_id": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "locator": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "DESIGN"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "sha256",
+                  "locator",
+                  "expected_id"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "PREDECESSOR"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "ref": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "owner": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "package_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "stable_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "version": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "package_id",
+                      "version",
+                      "kind",
+                      "owner",
+                      "stable_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "ref",
+                  "record_sha256"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "disposition": {
+                    "enum": [
+                      "ADAPT_BOUNDED",
+                      "HOLD",
+                      "DEFER"
+                    ]
+                  },
+                  "file_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "line": {
+                    "maximum": 9007199254740991,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "origin": {
+                    "const": "HISTORICAL"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "stable_id": {
+                    "pattern": "^[A-Za-z0-9_.-]+$",
+                    "type": "string"
+                  },
+                  "status": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "file_sha256",
+                  "line",
+                  "stable_id",
+                  "record_sha256",
+                  "status",
+                  "disposition"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "purpose": {
+          "enum": [
+            "DIAGNOSTIC",
+            "CORRECTION",
+            "FADING_CHECK",
+            "PRACTICE",
+            "TRANSFER",
+            "REVIEW",
+            "STOP_SESSION"
+          ]
+        },
+        "qualification": {
+          "const": "DESIGN_ONLY"
+        },
+        "reason_code": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "schema_version": {
+          "const": "learn-kg-decision-1"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "const": "CANDIDATE"
+        },
+        "topic": {
+          "enum": [
+            "GOAL_CHOICE",
+            "PRACTICE_PROGRESSION",
+            "SPACED_REVIEW",
+            "CORRECTION_FEEDBACK",
+            "SCAFFOLD_FADING",
+            "TRANSFER",
+            "MOTIVATION_HELP_EXIT",
+            "RESOURCE_CONFLICT_FALLBACK"
+          ]
+        },
+        "version": {
+          "const": "0.1.5-decision-r1"
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "version",
+        "stable_id",
+        "owner",
+        "status",
+        "rights",
+        "qualification",
+        "provenance",
+        "limitations",
+        "kind",
+        "topic",
+        "condition",
+        "purpose",
+        "precedence",
+        "action_kinds",
+        "reason_code",
+        "negative_boundary"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "const": "PreferenceRule"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "negative_boundary": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "enum": [
+            "DP01",
+            "DP02"
+          ]
+        },
+        "package_id": {
+          "const": "decision-knowledge"
+        },
+        "provenance": {
+          "items": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "expected_id": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "locator": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "DESIGN"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "sha256",
+                  "locator",
+                  "expected_id"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "PREDECESSOR"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "ref": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "owner": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "package_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "stable_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "version": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "package_id",
+                      "version",
+                      "kind",
+                      "owner",
+                      "stable_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "ref",
+                  "record_sha256"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "disposition": {
+                    "enum": [
+                      "ADAPT_BOUNDED",
+                      "HOLD",
+                      "DEFER"
+                    ]
+                  },
+                  "file_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "line": {
+                    "maximum": 9007199254740991,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "origin": {
+                    "const": "HISTORICAL"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "stable_id": {
+                    "pattern": "^[A-Za-z0-9_.-]+$",
+                    "type": "string"
+                  },
+                  "status": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "file_sha256",
+                  "line",
+                  "stable_id",
+                  "record_sha256",
+                  "status",
+                  "disposition"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "qualification": {
+          "const": "DESIGN_ONLY"
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "schema_version": {
+          "const": "learn-kg-decision-1"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "statement": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "const": "CANDIDATE"
+        },
+        "topic": {
+          "enum": [
+            "GOAL_CHOICE",
+            "PRACTICE_PROGRESSION",
+            "SPACED_REVIEW",
+            "CORRECTION_FEEDBACK",
+            "SCAFFOLD_FADING",
+            "TRANSFER",
+            "MOTIVATION_HELP_EXIT",
+            "RESOURCE_CONFLICT_FALLBACK"
+          ]
+        },
+        "version": {
+          "const": "0.1.5-decision-r1"
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "version",
+        "stable_id",
+        "owner",
+        "status",
+        "rights",
+        "qualification",
+        "provenance",
+        "limitations",
+        "kind",
+        "topic",
+        "condition",
+        "statement",
+        "negative_boundary"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "action_kind": {
+          "const": "TASK"
+        },
+        "allowed_observations": {
+          "items": {
+            "enum": [
+              "ASSISTED",
+              "INDEPENDENT"
+            ]
+          },
+          "type": "array"
+        },
+        "binding_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        "case_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        "conditions": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "family_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "feedback_only": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "cost_seconds": {
+                  "const": 30
+                },
+                "expected_observation": {
+                  "const": "NO_OBSERVATION"
+                }
+              },
+              "required": [
+                "cost_seconds",
+                "expected_observation"
+              ],
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feedback_template": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "goal_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        "kind": {
+          "const": "ActionRecipe"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "method_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        "modality": {
+          "enum": [
+            "TEXT",
+            "KEYBOARD"
+          ]
+        },
+        "non_disclosure_guard": {
+          "const": true
+        },
+        "owner": {
+          "enum": [
+            "DP01",
+            "DP02"
+          ]
+        },
+        "package_id": {
+          "const": "decision-knowledge"
+        },
+        "provenance": {
+          "items": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "expected_id": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "locator": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "DESIGN"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "sha256",
+                  "locator",
+                  "expected_id"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "PREDECESSOR"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "ref": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "owner": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "package_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "stable_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "version": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "package_id",
+                      "version",
+                      "kind",
+                      "owner",
+                      "stable_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "ref",
+                  "record_sha256"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "disposition": {
+                    "enum": [
+                      "ADAPT_BOUNDED",
+                      "HOLD",
+                      "DEFER"
+                    ]
+                  },
+                  "file_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "line": {
+                    "maximum": 9007199254740991,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "origin": {
+                    "const": "HISTORICAL"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "stable_id": {
+                    "pattern": "^[A-Za-z0-9_.-]+$",
+                    "type": "string"
+                  },
+                  "status": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "file_sha256",
+                  "line",
+                  "stable_id",
+                  "record_sha256",
+                  "status",
+                  "disposition"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "qualification": {
+          "const": "DESIGN_ONLY"
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "role": {
+          "enum": [
+            "SUPPORT",
+            "INDEPENDENT",
+            "TRANSFER"
+          ]
+        },
+        "schema_version": {
+          "const": "learn-kg-decision-1"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "const": "CANDIDATE"
+        },
+        "stimulus_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "task_ref": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        "task_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "topic": {
+          "enum": [
+            "GOAL_CHOICE",
+            "PRACTICE_PROGRESSION",
+            "SPACED_REVIEW",
+            "CORRECTION_FEEDBACK",
+            "SCAFFOLD_FADING",
+            "TRANSFER",
+            "MOTIVATION_HELP_EXIT",
+            "RESOURCE_CONFLICT_FALLBACK"
+          ]
+        },
+        "version": {
+          "const": "0.1.5-decision-r1"
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "version",
+        "stable_id",
+        "owner",
+        "status",
+        "rights",
+        "qualification",
+        "provenance",
+        "limitations",
+        "kind",
+        "topic",
+        "family_id",
+        "goal_ref",
+        "binding_ref",
+        "method_ref",
+        "case_ref",
+        "task_ref",
+        "task_sha256",
+        "stimulus_sha256",
+        "role",
+        "modality",
+        "conditions",
+        "action_kind",
+        "feedback_template",
+        "allowed_observations",
+        "feedback_only",
+        "non_disclosure_guard"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "actual_status": {
+          "const": "NOT_RUN"
+        },
+        "expected_property": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "const": "DecisionExample"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "owner": {
+          "enum": [
+            "DP01",
+            "DP02"
+          ]
+        },
+        "package_id": {
+          "const": "decision-knowledge"
+        },
+        "provenance": {
+          "items": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "expected_id": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "locator": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "DESIGN"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "sha256",
+                  "locator",
+                  "expected_id"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "PREDECESSOR"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "ref": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "owner": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "package_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "stable_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "version": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "package_id",
+                      "version",
+                      "kind",
+                      "owner",
+                      "stable_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "ref",
+                  "record_sha256"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "disposition": {
+                    "enum": [
+                      "ADAPT_BOUNDED",
+                      "HOLD",
+                      "DEFER"
+                    ]
+                  },
+                  "file_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "line": {
+                    "maximum": 9007199254740991,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "origin": {
+                    "const": "HISTORICAL"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "stable_id": {
+                    "pattern": "^[A-Za-z0-9_.-]+$",
+                    "type": "string"
+                  },
+                  "status": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "file_sha256",
+                  "line",
+                  "stable_id",
+                  "record_sha256",
+                  "status",
+                  "disposition"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "qualification": {
+          "const": "DESIGN_ONLY"
+        },
+        "recipe_refs": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "owner": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "package_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "stable_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "package_id",
+              "version",
+              "kind",
+              "owner",
+              "stable_id"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "rule_refs": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "owner": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "package_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "stable_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "package_id",
+              "version",
+              "kind",
+              "owner",
+              "stable_id"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "scenario": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "learn-kg-decision-1"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "const": "CANDIDATE"
+        },
+        "topic": {
+          "enum": [
+            "GOAL_CHOICE",
+            "PRACTICE_PROGRESSION",
+            "SPACED_REVIEW",
+            "CORRECTION_FEEDBACK",
+            "SCAFFOLD_FADING",
+            "TRANSFER",
+            "MOTIVATION_HELP_EXIT",
+            "RESOURCE_CONFLICT_FALLBACK"
+          ]
+        },
+        "version": {
+          "const": "0.1.5-decision-r1"
+        },
+        "view": {
+          "enum": [
+            "POSITIVE",
+            "NEGATIVE"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "version",
+        "stable_id",
+        "owner",
+        "status",
+        "rights",
+        "qualification",
+        "provenance",
+        "limitations",
+        "kind",
+        "topic",
+        "rule_refs",
+        "recipe_refs",
+        "view",
+        "scenario",
+        "expected_property",
+        "actual_status"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "decision_rules": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "owner": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "package_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "stable_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "package_id",
+              "version",
+              "kind",
+              "owner",
+              "stable_id"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "feedback_seconds": {
+          "const": 30
+        },
+        "kind": {
+          "const": "Policy"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "negative_boundary": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "enum": [
+            "DP01",
+            "DP02"
+          ]
+        },
+        "package_id": {
+          "const": "decision-knowledge"
+        },
+        "provenance": {
+          "items": {
+            "oneOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "expected_id": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "locator": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "DESIGN"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "sha256",
+                  "locator",
+                  "expected_id"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "origin": {
+                    "const": "PREDECESSOR"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "ref": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "owner": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "package_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "stable_id": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      },
+                      "version": {
+                        "pattern": "^[A-Za-z0-9_.-]+$",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "package_id",
+                      "version",
+                      "kind",
+                      "owner",
+                      "stable_id"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "ref",
+                  "record_sha256"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "commit": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "disposition": {
+                    "enum": [
+                      "ADAPT_BOUNDED",
+                      "HOLD",
+                      "DEFER"
+                    ]
+                  },
+                  "file_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "line": {
+                    "maximum": 9007199254740991,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "origin": {
+                    "const": "HISTORICAL"
+                  },
+                  "path": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "record_sha256": {
+                    "pattern": "^[a-f0-9]{64}$",
+                    "type": "string"
+                  },
+                  "stable_id": {
+                    "pattern": "^[A-Za-z0-9_.-]+$",
+                    "type": "string"
+                  },
+                  "status": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "origin",
+                  "commit",
+                  "path",
+                  "file_sha256",
+                  "line",
+                  "stable_id",
+                  "record_sha256",
+                  "status",
+                  "disposition"
+                ],
+                "type": "object"
+              }
+            ]
+          },
+          "type": "array"
+        },
+        "purpose_order": {
+          "items": {
+            "enum": [
+              "DIAGNOSTIC",
+              "CORRECTION",
+              "FADING_CHECK",
+              "PRACTICE",
+              "TRANSFER",
+              "REVIEW",
+              "STOP_SESSION"
+            ]
+          },
+          "type": "array"
+        },
+        "qualification": {
+          "const": "DESIGN_ONLY"
+        },
+        "reason_codes": {
+          "items": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "schema_version": {
+          "const": "learn-kg-decision-1"
+        },
+        "stable_id": {
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "type": "string"
+        },
+        "status": {
+          "const": "CANDIDATE"
+        },
+        "topic": {
+          "enum": [
+            "GOAL_CHOICE",
+            "PRACTICE_PROGRESSION",
+            "SPACED_REVIEW",
+            "CORRECTION_FEEDBACK",
+            "SCAFFOLD_FADING",
+            "TRANSFER",
+            "MOTIVATION_HELP_EXIT",
+            "RESOURCE_CONFLICT_FALLBACK"
+          ]
+        },
+        "version": {
+          "const": "0.1.5-decision-r1"
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "version",
+        "stable_id",
+        "owner",
+        "status",
+        "rights",
+        "qualification",
+        "provenance",
+        "limitations",
+        "kind",
+        "topic",
+        "reason_codes",
+        "purpose_order",
+        "feedback_seconds",
+        "decision_rules",
+        "negative_boundary"
+      ],
+      "type": "object"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "audience": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "goal_mode": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "goal_ref": {
+      "anyOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "owner": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "package_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "stable_id": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            },
+            "version": {
+              "pattern": "^[A-Za-z0-9_.-]+$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "package_id",
+            "version",
+            "kind",
+            "owner",
+            "stable_id"
+          ],
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "goal_state": {
+      "enum": [
+        "CONFIRMED",
+        "UNKNOWN",
+        "CONFLICT"
+      ]
+    },
+    "intent": {
+      "enum": [
+        "CONTINUE",
+        "STOP",
+        "HELP"
+      ]
+    },
+    "motivation_preference": {
+      "enum": [
+        "NONE",
+        "ENCOURAGEMENT",
+        "SMALL_STEP",
+        "UNKNOWN"
+      ]
+    },
+    "priority": {
+      "enum": [
+        "AUTO",
+        "PRACTICE",
+        "CORRECTION",
+        "REVIEW",
+        "TRANSFER",
+        "UNKNOWN"
+      ]
+    },
+    "remaining_seconds": {
+      "anyOf": [
+        {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "support_permission": {
+      "enum": [
+        "ALLOW",
+        "DENY",
+        "UNKNOWN"
+      ]
+    },
+    "task_resources": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "availability": {
+            "enum": [
+              "AVAILABLE",
+              "UNAVAILABLE",
+              "UNKNOWN"
+            ]
+          },
+          "estimated_seconds": {
+            "anyOf": [
+              {
+                "maximum": 9007199254740991,
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "modality": {
+            "anyOf": [
+              {
+                "enum": [
+                  "TEXT",
+                  "KEYBOARD"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "task_ref": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "owner": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "package_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "stable_id": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              },
+              "version": {
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "package_id",
+              "version",
+              "kind",
+              "owner",
+              "stable_id"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "task_ref",
+          "availability",
+          "modality",
+          "estimated_seconds"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "intent",
+    "goal_state",
+    "goal_ref",
+    "priority",
+    "audience",
+    "goal_mode",
+    "remaining_seconds",
+    "support_permission",
+    "motivation_preference",
+    "task_resources"
+  ],
+  "type": "object"
+}
