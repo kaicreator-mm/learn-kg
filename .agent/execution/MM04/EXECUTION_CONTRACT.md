@@ -1,0 +1,2 @@
+# MM04
+Read-only actual multimedia facade: exact frozen source/asset bindings, caller-provided authorized content-addressed bytes, trusted engineering delivery sink and exposure log; no external fetching, real learner, model development, new rights or independent reference. Actual inherited curriculum/project/decision APIs for two exact text/keyboard families; no translation of new observations into legacy events. Own consumer/ and this pack only.
