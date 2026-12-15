@@ -1,0 +1,875 @@
+{
+  "$defs": {
+    "admission": {
+      "additionalProperties": false,
+      "properties": {
+        "content_evidence_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "decision": {
+          "enum": [
+            "ADMITTED_SCOPED"
+          ]
+        },
+        "goal": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "media_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "provenance_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "purpose": {
+          "$ref": "#/$defs/purpose"
+        },
+        "rights_evidence_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "role": {
+          "$ref": "#/$defs/role"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        }
+      },
+      "required": [
+        "media_sha256",
+        "identity",
+        "target",
+        "goal",
+        "role",
+        "purpose",
+        "provenance_sha256",
+        "rights_evidence_sha256",
+        "content_evidence_sha256",
+        "decision"
+      ],
+      "type": "object"
+    },
+    "construct": {
+      "enum": [
+        "PHONETIC_CONTRAST",
+        "PRONUNCIATION",
+        "LISTENING",
+        "SPEAKING",
+        "CHARACTER_FORM",
+        "STROKE_ORDER",
+        "READING",
+        "CONTROLLED_WRITING",
+        "OPEN_WRITING",
+        "GRAMMAR_SUPPORT"
+      ]
+    },
+    "exposure": {
+      "additionalProperties": false,
+      "properties": {
+        "at_ms": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "event_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "PRESENTED",
+            "ANSWER_REVEALED",
+            "ASSISTED",
+            "TRANSCRIPT_REVEALED"
+          ]
+        },
+        "role": {
+          "$ref": "#/$defs/role"
+        },
+        "session_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "stimulus": {
+          "$ref": "#/$defs/identity"
+        },
+        "subject_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        }
+      },
+      "required": [
+        "event_id",
+        "subject_id",
+        "session_id",
+        "stimulus",
+        "target",
+        "at_ms",
+        "role",
+        "kind"
+      ],
+      "type": "object"
+    },
+    "identity": {
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "asset_id",
+        "sha256"
+      ],
+      "type": "object"
+    },
+    "media": {
+      "additionalProperties": false,
+      "properties": {
+        "admission": {
+          "enum": [
+            "ADMITTED_SCOPED",
+            "HOLD"
+          ]
+        },
+        "availability": {
+          "enum": [
+            "AVAILABLE",
+            "MISSING",
+            "UNKNOWN"
+          ]
+        },
+        "content": {
+          "enum": [
+            "PASS_SCOPED",
+            "PASS_CANDIDATE",
+            "HOLD",
+            "UNKNOWN"
+          ]
+        },
+        "content_evidence_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "generation_result_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "goal": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "locator": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "modality": {
+          "enum": [
+            "AUDIO",
+            "IMAGE",
+            "STROKE_TRACE",
+            "TEXT"
+          ]
+        },
+        "model": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "observed_transcript_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "pcm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/pcm"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phonetics": {
+          "enum": [
+            "PASS_SCOPED",
+            "NOT_APPLICABLE",
+            "HOLD",
+            "UNKNOWN"
+          ]
+        },
+        "provenance_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provider": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "rights": {
+          "enum": [
+            "PASS_SCOPED",
+            "HOLD",
+            "UNKNOWN"
+          ]
+        },
+        "role": {
+          "$ref": "#/$defs/role"
+        },
+        "source_script_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "surface": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        },
+        "technical": {
+          "enum": [
+            "PASS",
+            "HOLD",
+            "UNKNOWN"
+          ]
+        },
+        "voice": {
+          "items": {
+            "maxLength": 512,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 8,
+          "type": "array"
+        }
+      },
+      "required": [
+        "identity",
+        "target",
+        "goal",
+        "role",
+        "origin",
+        "modality",
+        "locator",
+        "pcm",
+        "source_script_sha256",
+        "generation_result_sha256",
+        "content_evidence_sha256",
+        "observed_transcript_sha256",
+        "voice",
+        "provider",
+        "surface",
+        "model",
+        "provenance_sha256",
+        "availability",
+        "technical",
+        "content",
+        "phonetics",
+        "rights",
+        "admission"
+      ],
+      "type": "object"
+    },
+    "modality": {
+      "enum": [
+        "AUDIO",
+        "TEXT",
+        "KEYBOARD",
+        "IMAGE",
+        "STROKE_TRACE",
+        "SPEECH_RECORDING",
+        "TRANSCRIPT",
+        "ASR",
+        "NONE"
+      ]
+    },
+    "observation": {
+      "additionalProperties": false,
+      "properties": {
+        "assistance": {
+          "enum": [
+            "NONE",
+            "SUPPORT",
+            "UNKNOWN"
+          ]
+        },
+        "at_ms": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "goal": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "modality": {
+          "$ref": "#/$defs/modality"
+        },
+        "observation_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "payload": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "maxLength": 512,
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "slots": {
+                  "additionalProperties": {
+                    "anyOf": [
+                      {
+                        "maxLength": 512,
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      {
+                        "items": {
+                          "maxLength": 512,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "maxItems": 32,
+                        "type": "array"
+                      }
+                    ]
+                  },
+                  "maxProperties": 32,
+                  "type": "object"
+                }
+              },
+              "required": [
+                "slots"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "points": {
+                  "items": {
+                    "$ref": "#/$defs/point"
+                  },
+                  "maxItems": 4096,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "points"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "consent": {
+                  "type": "boolean"
+                },
+                "media_sha256": {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "media_sha256",
+                "consent"
+              ],
+              "type": "object"
+            }
+          ]
+        },
+        "request_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "response_evidence_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "stimulus": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/identity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "subject_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        }
+      },
+      "required": [
+        "observation_id",
+        "request_id",
+        "subject_id",
+        "session_id",
+        "target",
+        "goal",
+        "stimulus",
+        "modality",
+        "origin",
+        "at_ms",
+        "assistance",
+        "response_evidence_sha256",
+        "payload"
+      ],
+      "type": "object"
+    },
+    "origin": {
+      "enum": [
+        "AI_SYNTHETIC_ORIGINAL",
+        "TEXTBOOK_ORIGINAL",
+        "LICENSED_REFERENCE",
+        "ENGINEERING_FIXTURE",
+        "LEARNER_RECORDING",
+        "LEARNER_RESPONSE",
+        "PROJECT_ORIGINAL",
+        "PROXY"
+      ]
+    },
+    "pcm": {
+      "additionalProperties": false,
+      "properties": {
+        "channels": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "frames": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sample_bits": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "sample_rate": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "sample_rate",
+        "channels",
+        "sample_bits",
+        "frames"
+      ],
+      "type": "object"
+    },
+    "point": {
+      "additionalProperties": false,
+      "properties": {
+        "stroke": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "t_ms": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "t_ms",
+        "stroke"
+      ],
+      "type": "object"
+    },
+    "purpose": {
+      "enum": [
+        "INTERNAL_RESEARCH",
+        "INTERNAL_TEACHING"
+      ]
+    },
+    "request": {
+      "additionalProperties": false,
+      "properties": {
+        "at_ms": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "construct": {
+          "$ref": "#/$defs/construct"
+        },
+        "goal": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "operation": {
+          "enum": [
+            "PRESENT",
+            "OBSERVE",
+            "STOP"
+          ]
+        },
+        "purpose": {
+          "$ref": "#/$defs/purpose"
+        },
+        "request_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "response_modality": {
+          "$ref": "#/$defs/modality"
+        },
+        "role": {
+          "$ref": "#/$defs/role"
+        },
+        "session_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "stimulus": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/identity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "subject_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        }
+      },
+      "required": [
+        "request_id",
+        "subject_id",
+        "session_id",
+        "target",
+        "goal",
+        "construct",
+        "purpose",
+        "operation",
+        "role",
+        "stimulus",
+        "response_modality",
+        "at_ms"
+      ],
+      "type": "object"
+    },
+    "result": {
+      "additionalProperties": false,
+      "properties": {
+        "independence": {
+          "enum": [
+            "UNEXPOSED_CANDIDATE",
+            "SUPPORTED",
+            "UNKNOWN",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "independent_credit": {
+          "const": false
+        },
+        "learner_effect": {
+          "const": "NOT_TESTED"
+        },
+        "no_action": {
+          "const": true
+        },
+        "outcome": {
+          "enum": [
+            "UNKNOWN",
+            "NOT_EVALUATED"
+          ]
+        },
+        "prior_route": {
+          "enum": [
+            "EXACT_PRIOR_CANDIDATE",
+            "HOLD"
+          ]
+        },
+        "reason": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PRESENTABLE",
+            "OBSERVATION_SCOPED",
+            "HOLD",
+            "REJECTED",
+            "STOP"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "reason",
+        "outcome",
+        "independent_credit",
+        "independence",
+        "prior_route",
+        "no_action",
+        "learner_effect"
+      ],
+      "type": "object"
+    },
+    "role": {
+      "enum": [
+        "SUPPORT",
+        "INDEPENDENT",
+        "DEMONSTRATION_ONLY",
+        "SUPPORT_ONLY"
+      ]
+    },
+    "sidecar": {
+      "additionalProperties": false,
+      "properties": {
+        "commit": {
+          "pattern": "^[0-9a-f]{40}$",
+          "type": "string"
+        },
+        "path": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "row_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "commit",
+        "path",
+        "sha256",
+        "row_id"
+      ],
+      "type": "object"
+    },
+    "source_ref": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "package_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "stable_id": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        },
+        "version": {
+          "maxLength": 512,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "package_id",
+        "version",
+        "owner",
+        "kind",
+        "stable_id"
+      ],
+      "type": "object"
+    },
+    "target": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "source_ref": {
+              "$ref": "#/$defs/source_ref"
+            }
+          },
+          "required": [
+            "source_ref"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "sidecar": {
+              "$ref": "#/$defs/sidecar"
+            }
+          },
+          "required": [
+            "sidecar"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "task_binding": {
+      "additionalProperties": false,
+      "properties": {
+        "construct": {
+          "$ref": "#/$defs/construct"
+        },
+        "goal": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "prior_exact_eligible": {
+          "type": "boolean"
+        },
+        "purpose": {
+          "$ref": "#/$defs/purpose"
+        },
+        "response_modality": {
+          "$ref": "#/$defs/modality"
+        },
+        "role": {
+          "$ref": "#/$defs/role"
+        },
+        "stimulus": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/identity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        }
+      },
+      "required": [
+        "target",
+        "goal",
+        "construct",
+        "stimulus",
+        "role",
+        "response_modality",
+        "purpose",
+        "prior_exact_eligible"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:learn-kg:v016:mm01:wire:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
