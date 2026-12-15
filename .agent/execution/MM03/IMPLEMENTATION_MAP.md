@@ -1,0 +1,2 @@
+# Map
+resources/source-audio-index.tsv is the controller projection of the actual mounted original generation/result/report bytes and actual WAV decode. resources/build_resources.py binds this source projection to frozen intake and MM01; tasks/ contains restricted scoring overlays and research-only fixture. resources/verify_resources.py tests source/identity/role/overlay and fixture gates. Raw manifests and WAV remain outside Git.
