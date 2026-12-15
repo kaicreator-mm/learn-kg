@@ -1,0 +1,190 @@
+{
+  "schema": "learn-kg-v016-task-dag-draft-1",
+  "status": "DRAFT_NOT_ACTIVATED",
+  "parent_issue": 202,
+  "product_freeze_comment": 7738210245,
+  "product_head": "aee2c185bbdac4bdd53877f7bb2f2fbc76097629",
+  "standard_revision": "4.19.0@933c4fd3e0e1b9f1a73ed6a9b552077baaf5376c",
+  "task_count": 6,
+  "reference_author_base": "exact integrated MM00–03, before MM04 target; isolated access",
+  "tasks": [
+    {
+      "id": "MM00",
+      "title": "资源恢复与媒体资格盘点",
+      "depends_on": [],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/intake/",
+        ".agent/execution/MM00/"
+      ],
+      "risk": "medium",
+      "review_policy": "recommended",
+      "review_rationale": "bounded internal source/knowledge/resource change; actual validation remains mandatory",
+      "acceptance": "继承65+28 exact pins/归档，实际恢复与只读打开关闭；19逐项byte/content/role/rights disposition，实际源报告及权限证据；可记录HOLD，不等同全媒体通过。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    },
+    {
+      "id": "MM01",
+      "title": "多模态证据和评价契约",
+      "depends_on": [],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/contract/",
+        "docs/implementation/v0.1.6/multimodal-r1/common/",
+        "docs/implementation/v0.1.6/multimodal-r1/validation/",
+        ".agent/execution/MM01/"
+      ],
+      "risk": "high",
+      "review_policy": "required",
+      "review_rationale": "new contract/integration/cumulative risk",
+      "acceptance": "严格类型/身份/曝光/证据和拒绝语义，旧枚举不改；姓名同音与未提问槽位规则、音频/文字/笔迹边界，正反例实际验证。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    },
+    {
+      "id": "MM02",
+      "title": "六技能知识与HSK适用绑定",
+      "depends_on": [
+        "MM01"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/knowledge/",
+        ".agent/execution/MM02/"
+      ],
+      "risk": "medium",
+      "review_policy": "recommended",
+      "review_rationale": "bounded internal source/knowledge/resource change; actual validation remains mandatory",
+      "acceptance": "六组知识、来源/目标/条件/正反例/反馈/限制；源实际读取和精确绑定，HSK1–6有限覆盖；无媒体准入依赖，禁止虚构来源。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    },
+    {
+      "id": "MM03",
+      "title": "媒体与汉字资源、专项任务",
+      "depends_on": [
+        "MM00",
+        "MM01"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/resources/",
+        "docs/implementation/v0.1.6/multimodal-r1/tasks/",
+        ".agent/execution/MM03/"
+      ],
+      "risk": "medium",
+      "review_policy": "recommended",
+      "review_rationale": "bounded internal source/knowledge/resource change; actual validation remains mandatory",
+      "acceptance": "保留19原始身份，3修正overlay及实际针对性检查，按资格提供独立/支架及示范，合格音频不足时目标化恢复，静态图与时序笔迹分离；禁止TTS冒充原教材。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    },
+    {
+      "id": "MM04",
+      "title": "实际消费者与决策适配",
+      "depends_on": [
+        "MM02",
+        "MM03"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/consumer/",
+        ".agent/execution/MM04/"
+      ],
+      "risk": "high",
+      "review_policy": "required",
+      "review_rationale": "new contract/integration/cumulative risk",
+      "acceptance": "实际只读打开、资源哈希/角色/曝光校验、支持类型消费、旧运行时真实调用，未支持HOLD/no credit；实际正反例、资源关闭和无修改。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    },
+    {
+      "id": "MM05",
+      "title": "独立前瞻参考与联合交付",
+      "depends_on": [
+        "MM04"
+      ],
+      "allowed_write_set": [
+        "docs/implementation/v0.1.6/multimodal-r1/reference/",
+        "docs/implementation/v0.1.6/multimodal-r1/release/",
+        "docs/implementation/v0.1.6/multimodal-r1/experience/",
+        "docs/implementation/v0.1.6/multimodal-r1/manifest.json",
+        ".agent/execution/MM05/"
+      ],
+      "risk": "high",
+      "review_policy": "required",
+      "review_rationale": "new contract/integration/cumulative risk",
+      "acceptance": "独立作者仅用MM00–03冻结base，封存参考后才比较MM04；固定适用分母、6知识组/19 dispositions/实际听力support+independent和demo/阅读键盘/图像或synthetic trace/拒绝、fresh replay/clean restore；缺实际音频witness则HOLD；保留原始负结果，不扩大资格。",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.6-multimodal-r1",
+      "required_gates": [
+        "JIT exact input/base/owned paths and native dependency admission",
+        "task-owned actual validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen predecessor and L1/L2/DAG",
+        "other task write sets",
+        "real learner qualification, public/production/main, model training",
+        "unverified audio admission or independent-reference leakage"
+      ]
+    }
+  ]
+}
