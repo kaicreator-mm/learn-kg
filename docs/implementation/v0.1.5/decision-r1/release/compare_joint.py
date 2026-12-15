@@ -7,6 +7,7 @@ ROOT=P(__file__).resolve().parents[1]
 REF=ROOT/"reference"
 sys.path.insert(0,str(ROOT/"consumer"))
 import decision_runtime as dr
+import disposition as disp
 c=dr.c
 dc=dr.dc
 SEAL_SHA="f1f4b125c9cf7fd73638b9f60268a1550d6782a435224862b6b7ca7649431cb6"
@@ -24,6 +25,9 @@ def run(args):
  subprocess.run([sys.executable,str(REF/"verify_support_unknown.py"),str(REF)],check=True)
  seal=read(REF/"seal.json");steps=read(REF/"steps.json");cases=read(REF/"cases.json")
  assert len(steps)==56 and len(cases)==40
+ authority=disp.load(c)
+ affected=next(s for s in steps if s["step_id"]=="TIE01.S1")
+ disp.bind(c,authority,affected)
  rt=dr.DecisionConsumer(args.archive,args.aux,args.history)
  rows=[];negative=[];previous={};loops=[];case_by={a["case_id"]:a for a in cases}
  with rt as x:
@@ -90,7 +94,8 @@ def run(args):
      elif o["action_kind"]=="FEEDBACK_ONLY":check(name+"feedback_only",o["total_seconds"]==30 and o["expected_observation"]=="NO_OBSERVATION")
     fb=exp["feedback"]
     required=fb=="ACTUAL_WRONG_SLOTS" or (fb=="IF_SUGGESTED_ACTUAL_WRONG_SLOTS" and d["status"]=="SUGGESTED")
-    if required:
+    overlay=sid=="TIE01.S1"
+    if required or overlay:
      exact=[]
      for t in dc.latest_attempts(prior.get("trace",[])):
       if t["status"]!="EVALUATED" or t["observation"]["response_outcome"] not in ("INCORRECT","PARTIAL"):continue
@@ -99,7 +104,9 @@ def run(args):
        if sl["outcome"]!="INCORRECT":continue
        aids=sorted({a for h in prior["hypotheses"] if h["event_id"]==t["event_id"] and h["slot_id"]==sl["slot_id"] for a in h["alternative_ids"]})
        exact.append(dict(target_ref=recipe["goal_ref"],event_id=t["event_id"],slot_id=sl["slot_id"],outcome="INCORRECT",process_hint=recipe["feedback_template"],causal_status="UNKNOWN",alternative_ids=aids))
-     check("actual_wrong_slots_no_answer",bool(exact) and sorted(map(c.canonical,exact))==sorted(map(c.canonical,d["feedback"])))
+     if overlay:
+      check("conditional_unselected_correction_feedback",disp.conditional(c,d,exact,ctx))
+     else:check("actual_wrong_slots_no_answer",bool(exact) and sorted(map(c.canonical,exact))==sorted(map(c.canonical,d["feedback"])))
     else:check("no_feedback",not d["feedback"])
     check("no_fabricated_observation",not any(k in d for k in ("observation","independent_credit","stimulus")) and all(not any(k in o for k in ("accepted","prompt","observation","independent_credit")) for o in opts))
     check("exact_explain_replay",c.eq(x.explain(d,events,q,ctx,disc),d))
@@ -120,6 +127,8 @@ def run(args):
    except Exception as e:
     errors.append("execution:"+type(e).__name__+":"+str(e)[:500])
    row=dict(case_id=s["case_id"],step_id=sid,input_sha256=s["input_sha256"],expected_sha256=c.digest(exp),categories=s["categories"],category_na=s["category_na"],topic_views=s["topic_views"],checks=checks,passed=not errors,errors=errors,actual_sha256=c.digest(d) if d is not None else None,actual_status=d["status"] if d is not None else None,followup=follow)
+   if sid=="TIE01.S1":
+    row["disposition"]={"authority":authority["authority"],"original_predicate":"no_feedback","original_predicate_pass":not d["feedback"] if d is not None else False,"effective_predicate":"conditional_unselected_correction_feedback","effective_predicate_pass":any(t["check"]=="conditional_unselected_correction_feedback" and t["pass_"] for t in checks)}
    rows.append(row)
    if errors:negative.append(dict(step_id=sid,errors=errors,expected=exp,actual=d,actual_prior=prior_receipt(prior) if prior is not None else None))
  assert rt.closed_receipt==seal["closure"]
@@ -132,7 +141,7 @@ def run(args):
  assert {v["case_id"] for v in loops}==set(seal["core_cases"]) and {v["outcome"] for v in loops}==set(seal["core_followup_outcomes"])
  passed=sum(r["passed"] for r in rows)
  case_pass=sum(all(r["passed"] for r in rows if r["case_id"]==ca["case_id"]) for ca in cases)
- report=dict(schema="learn-kg-dp05-joint-r1",seal_sha256=SEAL_SHA,step_count=56,case_count=40,passed_steps=passed,passed_cases=case_pass,category_counts=seal["category_counts"],category_na_count=seal["category_na_count"],topic_views=seal["topic_views"],families=seal["families"],core_loops=loops,closure=rt.closed_receipt,old97="INHERITED_NOT_RUN",learner="NOT_TESTED",rights="HOLD",official="NONE",rows=rows)
+ report=dict(schema="learn-kg-dp05-joint-r2",disposition_sha256=disp.PIN,original_report_sha256=authority["original_report_sha256"],original_negative_sha256=authority["original_negative_sha256"],original_failed_steps=1,original_failed_checks=1,effective_failed_checks=sum(not t["pass_"] for r in rows for t in r["checks"]),seal_sha256=SEAL_SHA,step_count=56,case_count=40,passed_steps=passed,passed_cases=case_pass,category_counts=seal["category_counts"],category_na_count=seal["category_na_count"],topic_views=seal["topic_views"],families=seal["families"],core_loops=loops,closure=rt.closed_receipt,old97="INHERITED_NOT_RUN",learner="NOT_TESTED",rights="HOLD",official="NONE",rows=rows)
  write(args.output,report);write(args.negative,negative)
  print("ACTUAL_DP05_JOINT",passed,"/56",case_pass,"/40","failed",[(z["step_id"],z["errors"]) for z in negative],"closure",rt.closed_receipt,flush=True)
  return 0 if not negative else 2

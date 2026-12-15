@@ -3,3 +3,6 @@ Exact integrated base e1a1d49e265f523645efab96299a3ffe04b09bf1. DP03 accepted 40
 Run compare_joint.py with exact archive, aux and history roots and two new output paths. The script returns 2 on semantic mismatch; do not treat a reproduced negative as PASS. Use an independent mismatch disposition against frozen L2 and exact reference and target before changing any semantic subject. No historical 97 replay, learner NOT_TESTED, rights HOLD, official NONE.
 
 Two fresh processes produced byte-identical report (0690d109248037f85f400b7be4bafa361614caa8801f3615c201778f95635c54) and negative (587d4d7ba60085f6f9ab6d34738715557a71cc12a4fab6af7448975e381376c3). The second wrapper succeeded only because comparator EXIT2 and both comparisons were verified. HOLD pending independent mismatch disposition.
+
+## R2 effective result — independent acceptance pending
+Independent disposition #195/7731196225 permits only conditional correction-option feedback for TIE01.S1. Original negative, reference and target bytes unchanged. Actual 19 focused checks and full 56/56,40/40 PASS; 1329/1329 effective checks, original 1328/1329 retained; all other55 rows exactly identical. No choice executed. Exact manifest pins all package files excluding itself, and 28 external inputs; verifier performs actual restore/comparison and checks report bytes. Final acceptance and tag not yet granted.
