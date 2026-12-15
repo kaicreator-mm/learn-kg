@@ -1,0 +1,4170 @@
+{
+  "archive_sha256": "2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d",
+  "count": 32,
+  "gaps": [
+    {
+      "id": "GAP.L1.WRITING",
+      "reason": "原一级写作覆盖行HOLD；无正例/独立任务，禁止自动补成已覆盖。",
+      "source": {
+        "record_sha256": "1956fc01205dec135e6198d483f2010dd2850814bbc1979fa341e1722b343749",
+        "ref": {
+          "kind": "CoverRow",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.writing.C",
+          "version": "0.1.2-teaching-r1"
+        },
+        "source": "skills",
+        "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP.PHONETIC.ACOUSTIC",
+      "reason": "词汇拼音候选不是完整音系规则、语流或专业声学见证；Gemini只按实际目标生成原创例，内容与来源另核。",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP.CHARACTER.SOURCE",
+      "reason": "二三级字帖实际行头绑定有限；其他级别书写、部件、笔顺及真实轨迹无完整证据，不能从字形或键盘推断。",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP.MEDIA",
+      "reason": "19条音频仍未正式准入；L3旧限制不变；真实听力支架/独立和示范需要MM03/MM04实际证据。",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP.SPEECH_OPEN_WRITING",
+      "reason": "真实发音、互动、笔迹和开放写作未核定评分器；合成、文本、ASR代理不等于真实表现。",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP.HSK7_9",
+      "reason": "本有限任务只绑定已有HSK1–6目标；7–9不宣称覆盖。",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "groups": {
+    "character": 3,
+    "listening": 6,
+    "phonetics": 5,
+    "reading": 6,
+    "speaking": 6,
+    "writing": 6
+  },
+  "learner_effect": "NOT_TESTED",
+  "media_admitted": 0,
+  "qualification": "SCOPED_DESIGN_ONLY",
+  "records": [
+    {
+      "availability": "HOLD_AUDIO",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L1",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "当前无经核定实际音频；看文字稿答题只能作文本代理。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L1 missing textbook pages",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "实际音频未落实；不将脚本或存在音频目录计为可执行音频。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "辨认所听姓名及身份，不凭姓名卡或拼音推断。"
+        ],
+        "independent": "待录制独立音频：另一虚构者介绍姓名和职业。听完填写姓名、身份；不给文字稿。",
+        "support": "原创新材料待录制：介绍一个虚构学生的姓名、身份。教师读“我叫林安，我是学生”，只在支架环节允许姓名卡。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "当前无经核定实际音频；看文字稿答题只能作文本代理。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "5c166793ac4a3c2f037b536540b9948bcb5e75f7b4ab89db11963780b94b3886",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "1d15bb1cd013afb77f0c5dbfe648a98cb6bc808906eb66ba603a4c92591a81a4",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "042c485400f628be80585abf99fe8e43698281f82d9e897a82b4f364b07f1159",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L1",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "缺少现场语音或仅照读、键入对话，不能记作独立口语。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L1 missing textbook pages",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "对问题作相关口头回应、主动询问；对方能复述姓名。"
+        ],
+        "independent": "换成两张新姓名卡“李文”“陈雪”，双方轮流真实开口询问与回答；各自仅见本卡。",
+        "support": "现场搭档A拿虚构姓名卡“林安”，B拿“周乐”。先示范问候和询问姓名，撤掉范句。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "缺少现场语音或仅照读、键入对话，不能记作独立口语。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "53c017df8c69a6a47905e928edf90c93d337a712da713ed8c1780d46be493762",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "0df73408e1ba3567173735af1eb0c310d2cfa212e01c5eddf3cf877b4f22be38",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "7f35201f3f7094504b797eb0e1bab7b9d64da1fdfdf0af9fd31f64fe5a741263",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L1",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "教师先说出身份、只有朗读无理解回答，不能记独立阅读。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L1 missing textbook pages",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "能根据文本识别身份；朗读速度另记，不替代理解。"
+        ],
+        "independent": "新卡“赵兰，老师，中国”。无拼音，回答她是学生还是老师，指出依据字词。",
+        "support": "材料：名片“李明，中国，学生”；示范定位姓名和身份，拼音提示仅在支架阶段。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "教师先说出身份、只有朗读无理解回答，不能记独立阅读。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "2679000f6099b9a5ff199cb2a64a39af31e38ce9eefde123abe7079ea718d5e9",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "762da4d455c67d592a817bcb57f309ee9fc2b62edcfdd9b02529bbce99a92986",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "ba4e9bd7ed8593ef695f2920b4cbbffde9166e6a82ea21b32759cd68cadbdd21",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L2",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "音频未核定，文字稿和提示不得记作听力。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L2 grammar/copybook residual",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "实际音频未落实；不将脚本或存在音频目录计为可执行音频。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "正确区分年龄与日期；未听清可标未知。"
+        ],
+        "independent": "待录制：新报名者介绍年龄与生日，听完分记两项信息，不显示文字答案。",
+        "support": "待录制：虚构报名者说姓名、年龄、生日；支架阶段给空字段示意。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "音频未核定，文字稿和提示不得记作听力。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "e61b165b8bb8a8f6dc866adb43ce7f2b634c8f464df09df7e2c6db1cf5a08470",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "0748826599901d8be31ea69cad0dc0689b5b7d8d02edc347f7edb292af69a316",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "a3d5272a0a9ccfa3e04fe80575798b4dbd7e248925dc512cb3c629f17af371c6",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "6791336d65f8518f1c3dfd9f79517b12aef8873992f5f68020222d4384aad85b",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L2",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "提前给对方完整答句或只有书面产出不证明独立口语。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L2 grammar/copybook residual",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "真实口头问答、信息正确，允许澄清；不评价口音等级。"
+        ],
+        "independent": "A卡：王宁，21岁，六月八日生日；B卡：许禾，19岁，九月二日生日。互问互答，至少确认两项信息，不看对方卡。",
+        "support": "搭档用虚构名片练习询问年龄、生日与身份；只提供问题框架。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "提前给对方完整答句或只有书面产出不证明独立口语。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "e61b165b8bb8a8f6dc866adb43ce7f2b634c8f464df09df7e2c6db1cf5a08470",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "7d7562e3f9063dca5e8b52bab0069029f06928656b0c301b4a4ac896dd7bf1d4",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "ced00a77686c6bc84f237619e23861c55277efe74fd4a124fe86718ebafc5ddd",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "68f142917e5739222aa5a06899308038ea5eed346ff0ebeb4557559779f2c38b",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L2",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "凭常识猜年龄、提供译文或先给答案，不计独立理解。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L2 grammar/copybook residual",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "区分日期、年龄及爱好，答案可回指文本。"
+        ],
+        "independent": "新卡“苏文，19岁，生日七月十日，喜欢游泳”。无提示找年龄和生日，说明哪个是爱好。",
+        "support": "材料：虚构报名卡“方云，20岁，生日五月三日”；区分字段与内容。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "凭常识猜年龄、提供译文或先给答案，不计独立理解。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "e61b165b8bb8a8f6dc866adb43ce7f2b634c8f464df09df7e2c6db1cf5a08470",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "d847546d8269e19961e30162e9e2deaad13ebace19e22a833fbbe550ea0ef82e",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "76d9821e4a80e2928704bce5cfe38accbaa4de89a261698c5ce72371962b2219",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "4352e097ccd2c90010c9ba18c74d20c90894d20a218ae7b7e270580632970646",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先看示范，独立受控键盘任务用不同资料，无完整范句。",
+        "分别观察所要求的信息、语义和表达；不据键盘推断笔迹或笔顺。"
+      ],
+      "construct": "CONTROLLED_WRITING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出缺失或无依据的信息，给局部修改提示，撤去示范后另用新资料；未核定开放写作评分HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.L2",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "照抄示例、用自动生成整句或据键入认定笔顺，不能作为独立写作。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L2 grammar/copybook residual",
+        "键盘独立文本产出观察，不推断手写或笔顺。写作相关研究保留旧体系、自评及不利拟合边界。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.writing.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.writing.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "信息对应准确，句意清楚；观察信息表达，不评手写。"
+        ],
+        "independent": "新虚构资料：许晓，21岁，生日九月八日。填写三栏并写一句个人介绍；没有完整示范句，键盘输入。",
+        "support": "示例卡：王禾，20岁，生日五月三日；示范如何对应姓名、年龄、生日栏，不把抄写作独立输出。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "照抄示例、用自动生成整句或据键入认定笔顺，不能作为独立写作。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "KEYBOARD",
+      "sources": [
+        {
+          "record_sha256": "e61b165b8bb8a8f6dc866adb43ce7f2b634c8f464df09df7e2c6db1cf5a08470",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "d526171c9cb2a007c9940091bcf4d79f5f9490831e6c9829a8e4787fa7ba2270",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "481002fa4f6d8c8f5e392eaa639649f425128f890e805b0702dde496ef4dddfd",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "fd98b991dffcc2d246257346d106f16b6745e2267be9d1b7649ff91e89deb145",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "PRIOR_RESTRICTED_L3",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.MEDIA.L3C10",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L3",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "播放不成功、只读转录、提前显示答案或重复同一支架片段均不得作为独立听力。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H04 L3 listening receipt/independent listening unresolved",
+        "实际媒体只读、两片段分离；继承历史语义处置，不声称新人工听审或学习者作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "从音频提取有依据的人物学习情况；区分原话与推断，观察信息理解，不自动评发音或官方分。"
+        ],
+        "independent": "使用同收据 INDEPENDENT（Q09）不同实际片段，关闭文字稿、原例和答案，听完回答人物当前学习阶段及一项日常学习行为；允许未听清标未知。",
+        "support": "使用媒体收据 TK04.MEDIA.L3C10 的 SUPPORT（Q07）实际片段：先说明人物学习习惯这一观察方向，听完归纳人物行为；支架阶段允许空白的行为/频率两栏。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "播放不成功、只读转录、提前显示答案或重复同一支架片段均不得作为独立听力。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "eff3a4fe411736d6f07422a082db438210a704167902ffd79c5cb50ada74ec33",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "384eb4c370d9d4cf414278726a5e2f382817bd0a9a9737bd470d8e7b04a0f26a",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "64d15c7b712d94487734d9b7e166759ba83fd28d6e58a8a3887137e48ad3d4ad",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "21e17418f078f753b44376c825c74da7749003a28099bd7c00ea995c337fa618",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L3",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "无语音、双方都看到完整答案或照读范文时不作独立口语。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "两项相关口头信息及真实追问、确认；不把准备稿当自然应答。"
+        ],
+        "independent": "换成A需要寻找二班同学、B卡“短发、蓝外套、二班”。A口头问两项特征，B回答；A复述确认。",
+        "support": "角色A接站，角色B拿虚构同学资料；示范询问外貌、服装和班级。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "无语音、双方都看到完整答案或照读范文时不作独立口语。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "eff3a4fe411736d6f07422a082db438210a704167902ffd79c5cb50ada74ec33",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "033a6bbfb17a3e630a887f4c656173f4b169486ae4f5565981b04cb79b287632",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "afadea0d841bb2eafb0b79b9fdd24a32b2b7c65b17debe2972cce082bec0a948",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "960b999859381ea63e365a25d5cc6871f0bbeee00f64f1757dee6d1ad273a6c1",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L3",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "提前给姓名或只读单字、忽略班级与穿着的组合条件。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "用两项文字信息排除错误人选，不因朗读顺畅判理解。"
+        ],
+        "independent": "新卡“二班陈同学，蓝外套，短发；三班林同学，白外套，长发”。要找二班蓝外套者，指出名字及两项文字依据。",
+        "support": "材料：寻人卡“王同学，三班，白色上衣，个子不高”；练习组合身份和外貌。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "提前给姓名或只读单字、忽略班级与穿着的组合条件。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "eff3a4fe411736d6f07422a082db438210a704167902ffd79c5cb50ada74ec33",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "8b3969220937c89d67541b6764edc0b55d65c3ef1fa955495c5a3cd11ea528cd",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "d9370069c55c09ff0026682cb20f261c66330db95f90c1196789e02fa7848d17",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "7b37a10fdadad4780e4cf4870c6b0154a5f3a7057de7b51469ab6b0810ce4991",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先看示范，独立受控键盘任务用不同资料，无完整范句。",
+        "分别观察所要求的信息、语义和表达；不据键盘推断笔迹或笔顺。"
+      ],
+      "construct": "CONTROLLED_WRITING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出缺失或无依据的信息，给局部修改提示，撤去示范后另用新资料；未核定开放写作评分HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.L3",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "不是实际考试题目、TaskSpec、评分量表、测评通过结果或学习者达成证据。",
+        "抄原范文或增加无来源身份；键入不证明独立手写。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "键盘独立文本产出观察，不推断手写或笔顺。写作相关研究保留旧体系、自评及不利拟合边界。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.writing.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L3.writing.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "至少包含身份及相关外貌信息，句意完整，不编造其他特征。"
+        ],
+        "independent": "新卡：二班小陈、短发、蓝外套。写一至两句供接站人辨认，键盘输入，不给完整范文。",
+        "support": "示例人物卡：三班、白衣、个子不高，练习选择身份及可辨特征。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "抄原范文或增加无来源身份；键入不证明独立手写。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "KEYBOARD",
+      "sources": [
+        {
+          "record_sha256": "eff3a4fe411736d6f07422a082db438210a704167902ffd79c5cb50ada74ec33",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L3.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "b3e988c1a7910eb6699bec720acf19a25954412d5db11a6fdffe4907765ff016",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "beff13520d6ab59ddd51e3567068aa96ab7e8bcb05577502006375be9a9deeb9",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "8a8dda0fb74fd7c60b668eb2ad176f95247bb387e96638d96dc3a31851b2ab72",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L3.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T4.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L4",
+      "learner_effect": "NOT_TESTED",
+      "level": 4,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "存在教材音频目录但未绑定该任务的实际片段；不能以文本朗读稿作已验证媒体。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L4 280 textbook positions unresolved",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H04 L4 pronunciation/missing audio unresolved",
+        "实际音频未落实；不将脚本或存在音频目录计为可执行音频。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "区分叙述事实、评价和未知。"
+        ],
+        "independent": "待录制另一人物的职业变动和同事评价，听完说明时间顺序及哪些资料未提及。",
+        "support": "待录制原创人物介绍，支架区分职业经历、评价者及信息缺失。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "存在教材音频目录但未绑定该任务的实际片段；不能以文本朗读稿作已验证媒体。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "69ddf233954739440802f794d9251d02c757494d732982a60a561860b2ae8f79",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T4.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "02df78a21edf3ad0c33fb05d1a67fab3d5cee3e45e5ecbdad96a14eecfe4dc0f",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "834edd2acc175962929f7bd6e73a0a062f609d2d5a58ec024a369f7fc0afb583",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "152d992c41e2b30b2686711f8e06521ca209ba0619a4b154e0d51f1b90a7eff3",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T4.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L4",
+      "learner_effect": "NOT_TESTED",
+      "level": 4,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "单向背诵、无互动或把评价说成证实事实，不算该任务完成。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L4 280 textbook positions unresolved",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H04 L4 pronunciation/missing audio unresolved",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "经历时间与评价归属正确，有口头回应和澄清。"
+        ],
+        "independent": "A采访B；B卡：小陈原在书店，去年到图书馆，朋友评价认真。A现场询问两项，B回答，A向第三人作简短口头介绍。",
+        "support": "角色卡提供虚构人物的经历与评价，练习区别“曾经”和“某人认为”。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "单向背诵、无互动或把评价说成证实事实，不算该任务完成。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "69ddf233954739440802f794d9251d02c757494d732982a60a561860b2ae8f79",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T4.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "09694960ba0a7b84f43aa88c286f70e5e7711cbc4912fa4f804a65cef73c1135",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "499d63932a0ef2854244cf84a9f22f87d186e1869fb0660e36d62d834bf368ff",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "5fba22f8efb1fed01e35ebdce7405d3d9f3c5f27355c0087093671a3f2bb2460",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T4.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L4",
+      "learner_effect": "NOT_TESTED",
+      "level": 4,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "将邻居评价当客观证实人格，或猜婚姻；只朗读不理解。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L4 280 textbook positions unresolved",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "职业时间、评价归属、未提供的信息均回指文本。"
+        ],
+        "independent": "新文：小周大学毕业后在公司工作，两年前转到社区图书馆。邻居认为他认真。文中没有婚姻信息。回答职业顺序、谁评价及未知信息。",
+        "support": "材料：小林曾在学校工作，去年去了书店；同事认为她待人热情。圈时间与评价来源。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "将邻居评价当客观证实人格，或猜婚姻；只朗读不理解。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "69ddf233954739440802f794d9251d02c757494d732982a60a561860b2ae8f79",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T4.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "14a2af779ef01742a99b0e2d375cae7740506d87e08bb18a1028894c55628adc",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "00ca389bcde20af70bb55d3f5f9004a5f014dd3209173d08101c6c493f078922",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "15ef3f64f76aad8512ecaa1d24f31226f1a3727906453d5cc1f815b4628e43bf",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先看示范，独立受控键盘任务用不同资料，无完整范句。",
+        "分别观察所要求的信息、语义和表达；不据键盘推断笔迹或笔顺。"
+      ],
+      "construct": "CONTROLLED_WRITING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出缺失或无依据的信息，给局部修改提示，撤去示范后另用新资料；未核定开放写作评分HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T4.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.L4",
+      "learner_effect": "NOT_TESTED",
+      "level": 4,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "套模板添无依据经历、把评价写成确定事实或代写。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L4 280 textbook positions unresolved",
+        "键盘独立文本产出观察，不推断手写或笔顺。写作相关研究保留旧体系、自评及不利拟合边界。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.writing.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L4.writing.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "经历顺序合理、评价有归属、信息完整；长度非官方评分。"
+        ],
+        "independent": "新卡：小方曾在社区工作，去年到公司，周末参加志愿活动，同事说他热情。写一段人物简介，不编造家庭情况。",
+        "support": "示例材料：小林曾在书店工作，后去图书馆，朋友说她认真。练习时间顺序与评价归属。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "套模板添无依据经历、把评价写成确定事实或代写。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "KEYBOARD",
+      "sources": [
+        {
+          "record_sha256": "69ddf233954739440802f794d9251d02c757494d732982a60a561860b2ae8f79",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T4.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "48f5a78b8cdd322ce9bedd554a65645974442804c6fd2468338fecfa160a8401",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "8cfd172805961366ee134fe8dcbe222c61c5e9307e0b276f60d23c45a12df5c2",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "a7ed5637889709174501cadbdd6628d89852d24a5528e246cee15d028528b162",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L4.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T5.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L5",
+      "learner_effect": "NOT_TESTED",
+      "level": 5,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "五级教材音频缺口未解除；不把通知文本或猜测当听懂。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H03 upper exclusions retained; do not infer mapping",
+        "实际音频未落实；不将脚本或存在音频目录计为可执行音频。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "原因、下一步、已办结状态分别观察。"
+        ],
+        "independent": "待录制新配送对话：听清原因、补办信息和是否已处理，填写事务记录。",
+        "support": "待录制虚构客服对话，标出事务问题与建议步骤的空栏。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "五级教材音频缺口未解除；不把通知文本或猜测当听懂。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "b8fec2117a757d17bf78e4ce5d7ab1ea3396afe2479ecd961d937138e73f1b01",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "49d8f027c56342baa899a27884f6f93fd00b741ae9f66d23d5c25cffce942c88",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "82ba4017030d19a83e8e7023c896eae1d82fbb0b07b10bf7f065697190c58727",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "b28f1c2fffe90a8a205e7e60fe6ee1ee4e1076f413e97ffd5f907f2ed62b5701",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T5.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L5",
+      "learner_effect": "NOT_TESTED",
+      "level": 5,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "书面模拟、背诵模板、无回应不能证明独立口语协商。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H03 upper exclusions retained; do not infer mapping",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "真实说明、回应、确认未定事项；不把答应处理视作已办结。"
+        ],
+        "independent": "A卡包裹未到、订单尾号87；B卡地址缺门牌、补地址后重新安排、日期待定。现场协商并确认下一步，不给完整对话。",
+        "support": "客服角色卡练习说明包裹问题、提出补充地址请求与确认下一步。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "书面模拟、背诵模板、无回应不能证明独立口语协商。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "b8fec2117a757d17bf78e4ce5d7ab1ea3396afe2479ecd961d937138e73f1b01",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "2b51b462225e3533b96ae7528c9fea4bcd1d2427f1b18570d35e4d235bfbbaf6",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "d9199b328b3aba7d4dd4051fe2fa34de362b64628f4fe5769934f52367c12b28",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "17c16fa725a1bd442848e99031558c230d7f9d095be44c86254261544c69fb7c",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T5.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L5",
+      "learner_effect": "NOT_TESTED",
+      "level": 5,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "凭经验补出保证或先给答案，不计独立理解。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H03 upper exclusions retained; do not infer mapping",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "提取条件及下一步，不把登记等同办结。"
+        ],
+        "independent": "新通知：预约更换需订单号与新时段；登记成功后等待电话确认，新时段未保证。回答所需信息、何时确认及是否已换成功。",
+        "support": "材料：虚构配送告知“缺门牌号，补充后再安排，日期待定”。区分问题、行动和结果。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "凭经验补出保证或先给答案，不计独立理解。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "b8fec2117a757d17bf78e4ce5d7ab1ea3396afe2479ecd961d937138e73f1b01",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "04918e6d24e31fb4a5334f6c949b86c4d485ce3ca1d644fec04296c8930430da",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "e9fd042b7a0f3122ac24b1fc9c53cdca89fe5637736f4f66e319825e278a746f",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "2c61fbc00d9c849413d5e23b1ca6a648fc143cb11bf97ee96028ea610624c517",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先看示范，独立受控键盘任务用不同资料，无完整范句。",
+        "分别观察所要求的信息、语义和表达；不据键盘推断笔迹或笔顺。"
+      ],
+      "construct": "CONTROLLED_WRITING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出缺失或无依据的信息，给局部修改提示，撤去示范后另用新资料；未核定开放写作评分HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T5.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.L5",
+      "learner_effect": "NOT_TESTED",
+      "level": 5,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "复制原示例、把请求写成已完成或以高阶词数评价质量。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H03 upper exclusions retained; do not infer mapping",
+        "键盘独立文本产出观察，不推断手写或笔顺。写作相关研究保留旧体系、自评及不利拟合边界。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.writing.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.writing.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "时间、请求、未确认状态清楚；不把申请说成成功。"
+        ],
+        "independent": "新卡：订单87送货时间不合适；已提交更改请求；客服尚未确认。写一段事务经过与请求，使用合适称呼和事实。",
+        "support": "示例：包裹缺门牌未送达，已联系客服，等待确认。练习问题、过程、下一步三部分。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "复制原示例、把请求写成已完成或以高阶词数评价质量。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "KEYBOARD",
+      "sources": [
+        {
+          "record_sha256": "b8fec2117a757d17bf78e4ce5d7ab1ea3396afe2479ecd961d937138e73f1b01",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "4f36fa2acf7c092e210bc4f3cc48c540d6b2d4965eded41b825022ff24323eba",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "6b8f9790f9017ab15ec1d2383824fa6cb36d6ae984e28418bc4f9ab2a9965589",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "5cd526416473f4b63f62e561df4b939efbde5895d40187f167e5ba06a6aecf7c",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO",
+      "conditions": [
+        "先用支架音频练习辨认信息，再用不同、经准入的音频检验理解；不给文本或答案。",
+        "按提问槽位评分，未听清为UNKNOWN；姓名听辨用已声明的拼音格式，不要求唯一汉字。"
+      ],
+      "construct": "LISTENING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.045.LISTEN.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出漏听或混淆的信息，允许澄清；撤去支架，换不同音频；不把文本代理当听力。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T6.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "listening",
+      "id": "MM02.LISTENING.L6",
+      "learner_effect": "NOT_TESTED",
+      "level": 6,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "六级教材音频缺口未解除；不将文本代理计听力。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H03 upper exclusions retained; do not infer mapping",
+        "实际音频未落实；不将脚本或存在音频目录计为可执行音频。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.listening.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.listening.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "区分受理条件、审查结果、时间及未知；不作真实政策指导。"
+        ],
+        "independent": "待录制另一公共服务咨询：听后归纳必要材料、期限和未确定结论。",
+        "support": "待录制复杂服务通知：支架标记申请条件、所需文件及后续审核。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "六级教材音频缺口未解除；不将文本代理计听力。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "ACTUAL_AUDIO_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "b747d655ec5cb5d149a4fa17be000d7b0a67886f08a0555363367249674fd439",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T6.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "b56eada80d072aabbf1c9b3752ac2bcd25de8246ff8b242d64ccf27a9f929efa",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "77bb966928de497683450fc4ef98410fba7c3003bfb19609ab30f1fdf98eea17",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.listening.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "f90e3e257583b155a89c7369c3676bc240251388ce5e7c55e8ec701f48e092fc",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.listening.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "ROLE_CARD_ONLY_LIVE_RESPONSE_HOLD",
+      "conditions": [
+        "先示范，撤去范句后在真实口头信息差任务中回应；实际语音与同意、上下文分别记录。",
+        "记录相关性、信息正确与确认/澄清，流利度和发音另记；不把示范TTS当学习者。"
+      ],
+      "construct": "SPEAKING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.TASK.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.TOPIC.03",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "针对缺失信息和交际确认给反馈；实际语音评分未经核定则HOLD，不生成口音或等级分。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T6.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "speaking",
+      "id": "MM02.SPEAKING.L6",
+      "learner_effect": "NOT_TESTED",
+      "level": 6,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "没有实际语音或用书面审批模板替代对话，不记独立口语。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H04 actual media/response evidence required; fixture identity is not actual observed modality",
+        "H03 upper exclusions retained; do not infer mapping",
+        "角色卡可执行；必须有真实现场搭档和实际语音，当前仅实际查询，未实施真人作答。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.speaking.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.speaking.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "口头协商中区分条件、审核与获准，能针对新信息回应。"
+        ],
+        "independent": "A卡要申请活动场地、只能周末使用；B卡需申请表和联系人，审核后才确定是否获准。现场提出请求、澄清条件、复述结论。",
+        "support": "虚构办事窗口任务：先练习申请条件、材料和核验流程的询问。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "没有实际语音或用书面审批模板替代对话，不记独立口语。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "LIVE_SPEECH_REQUIRED",
+      "sources": [
+        {
+          "record_sha256": "b747d655ec5cb5d149a4fa17be000d7b0a67886f08a0555363367249674fd439",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T6.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "e1ece017f3d084741805211f05149e595cf89653838c71cc56647592a1804c1d",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "7698db06a58d7d941b6848a5c46f55a0f81cb0895f0d1a803b576184b76a44b8",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.speaking.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "6e5b635a6298528d6dc76176039cf44689c9c476502558780408aa2ca63b50b0",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.speaking.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先示范定位依据，独立材料换新并撤掉答案提示；以文本理解而非朗读速度为构念。"
+      ],
+      "construct": "READING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.TK01.READ.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "回指原文本依据，区分原文、推断与未知；必要时给定位提示，再换新文本。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T6.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "reading",
+      "id": "MM02.READING.L6",
+      "learner_effect": "NOT_TESTED",
+      "level": 6,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "以个人办事经验补写规则或把受理当批准，不计独立理解。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H03 upper exclusions retained; do not infer mapping",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.reading.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.reading.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.reading.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "区分必要条件、期限、审核与结果，依据文本，不声称真实政策。"
+        ],
+        "independent": "新材料：公共活动申请须交联系人和计划；周三前受理本周末请求；审核合格后另行通知是否安排。说明材料、受理期限和是否已获准。",
+        "support": "材料：虚构活动室申请说明，列材料与受理后审核，标明必要条件非充分条件。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "以个人办事经验补写规则或把受理当批准，不计独立理解。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "TEXT",
+      "sources": [
+        {
+          "record_sha256": "b747d655ec5cb5d149a4fa17be000d7b0a67886f08a0555363367249674fd439",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T6.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "df2990717e92388a1d6cb140df0940f17a4b78e156c43855901618814ddf63c5",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.reading.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "abe5861f903f16667e20280d47937366dab8f0d0c9b0d51f10953b4af5d982ff",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.reading.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "bf7b42c397d747a249cbac43ba99c1f73d81529a76910389bc690aa888ea446c",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.reading.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "AVAILABLE",
+      "conditions": [
+        "先看示范，独立受控键盘任务用不同资料，无完整范句。",
+        "分别观察所要求的信息、语义和表达；不据键盘推断笔迹或笔顺。"
+      ],
+      "construct": "CONTROLLED_WRITING",
+      "evidence_refs": [
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.WRITE.02",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.01",
+          "version": "0.1.2-teaching-r1"
+        },
+        {
+          "kind": "Evidence",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.E.R5.046.REGISTER.02",
+          "version": "0.1.2-teaching-r1"
+        }
+      ],
+      "feedback": "指出缺失或无依据的信息，给局部修改提示，撤去示范后另用新资料；未核定开放写作评分HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T6.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.L6",
+      "learner_effect": "NOT_TESTED",
+      "level": 6,
+      "limitations": [
+        "不是实际考试题、评分规则或达成证据；活动为项目原创。 仅限来源文件或项目原创的限定候选内容；不声明官方HSK资格、全部义项或学习者表现。",
+        "用AI代写、捏造政策或把提交视作审批，不能算独立写作。",
+        "任务主题绑定实际大纲成员和技能描述；为原创训练设计，单格不代表整级或真实考试；非正式评分或学习者效果。",
+        "H02 L5/6 textbooks absent; syllabus/project candidate only",
+        "H03 upper exclusions retained; do not infer mapping",
+        "键盘独立文本产出观察，不推断手写或笔顺。写作相关研究保留旧体系、自评及不利拟合边界。",
+        "原方法/案例为限定候选；本记录不授予TaskSpec、媒体验收或学习者资格。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "negative_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.writing.N",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_case_ref": {
+        "kind": "ApplicationCase",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.writing.P",
+        "version": "0.1.2-teaching-r1"
+      },
+      "positive_example": {
+        "expected_observation": [
+          "事实与意见、条件与结果分离，文体合适；无官方分数转换。"
+        ],
+        "independent": "新情境：服务预约需交材料，系统显示受理但未告知结果；写给服务方的意见邮件，说明已知情况、一个问题、一项可行建议并请求确认。",
+        "support": "示例：虚构公共活动室申请通知，练习事实、问题、建议、待确认分别写。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "用AI代写、捏造政策或把提交视作审批，不能算独立写作。",
+        "disposition": "HOLD_INDEPENDENT_CREDIT",
+        "recovery": "停止独立认定；补足真实材料或撤去答案提示后另用不同任务。"
+      },
+      "source_modality": "KEYBOARD",
+      "sources": [
+        {
+          "record_sha256": "b747d655ec5cb5d149a4fa17be000d7b0a67886f08a0555363367249674fd439",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T6.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "f1b09eaa7d08e1e99964d6f49688160a5c098075d81646ec14dd996b02ce143f",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "7e9cd7eefdd0d719823521138e7c36f8c63be6f149397e225024e315004ec6ec",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "228564c9eed1ed6b690dfa2f55b4e71fd926c9eb0ead5386c3447d106427992c",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO_OR_PHONETIC_WITNESS",
+      "conditions": [
+        "原读音记法只作词汇证据；示例为项目原创教学设计，目标任务仅作适用语境，不宣称专项等级成员。",
+        "真实、经准入的音频方可作听辨；发音需实际语音和适用评价器。"
+      ],
+      "construct": "PHONETIC_CONTRAST",
+      "feedback": "若混淆，分别示范舌位与发音，重新听不同实例；不从文字答对推断发音。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "phonetics",
+      "id": "MM02.PHONETICS.INITIAL",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "lexical_readings": [
+        {
+          "notation": "shi4",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L001.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        },
+        {
+          "notation": "si4",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0198.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        }
+      ],
+      "limitations": [
+        "现有冻结包未建立完整声母/韵母/声调/变调专业规则来源；不推断声学参数或全范围音系资格。",
+        "轻声及变调仅为待验证教学设计，原词汇本调不改。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "是/四：同为四声的拼音声母对照练习，不声称只改变一个声学变量；先听经核定材料后选择所听拼音，再换不同音频。",
+        "expected_observation": "分别记录指定对照或实际语流、未知及支持状态；非已测能力。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "只看字形或读拼音、未听真实刺激",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "7d0d5ab32eaa8bc16c8679bf2f5a5b0d75ab64165a51393326ffaa6b9e081829",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L001.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "90101fd655b5c95fe9ba3e62ae1513246a77dcdcba2893e464360569e182b71e",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0198.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "5c166793ac4a3c2f037b536540b9948bcb5e75f7b4ab89db11963780b94b3886",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO_OR_PHONETIC_WITNESS",
+      "conditions": [
+        "原读音记法只作词汇证据；示例为项目原创教学设计，目标任务仅作适用语境，不宣称专项等级成员。",
+        "真实、经准入的音频方可作听辨；发音需实际语音和适用评价器。"
+      ],
+      "construct": "PHONETIC_CONTRAST",
+      "feedback": "反馈韵尾区别，变换词例，不将词义猜中等同辨音。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "phonetics",
+      "id": "MM02.PHONETICS.FINAL",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "lexical_readings": [
+        {
+          "notation": "ban1",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.L4973fbb95f2d4978.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        },
+        {
+          "notation": "bang1",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.L41aa5bb9e4d3373b.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        }
+      ],
+      "limitations": [
+        "现有冻结包未建立完整声母/韵母/声调/变调专业规则来源；不推断声学参数或全范围音系资格。",
+        "轻声及变调仅为待验证教学设计，原词汇本调不改。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "班/帮：相同声母和一声的前后鼻韵尾对照，选择听到的词或拼音。",
+        "expected_observation": "分别记录指定对照或实际语流、未知及支持状态；非已测能力。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "没有合格音频或先看答案",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "21e489a85e1102905a16f221df9ef92a083a4737bec240d40290775504b631c1",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.L4973fbb95f2d4978.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "5237e12919bcb1cd62e4a45a9ce993f4afe718777c15ecd144dadc261a937c5b",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.L41aa5bb9e4d3373b.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "5c166793ac4a3c2f037b536540b9948bcb5e75f7b4ab89db11963780b94b3886",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO_OR_PHONETIC_WITNESS",
+      "conditions": [
+        "原读音记法只作词汇证据；示例为项目原创教学设计，目标任务仅作适用语境，不宣称专项等级成员。",
+        "真实、经准入的音频方可作听辨；发音需实际语音和适用评价器。"
+      ],
+      "construct": "PHONETIC_CONTRAST",
+      "feedback": "将词义、声调辨识和实际发音分别观察；换新音频复查。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T5.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "phonetics",
+      "id": "MM02.PHONETICS.TONE",
+      "learner_effect": "NOT_TESTED",
+      "level": 5,
+      "lexical_readings": [
+        {
+          "notation": "mai3",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L011.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        },
+        {
+          "notation": "mai4",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L012.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        }
+      ],
+      "limitations": [
+        "现有冻结包未建立完整声母/韵母/声调/变调专业规则来源；不推断声学参数或全范围音系资格。",
+        "轻声及变调仅为待验证教学设计，原词汇本调不改。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L5.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "买/卖：相同音节的三声与四声对照，先隔离音节再进入原创交易语境。",
+        "expected_observation": "分别记录指定对照或实际语流、未知及支持状态；非已测能力。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "只凭情景猜测或音频内容未经核定",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "b8fec2117a757d17bf78e4ce5d7ab1ea3396afe2479ecd961d937138e73f1b01",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T5.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "fff93e06c26236f90a78c0325243706e0474a01a0be7f835c66b306fdd09476c",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L011.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "8eaa166df15649893f775b15bf912e6a03dab9e27dd9fa86621a3b7ab6977fe4",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L012.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "49d8f027c56342baa899a27884f6f93fd00b741ae9f66d23d5c25cffce942c88",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L5.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO_OR_PHONETIC_WITNESS",
+      "conditions": [
+        "原读音记法只作词汇证据；示例为项目原创教学设计，目标任务仅作适用语境，不宣称专项等级成员。",
+        "真实、经准入的音频方可作听辨；发音需实际语音和适用评价器。"
+      ],
+      "construct": "PHONETIC_CONTRAST",
+      "feedback": "先核定实例，描述听到的变化，不把拼音记法当声学测量。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "phonetics",
+      "id": "MM02.PHONETICS.NEUTRAL",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "lexical_readings": [
+        {
+          "notation": "xi3 huan5",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L017.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        }
+      ],
+      "limitations": [
+        "现有冻结包未建立完整声母/韵母/声调/变调专业规则来源；不推断声学参数或全范围音系资格。",
+        "轻声及变调仅为待验证教学设计，原词汇本调不改。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L2.listening.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "喜欢：源记录第二音节记为5；在真实音频中观察轻声音节与词组的整体听辨。",
+        "expected_observation": "分别记录指定对照或实际语流、未知及支持状态；非已测能力。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "从数字5直接推断实际时长或音高",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "e61b165b8bb8a8f6dc866adb43ce7f2b634c8f464df09df7e2c6db1cf5a08470",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L2.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "b98c9cb27ecbf53f9a2afd40ac7ca52fa1a687a6e3e36bb38be65a19ceb77354",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.CORE.L017.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "0748826599901d8be31ea69cad0dc0689b5b7d8d02edc347f7edb292af69a316",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L2.listening.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_AUDIO_OR_PHONETIC_WITNESS",
+      "conditions": [
+        "原读音记法只作词汇证据；示例为项目原创教学设计，目标任务仅作适用语境，不宣称专项等级成员。",
+        "真实、经准入的音频方可作听辨；发音需实际语音和适用评价器。"
+      ],
+      "construct": "PRONUNCIATION",
+      "feedback": "记录实际语流与词汇记法分开；无核定评分器或真实录音则HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "phonetics",
+      "id": "MM02.PHONETICS.CONTEXT_TONE",
+      "learner_effect": "NOT_TESTED",
+      "level": 1,
+      "lexical_readings": [
+        {
+          "notation": "ni3 hao3",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0147.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        },
+        {
+          "notation": "bu4",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.Le4ab4c6b6aeb2046.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        },
+        {
+          "notation": "yi1",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0254.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source_scope": "NUMERIC_LEXICAL_READING_NOT_ACOUSTIC_WITNESS"
+        }
+      ],
+      "limitations": [
+        "现有冻结包未建立完整声母/韵母/声调/变调专业规则来源；不推断声学参数或全范围音系资格。",
+        "轻声及变调仅为待验证教学设计，原词汇本调不改。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L1.speaking.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "你好、不、一：保留词汇本调；在问候、否定和数量原创语境分别比较语流，候选设计待实际语音和专业核定。",
+        "expected_observation": "分别记录指定对照或实际语流、未知及支持状态；非已测能力。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "将词汇本调直接等同实际语流，或用TTS作为学习者发音",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "c15ddf9c1b12219538c5f074426a94ecc8ffa2000fc0914322d0363655d67058",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B13.MEMBERSHIP.TASK.L1.01",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "d407b0a1a2febe4e4c216bbf40594265bdb866c920a3bb35967d2f73cee130a6",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0147.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "6026bbfead73ab28829f7bbc0e204dd41ec96af83cbb8851347348cc8be57b70",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B01.Le4ab4c6b6aeb2046.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "b321dbaa2c2558fa1304eb143ba1b4e4c00d58b5d7ca9e2c90b7c0d1bb652380",
+          "ref": {
+            "kind": "Reading",
+            "owner": "H03",
+            "package_id": "chinese",
+            "stable_id": "H03.B03.L0254.READ",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H03",
+          "source_sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+        },
+        {
+          "record_sha256": "53c017df8c69a6a47905e928edf90c93d337a712da713ed8c1780d46be493762",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L1.speaking.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    },
+    {
+      "authored_method": {
+        "conditions": [
+          "实际大纲成员模式与字形身份分别核对。",
+          "字帖行首和拼音标签不是完整笔画轨迹。"
+        ],
+        "feedback": "反馈字形辨认；缺来源的部件与语义标UNKNOWN。",
+        "observable": "字形识别或有源时序轨迹分别记录",
+        "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+        "procedure": "先识别字帖行首字形啊，再从新字形选项辨认相同字；部件/意义仅在有独立来源时另教。",
+        "qualification": "DESIGN_ONLY",
+        "ref": {
+          "kind": "AuthoredMethod",
+          "owner": "MM02",
+          "package_id": "multimodal",
+          "stable_id": "MM02.CHARACTER.L2_FORM.METHOD",
+          "version": "0.1.6-multimodal-r1"
+        },
+        "refusal": "据字帖标签推断完整音义、部件或书写资格"
+      },
+      "availability": "SOURCE_GLYPH_ONLY",
+      "conditions": [
+        "实际大纲成员模式与字形身份分别核对。",
+        "字帖行首和拼音标签不是完整笔画轨迹。"
+      ],
+      "construct": "CHARACTER_FORM",
+      "copybook_row": {
+        "record_sha256": "b0cd3553a7519cfe86aa181e5117fc4f2ae518cb0be04d362a34d446e2221c79",
+        "row": {
+          "character_id": "H02.B08.U554A",
+          "codepoint": "U+554A",
+          "evidence": "DIRECT_VISUAL_ROW_HEAD_AND_TEXT_LAYER_LABEL",
+          "glyph": "啊",
+          "page": 1,
+          "physical_row": 1,
+          "pinyin_source_label": "a",
+          "status": "CANDIDATE_SOURCE_WITNESS",
+          "syllabus_memberships": [
+            {
+              "member_id": "H04.B21G.READ.L2.R0001",
+              "section": "HSK汉字大纲/read/2",
+              "status": "CANDIDATE"
+            }
+          ]
+        },
+        "source": "copybook_l2",
+        "source_sha256": "f63f6fc14e58eb58629360a40fb271e9df9d65074e1f93c6caad6bcdf167478b"
+      },
+      "feedback": "反馈字形辨认；缺来源的部件与语义标UNKNOWN。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B21G.READ.L2.R0001",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "character",
+      "id": "MM02.CHARACTER.L2_FORM",
+      "learner_effect": "NOT_TESTED",
+      "level": 2,
+      "limitations": [
+        "字帖来源索引已核定行头身份，不代表笔画顺序、部件、单字义项或声学资格。",
+        "当前真实手写评价未核定。"
+      ],
+      "method_ref": {
+        "kind": "AuthoredMethod",
+        "owner": "MM02",
+        "package_id": "multimodal",
+        "stable_id": "MM02.CHARACTER.L2_FORM.METHOD",
+        "version": "0.1.6-multimodal-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "先识别字帖行首字形啊，再从新字形选项辨认相同字；部件/意义仅在有独立来源时另教。",
+        "expected_observation": "字形身份或合法时序证据分别记录。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "据字帖标签推断完整音义、部件或书写资格",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "af0211d5190ff056c4c72878ba976a73fb59d6d33e995ba1df9e4a0f9d28cb45",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B21G.READ.L2.R0001",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "7f1107cce48993f4bcb9caf8d672e8f4ae2f3f1bc68d7faef1ff2ee96654e4ed",
+          "ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U554A",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H02",
+          "source_sha256": "8ff8ea030ab45e5416d7a58e4dd65d095adc2f7f1de41463e67d15346f8e0a63"
+        }
+      ]
+    },
+    {
+      "authored_method": {
+        "conditions": [
+          "实际大纲成员模式与字形身份分别核对。",
+          "字帖行首和拼音标签不是完整笔画轨迹。"
+        ],
+        "feedback": "指出字形位置或混淆；音义另绑定词汇证据。",
+        "observable": "字形识别或有源时序轨迹分别记录",
+        "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+        "procedure": "辨认字帖中的安，再以不同排版辨认同字；用实际来源语境区分字形与意义。",
+        "qualification": "DESIGN_ONLY",
+        "ref": {
+          "kind": "AuthoredMethod",
+          "owner": "MM02",
+          "package_id": "multimodal",
+          "stable_id": "MM02.CHARACTER.L3_FORM.METHOD",
+          "version": "0.1.6-multimodal-r1"
+        },
+        "refusal": "把同码点当同读音、同语义或已掌握"
+      },
+      "availability": "SOURCE_GLYPH_ONLY",
+      "conditions": [
+        "实际大纲成员模式与字形身份分别核对。",
+        "字帖行首和拼音标签不是完整笔画轨迹。"
+      ],
+      "construct": "CHARACTER_FORM",
+      "copybook_row": {
+        "record_sha256": "e788ef3ab848edec3ae33678cc7d31334f826d634d260bd5cb235d2ab16446d3",
+        "row": [
+          1,
+          5,
+          "安",
+          "ān",
+          "PRACTICE_START",
+          "H02.B08.U5B89"
+        ],
+        "source": "copybook_l3",
+        "source_sha256": "7ea056fac1d3e835e568bbc636258a9013f62aa0cf877594aa59a92ac2f5568a"
+      },
+      "feedback": "指出字形位置或混淆；音义另绑定词汇证据。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B21G.READ.L3.R0003",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "character",
+      "id": "MM02.CHARACTER.L3_FORM",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "字帖来源索引已核定行头身份，不代表笔画顺序、部件、单字义项或声学资格。",
+        "当前真实手写评价未核定。"
+      ],
+      "method_ref": {
+        "kind": "AuthoredMethod",
+        "owner": "MM02",
+        "package_id": "multimodal",
+        "stable_id": "MM02.CHARACTER.L3_FORM.METHOD",
+        "version": "0.1.6-multimodal-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "辨认字帖中的安，再以不同排版辨认同字；用实际来源语境区分字形与意义。",
+        "expected_observation": "字形身份或合法时序证据分别记录。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "把同码点当同读音、同语义或已掌握",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "a108a1714430ead8f8b3f1100cd040aaf04c57b7e0b4d3388a5241167631a924",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B21G.READ.L3.R0003",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "5a69ca1153089f840c1e9e9fccc28eded78adf4e774e5431af6d9f0e46888fc3",
+          "ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U5B89",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H02",
+          "source_sha256": "8ff8ea030ab45e5416d7a58e4dd65d095adc2f7f1de41463e67d15346f8e0a63"
+        }
+      ]
+    },
+    {
+      "authored_method": {
+        "conditions": [
+          "实际大纲成员模式与字形身份分别核对。",
+          "字帖行首和拼音标签不是完整笔画轨迹。"
+        ],
+        "feedback": "先核定笔顺来源；无真实时序证据仅反馈可观察字形，顺序HOLD。",
+        "observable": "字形识别或有源时序轨迹分别记录",
+        "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+        "procedure": "在原始字形身份基础上练习；仅在有来源核定的笔画序列和实际时序轨迹时比较顺序。当前允许明确标记的合成轨迹运输测试。",
+        "qualification": "DESIGN_ONLY",
+        "ref": {
+          "kind": "AuthoredMethod",
+          "owner": "MM02",
+          "package_id": "multimodal",
+          "stable_id": "MM02.CHARACTER.L3_STROKE.METHOD",
+          "version": "0.1.6-multimodal-r1"
+        },
+        "refusal": "从静态图、描红结果或键盘输入推断笔顺"
+      },
+      "availability": "HOLD_STROKE_SOURCE",
+      "conditions": [
+        "实际大纲成员模式与字形身份分别核对。",
+        "字帖行首和拼音标签不是完整笔画轨迹。"
+      ],
+      "construct": "STROKE_ORDER",
+      "copybook_row": {
+        "record_sha256": "e788ef3ab848edec3ae33678cc7d31334f826d634d260bd5cb235d2ab16446d3",
+        "row": [
+          1,
+          5,
+          "安",
+          "ān",
+          "PRACTICE_START",
+          "H02.B08.U5B89"
+        ],
+        "source": "copybook_l3",
+        "source_sha256": "7ea056fac1d3e835e568bbc636258a9013f62aa0cf877594aa59a92ac2f5568a"
+      },
+      "feedback": "先核定笔顺来源；无真实时序证据仅反馈可观察字形，顺序HOLD。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B21G.WRITE.L3.R0001",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "character",
+      "id": "MM02.CHARACTER.L3_STROKE",
+      "learner_effect": "NOT_TESTED",
+      "level": 3,
+      "limitations": [
+        "字帖来源索引已核定行头身份，不代表笔画顺序、部件、单字义项或声学资格。",
+        "当前真实手写评价未核定。"
+      ],
+      "method_ref": {
+        "kind": "AuthoredMethod",
+        "owner": "MM02",
+        "package_id": "multimodal",
+        "stable_id": "MM02.CHARACTER.L3_STROKE.METHOD",
+        "version": "0.1.6-multimodal-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "在原始字形身份基础上练习；仅在有来源核定的笔画序列和实际时序轨迹时比较顺序。当前允许明确标记的合成轨迹运输测试。",
+        "expected_observation": "字形身份或合法时序证据分别记录。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "从静态图、描红结果或键盘输入推断笔顺",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "5aa3e3790519183d1cc0aaaafbb7e48d7220fb2fdf415f412682866f05474c4e",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B21G.WRITE.L3.R0001",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "5a69ca1153089f840c1e9e9fccc28eded78adf4e774e5431af6d9f0e46888fc3",
+          "ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U5B89",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H02",
+          "source_sha256": "8ff8ea030ab45e5416d7a58e4dd65d095adc2f7f1de41463e67d15346f8e0a63"
+        }
+      ]
+    },
+    {
+      "availability": "HOLD_OPEN_SCORER",
+      "conditions": [
+        "在受控文本设计基础上提出原创开放写作练习，保留条件、事实/意见和结果边界；非原任务升级。"
+      ],
+      "construct": "OPEN_WRITING",
+      "feedback": "提示事实/意见混淆或未明确的条件，不给官方分数或等级达成。",
+      "goal": {
+        "kind": "SourceMembership",
+        "owner": "H04",
+        "package_id": "chinese",
+        "stable_id": "H04.B17B.T6.01.MEMBER",
+        "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+      },
+      "group": "writing",
+      "id": "MM02.WRITING.OPEN_L6",
+      "learner_effect": "NOT_TESTED",
+      "level": 6,
+      "limitations": [
+        "原受控键盘候选不证明开放写作；实际评分器和学习者效果未核定。"
+      ],
+      "method_ref": {
+        "kind": "Method",
+        "owner": "TK04",
+        "package_id": "teaching",
+        "stable_id": "TK.TK04.L6.writing.M",
+        "version": "0.1.2-teaching-r1"
+      },
+      "official": "NONE",
+      "origin": "PROJECT_AUTHORED_TEACHING_DESIGN",
+      "positive_example": {
+        "design": "就虚构事务撰写说明，说明条件、意见、下一步和未定结果；只提供描述性反馈。",
+        "expected_observation": "语义完整与条件/结果区分；不自动评分。"
+      },
+      "qualification": "DESIGN_ONLY",
+      "refusal_example": {
+        "condition": "没有适用开放评分器，或文本由AI/范文生成",
+        "disposition": "HOLD"
+      },
+      "sources": [
+        {
+          "record_sha256": "b747d655ec5cb5d149a4fa17be000d7b0a67886f08a0555363367249674fd439",
+          "ref": {
+            "kind": "SourceMembership",
+            "owner": "H04",
+            "package_id": "chinese",
+            "stable_id": "H04.B17B.T6.01.MEMBER",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          },
+          "source": "H04",
+          "source_sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+        },
+        {
+          "record_sha256": "f1b09eaa7d08e1e99964d6f49688160a5c098075d81646ec14dd996b02ce143f",
+          "ref": {
+            "kind": "Method",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.M",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "7e9cd7eefdd0d719823521138e7c36f8c63be6f149397e225024e315004ec6ec",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.P",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        },
+        {
+          "record_sha256": "228564c9eed1ed6b690dfa2f55b4e71fd926c9eb0ead5386c3447d106427992c",
+          "ref": {
+            "kind": "ApplicationCase",
+            "owner": "TK04",
+            "package_id": "teaching",
+            "stable_id": "TK.TK04.L6.writing.N",
+            "version": "0.1.2-teaching-r1"
+          },
+          "source": "skills",
+          "source_sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+        }
+      ]
+    }
+  ],
+  "schema": "learn-kg-v016-mm02-knowledge-1",
+  "sources": {
+    "H02": {
+      "kind": "EXACT_ARCHIVE_MEMBER",
+      "path": "canonical/knowledge/v0.1.1/chinese-integrated-r5-batch032-candidate/H02.jsonl",
+      "sha256": "8ff8ea030ab45e5416d7a58e4dd65d095adc2f7f1de41463e67d15346f8e0a63"
+    },
+    "H03": {
+      "kind": "EXACT_ARCHIVE_MEMBER",
+      "path": "canonical/knowledge/v0.1.1/chinese-integrated-r5-batch032-candidate/H03.jsonl",
+      "sha256": "66856b29274ec9a5c9cedc5415dbbb3b649252fc1c780f9e99afd344aab9bd23"
+    },
+    "H04": {
+      "kind": "EXACT_ARCHIVE_MEMBER",
+      "path": "canonical/knowledge/v0.1.1/chinese-integrated-r5-batch032-candidate/H04.jsonl",
+      "sha256": "c5774bbe0a69bbfcd05ca2f3491fe397490039889a5be66ef8493d50fa4da19c"
+    },
+    "copybook_l2": {
+      "kind": "INHERITED_GIT_FILE",
+      "path": "docs/implementation/v0.1.1/full-source/r5-l2-copybook-full-receipt.json",
+      "sha256": "f63f6fc14e58eb58629360a40fb271e9df9d65074e1f93c6caad6bcdf167478b"
+    },
+    "copybook_l3": {
+      "kind": "INHERITED_GIT_FILE",
+      "path": "docs/implementation/v0.1.1/full-source/r4-l3-characters-01-index.json",
+      "sha256": "7ea056fac1d3e835e568bbc636258a9013f62aa0cf877594aa59a92ac2f5568a"
+    },
+    "skills": {
+      "kind": "INHERITED_GIT_FILE",
+      "path": "docs/implementation/v0.1.2/teaching-knowledge-r1/content/skills/skills-records.jsonl",
+      "sha256": "dd0a86bb777c97a0784df77860b3a47e89f8d7ec040a107563184f35ff55da29"
+    }
+  }
+}
