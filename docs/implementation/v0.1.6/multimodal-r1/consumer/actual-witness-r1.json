@@ -1,0 +1,352 @@
+{
+  "actual_audio_transport_count": 3,
+  "actual_deliveries": [
+    {
+      "bytes": 177120,
+      "encoding": "PCM_S16LE",
+      "meta_sha256": "59a9f7ac5c16e7df654ba3fe08d103959c51cd1238549dc2d749f72fd189bbce",
+      "payload_sha256": "520360276a06c158fe7bda2ea8f642d54622aa7df147d4f9a2841f336904a8a5"
+    },
+    {
+      "bytes": 206400,
+      "encoding": "PCM_S16LE",
+      "meta_sha256": "6c70f9d850162a8bcff5c7fcaa8c367bfb26d41657332026b9b1e8b35ac7c705",
+      "payload_sha256": "ccdd88fbceac2fc7630dac4bba6c591a858a5166447f37b2c6b82895f8efc9d1"
+    },
+    {
+      "bytes": 341280,
+      "encoding": "PCM_S16LE",
+      "meta_sha256": "2525c566d63269b0e058e8932c571f64d7464aa5983682d8e5e1e557c2a18598",
+      "payload_sha256": "9fbc13bdd0377b7db84421160a19257f38c1cd17137e8252a62b1ab4520b8672"
+    },
+    {
+      "bytes": 325,
+      "encoding": "STROKE_TRACE_JSON",
+      "meta_sha256": "8d0a3263cc860df9a0035c8b5a7567c93684671f69986d6b302618490b0003d5",
+      "payload_sha256": "4d36a011d1ce4c38c59de5a6979f1dfaa940e1ad8fa8c778bc6818795a90a5af"
+    },
+    {
+      "bytes": 99,
+      "encoding": "UTF8_TEXT",
+      "meta_sha256": "e0b27685f7bcc69f7dd730614b2653e1c780fffe0bb6d4892722c1fccc1a99be",
+      "payload_sha256": "fd9b82f9bb5296426146d6f45590af532370a542241ca2606cd474818cbb107d"
+    },
+    {
+      "bytes": 53,
+      "encoding": "UTF8_TEXT",
+      "meta_sha256": "ac92e37a2bfab0bbc615bf2bbb600bbd59f2b25febaa076c82770c2918763fbe",
+      "payload_sha256": "759a3349c6180614b3aa7966774f50ae937f0f4803cfbbe8db54d71b1d9721d2"
+    }
+  ],
+  "actual_exposure_events": [
+    {
+      "at_ms": 9,
+      "event_id": "present:mm04-9",
+      "kind": "PRESENTED",
+      "role": "SUPPORT",
+      "session_id": "MM04.R1",
+      "stimulus": {
+        "asset_id": "LKGA-0001",
+        "sha256": "2300339150c3b86ee24c989ba5353ac29e6b8b2f83f70cb54b5b611398d777ff"
+      },
+      "subject_id": "SYNTHETIC.MM04",
+      "target": {
+        "source_ref": {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.listening.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      }
+    },
+    {
+      "at_ms": 14,
+      "event_id": "present:mm04-14",
+      "kind": "PRESENTED",
+      "role": "INDEPENDENT",
+      "session_id": "MM04.R1",
+      "stimulus": {
+        "asset_id": "LKGA-0002",
+        "sha256": "2ce76aa3d0da5c695eee3e012c9e6817aac886ce654269661bfe5ed695d2078d"
+      },
+      "subject_id": "SYNTHETIC.MM04",
+      "target": {
+        "source_ref": {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.listening.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      }
+    },
+    {
+      "at_ms": 25,
+      "event_id": "present:mm04-25",
+      "kind": "PRESENTED",
+      "role": "DEMONSTRATION_ONLY",
+      "session_id": "MM04.R1",
+      "stimulus": {
+        "asset_id": "LKGA-0011",
+        "sha256": "2214d88619f39387d0790a75f993a82efbb37421449b6ac3aef40b992d7be36f"
+      },
+      "subject_id": "SYNTHETIC.MM04",
+      "target": {
+        "source_ref": {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.speaking.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      }
+    },
+    {
+      "at_ms": 41,
+      "event_id": "present:mm04-41",
+      "kind": "PRESENTED",
+      "role": "SUPPORT",
+      "session_id": "MM04.R1",
+      "stimulus": {
+        "asset_id": "MM03.TRACE.TRANSPORT.R1",
+        "sha256": "4d36a011d1ce4c38c59de5a6979f1dfaa940e1ad8fa8c778bc6818795a90a5af"
+      },
+      "subject_id": "SYNTHETIC.MM04",
+      "target": {
+        "source_ref": {
+          "kind": "AuthoredMethod",
+          "owner": "MM02",
+          "package_id": "multimodal",
+          "stable_id": "MM02.CHARACTER.L3_STROKE.METHOD",
+          "version": "0.1.6-multimodal-r1"
+        }
+      }
+    }
+  ],
+  "check_count": 26,
+  "checks": [
+    {
+      "name": "observe_before_actual_transport",
+      "result": "ACTUAL_PRESENTATION_REQUIRED"
+    },
+    {
+      "name": "transport_refusal_no_exposure",
+      "result": "TRANSPORT_NOT_ACKNOWLEDGED"
+    },
+    {
+      "name": "transport_error_no_exposure",
+      "result": "TRANSPORT_NOT_ACKNOWLEDGED"
+    },
+    {
+      "name": "actual_listening_support",
+      "result": {
+        "role": "SUPPORT",
+        "status": "PRESENTABLE",
+        "transport": {
+          "channels": 1,
+          "encoding": "PCM_S16LE",
+          "frames": 88560,
+          "payload_sha256": "520360276a06c158fe7bda2ea8f642d54622aa7df147d4f9a2841f336904a8a5",
+          "sample_bits": 16,
+          "sample_rate": 24000
+        }
+      }
+    },
+    {
+      "name": "support_scoped_score",
+      "result": {
+        "independence": "SUPPORTED",
+        "outcome": "CORRECT",
+        "status": "OBSERVATION_SCOPED"
+      }
+    },
+    {
+      "name": "actual_distinct_independent_audio",
+      "result": {
+        "role": "INDEPENDENT",
+        "status": "PRESENTABLE",
+        "transport": {
+          "channels": 1,
+          "encoding": "PCM_S16LE",
+          "frames": 103200,
+          "payload_sha256": "ccdd88fbceac2fc7630dac4bba6c591a858a5166447f37b2c6b82895f8efc9d1",
+          "sample_bits": 16,
+          "sample_rate": 24000
+        }
+      }
+    },
+    {
+      "name": "independent_fixture_no_credit",
+      "result": {
+        "independence": "UNKNOWN",
+        "outcome": "CORRECT",
+        "status": "OBSERVATION_SCOPED"
+      }
+    },
+    {
+      "name": "incorrect_sound",
+      "result": {
+        "independence": "UNKNOWN",
+        "outcome": "INCORRECT",
+        "status": "OBSERVATION_SCOPED"
+      }
+    },
+    {
+      "name": "unknown_hanzi_only",
+      "result": {
+        "independence": "UNKNOWN",
+        "outcome": "UNKNOWN",
+        "status": "OBSERVATION_SCOPED"
+      }
+    },
+    {
+      "name": "actual_speaking_demo",
+      "result": {
+        "role": "DEMONSTRATION_ONLY",
+        "status": "PRESENTABLE",
+        "transport": {
+          "channels": 1,
+          "encoding": "PCM_S16LE",
+          "frames": 170640,
+          "payload_sha256": "9fbc13bdd0377b7db84421160a19257f38c1cd17137e8252a62b1ab4520b8672",
+          "sample_bits": 16,
+          "sample_rate": 24000
+        }
+      }
+    },
+    {
+      "name": "demo_no_assessment",
+      "result": "NO_ASSESSMENT_ROLE"
+    },
+    {
+      "name": "held_phonetic_asset",
+      "result": "MEDIA_UNAVAILABLE"
+    },
+    {
+      "name": "wrong_role",
+      "result": "INVALID_CONTRACT"
+    },
+    {
+      "name": "wrong_purpose",
+      "result": "INVALID_RESOLVER_REQUEST"
+    },
+    {
+      "name": "wrong_stimulus_hash",
+      "result": "INVALID_CONTRACT"
+    },
+    {
+      "name": "wrong_task_identity",
+      "result": "INVALID_CONTRACT"
+    },
+    {
+      "name": "actual_wrong_bytes",
+      "result": "INVALID_CONTRACT"
+    },
+    {
+      "name": "actual_trace_transport",
+      "result": {
+        "role": "SUPPORT",
+        "status": "PRESENTABLE",
+        "transport": {
+          "encoding": "STROKE_TRACE_JSON",
+          "payload_sha256": "4d36a011d1ce4c38c59de5a6979f1dfaa940e1ad8fa8c778bc6818795a90a5af"
+        }
+      }
+    },
+    {
+      "name": "trace_fixture_no_stroke_qualification",
+      "result": "OBSERVATION_SCOPED"
+    },
+    {
+      "name": "real_trace_refusal",
+      "result": "REAL_OR_PROXY_OBSERVATION_UNQUALIFIED"
+    },
+    {
+      "name": "unsupported:MM02.PHONETICS.CONTEXT_TONE",
+      "result": {
+        "construct": "PRONUNCIATION",
+        "independent_credit": false,
+        "knowledge_id": "MM02.PHONETICS.CONTEXT_TONE",
+        "learner_effect": "NOT_TESTED",
+        "no_action": true,
+        "reason": "NO_QUALIFIED_ACTUAL_PERFORMANCE_SCORER",
+        "status": "HOLD"
+      }
+    },
+    {
+      "name": "unsupported:MM02.SPEAKING.L1",
+      "result": {
+        "construct": "SPEAKING",
+        "independent_credit": false,
+        "knowledge_id": "MM02.SPEAKING.L1",
+        "learner_effect": "NOT_TESTED",
+        "no_action": true,
+        "reason": "NO_QUALIFIED_ACTUAL_PERFORMANCE_SCORER",
+        "status": "HOLD"
+      }
+    },
+    {
+      "name": "unsupported:MM02.WRITING.OPEN_L6",
+      "result": {
+        "construct": "OPEN_WRITING",
+        "independent_credit": false,
+        "knowledge_id": "MM02.WRITING.OPEN_L6",
+        "learner_effect": "NOT_TESTED",
+        "no_action": true,
+        "reason": "NO_QUALIFIED_ACTUAL_PERFORMANCE_SCORER",
+        "status": "HOLD"
+      }
+    },
+    {
+      "name": "actual_prior:CT.FAM.L3.READ",
+      "result": {
+        "decision": "SUGGESTED",
+        "decision_sha256": "19112576714ecef9e96458a287d387ce2c6c64151bbbaca01f2d7acdf8ed8e6e",
+        "evaluation": "EVALUATED",
+        "independent_credit": false,
+        "learner_effect": "NOT_TESTED",
+        "no_action": true,
+        "observation_sha256": "6527b79d3ab87aeb4ae97a1cd3391677402a11c115f14b558717b7d69d626919",
+        "outcome": "CORRECT",
+        "projection": "PROJECTED",
+        "projection_sha256": "a89ed3613ceba3e193d9cb88e9e319b87b74edb48ee16c5a59aa303fc6fa4108",
+        "reason": "FADE",
+        "scope": "EXACT_PRIOR_ENGINEERING_SUPPORT"
+      }
+    },
+    {
+      "name": "actual_prior:CT.FAM.L2.WRITE",
+      "result": {
+        "decision": "SUGGESTED",
+        "decision_sha256": "65394546f90ae2e0fbef9a4ebf3b2fbc7c7bb4b23c53d307a9aa491b980f3bb4",
+        "evaluation": "EVALUATED",
+        "independent_credit": false,
+        "learner_effect": "NOT_TESTED",
+        "no_action": true,
+        "observation_sha256": "ab8888e82720dcd3289e621538e55a2120d5f95110baf32693f6f16e5ddb7948",
+        "outcome": "CORRECT",
+        "projection": "PROJECTED",
+        "projection_sha256": "09463b2a3a2aa2a0fff30b5aa4759ec67ae347e74ca212587d83c3316828c65a",
+        "reason": "FADE",
+        "scope": "EXACT_PRIOR_ENGINEERING_SUPPORT"
+      }
+    },
+    {
+      "name": "stop_blocks_transport",
+      "result": "INVALID_RESOLVER_REQUEST"
+    }
+  ],
+  "closure": {
+    "canonical_mutations": 0,
+    "connections_closed": 19,
+    "persistent_sqlite": false
+  },
+  "gpu_used": false,
+  "human_hearing": "NOT_TESTED",
+  "independent_reference": "NOT_ACCESSED",
+  "learner_effect": "NOT_TESTED",
+  "media_mutations": 0,
+  "pinned_mutations": 0,
+  "schema": "learn-kg-v016-mm04-builder-witness-1"
+}
