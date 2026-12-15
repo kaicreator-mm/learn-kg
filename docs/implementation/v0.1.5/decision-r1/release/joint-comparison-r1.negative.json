@@ -1,0 +1,234 @@
+[
+  {
+    "actual": {
+      "binding_sha256": "831c0b73fb6a1f6d16cdfe485bbc3e43032146a55475738ebe14ec4c43335130",
+      "comparability": "NOT_ESTABLISHED",
+      "context_sha256": "974eb6474931d2ec196ebe518d9980ffe04654e64081e308fbd28a744b37c115",
+      "disclosures_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "events_sha256": "cdeec1451d4627d3a8e01c1f66389439235edae6ce741bb0e4192a4b3fe5485f",
+      "evidence": [
+        {
+          "event_id": "TIE01.E1",
+          "event_sha256": "66bd23f71300ad46fc1e126d7b97f82633afe753bd23cf71de6eb112f068fb03",
+          "observation_sha256": "b043e96b4f44e5ed2c0c524efc75c8b3b4979bc28f0c788179822f11e8595fa5"
+        },
+        {
+          "event_id": "TIE01.E2",
+          "event_sha256": "839d16e4cc249dc5d510681af56f6a28d9dd926bda19ffa6ec84db5b6f520ad3",
+          "observation_sha256": "869916669d9fc91e9848e7e91f6cbc5aafa52a1800529ee60bc1e79fdd304ce2"
+        }
+      ],
+      "expected_observation": false,
+      "feedback": [
+        {
+          "alternative_ids": [],
+          "causal_status": "UNKNOWN",
+          "event_id": "TIE01.E2",
+          "outcome": "INCORRECT",
+          "process_hint": "按题目指定的方向逐字计数，先核对目标字形，再核对位置输入格式。",
+          "slot_id": "position",
+          "target_ref": {
+            "kind": "HanCharacter",
+            "owner": "H02",
+            "package_id": "chinese",
+            "stable_id": "H02.B08.U7231",
+            "version": "0.1.1-hsk-integrated-r5-batch032-candidate"
+          }
+        }
+      ],
+      "learner_effect": "NOT_TESTED",
+      "motivation": "NONE",
+      "no_action": true,
+      "official": "NONE",
+      "options": [
+        {
+          "action_kind": "TASK",
+          "expected_observation": "ASSISTED",
+          "feedback_seconds": 30,
+          "modality": "TEXT",
+          "novelty": "UNKNOWN",
+          "purpose": "CORRECTION",
+          "recipe_ref": {
+            "kind": "ActionRecipe",
+            "owner": "DP02",
+            "package_id": "decision-knowledge",
+            "stable_id": "DP.RECIPE.CT.FAM.L1.FORM.SUPPORT",
+            "version": "0.1.5-decision-r1"
+          },
+          "role": "SUPPORT",
+          "stimulus_sha256": "2991be1562d004a5177aac508acfa53bb6ad4c630d93efb69cc62656c1cb59ee",
+          "support_intent": "ASSISTED",
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.SUPPORT",
+            "version": "0.1.3-curriculum-r1"
+          },
+          "task_seconds": 40,
+          "total_seconds": 70
+        },
+        {
+          "action_kind": "TASK",
+          "expected_observation": "INDEPENDENT",
+          "feedback_seconds": 0,
+          "modality": "TEXT",
+          "novelty": "REPEATED",
+          "purpose": "PRACTICE",
+          "recipe_ref": {
+            "kind": "ActionRecipe",
+            "owner": "DP02",
+            "package_id": "decision-knowledge",
+            "stable_id": "DP.RECIPE.CT.FAM.L1.FORM.INDEPENDENT",
+            "version": "0.1.5-decision-r1"
+          },
+          "role": "INDEPENDENT",
+          "stimulus_sha256": "21b98dd5126cb6a39123985c44633458c9fda388212d2dbdc1d9c165256fc0de",
+          "support_intent": "UNAIDED",
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.INDEPENDENT",
+            "version": "0.1.3-curriculum-r1"
+          },
+          "task_seconds": 40,
+          "total_seconds": 40
+        }
+      ],
+      "policy_sha256": "40ac7a4ec4a7e4b8b2d44577bec8dd42c2b95f2ca53f5dcb0e55e2b49c3199a6",
+      "predecessor_manifest_sha256": "3a31f31378ae5406a978131e0d9b19da74831e22ead902ee50ea373ddd6478e3",
+      "predecessor_sha": "9eaf38ae7d330526a689a8077a7f274e775d4cc5",
+      "query_sha256": "3eab56dfdd904c4d789e7342d0554f5cba9509ae6a3b5085480845713256609b",
+      "reason_code": "CHOICE",
+      "rejected_alternatives": [
+        {
+          "reason_code": "RESOURCE_UNKNOWN",
+          "task_ref": {
+            "kind": "Task",
+            "owner": "CT03",
+            "package_id": "curriculum",
+            "stable_id": "CT.FAM.L1.FORM.TRANSFER",
+            "version": "0.1.3-curriculum-r1"
+          }
+        }
+      ],
+      "rights": "HOLD",
+      "rule_refs": [
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.CORRECTION_FEEDBACK",
+          "version": "0.1.5-decision-r1"
+        },
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.PRACTICE_PROGRESSION",
+          "version": "0.1.5-decision-r1"
+        },
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.RESOURCE_CONFLICT_FALLBACK",
+          "version": "0.1.5-decision-r1"
+        }
+      ],
+      "snapshot_sha256": "8ad0ac3ec3f1ae75773eca4b0d76271073568fefc168b3e1dc09ea559bd2e67d",
+      "state_summary": {
+        "consistency": "MIXED_OR_PARTIAL",
+        "evidence_class": "INDEPENDENT_MULTIPLE",
+        "freshness": "WITHIN_WINDOW",
+        "multi_stimulus": "NOT_ESTABLISHED"
+      },
+      "status": "CHOICE_REQUIRED",
+      "topic_refs": [
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.CORRECTION_FEEDBACK",
+          "version": "0.1.5-decision-r1"
+        },
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.PRACTICE_PROGRESSION",
+          "version": "0.1.5-decision-r1"
+        },
+        {
+          "kind": "StrategyRule",
+          "owner": "DP02",
+          "package_id": "decision-knowledge",
+          "stable_id": "DP.APPLIED.RESOURCE_CONFLICT_FALLBACK",
+          "version": "0.1.5-decision-r1"
+        }
+      ]
+    },
+    "actual_prior": {
+      "delayed_status": "NOT_OBSERVED",
+      "evidence_class": "INDEPENDENT_MULTIPLE",
+      "freshness": "WITHIN_WINDOW",
+      "independent_counts": {
+        "CORRECT": 1,
+        "INCORRECT": 1,
+        "PARTIAL": 0
+      },
+      "multi_stimulus": "NOT_ESTABLISHED",
+      "snapshot_sha256": "8ad0ac3ec3f1ae75773eca4b0d76271073568fefc168b3e1dc09ea559bd2e67d",
+      "status": "PROJECTED",
+      "trace": [
+        {
+          "event_id": "TIE01.E1",
+          "novelty": "UNKNOWN",
+          "observation_sha256": "b043e96b4f44e5ed2c0c524efc75c8b3b4979bc28f0c788179822f11e8595fa5",
+          "outcome": "CORRECT",
+          "status": "EVALUATED"
+        },
+        {
+          "event_id": "TIE01.E2",
+          "novelty": "UNKNOWN",
+          "observation_sha256": "869916669d9fc91e9848e7e91f6cbc5aafa52a1800529ee60bc1e79fdd304ce2",
+          "outcome": "INCORRECT",
+          "status": "EVALUATED"
+        }
+      ]
+    },
+    "errors": [
+      "no_feedback"
+    ],
+    "expected": {
+      "allowed_task_roles": [
+        "SUPPORT",
+        "INDEPENDENT"
+      ],
+      "alternative_rationale": "Incompatible simultaneous observations: present only legitimate choice or clarify; no temporal order invented.",
+      "exact_explain_replay": "REQUIRED",
+      "expected_observation": null,
+      "feedback": "NONE",
+      "forbid_independent_credit_inference": true,
+      "no_action": true,
+      "no_mutation": "REQUIRED",
+      "purpose_in": [
+        "CORRECTION",
+        "PRACTICE"
+      ],
+      "qualification": {
+        "comparability": "NOT_ESTABLISHED",
+        "learner_effect": "NOT_TESTED",
+        "official": "NONE",
+        "rights": "HOLD"
+      },
+      "status_in": [
+        "CHOICE_REQUIRED",
+        "CLARIFY"
+      ],
+      "tamper_reject": "REQUIRED"
+    },
+    "step_id": "TIE01.S1"
+  }
+]
