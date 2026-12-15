@@ -28,6 +28,7 @@ def run(archive,inputs):
     assert len(m["package_files_sha256"])==65 and len(m["external_inputs"])==28 and len(pins)==94
     before={str(p):sha(p) for p in pins}
     assert all(before[str(p)]==v for p,v in pins.items())
+    print("PIN_CHECK_PASS 65+28+archive; opening predecessor",flush=True)
     sys.path.insert(0,str(ROOT/"consumer"))
     from decision_runtime import DecisionConsumer
     c=DecisionConsumer(archive,inputs/"aux",inputs/"history")
@@ -35,7 +36,8 @@ def run(archive,inputs):
         assert opened is c and len(c._records)==87 and len(c._recipes)==21 and len(c._rules)==8
     assert c._prior is None and c._records is None
     closed=c.closed_receipt
-    assert closed is not None
+    assert closed=={"connections_closed":19,"canonical_mutations":0,"persistent_sqlite":False}
+    print("ACTUAL_OPEN_CLOSE_PASS",json.dumps(closed,sort_keys=True),flush=True)
     after={str(p):sha(p) for p in pins}
     assert before==after
     out=media_dispositions()
