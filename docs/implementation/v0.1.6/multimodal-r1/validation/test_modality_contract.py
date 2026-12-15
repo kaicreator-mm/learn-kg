@@ -185,4 +185,45 @@ class FocusedBoundaryTests(unittest.TestCase):
         self.assertEqual(result(f)["reason"],"CONSENT_UNAVAILABLE")
     def test_55_invalid_present_ledger(self):
         f=fixture(operation="PRESENT");f[2]["events"]*=2;self.assertEqual(result(f)["status"],"REJECTED")
+class ReviewDeltaTests(unittest.TestCase):
+    # Synthetic wire fixtures only. Learner-labelled inputs here do not claim
+    # real learner responses; nonfixture-labelled media bytes are not decoded audio.
+    def candidate(self,construct="LISTENING",response="TEXT",modality="AUDIO",prior=False):
+        f=fixture(construct,response=response,modality=modality,prior=prior)
+        f[2]["observation"]["origin"]="LEARNER_RESPONSE"
+        if f[2]["media"]:
+            f[2]["media"]["origin"]="PROJECT_ORIGINAL"
+            refresh(f[2]["media"],f[2]["admission"])
+        return f
+    def event(self,f,kind,target_same=True):
+        q,b,k=f;t=copy.deepcopy(q["target"])
+        if not target_same:t["source_ref"]["stable_id"]="unrelated-case"
+        return dict(event_id="additional",subject_id=q["subject_id"],session_id=q["session_id"],stimulus={"asset_id":"support-other","sha256":"b"*64},target=t,at_ms=8,role="SUPPORT",kind=kind)
+    def test_56_same_target_disclosure_distinct_audio(self):
+        for kind in ("ANSWER_REVEALED","TRANSCRIPT_REVEALED","ASSISTED"):
+            with self.subTest(kind=kind):
+                f=self.candidate();f[2]["events"].append(self.event(f,kind))
+                z=result(f);self.assertEqual(z["status"],"OBSERVATION_SCOPED");self.assertEqual(z["independence"],"SUPPORTED");self.assertEqual(z["prior_route"],"HOLD");self.assertFalse(z["independent_credit"])
+    def test_57_unrelated_support_presentation_remains_candidate(self):
+        for same in (True,False):
+            f=self.candidate();f[2]["events"].append(self.event(f,"PRESENTED",same))
+            z=result(f);self.assertEqual(z["independence"],"UNEXPOSED_CANDIDATE");self.assertFalse(z["independent_credit"])
+    def test_58_nonmedia_disclosure_and_unresolved_relationship(self):
+        for construct,response in (("READING","TEXT"),("CONTROLLED_WRITING","KEYBOARD")):
+            for kind in ("ANSWER_REVEALED","TRANSCRIPT_REVEALED","ASSISTED"):
+                for same in (True,False):
+                    with self.subTest(construct=construct,kind=kind,same=same):
+                        f=self.candidate(construct,response,None,True);f[2]["events"].append(self.event(f,kind,same))
+                        z=result(f);self.assertEqual(z["status"],"OBSERVATION_SCOPED");self.assertEqual(z["independence"],"SUPPORTED" if same else "UNKNOWN");self.assertEqual(z["prior_route"],"HOLD");self.assertFalse(z["independent_credit"])
+    def test_59_unknown_audio_relationship_not_novel(self):
+        f=self.candidate();f[2]["events"].append(self.event(f,"ANSWER_REVEALED",False))
+        self.assertEqual(result(f)["independence"],"UNKNOWN")
+    def test_60_fixture_response_purpose_symmetric(self):
+        for construct,modality in (("READING",None),("LISTENING","AUDIO")):
+            f=self.candidate(construct,modality=modality)
+            f[2]["observation"]["origin"]="ENGINEERING_FIXTURE"
+            self.assertEqual(result(f)["status"],"OBSERVATION_SCOPED")
+            f[0]["purpose"]=f[1]["purpose"]="INTERNAL_TEACHING"
+            if f[2]["admission"]:f[2]["admission"]["purpose"]="INTERNAL_TEACHING"
+            z=result(f);self.assertEqual(z["status"],"HOLD");self.assertEqual(z["reason"],"FIXTURE_RESEARCH_ONLY")
 if __name__=="__main__":unittest.main(verbosity=2)

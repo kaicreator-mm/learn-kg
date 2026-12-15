@@ -67,7 +67,7 @@ def media_gate(req,m,admission,raw):
     return None
 def exposure(req,events):
     if not isinstance(events,list):raise ValueError("exposure ledger")
-    seen=set();identities={};presentations=0;assisted=False
+    seen=set();identities={};presentations=0;assisted=False;relationship_unknown=False
     if req["stimulus"] is not None:identities[req["stimulus"]["asset_id"]]=req["stimulus"]["sha256"]
     for e in events:
         valid("exposure",e);safe_target(e["target"])
@@ -76,13 +76,20 @@ def exposure(req,events):
         i=e["stimulus"]
         if identities.setdefault(i["asset_id"],i["sha256"])!=i["sha256"]:raise ValueError("conflicting exposure identity")
         if e["subject_id"]!=req["subject_id"] or e["at_ms"]>req["at_ms"]:raise ValueError("exposure scope/time")
+        # Task-level disclosure is not restricted to the current stimulus bytes.
+        # Different-target explicit disclosure needs a trusted relationship
+        # resolution; until the resolver can establish it, never infer novelty.
+        disclosed=e["kind"] in ("ANSWER_REVEALED","ASSISTED","TRANSCRIPT_REVEALED")
+        if disclosed:
+            if e["target"]==req["target"]:assisted=True
+            else:relationship_unknown=True
         # Same bytes (even under another ID) cannot be a novel stimulus.
         if req["stimulus"] is not None and e["stimulus"]["sha256"]==req["stimulus"]["sha256"]:
             if e["kind"] in ("ANSWER_REVEALED","ASSISTED","TRANSCRIPT_REVEALED") or e["role"]!="INDEPENDENT":assisted=True
             if e["kind"]=="PRESENTED":
                 if e["session_id"]==req["session_id"] and e["target"]==req["target"] and e["stimulus"]==req["stimulus"] and e["role"]==req["role"]:presentations+=1
                 else:assisted=True
-    return presentations>0,assisted or presentations>1
+    return presentations>0,assisted or presentations>1,relationship_unknown
 def gate(request,binding,*,media=None,admission=None,raw=None,events=None,observation=None):
     """All binding/media/admission/events come from trusted MM04 resolver, not request.
     No I/O, path resolution, presentation bytes decoding, persistence, scoring or prior
@@ -114,6 +121,7 @@ def gate(request,binding,*,media=None,admission=None,raw=None,events=None,observ
         if any(q[k]!=o[k] for k in ("request_id","subject_id","session_id","target","goal","stimulus")) or o["at_ms"]<q["at_ms"] or o["modality"]!=q["response_modality"]:raise ValueError("observation identity/time/modality")
         if o["payload"] is None or o["response_evidence_sha256"] is None:return result("HOLD","RESPONSE_UNAVAILABLE")
         if o["origin"] not in ("LEARNER_RESPONSE","LEARNER_RECORDING","ENGINEERING_FIXTURE"):return result("HOLD","PROXY_OR_SYNTHETIC_RESPONSE")
+        if o["origin"]=="ENGINEERING_FIXTURE" and q["purpose"]!="INTERNAL_RESEARCH":return result("HOLD","FIXTURE_RESEARCH_ONLY")
         if "media_sha256" in o["payload"]:
             if o["response_evidence_sha256"]!=o["payload"]["media_sha256"]:raise ValueError("response media evidence drift")
         elif o["response_evidence_sha256"]!=digest(o["payload"]):raise ValueError("response evidence drift")
@@ -135,13 +143,12 @@ def gate(request,binding,*,media=None,admission=None,raw=None,events=None,observ
             return result("HOLD","IMAGE_ASSESSMENT_UNQUALIFIED")
         if stim is not None:
             if events is None:return result("HOLD","EXPOSURE_UNKNOWN")
-            presented,assisted=exposure(q,events)
+            presented,assisted,relationship_unknown=exposure(q,events)
             if not presented:return result("HOLD","ACTUAL_PRESENTATION_REQUIRED")
         else:
-            if events is not None:exposure(q,events)
-            assisted=False
-        independence="SUPPORTED" if assisted or q["role"]=="SUPPORT" or o["assistance"]=="SUPPORT" else "UNKNOWN" if events is None or o["assistance"]=="UNKNOWN" or o["origin"]=="ENGINEERING_FIXTURE" or media is not None and media["origin"]=="ENGINEERING_FIXTURE" else "UNEXPOSED_CANDIDATE"
-        route="EXACT_PRIOR_CANDIDATE" if prior and binding["prior_exact_eligible"] and o["origin"]=="LEARNER_RESPONSE" else "HOLD"
+            _,assisted,relationship_unknown=exposure(q,events) if events is not None else (False,False,True)
+        independence="SUPPORTED" if assisted or q["role"]=="SUPPORT" or o["assistance"]=="SUPPORT" else "UNKNOWN" if events is None or relationship_unknown or o["assistance"]=="UNKNOWN" or o["origin"]=="ENGINEERING_FIXTURE" or media is not None and media["origin"]=="ENGINEERING_FIXTURE" else "UNEXPOSED_CANDIDATE"
+        route="EXACT_PRIOR_CANDIDATE" if prior and binding["prior_exact_eligible"] and o["origin"]=="LEARNER_RESPONSE" and independence=="UNEXPOSED_CANDIDATE" else "HOLD"
         return result("OBSERVATION_SCOPED","TYPED_EVIDENCE_ONLY",independence,route)
     except (ValueError,TypeError,KeyError,RecursionError,AttributeError) as e:
         return result("REJECTED","INVALID_CONTRACT")
