@@ -1,70 +1,70 @@
 {
-  "schema": "learn-kg-v018-app-integration-task-dag-draft-r1",
-  "status": "L2_DRAFT_NOT_ACTIVATED",
+  "schema": "learn-kg-v018-consumer-sdk-task-dag-r2",
+  "status": "L2_DELTA_DRAFT_NOT_ACTIVATED",
   "version": "0.1.8",
+  "revision": "R2",
   "parent_issue": 230,
   "ads": "4.19.0",
-  "product_freeze": "#230/7764944991",
+  "owner_scope": "#230/7766025342",
+  "product_subject": "1221941766cf286fcb3ffcfd8f66cef36ef39e1b",
+  "superseded_r1": "362b1e0a24b93e7853526d95ca78cf0239bfe4b3",
   "learn_kg_predecessor": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
-  "xlearn_base": "a9527b797936801b0855082f879ec507fba28154",
   "nodes": [
     {
       "id": "AP00",
-      "name": "Native runner preparation and actual environment proof",
+      "name": "Cross-version actual asset intake and capability gap inventory",
       "depends_on": [],
-      "owner": "native execution runner",
+      "owner": "Learn-KG",
       "write_set": [
-        "Learn-KG: intake/native-runner/"
+        "intake/source/"
       ],
       "review": "recommended",
       "acceptance": [
-        "AC01",
-        "AC07"
+        "AC01"
       ],
       "checks": [
-        "A10 prerequisite only"
+        "A01"
       ],
       "outputs": [
-        "toolchain/SDK/device exact native readiness and real build feasibility",
-        "failure/recovery receipt"
-      ],
-      "blocking_scope": "AP04 only"
+        "exact prior source restore and source/capability/coverage catalog",
+        "explicit source gaps and reuse receipt"
+      ]
     },
     {
       "id": "AP01",
-      "name": "Exact source intake and cross-repo typed contract",
+      "name": "Unified consumer contract and validated version selection",
       "depends_on": [],
       "owner": "Learn-KG",
       "write_set": [
         "contract/",
-        "intake/source/"
+        "tests/contract/"
       ],
       "review": "required",
       "acceptance": [
-        "AC01",
         "AC02",
         "AC06"
       ],
       "checks": [
-        "A01",
         "A02",
         "A03"
       ],
       "outputs": [
-        "actual pinned source restore and terminal verifier",
-        "strict wire/state contract",
-        "test vectors and refusal semantics"
+        "strict public source/task/operation/session/wire DTO",
+        "actual terminal adoption/rollback verifier and refusal vectors"
       ]
     },
     {
       "id": "AP02",
-      "name": "Actual KG bridge and session/ACK runtime",
+      "name": "Actual teaching Workflow and consumer SDK",
       "depends_on": [
+        "AP00",
         "AP01"
       ],
       "owner": "Learn-KG",
       "write_set": [
+        "sdk/",
         "bridge/",
+        "tests/sdk/",
         "tests/bridge/"
       ],
       "review": "required",
@@ -72,7 +72,9 @@
         "AC02",
         "AC03",
         "AC04",
-        "AC06"
+        "AC05",
+        "AC06",
+        "AC07"
       ],
       "checks": [
         "A04",
@@ -80,59 +82,55 @@
         "A06",
         "A07",
         "A08",
-        "A09"
+        "A09",
+        "A10"
       ],
       "outputs": [
-        "real prior consumer",
-        "actual source/role binding",
-        "serialized worker/ACK/cancel/timeout and actual tests"
-      ],
-      "notes": "CPU only; no dependence on AP00; restore exact frozen 0.1.7 separately."
+        "importable/installable Python SDK over actual prior consumers",
+        "source query and workflow, actual local transport and ACK/STOP/rollback",
+        "actual positive/negative tests"
+      ]
     },
     {
       "id": "AP03",
-      "name": "Actual xlearn native teaching journey and durable isolated state",
+      "name": "Common reference consumers, examples and Skill",
       "depends_on": [
         "AP01"
       ],
-      "owner": "xlearn",
+      "owner": "Learn-KG",
       "write_set": [
-        "xlearn: apps/mobile-rn/src/features/learn-kg/**",
-        "xlearn: apps/mobile-rn/src/App.tsx narrow entry",
-        "xlearn: scoped local DB migration and compatible native dependency/lock if necessary",
-        "Learn-KG: integration/xlearn exact receipts only"
+        "examples/",
+        "skills/",
+        "docs/consumer/",
+        "tests/examples/"
       ],
-      "review": "required",
+      "review": "recommended",
       "acceptance": [
         "AC03",
         "AC04",
         "AC05",
-        "AC06"
+        "AC07",
+        "AC08"
       ],
       "checks": [
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A15",
-        "A16 implementation/contract tests; native final AP04"
+        "A11/A12/A13/A14 developer preparation; actual AP04",
+        "A19 handoff preparation"
       ],
       "outputs": [
-        "actual xlearn source branch and concern PR",
-        "isolated state/transport/player",
-        "normal runtime untouched"
+        "external Python and Node reference consumer",
+        "source-bound example workflows and durable progress",
+        "SDK usage Skill and downstream integration notes"
       ],
-      "notes": "No main or PR39 mutation. Unit fixture not actual app validation."
+      "notes": "Use frozen contract only; actual SDK runtime final AP04; no xlearn product code."
     },
     {
       "id": "AP04",
-      "name": "Joint native App runtime and actual critical journeys",
+      "name": "Actual platform-neutral teaching closure with synthetic learners",
       "depends_on": [
-        "AP00",
         "AP02",
         "AP03"
       ],
-      "owner": "joint validation",
+      "owner": "Learn-KG",
       "write_set": [
         "validation/actual/"
       ],
@@ -145,7 +143,6 @@
         "AC07"
       ],
       "checks": [
-        "A10",
         "A11",
         "A12",
         "A13",
@@ -156,15 +153,14 @@
         "A18"
       ],
       "outputs": [
-        "actual Android install/launch/UI plus real KG service",
-        "real audio path/feedback/rollback/stop/reopen/offline",
-        "exact native evidence, failure logs"
+        "actual independent Python and Node process workflows using real SDK",
+        "actual feedback, rollback, stop, restart, compatibility and zero mutation receipts"
       ],
-      "notes": "Do not substitute headless/bundle-only. Fix material defects through owned task."
+      "notes": "No native App or human evaluation claim; mocks cannot replace actual runtime."
     },
     {
       "id": "AP05",
-      "name": "Cumulative internal delivery and 0.1.9 handoff",
+      "name": "SDK delivery, experience and cumulative closeout",
       "depends_on": [
         "AP04"
       ],
@@ -188,17 +184,20 @@
       "checks": [
         "A19",
         "A20",
-        "A01–A18 exact cumulative"
+        "A01–A18 cumulative"
       ],
       "outputs": [
-        "fixed 20 evidence ledger",
-        "both repos exact identity and restore",
-        "feedback/experience, scoped freeze"
-      ],
-      "notes": "No xlearn v2.3 production/main release, historical missing raw separate."
+        "exact SDK package manifest/installation handoff",
+        "fixed 20 evidence ledger, source and version pins",
+        "M10 experience and 0.1.9 handoff"
+      ]
     }
   ],
   "native_dependencies": [
+    [
+      "AP00",
+      "AP02"
+    ],
     [
       "AP01",
       "AP02"
@@ -206,10 +205,6 @@
     [
       "AP01",
       "AP03"
-    ],
-    [
-      "AP00",
-      "AP04"
     ],
     [
       "AP02",
@@ -227,6 +222,7 @@
   "checks_total": 20,
   "product_runtime": "NOT_RUN",
   "spike": "PASS_ACTUAL_CROSS_PROCESS_ACK_ONLY",
-  "runner": "NATIVE_NOT_READY_CURRENT_PROBED_HOST",
+  "android": "OUT_OF_SCOPE",
+  "xlearn_product_integration": "DOWNSTREAM_OWNERSHIP_NOT_REQUIRED",
   "history_independent": true
 }
