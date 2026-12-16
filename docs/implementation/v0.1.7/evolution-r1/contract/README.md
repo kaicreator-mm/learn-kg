@@ -1,0 +1,7 @@
+# EV01 contract
+
+Pure typed evidence/experience/proposal validation for EV02–05. The event ID binds source locator plus stable source_event, not changing observed payload. evidence_sha256 binds the evidence bytes to be checked by the caller; this contract does not fetch or attest the source. Missing raw outcome remains UNKNOWN even if a secondary report exists. Real learner evidence is outside R1 qualification; synthetic observations remain NOT_TESTED. Canonical JSON and pure append retain original facts and reject conflicting duplicate identities.
+
+validate_proposal requires exact parent, canonical old-record digest and availability, full goal/case identity, separate support/independent asset IDs and hashes, source-bound receipt hashes, actual observed success event reference, invariant list and forward/reverse operation. Only bounded additive listening capability is supported. EV02 builds exact source records; EV03 independently resolves asset/disposition receipts and actual impact; EV04 calls existing consumer; EV05 binds actual validation and adoption. This module is not an admission authority and does not claim media eligibility, runtime PASS or learner outcome. Caller must verify actual source bytes, exact Git parent, real receipt identities and complete candidate validation. No scoring or original data writes.
+
+Run: PYTHONDONTWRITEBYTECODE=1 python3 test_contract.py from this directory. Fixtures explicitly synthetic; tests only contract semantics E03–05/E13, not E01–24 cumulative run.
