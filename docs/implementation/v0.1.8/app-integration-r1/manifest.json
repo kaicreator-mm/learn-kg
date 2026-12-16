@@ -1,9 +1,9 @@
 {
   "schema": "learn-kg-v018-r2-candidate-manifest-1",
-  "status": "CANDIDATE_NOT_RELEASED",
+  "status": "SCOPED_FINAL_CANDIDATE",
   "version": "0.1.8",
-  "source_snapshot": "87c5c55c2eb8d018c312b4186a167756873d6eca",
-  "source_snapshot_scope": "All version-root blobs except manifest itself; conditional candidate only. Formal final manifest must bind accepted ordered merge.",
+  "source_snapshot": "40cfb226d8cab791fa3035fb2a87dde56f66d5ef",
+  "source_snapshot_scope": "All version-root blobs except manifest itself; final actual merged-tree identity and gate receipt on #237/#230",
   "predecessor": {
     "sha": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
     "tree": "6447c5c2a8a2a933f4c106c49c0407b25f2daed5",
@@ -21,7 +21,7 @@
     "jsonschema": "4.19.2",
     "setuptools": "78.1.1",
     "node": "22.22.1",
-    "distribution": "rebuild from pinned source; no published binary/release yet",
+    "distribution": "rebuild from pinned source; scoped internal delivery only after exact terminal receipt, no public binary/release",
     "supersedes_sha256": "9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890",
     "corrected_actual_receipt": "sdk/p1-lifecycle-receipt.json"
   },
@@ -51,6 +51,7 @@
     "docs/consumer/quickstart.md": "1bb7fca5af1cc068df907fec2098a3fb1371ee43",
     "examples/reference_consumer.mjs": "6359850fae85baeb77fb9653da7063b183ff2218",
     "examples/reference_consumer.py": "e15bfe4223d8b97d12ccfb461a4c05d3696330f4",
+    "experience/AP05-final-gate.md": "bd6f4fedce0c45fb45826ee81e4bd4599f700d5e",
     "experience/AP05-handoff.md": "ba1f4a6730a3fb88ac5dc7710cafa1bd8abaab34",
     "experience/AP05-p1-rebind.md": "10c66e5ab581e7ee0359efcd0e5cbc54002dd556",
     "intake-experience.md": "6865f528d405eb5c7a1329d3c48b8454a79805ad",
@@ -64,13 +65,15 @@
     "l2-experience.md": "9f13daefc17639de58104a962a2c2d842d92b6c4",
     "product-design.md": "ea872020f12ccca9ca1dce10132d70da6567f09b",
     "r2-scope-experience.md": "6c035f5834eb4da09c9c2efdd9de26b5c09d7fcf",
-    "release/README.md": "ec4b7a38bab2ef6fd1b16a532e06f56de3c45d02",
+    "release/README.md": "0d3188e885640510ebf5ef9485a753a08d667a69",
     "release/cumulative-candidate.json": "d44ce92eef48869053ec390d82fbae2ee047079c",
+    "release/cumulative-final.json": "378a677f3844a93bdd01115f6e670026c63d542c",
     "release/duplicate-response-receipt.json": "88301af458d005f8c8e8064bfa0f0f8b8b74f2d6",
     "release/probe_duplicate_response.py": "154d6482195a6a569d4aa395254b4b9ffb03ed9a",
     "release/quickstart-receipt.json": "f3e68bfffbcfa075e6a4ef5600ffdd93656d6ec6",
     "release/quickstart.py": "e9bfde80a4d9ef5d73dd58ee10e10ce8cde317c5",
     "release/verify_candidate.py": "b9c198f583bf534950234921547a0c21f5d156fd",
+    "release/verify_final.py": "0cf29b3918e50a5067da43fa96ff0f7f77619023",
     "sdk/README.md": "433c501a2005a4ebdaf42e6be40ecca703faf36e",
     "sdk/actual-receipts-r2.json": "f4715a584a9874f53661bcf55e3ba8104024b775",
     "sdk/experience-ap02.md": "3bcdc40b12eba1ddd37a84b8081ff42053be1c1a",
@@ -103,7 +106,17 @@
     "validation/actual/restart_node.mjs": "76517bf9056c15af36e6748915f9f0d26fedc118"
   },
   "release": false,
-  "inventory_job": "job_01M9ZFDY1B00EFSJV5G2TK1GMZ",
+  "inventory_job": "job_01M9ZH62HV00MHN0J5VX534N4E",
   "corrected_ap02": "056228062fb785566f9466ea93fcbdbf1057e404",
-  "corrected_ap04": "239388b8533b8ba2eb9dd62e5f60743252a64e47"
+  "corrected_ap04": "239388b8533b8ba2eb9dd62e5f60743252a64e47",
+  "p1_acceptance": "#234/7772370157",
+  "ordered_merges": {
+    "AP00": "66ccedae533f661fe94ef37612cf258f8a0a9df7",
+    "AP01": "113945652b31a9dbcf4550e1517652b2f639e430",
+    "AP03": "2403bd46424f5157f856c4afe8e3a8277602f168",
+    "AP02": "14165b5a7e70e8125c0cee63851eeb65e02f2105",
+    "AP04": "7b454737837dde9455f4b005d76612f35787e192"
+  },
+  "final_ledger": "release/cumulative-final.json",
+  "final_gate": "release/verify_final.py"
 }
