@@ -6,7 +6,7 @@ PREDECESSOR="7f0ca97937d6d1a3b25131bd6af47a5a13772715"
 TREE="6447c5c2a8a2a933f4c106c49c0407b25f2daed5"
 VIEWS=("ADOPTED","ROLLBACK")
 ROLES=("SUPPORT","INDEPENDENT")
-CONSTRUCTS=("LISTENING","SPEAKING","READING","WRITING","PHONETICS","CHARACTER")
+CONSTRUCTS=("CHARACTER_FORM","STROKE_ORDER","LISTENING","PRONUNCIATION","PHONETIC_CONTRAST","READING","SPEAKING","CONTROLLED_WRITING","OPEN_WRITING")
 MAX_REQUEST=32768
 MAX_PAYLOAD=8*1024*1024
 class ContractError(ValueError):pass
@@ -77,19 +77,34 @@ def route(x):
     fields(x,("record_id","goal","role"))
     ident(x["record_id"]);typed_ref(x["goal"]);enum(x["role"],ROLES)
     return copy.deepcopy(x)
+def target(x):
+    require(type(x) is dict,"invalid target")
+    if x.get("kind")=="PRIOR_TASK":
+        fields(x,("kind","task_ref"));typed_ref(x["task_ref"])
+    elif x.get("kind")=="AUDIO":
+        fields(x,("kind","case_ref","asset_id","asset_sha256"));typed_ref(x["case_ref"]);ident(x["asset_id"]);hexid(x["asset_sha256"])
+    else:raise ContractError("invalid target kind")
+    return copy.deepcopy(x)
 def presentation(x):
-    fields(x,("presentation_id","route"))
-    ident(x["presentation_id"]);route(x["route"])
+    fields(x,("presentation_id","route","target"))
+    ident(x["presentation_id"]);route(x["route"]);target(x["target"])
     return copy.deepcopy(x)
 def ticket(x):
-    fields(x,("session","request_id","presentation","delivery_id","payload_sha256","payload_bytes","encoding"))
+    fields(x,("session","request_id","presentation","delivery_id","payload_sha256","payload_bytes","encoding","format"))
     session_binding(x["session"]);ident(x["request_id"]);presentation(x["presentation"]);ident(x["delivery_id"])
-    hexid(x["payload_sha256"]);integer(x["payload_bytes"],1,MAX_PAYLOAD);enum(x["encoding"],("UTF8_TEXT","PCM"))
+    hexid(x["payload_sha256"]);integer(x["payload_bytes"],1,MAX_PAYLOAD);enum(x["encoding"],("UTF8_TEXT","PCM_S16LE"))
+    if x["encoding"]=="UTF8_TEXT":
+        require(x["format"] is None and x["presentation"]["target"]["kind"]=="PRIOR_TASK","text format/target mismatch")
+    else:
+        require(x["presentation"]["target"]["kind"]=="AUDIO","audio target mismatch")
+        fmt=fields(x["format"],("sample_rate","channels","sample_bits","frames"))
+        integer(fmt["sample_rate"],8000,192000);integer(fmt["channels"],1,8);require(type(fmt["sample_bits"]) is int and fmt["sample_bits"]==16,"PCM sample width");integer(fmt["frames"],1,MAX_PAYLOAD)
+        require(fmt["frames"]*fmt["channels"]*2==x["payload_bytes"],"PCM length mismatch")
     return copy.deepcopy(x)
 def query(x):
     fields(x,(),("level","construct","ref","record_id"))
     if "level" in x:integer(x["level"],1,9)
-    if "construct" in x:text(x["construct"],64)
+    if "construct" in x:enum(x["construct"],CONSTRUCTS)
     if "ref" in x:typed_ref(x["ref"])
     if "record_id" in x:ident(x["record_id"])
     return copy.deepcopy(x)
@@ -121,19 +136,28 @@ def command(x):
 def match_session(command_session,current):
     session_binding(command_session);session_binding(current)
     require(canonical(command_session)==canonical(current),"stale session/version/generation")
-def match_route(requested,catalog_row):
-    route(requested)
+def match_route(requested,catalog_row,selected):
+    route(requested);version_binding(selected)
     require(requested["record_id"]==catalog_row["id"] and canonical(requested["goal"])==canonical(catalog_row["goal"]),"exact source identity mismatch")
     cap=catalog_row["runtime_route"]
     if cap["status"]=="HOLD":return "HOLD"
     if cap["status"]=="EXACT_PRIOR_ENGINEERING_SUPPORT":return "READY" if requested["role"]==cap["role"] else "HOLD"
-    if cap["status"]=="SCOPED_ADOPTED_RESEARCH_TRANSPORT":return "READY" if requested["role"] in cap["roles"] else "HOLD"
+    if cap["status"]=="SCOPED_ADOPTED_RESEARCH_TRANSPORT":
+        if selected["view"]=="ROLLBACK":return "HOLD"
+        require(selected["candidate_sha256"]==cap["candidate_sha256"],"candidate route mismatch")
+        return "READY" if requested["role"] in cap["roles"] else "HOLD"
     raise ContractError("unknown capability status")
+def match_presentation(received,issued):
+    presentation(received);presentation(issued)
+    require(canonical(received)==canonical(issued),"stale or mismatched presentation")
 def match_ticket(received,pending):
     ticket(received);ticket(pending)
     require(canonical(received)==canonical(pending),"stale or mismatched delivery")
 def verified_payload(t,raw):
     ticket(t);require(type(raw) is bytes and len(raw)==t["payload_bytes"] and hashlib.sha256(raw).hexdigest()==t["payload_sha256"],"payload mismatch")
+    if t["encoding"]=="UTF8_TEXT":
+        try:raw.decode("utf-8")
+        except UnicodeError as e:raise ContractError("invalid text payload") from e
     return raw
 # Explicit output builders; do not forward entire source dictionaries.
 def refusal(reason,status="REJECTED"):
