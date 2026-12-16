@@ -17,6 +17,7 @@ class Backend:
     def __init__(self,sink):
         self.sink=sink;self.owner=threading.get_ident()
     def check(self): assert self.owner==threading.get_ident()
+    def start(self):self.check()
     def present(self,row,route,rid):
         self.check()
         if route["record_id"]=="MM02.LISTENING.L1":
@@ -102,4 +103,92 @@ class Tests(unittest.TestCase):
         self.assertEqual(self.call("ACK",session=old,ticket=t)["status"],"REJECTED")
         self.assertEqual(self.call("PRESENT",route=self.route("MM02.LISTENING.L1"))["status"],"HOLD")
         self.assertEqual(self.call("PRESENT",route=self.route())["status"],"PENDING")
+class FaultBackend(Backend):
+    def __init__(self,sink,factory):
+        super().__init__(sink);self.factory=factory
+        self.acquired=False;self.closed=False
+    def start(self):
+        self.check();self.acquired=True
+        self.factory.entered.set()
+        if self.factory.mode=="DELAY":self.factory.release.wait(3)
+        if self.factory.mode=="PARTIAL_FAIL":raise RuntimeError("injected enter failure")
+    def close(self):
+        self.check();assert not self.closed
+        self.closed=True;self.factory.closed.append(self)
+        return CLOSURE.copy()
+
+class FaultFactory(Factory):
+    def __init__(self):
+        self.mode="OK";self.entered=threading.Event();self.release=threading.Event()
+        self.opens=[];self.closed=[];self.selections=0
+    def selection(self,view):
+        self.selections+=1
+        if self.mode=="SELECTION_FAIL":raise ValueError("injected selection refusal")
+        return super().selection(view)
+    def open(self,enabled,sid,sink):
+        if self.mode=="FACTORY_FAIL":raise RuntimeError("injected acquisition failure")
+        b=FaultBackend(sink,self);self.opens.append(b);return b
+
+class LifecycleTests(unittest.TestCase):
+    def setUp(self):
+        self.f=FaultFactory();self.sdk=SDK(Catalog(ROOT/"intake/source/catalog-r2.json"),self.f,open_timeout=.08)
+        self.n=0;self.before=set(threading.enumerate())
+    def call(self,op,**data):
+        self.n+=1
+        return self.sdk.command(dict(op=op,request_id="life"+str(self.n),**data))
+    def assert_no_worker(self):
+        self.assertFalse([t for t in threading.enumerate() if t not in self.before and t.name.endswith("(_worker)")])
+        self.assertIsNone(self.sdk._initializing)
+    def good(self):
+        self.f.mode="OK"
+        r=self.call("OPEN",view="ADOPTED")
+        self.assertEqual(r["status"],"OPENED")
+        s=r["data"]["session"]
+        self.assertEqual(self.call("CLOSE",session=s)["status"],"CLOSED")
+        self.assert_no_worker()
+    def test_selection_refusal_no_orphans(self):
+        self.f.mode="SELECTION_FAIL"
+        for _ in range(2):
+            self.assertEqual(self.call("OPEN",view="ADOPTED")["status"],"REJECTED")
+            self.assertIsNone(self.sdk.session);self.assert_no_worker()
+        self.assertEqual(self.f.opens,[]);self.good()
+    def test_factory_acquisition_failure(self):
+        self.f.mode="FACTORY_FAIL"
+        self.assertEqual(self.call("OPEN",view="ADOPTED")["status"],"REJECTED")
+        self.assertIsNone(self.sdk.session);self.assert_no_worker()
+        self.good()
+    def test_partial_enter_failure_closes_on_owner(self):
+        self.f.mode="PARTIAL_FAIL"
+        self.assertEqual(self.call("OPEN",view="ADOPTED")["status"],"REJECTED")
+        self.assertEqual(len(self.f.closed),1);self.assertTrue(self.f.closed[0].acquired)
+        self.assertIsNone(self.sdk.session);self.assert_no_worker()
+        self.good()
+    def test_timeout_retains_owner_and_drains_late_success(self):
+        self.f.mode="DELAY"
+        try:
+            t=time.monotonic();r=self.call("OPEN",view="ADOPTED")
+            self.assertEqual(r["status"],"HOLD");self.assertLess(time.monotonic()-t,1)
+            self.assertTrue(self.f.entered.is_set())
+            pending=self.sdk._initializing
+            self.assertIsNotNone(pending);self.assertTrue(pending.thread.is_alive())
+            self.assertIsNone(self.sdk.session)
+            self.assertEqual(self.call("OPEN",view="ADOPTED")["reason"],"INITIALIZATION_DRAINING")
+            self.assertEqual(self.f.selections,1)
+            self.assertTrue(all(row["route_status"]=="HOLD" for row in self.call("QUERY",query={})["data"]["rows"]))
+            self.assertEqual(self.call("CLOSE",session=pending.binding)["status"],"REJECTED")
+        finally:self.f.release.set()
+        pending.thread.join(2)
+        self.assertFalse(pending.thread.is_alive());self.assertTrue(pending.drained())
+        self.assertEqual(len(self.f.closed),1);self.assertTrue(self.f.closed[0].acquired)
+        self.good()
+    def test_failed_switch_old_session_closed_and_reopen(self):
+        r=self.call("OPEN",view="ADOPTED");s=r["data"]["session"]
+        self.f.mode="PARTIAL_FAIL"
+        r=self.call("SWITCH",session=s,view="ROLLBACK")
+        self.assertEqual(r["status"],"REJECTED")
+        self.assertEqual(len(self.f.closed),2)
+        self.assertIsNone(self.sdk.session);self.assert_no_worker()
+        self.assertEqual(self.call("CLOSE",session=s)["status"],"REJECTED")
+        self.good()
+
 if __name__=="__main__":unittest.main(verbosity=2)
