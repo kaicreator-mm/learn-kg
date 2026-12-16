@@ -1,0 +1,231 @@
+{
+  "actual_deliveries": [
+    {
+      "bytes": 99,
+      "encoding": "UTF8_TEXT",
+      "meta_sha256": "e0b27685f7bcc69f7dd730614b2653e1c780fffe0bb6d4892722c1fccc1a99be",
+      "payload_sha256": "fd9b82f9bb5296426146d6f45590af532370a542241ca2606cd474818cbb107d"
+    },
+    {
+      "bytes": 177120,
+      "encoding": "PCM_S16LE",
+      "meta_sha256": "d22ca41b1b2b042e424c0b97b505437dd47763223ac1b0880f00c82b44a0f243",
+      "payload_sha256": "520360276a06c158fe7bda2ea8f642d54622aa7df147d4f9a2841f336904a8a5"
+    },
+    {
+      "bytes": 206400,
+      "encoding": "PCM_S16LE",
+      "meta_sha256": "2f50d57cf3f1ced74b538932b5eff6fa188c185f597a1a38792955ca7f490edd",
+      "payload_sha256": "ccdd88fbceac2fc7630dac4bba6c591a858a5166447f37b2c6b82895f8efc9d1"
+    },
+    {
+      "bytes": 99,
+      "encoding": "UTF8_TEXT",
+      "meta_sha256": "e0b27685f7bcc69f7dd730614b2653e1c780fffe0bb6d4892722c1fccc1a99be",
+      "payload_sha256": "fd9b82f9bb5296426146d6f45590af532370a542241ca2606cd474818cbb107d"
+    }
+  ],
+  "actual_exposures": [
+    {
+      "at_ms": 17,
+      "event_id": "present:ev04-17",
+      "kind": "PRESENTED",
+      "role": "SUPPORT",
+      "session_id": "EV04.CANDIDATE",
+      "stimulus": {
+        "asset_id": "LKGA-0001",
+        "sha256": "2300339150c3b86ee24c989ba5353ac29e6b8b2f83f70cb54b5b611398d777ff"
+      },
+      "subject_id": "SYNTHETIC.EV04",
+      "target": {
+        "source_ref": {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.listening.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      }
+    },
+    {
+      "at_ms": 19,
+      "event_id": "present:ev04-19",
+      "kind": "PRESENTED",
+      "role": "INDEPENDENT",
+      "session_id": "EV04.CANDIDATE",
+      "stimulus": {
+        "asset_id": "LKGA-0002",
+        "sha256": "2ce76aa3d0da5c695eee3e012c9e6817aac886ce654269661bfe5ed695d2078d"
+      },
+      "subject_id": "SYNTHETIC.EV04",
+      "target": {
+        "source_ref": {
+          "kind": "ApplicationCase",
+          "owner": "TK04",
+          "package_id": "teaching",
+          "stable_id": "TK.TK04.L1.listening.P",
+          "version": "0.1.2-teaching-r1"
+        }
+      }
+    }
+  ],
+  "adoption": "NONE",
+  "candidate_sha256": "b65c1f99591bb0a714fe03dc51ca674bb5986c97ae58505e1eb99088892482c5",
+  "checks": {
+    "E16": {
+      "evidence": {
+        "delivery_delta": 0,
+        "exposure_count": 0,
+        "reason": "NO_EFFECTIVE_KNOWLEDGE_ROUTE",
+        "status": "HOLD"
+      },
+      "status": "PASS"
+    },
+    "E17": {
+      "evidence": {
+        "asset_id": "LKGA-0001",
+        "exposure_delta": 1,
+        "payload_bytes": 177120,
+        "role": "SUPPORT",
+        "status": "PRESENTABLE",
+        "transport": {
+          "channels": 1,
+          "encoding": "PCM_S16LE",
+          "frames": 88560,
+          "payload_sha256": "520360276a06c158fe7bda2ea8f642d54622aa7df147d4f9a2841f336904a8a5",
+          "sample_bits": 16,
+          "sample_rate": 24000
+        }
+      },
+      "status": "PASS"
+    },
+    "E18": {
+      "evidence": {
+        "asset_id": "LKGA-0002",
+        "exposure_delta": 1,
+        "payload_bytes": 206400,
+        "role": "INDEPENDENT",
+        "status": "PRESENTABLE",
+        "transport": {
+          "channels": 1,
+          "encoding": "PCM_S16LE",
+          "frames": 103200,
+          "payload_sha256": "ccdd88fbceac2fc7630dac4bba6c591a858a5166447f37b2c6b82895f8efc9d1",
+          "sample_bits": 16,
+          "sample_rate": 24000
+        }
+      },
+      "status": "PASS"
+    },
+    "E19": {
+      "evidence": {
+        "independent_credit": false,
+        "learner_effect": "NOT_TESTED",
+        "outcome": "CORRECT",
+        "prior_route": "HOLD",
+        "status": "OBSERVATION_SCOPED"
+      },
+      "status": "PASS"
+    },
+    "E20": {
+      "evidence": {
+        "after_stop": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "INVALID_EVOLUTION_ROUTE",
+          "status": "REJECTED"
+        },
+        "missing_bytes": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "MEDIA_UNAVAILABLE",
+          "status": "HOLD"
+        },
+        "observe_before_delivery": "NO_ACTUAL_ROUTE_PRESENTATION",
+        "real_learner_refusal": "REAL_OR_PROXY_OBSERVATION_UNQUALIFIED",
+        "sink_error": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "TRANSPORT_NOT_ACKNOWLEDGED",
+          "status": "HOLD"
+        },
+        "sink_refusal": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "TRANSPORT_NOT_ACKNOWLEDGED",
+          "status": "HOLD"
+        },
+        "wrong_bytes": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "INVALID_CONTRACT",
+          "status": "REJECTED"
+        },
+        "wrong_identity": {
+          "delivery_delta": 0,
+          "exposure_delta": 0,
+          "reason": "INVALID_EVOLUTION_ROUTE",
+          "status": "REJECTED"
+        }
+      },
+      "status": "PASS"
+    },
+    "E21": {
+      "evidence": {
+        "baseline": {
+          "decision": "SUGGESTED",
+          "decision_sha256": "e03ab2679cb61976f8c40d9bf075af26881da802367000e2e5dc5c167ddc7d39",
+          "evaluation": "EVALUATED",
+          "independent_credit": false,
+          "learner_effect": "NOT_TESTED",
+          "no_action": true,
+          "observation_sha256": "6527b79d3ab87aeb4ae97a1cd3391677402a11c115f14b558717b7d69d626919",
+          "outcome": "CORRECT",
+          "projection": "PROJECTED",
+          "projection_sha256": "5939549af4ce119f482c4a234a69da1fce6f5d14b337362fa8da86df23b0eddf",
+          "reason": "FADE",
+          "scope": "EXACT_PRIOR_ENGINEERING_SUPPORT"
+        },
+        "candidate": {
+          "decision": "SUGGESTED",
+          "decision_sha256": "e03ab2679cb61976f8c40d9bf075af26881da802367000e2e5dc5c167ddc7d39",
+          "evaluation": "EVALUATED",
+          "independent_credit": false,
+          "learner_effect": "NOT_TESTED",
+          "no_action": true,
+          "observation_sha256": "6527b79d3ab87aeb4ae97a1cd3391677402a11c115f14b558717b7d69d626919",
+          "outcome": "CORRECT",
+          "projection": "PROJECTED",
+          "projection_sha256": "5939549af4ce119f482c4a234a69da1fce6f5d14b337362fa8da86df23b0eddf",
+          "reason": "FADE",
+          "scope": "EXACT_PRIOR_ENGINEERING_SUPPORT"
+        },
+        "equal": true
+      },
+      "status": "PASS"
+    }
+  },
+  "closures": [
+    {
+      "canonical_mutations": 0,
+      "connections_closed": 19,
+      "persistent_sqlite": false
+    },
+    {
+      "canonical_mutations": 0,
+      "connections_closed": 19,
+      "persistent_sqlite": false
+    }
+  ],
+  "counts": {
+    "PASS": 6
+  },
+  "gpu_used": false,
+  "head": "64e28ee899645e94a582fe68efef101267a0c0b6",
+  "human_hearing": "NOT_TESTED",
+  "learner_effect": "NOT_TESTED",
+  "media_mutations": 0,
+  "pinned_mutations": 0,
+  "schema": "learn-kg-v017-ev04-actual-r1",
+  "tree": "ecfda2b67c469f717ddd4ed497466aeadb24bfba"
+}
