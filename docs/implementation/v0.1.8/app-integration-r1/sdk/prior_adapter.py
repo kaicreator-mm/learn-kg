@@ -56,6 +56,8 @@ class PriorSession:
         self.consumer = runtime.f.KnowledgeEvolutionConsumer(
             runtime.args.repo,runtime.args.archive,runtime.args.inputs,runtime.args.media,
             self._sink,candidate_enabled=enabled,subject_id=SUBJECT,session_id=session_id)
+    def start(self):
+        # Session already owns this handle before entering the frozen facade.
         self.consumer.__enter__()
     def _sink(self, meta, raw):
         r = self.route
