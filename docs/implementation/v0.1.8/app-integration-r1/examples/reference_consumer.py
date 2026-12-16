@@ -1,7 +1,7 @@
 """AP03 reference consumer: caller supplies the installed SDK command callable.
 No scoring, no source paths, and no persistent answers or payloads.
 """
-import copy, hashlib, json, os, tempfile, time, uuid
+import copy, json, os, tempfile, time, uuid
 from pathlib import Path
 
 SCOPE = "INTERNAL_RESEARCH_ENGINEERING_ONLY"
@@ -43,8 +43,8 @@ class Consumer:
         self.session=None
         self.buffer=None
         self.presented=None
-    def call(self,op,**data):
-        rid=uuid.uuid4().hex
+    def call(self,op,_request_id=None,**data):
+        rid=_request_id or uuid.uuid4().hex
         req=self.validate_request(dict(op=op,request_id=rid,**data))
         res=self.validate_response(self.command(req))
         require(res["request_id"]==(data["target_request_id"] if op=="POLL" else rid),"response correlation")
@@ -65,9 +65,9 @@ class Consumer:
         require(row["route_status"]=="READY" and role in row["roles"],"route held")
         route=dict(record_id=row["record_id"],goal=row["goal"],role=role)
         self.buffer=None;self.presented=None
-        r=self.call("PRESENT",session=self.session,route=route)
-        rid=r["request_id"]
+        rid=uuid.uuid4().hex
         self.progress.save("PENDING",self.session,row["record_id"],rid)
+        r=self.call("PRESENT",_request_id=rid,session=self.session,route=route)
         deadline=time.monotonic()+self.timeout
         ticket=None
         display=None
@@ -116,6 +116,15 @@ class Consumer:
         self.progress.save("STOP",self.session,None,r["request_id"])
         self.presented=None;self.buffer=None
         return r
+    def switch(self,view):
+        previous=self.session
+        r=self.call("SWITCH",session=previous,view=view)
+        require(r["status"]=="OPENED" and "previous_closure" in r["data"],"switch failed")
+        s=r["data"]["session"]
+        require(s["version_binding"]["view"]==view and not same(s,previous),"switch identity")
+        self.session=s;self.presented=None;self.buffer=None
+        self.progress.save("CLOSED",previous,None,r["request_id"])
+        return s
     def close(self):
         r=self.call("CLOSE",session=self.session)
         require(r["status"]=="CLOSED","close failed")
