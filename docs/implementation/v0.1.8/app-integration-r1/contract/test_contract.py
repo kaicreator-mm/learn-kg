@@ -1,8 +1,9 @@
 """AP01 actual frozen resolver and public-contract tests; no SDK runtime or grading."""
-import argparse,copy,hashlib,json,sys,unittest
+import argparse,base64,copy,hashlib,json,sys,unittest
 from pathlib import Path
 import consumer_contract as c
 import version_selector as v
+import response_contract as rc
 P=Path
 a=argparse.ArgumentParser()
 for k in ("repo","restored","catalog","output"):a.add_argument("--"+k,type=P,required=True)
@@ -121,6 +122,33 @@ class Tests(unittest.TestCase):
     def test_refusal(self):
         self.assertEqual(c.refusal("UNSUPPORTED","HOLD")["independent_credit"],False)
         self.reject(c.refusal,"UNSUPPORTED","PASS")
+    def test_wire_response_catalog(self):
+        row=ROW[ROUTE["record_id"]]
+        item=dict(record_id=row["id"],level=row["level"],construct=row["construct"],goal=row["goal"],qualification=row["qualification"],availability=row["availability"],route_status="READY",roles=["SUPPORT","INDEPENDENT"])
+        self.assertEqual(rc.envelope("q","CATALOG","OK",{"rows":[item]})["data"]["rows"],[item])
+        self.reject(rc.public_catalog_row,changed(item,"roles",["SUPPORT","SUPPORT"]))
+        self.reject(rc.public_catalog_row,changed(item,"answer","hidden"))
+    def test_wire_response_delivery(self):
+        d=dict(ticket=TICKET,display={"question":"问题\\n请作答"},payload_b64=base64.b64encode(BYTES).decode())
+        # The actual value contains a newline, not a backslash sequence.
+        d["display"]["question"]="问题\n请作答"
+        self.assertEqual(rc.offer(d),BYTES)
+        self.assertEqual(rc.envelope("r-1","DELIVERY","PENDING_ACK",d)["data"],d)
+        self.reject(rc.offer,changed(d,"payload_b64","!!"))
+        self.reject(rc.offer,changed(d,"display",{"question":"问题","expected_answer":"hidden"}))
+        self.reject(rc.offer,changed(d,"payload_b64",base64.b64encode(b"x"*len(BYTES)).decode()))
+    def test_wire_response_state(self):
+        self.assertEqual(rc.envelope("r-1","OPENED","OK",{"session":S})["data"]["session"],S)
+        r=rc.envelope("r-1","PRESENTED","OK",dict(presentation=PRESENT,delivery_id="d-1",payload_sha256=TICKET["payload_sha256"],exposure_count=1))
+        self.reject(rc.response,changed(r,"independent_credit",True))
+        self.reject(rc.envelope,"r-1","PENDING","WAIT",{"extra":1})
+        self.reject(rc.envelope,"r-1","PRESENTED","OK",{"presentation":PRESENT})
+        self.assertEqual(rc.envelope("r-1","CLOSED","OK",{"closure":{"connections_closed":19,"canonical_mutations":0,"persistent_sqlite":False},"exposure_count":1})["status"],"CLOSED")
+    def test_wire_audio_result(self):
+        result=dict(scope="ENGINEERING_ONLY",content={"outcome":"UNKNOWN","slots":{"姓名":"UNKNOWN"}},independent_credit=False,prior_route="HOLD",learner_effect="NOT_TESTED",feedback="REVIEW_ASKED_SLOTS",no_action=True)
+        self.assertEqual(rc.envelope("r-1","OBSERVED","OK",{"presentation":PRESENT,"result":result})["data"]["result"],result)
+        self.reject(rc.public_audio_result,changed(result,"prior_route","READY"))
+        self.reject(rc.public_audio_result,changed(result,"content",{"outcome":"CORRECT","slots":{"姓名":"expected answer"}}))
 if __name__=="__main__":
     suite=unittest.defaultTestLoader.loadTestsFromTestCase(Tests)
     result=unittest.TextTestRunner(verbosity=2).run(suite)
