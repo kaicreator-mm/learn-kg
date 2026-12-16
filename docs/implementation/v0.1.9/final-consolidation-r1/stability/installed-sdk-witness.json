@@ -1,0 +1,99 @@
+{
+  "schema": "learn-kg-v019-installed-sdk-witness-1",
+  "status": "ACTUAL_CANDIDATE_PREFLIGHT_NOT_FORMAL_ACCEPTANCE",
+  "scope": "INTERNAL_RESEARCH_ENGINEERING_ONLY",
+  "frozen_sdk_source": "3630207601451be3a6618290144e73a38daabb3d",
+  "prior_source": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
+  "wheel_sha256": "2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6",
+  "catalog_sha256": "339ffc5584f21872962e95deb9c5eceb9988f4573928974d3540a9b95f75b5d2",
+  "source_pins_sha256": "978f89208cb30e50581db903a88c7ae767733bd3d1b93a798f4f6ac5fe626244",
+  "remote_origin_receipt": "e3fed246cd22b79316fe4494568a8587906e44f4:docs/implementation/v0.1.9/final-consolidation-r1/intake/remote-origin-recovery.json",
+  "original_reports": [
+    "#244/7775283542",
+    "#244/7775590678"
+  ],
+  "results": {
+    "offline_install": "PASS",
+    "quickstart": "PASS",
+    "reading": "PASS_SCOPED_ENGINEERING",
+    "listening": "PASS_SCOPED_ENGINEERING",
+    "rollback": "PASS",
+    "separate_process_restart": "PASS",
+    "stale_ack_poll": "REJECTED",
+    "prior_pending_exposures": 0,
+    "connections_closed": 19,
+    "canonical_mutations": 0,
+    "persistent_sqlite": false,
+    "learner_effect": "NOT_TESTED"
+  },
+  "experience": [
+    "Prior attempts existed in issue comments but not as complete versioned raw runtime receipts; this file preserves the three terminal outputs without rerunning.",
+    "First fresh install succeeded but entrypoint failed before runtime because the exact example client was omitted. Include entire dependency closure; setup omission is not SDK defect.",
+    "Retry used installed SDK outside the source tree, exact example client, matched catalog; HSK3 reading feedback HOLD/UNKNOWN/PROJECTED/CLARIFY and clean closure.",
+    "Actual Node consumer checked support audio 177120 bytes, distinct independent offer 206400 bytes, HOLD and rollback, stale ACK rejection, actual separate-process restart and zero stale exposure; do not confuse engineering delivery with learner evidence.",
+    "Read terminal output only; intermediate running polls are not passes. Home CPU only; jump host transfer only. Remote-origin input equality separately demonstrated; no repeat of unchanged workflows."
+  ],
+  "limitations": [
+    "No independent physical host runtime test or human learner qualification.",
+    "PR245 design disposition still pending at this currentness check; no formal FC01 closure."
+  ],
+  "receipts": [
+    {
+      "job_id": "job_01M9ZP34QT00JFF7NC9FSQ2BAJ",
+      "status": "failed",
+      "exit_code": 1,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "WORK=/tmp/lk-v019-fc01-IxErKS\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "/home/cc/.local/share/learn-kg/recovery/v0.1.8/2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d/wheel/learn_kg_consumer-0.1.8-py3-none-any.whl: OK\nProcessing ./.local/share/learn-kg/recovery/v0.1.8/2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d/wheel/learn_kg_consumer-0.1.8-py3-none-any.whl\nInstalling collected packages: learn-kg-consumer\nSuccessfully installed learn-kg-consumer-0.1.8\n/tmp/lk-v019-fc01-IxErKS/installed/learn_kg_consumer.py 0.1.8\n"
+        },
+        {
+          "stream": "stderr",
+          "text": "Traceback (most recent call last):\n  File \"/tmp/lk-v019-fc01-IxErKS/release/quickstart.py\", line 6, in <module>\n    from reference_consumer import Consumer,Progress\nModuleNotFoundError: No module named 'reference_consumer'\n"
+        }
+      ]
+    },
+    {
+      "job_id": "job_01M9ZP3TW200K71D4H4RSVQAM2",
+      "status": "succeeded",
+      "exit_code": 0,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "61377f2ba0a69794074fa6d9aac74e7b21cba4dc9c481aa12a520a7b50dd94b3  /tmp/lk-v019-fc01-IxErKS/release/quickstart.py\n17f776ec9a24a900179b358be1c43099c92c1825c64c4cb2a4db57c0ad3204ba  /tmp/lk-v019-fc01-IxErKS/examples/reference_consumer.py\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"catalog\": 32, \"closure\": {\"canonical_mutations\": 0, \"connections_closed\": 19, \"persistent_sqlite\": false}, \"executable\": 3, \"feedback\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"reason\": \"LATEST_UNKNOWN\"}, \"learner_effect\": \"NOT_TESTED\", \"progress_fields\": [\"record_id\", \"request_id\", \"session\", \"status\"], \"scope\": \"INTERNAL_RESEARCH_ENGINEERING_ONLY\", \"status\": \"A19_QUICKSTART_PASS\"}\nFC01_FRESH_INSTALL_QUICKSTART_PREFLIGHT_PASS\n"
+        }
+      ]
+    },
+    {
+      "job_id": "job_01M9ZPGVXV0030NPNVYG9ZTXSQ",
+      "status": "succeeded",
+      "exit_code": 0,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "2bac8fbd731954f6c633361ce0782f652c767e3d22e35ea7bc4726ab741a6b7c  /tmp/lk-v019-fc01-IxErKS/validation/actual/external_node.mjs\n5c933dd97040bb59556989a80c0710df3a8e75f9d71a165ba91f7b98485e422d  /tmp/lk-v019-fc01-IxErKS/validation/actual/restart_node.mjs\n41f568f5f19258516943b85e10d1bc03cf88615db8bb3a61f75f6a16bf920f1d  /tmp/lk-v019-fc01-IxErKS/examples/reference_consumer.mjs\n4882c6b09735c6327a4ac50adbae0a9e6b5de02c4f9e5ccd389c5406fea7b347  /tmp/lk-v019-fc01-IxErKS/bridge/command_client.mjs\n49c1abb5f1915af9c95b6afb0a1f246b2274a52bc3e72f93ee5f4c4392c65e8f  /tmp/lk-v019-fc01-IxErKS/tests/bridge/actual_server.py\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"AP04_EXTERNAL_NODE_PASS\",\"reading\":{\"scope\":\"EXACT_PRIOR_ENGINEERING_SUPPORT\",\"outcome\":\"UNKNOWN\",\"projection\":\"PROJECTED\",\"decision\":\"CLARIFY\"},\"audio_scope\":\"ENGINEERING_ONLY\",\"audio_bytes\":177120,\"unsupported\":\"HOLD\",\"rollback_audio\":\"HOLD\",\"stale_ack\":\"REJECTED\",\"prior_observed\":\"PRESERVED_IN_RECEIPT\",\"post_rollback_reading\":\"PROJECTED\",\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false},\"learner_effect\":\"NOT_TESTED\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_PENDING_CLIENT_EXIT\",\"pid\":584574,\"record_id\":\"MM02.LISTENING.L1\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_NEW_PROCESS_RECOVERY_PASS\",\"pid\":585236,\"prior_pending_exposures\":0,\"stale_poll\":\"REJECTED\",\"new_session\":true,\"durable_fields\":[\"record_id\",\"request_id\",\"session\",\"status\"],\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false}}\nFC01_DURABLE_RESTORE_NODE_ROLLBACK_RESTART_PASS\n"
+        }
+      ]
+    }
+  ]
+}
