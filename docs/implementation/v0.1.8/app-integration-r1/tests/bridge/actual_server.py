@@ -9,7 +9,7 @@ def main():
     p=argparse.ArgumentParser()
     for k in ("repo","restored","catalog","ready"):p.add_argument("--"+k,type=pathlib.Path,required=True)
     a=p.parse_args()
-    sdk=configured(a.repo,a.restored,a.catalog)
+    sdk=configured(a.repo,a.restored,a.catalog,delivery_timeout=2)
     srv,token=build_server(sdk.command)
     # Ready file is a temporary local transport bootstrap, not a persistent consumer progress file.
     fd=os.open(a.ready,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
