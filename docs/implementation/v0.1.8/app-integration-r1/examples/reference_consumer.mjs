@@ -52,8 +52,8 @@ export function httpCommand(endpoint,headers={}){
 }
 export class Consumer{
   constructor(command,progress,timeout=20000){this.command=command;this.progress=progress;this.timeout=timeout;this.session=null;this.buffer=null;this.presented=null}
-  async call(op,data={}){
-    const request_id=randomUUID();const r=await this.command({op,request_id,...data});
+  async call(op,data={},request_id=randomUUID()){
+   const r=await this.command({op,request_id,...data});
     keys(r,'request_id status reason scope learner_effect independent_credit data');
     check(r.request_id===(op==='POLL'?data.target_request_id:request_id)&&r.scope===scope&&r.learner_effect==='NOT_TESTED'&&r.independent_credit===false&&ident(r.reason),'response correlation/scope');
     return r;
@@ -67,8 +67,8 @@ export class Consumer{
     check(this.session&&row.route_status==='READY'&&row.roles.includes(role),'route held');
     this.buffer=null;this.presented=null;
     const route={record_id:row.record_id,goal:row.goal,role};
-    let r=await this.call('PRESENT',{session:this.session,route});const rid=r.request_id;
-    this.progress.save('PENDING',this.session,row.record_id,rid);
+    const rid=randomUUID();this.progress.save('PENDING',this.session,row.record_id,rid);
+    let r=await this.call('PRESENT',{session:this.session,route},rid);
     const deadline=performance.now()+this.timeout;let ticket=null,display=null;
     for(;;){
       if(r.status==='DELIVERY'){
@@ -95,5 +95,6 @@ export class Consumer{
     this.presented=null;this.buffer=null;return r.data.result;
   }
   async stop(){const r=await this.call('STOP',{session:this.session});check(r.status==='STOP','stop failed');this.progress.save('STOP',this.session,null,r.request_id);this.presented=null;this.buffer=null;return r}
+  async switch(view){const previous=this.session,r=await this.call('SWITCH',{session:previous,view});check(r.status==='OPENED'&&r.data.previous_closure&&r.data.previous_closure.connections_closed===19&&r.data.previous_closure.canonical_mutations===0&&r.data.previous_closure.persistent_sqlite===false&&r.data.session.version_binding.view===view&&!same(r.data.session,previous),'switch failed');this.session=r.data.session;this.presented=null;this.buffer=null;this.progress.save('CLOSED',previous,null,r.request_id);return this.session}
   async close(){const r=await this.call('CLOSE',{session:this.session});check(r.status==='CLOSED','close failed');this.progress.save('CLOSED',this.session,null,r.request_id);this.session=null;this.presented=null;this.buffer=null;return r}
 }
