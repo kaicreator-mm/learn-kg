@@ -12,7 +12,7 @@
     "A11": "PASS_EXTERNAL_PYTHON",
     "A12": "PASS_EXTERNAL_NODE",
     "A13": "PASS_HOLD_AND_STOP",
-    "A14": "PASS_CLIENT_RECREATION_PENDING_RECOVERY; separate process witness in progress",
+    "A14": "PASS_CLIENT_RECREATION_AND_ACTUAL_SEPARATE_PROCESS_RESTART_WITH_ZERO_PENDING_EXPOSURE",
     "A15": "PASS_STALE_REFUSAL_ZERO_MUTATION",
     "A16": "PASS_ROLLBACK_HOLD_AND_RESUME",
     "A17": "PASS_EXACT_PUBLIC_RECEIPT_COMPARISON",
@@ -67,6 +67,28 @@
           "text": "Processing ./lk-ap04-candidate-eKKdC7-repro-2\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16321 sha256=9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890\n  Stored in directory: /home/cc/.cache/pip/wheels/31/a2/6c/1560fa701221eab3019a7bf8b5944fd71b6dd85c734178d14c\nSuccessfully built learn-kg-consumer\n9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890  /tmp/lk-ap04-candidate-eKKdC7-wheel-1/learn_kg_consumer-0.1.8-py3-none-any.whl\n9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890  /tmp/lk-ap04-candidate-eKKdC7-wheel-2/learn_kg_consumer-0.1.8-py3-none-any.whl\nAP04_FRESH_RESTORE_COMPATIBILITY_REPRODUCIBLE_WHEEL_PASS\n"
         }
       ]
+    },
+    {
+      "id": "job_01M9ZA28FW00H63FN00XG3K48C",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "5c933dd97040bb59556989a80c0710df3a8e75f9d71a165ba91f7b98485e422d  /tmp/lk-ap04-candidate-eKKdC7/validation/actual/restart_node.mjs\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_PENDING_CLIENT_EXIT\",\"pid\":493484,\"record_id\":\"MM02.LISTENING.L1\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_NEW_PROCESS_RECOVERY_PASS\",\"pid\":493658,\"prior_pending_exposures\":0,\"stale_poll\":\"REJECTED\",\"new_session\":true,\"durable_fields\":[\"record_id\",\"request_id\",\"session\",\"status\"],\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false}}\n"
+        }
+      ]
     }
-  ]
+  ],
+  "restart_test_head": "018d8c1b1d518196c8b174099a4c1bece21f7111",
+  "historical_overlay": "#183/7769079674"
 }
