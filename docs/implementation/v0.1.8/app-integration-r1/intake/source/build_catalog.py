@@ -44,7 +44,11 @@ def main(a):
     require(kid=="MM02.LISTENING.L1" and set(cap["roles"])=={"SUPPORT","INDEPENDENT"},"effective route drift")
     rows=[]
     for id,x in sorted(by_id.items()):
-        row={key:x[key] for key in ("id","level","construct","goal","method_ref","positive_case_ref","negative_case_ref","qualification","availability","learner_effect")}
+        row={key:x[key] for key in ("id","level","construct","goal","method_ref","qualification","availability","learner_effect")}
+        # Cases are optional in the actual phonetics/character/open-writing records.
+        for key in ("positive_case_ref","negative_case_ref"):
+            row[key]=x.get(key)
+        row["case_reference_status"]="EXACT_PRESENT" if all(row[key] is not None for key in ("positive_case_ref","negative_case_ref")) else "NOT_AUTHORED_IN_SOURCE"
         row["record_sha256"]=f.digest(x)
         row["runtime_route"]={"status":"HOLD","reason":"NO_QUALIFIED_ROUTE_IN_SCOPED_SDK"}
         if id in legacy:row["runtime_route"]={"status":"EXACT_PRIOR_ENGINEERING_SUPPORT",**legacy[id],"independent_credit":False}
@@ -58,7 +62,7 @@ def main(a):
         ("0.1.6","v0.1.6/multimodal-r1/consumer/README.md"),
         ("0.1.7","v0.1.7/evolution-r1/release/README.md")]:
         path=root/rel;packages.append({"version":version,"path":str(path.relative_to(repo)),"blob":git(repo,"hash-object",str(path))})
-    result={"schema":"learn-kg-v018-ap00-catalog-r2","predecessor":PARENT,"tree":TREE,"source_scope":"INTERNAL_RESEARCH_ENGINEERING_ONLY","source_package_pins":40,"prior_cumulative_pass":24,"restored":{"package":65,"external":48,"archive":1,"media":3},"consumer_sources":packages,"records":rows,"counts":{"knowledge":32,"original_tasks":19,"media_total":24,"media_scoped":3,"media_hold":21,"formal_learner":0,"runtime_routes":dict(Counter(x["runtime_route"]["status"] for x in rows)),"by_level":dict(sorted(Counter(str(x["level"]) for x in rows).items()))},"coverage_note":"32 MM02 design records only; not complete HSK knowledge inventory. Prior source goals and methods retain exact typed identities. Third admitted media is not an adopted listening route. No executable scope inferred from design availability.","learner_effect":"NOT_TESTED","runtime":"NOT_RUN"}
+    result={"schema":"learn-kg-v018-ap00-catalog-r2","predecessor":PARENT,"tree":TREE,"source_scope":"INTERNAL_RESEARCH_ENGINEERING_ONLY","source_package_pins":40,"prior_cumulative_pass":24,"restored":{"package":65,"external":48,"archive":1,"media":3},"consumer_sources":packages,"records":rows,"counts":{"knowledge":32,"original_tasks":19,"media_total":24,"media_scoped":3,"media_hold":21,"formal_learner":0,"runtime_routes":dict(Counter(x["runtime_route"]["status"] for x in rows)),"by_level":dict(sorted(Counter(str(x["level"]) for x in rows).items())),"case_reference_status":dict(Counter(x["case_reference_status"] for x in rows))},"coverage_note":"32 MM02 design records only; not complete HSK knowledge inventory. Prior source goals and methods retain exact typed identities. Third admitted media is not an adopted listening route. No executable scope inferred from design availability.","learner_effect":"NOT_TESTED","runtime":"NOT_RUN"}
     out.mkdir(parents=True)
     (out/"catalog-r2.json").write_bytes(f.canonical(result)+b"\n")
     require(all(sha(path.read_bytes())==h for path,h in pins.items()) and not git(repo,"status","--porcelain"),"source changed")
