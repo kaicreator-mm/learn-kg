@@ -1,0 +1,242 @@
+{
+  "schema": "learn-kg-v018-r2-cumulative-candidate-1",
+  "status": "CANDIDATE_NOT_RELEASED",
+  "fixed_total": 20,
+  "formal_accepted": 3,
+  "actual_candidate_evidence": 16,
+  "final_cumulative_pending": 1,
+  "checks": [
+    {
+      "id": "A01",
+      "node": "AP00",
+      "scope": "exact source intake",
+      "evidence": "intake/source/validation-receipt-r2.json",
+      "jobs": [
+        "job_01M9Z4AKWP00NQYS7P855YH9A5"
+      ],
+      "state": "ACCEPTED",
+      "acceptance": "#232/7766502126"
+    },
+    {
+      "id": "A02",
+      "node": "AP01",
+      "scope": "strict contract and refusals",
+      "evidence": "contract/final-receipt-r2.json",
+      "jobs": [
+        "job_01M9Z58ECH00EGFRBA4DYA6QZ0"
+      ],
+      "state": "ACCEPTED",
+      "acceptance": "#233/7767482191"
+    },
+    {
+      "id": "A03",
+      "node": "AP01",
+      "scope": "actual frozen verifier",
+      "evidence": "contract/final-receipt-r2.json",
+      "jobs": [
+        "job_01M9Z58ECH00EGFRBA4DYA6QZ0"
+      ],
+      "state": "ACCEPTED",
+      "acceptance": "#233/7767482191"
+    },
+    {
+      "id": "A04",
+      "node": "AP02",
+      "scope": "installed source query",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z8VNQ500N4AW0ZRVWARENV",
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A05",
+      "node": "AP02",
+      "scope": "legacy correct/incorrect/unknown actual prior outcomes",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z8VNQ500N4AW0ZRVWARENV",
+        "job_01M9Z971TX00AWCC31QR78N0B7"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A06",
+      "node": "AP02",
+      "scope": "distinct actual PCM roles and observation",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z8VNQ500N4AW0ZRVWARENV",
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A07",
+      "node": "AP02",
+      "scope": "actual Node and correlated ACK, concurrency",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A08",
+      "node": "AP02",
+      "scope": "missing/corrupt client packet, refused and timeout",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P",
+        "job_01M9Z971TX00AWCC31QR78N0B7"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A09",
+      "node": "AP02",
+      "scope": "actual STOP and in-flight rollback",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z8VNQ500N4AW0ZRVWARENV",
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A10",
+      "node": "AP02",
+      "scope": "clean install and configuration",
+      "evidence": "sdk/actual-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z93J8S00YZPZJJBQ6JN21P"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A11",
+      "node": "AP04",
+      "scope": "actual external Python workflow",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9VE3500Q49S31WEKFGWPY"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A12",
+      "node": "AP04",
+      "scope": "actual external Node workflow",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9VE3500Q49S31WEKFGWPY"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A13",
+      "node": "AP04",
+      "scope": "unsupported HOLD, invalid, STOP, no qualification",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9VE3500Q49S31WEKFGWPY"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A14",
+      "node": "AP04",
+      "scope": "actual separate process restart",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9ZA28FW00H63FN00XG3K48C"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A15",
+      "node": "AP04",
+      "scope": "stale/duplicate response refusal and no mutation",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9VE3500Q49S31WEKFGWPY",
+        "job_01M9ZA28FW00H63FN00XG3K48C"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true,
+      "limitation": "Actual stale observation refusal and clean source; duplicate OBSERVE specifically demonstrated in AP02 fixture; explicit actual duplicate probe remains to close this sub-obligation."
+    },
+    {
+      "id": "A16",
+      "node": "AP04",
+      "scope": "rollback HOLD, resumes reading",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9VE3500Q49S31WEKFGWPY"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A17",
+      "node": "AP04",
+      "scope": "prior public compatibility",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9ZQHE000KAXV4TJNCR4GN"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A18",
+      "node": "AP04",
+      "scope": "fresh restore, deterministic wheel, closure",
+      "evidence": "validation/actual/preflight-receipts-r2.json",
+      "jobs": [
+        "job_01M9Z9ZQHE000KAXV4TJNCR4GN"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A19",
+      "node": "AP05",
+      "scope": "actual runnable quickstart and Skill usage feedback",
+      "evidence": "release/quickstart-receipt.json",
+      "jobs": [
+        "job_01M9ZA9E2K00HXMRNQWX7G2QDB"
+      ],
+      "state": "ACTUAL_CANDIDATE_EVIDENCE",
+      "review_pending": true
+    },
+    {
+      "id": "A20",
+      "node": "AP05",
+      "scope": "fixed cumulative ledger, exact inheritance and closure",
+      "evidence": "release/cumulative-candidate.json",
+      "jobs": [
+        "PENDING_FORMAL_INHERITANCE"
+      ],
+      "state": "PENDING_FORMAL_CLOSURE",
+      "review_pending": true
+    }
+  ],
+  "ap03": "closed preparation only; no extra denominator",
+  "scope": "INTERNAL_RESEARCH_ENGINEERING_ONLY",
+  "native": "OUT_OF_SCOPE",
+  "learner_effect": "NOT_TESTED",
+  "release": false
+}
