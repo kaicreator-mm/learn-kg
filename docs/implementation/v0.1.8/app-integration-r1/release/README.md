@@ -1,6 +1,6 @@
 # Learn-KG 0.1.8 R2 — candidate SDK delivery
 
-**Candidate only:** AP02/AP04 required scoped dispositions and final AP05 acceptance are pending. This is the local, platform-neutral SDK, not a native app or public service. HSK 1 listening (two distinct engineering roles in ADOPTED only), HSK 3 reading and HSK 2 keyboard SUPPORT; 32 catalog rows, 3 executable records in ADOPTED, 29 HOLD. No general HSK coverage, real learner assessment, speech scoring, human hearing or production qualification.
+**Candidate only:** AP04/AP05 prior conditional scope accepted; AP02 P1 focused delta and formal ordered closure pending. Corrected wheel SHA256 `2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6` (16950 bytes) supersedes the earlier wheel; actual corrected installation, Quickstart and separate-process recovery are recorded in `sdk/p1-lifecycle-receipt.json`. This is the local, platform-neutral SDK, not a native app or public service. HSK 1 listening (two distinct engineering roles in ADOPTED only), HSK 3 reading and HSK 2 keyboard SUPPORT; 32 catalog rows, 3 executable records in ADOPTED, 29 HOLD. No general HSK coverage, real learner assessment, speech scoring, human hearing or production qualification.
 
 ## Restore and install
 
