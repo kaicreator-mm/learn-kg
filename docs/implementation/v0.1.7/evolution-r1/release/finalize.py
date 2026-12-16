@@ -34,20 +34,25 @@ PINS={
 CASES=[f"E{i:02}" for i in range(1,25)]
 CLOSURE={"connections_closed":19,"canonical_mutations":0,"persistent_sqlite":False}
 K="MM02.LISTENING.L1"
-def exact_sources(repo):
+def exact_sources(repo,tested_head=None):
     prefix=ROOT.relative_to(repo)
     # Every inherited file, mode and blob is identical; additions only in EV05.
     def tree(ref):
         raw=git(repo,"ls-tree","-r","-z",ref)
         return dict((row.split(b"\t",1)[1].decode(),row.split(b"\t",1)[0].decode()) for row in raw.split(b"\0") if row)
     base=tree(BASE); current=tree("HEAD")
+    tested=tree(tested_head) if tested_head else current
+    require(all(tested.get(k)==v for k,v in base.items()),"tested inherited tree changed")
+    require(all(current.get(k)==v for k,v in tested.items()),"tested source changed")
+    evidence_names={"pre-validation.json","adoption-r1.json","rollback-r1.json","cumulative-r1.json","validation-receipt-r1.json"}
+    require(all((k.startswith(str(prefix/"release")+"/") and Path(k).name in evidence_names) or (k.startswith(str(prefix/"experience")+"/") and k.endswith(".md")) or k==str(prefix/"manifest.json") for k in current.keys()-tested.keys()),"post-test executable or unexpected delta")
     require(all(current.get(k)==v for k,v in base.items()),"inherited tree changed")
     require(all(k.startswith(str(prefix/"release")+"/") or k.startswith(str(prefix/"experience")+"/") or k==str(prefix/"manifest.json") for k in current.keys()-base.keys()),"outside EV05 write set")
     require(not git(repo,"status","--porcelain"),"dirty checkout")
     for rel,h in PINS.items():
         file=ROOT/rel
         require(git(repo,"hash-object",str(file)).decode().strip()==h,"evidence blob drift: "+rel)
-    return len(base),len(current)
+    return len(base),len(tested)
 def read(rel):return strict_json((ROOT/rel).read_bytes())
 def check_inputs(a,ctx):
     m=strict_json(MANIFEST.read_bytes())
@@ -66,8 +71,9 @@ def check_inputs(a,ctx):
     pins.update(media)
     require(all(sha(p.read_bytes())==h for p,h in pins.items()),"input byte drift")
     return pins
-def cumulative_pre(a,ctx,c):
-    nbase,nhead=exact_sources(a.repo)
+def cumulative_pre(a,ctx,c,tested_head=None):
+    tested_head=tested_head or git(a.repo,"rev-parse","HEAD").decode().strip()
+    nbase,nhead=exact_sources(a.repo,tested_head)
     pins=check_inputs(a,ctx)
     k=read("knowledge/knowledge-r1.json"); kr=read("knowledge/validation-receipt-r1.json")
     cr=read("contract/validation-receipt-r1.json"); er=read("evolution/validation-receipt-r1.json")
@@ -86,11 +92,11 @@ def cumulative_pre(a,ctx,c):
     for ids,task,path,receipt in groups:
         for case in ids:checks[case]={"status":"PASS","basis":"INHERITED_EXACT_ACCEPTED_TASK_EVIDENCE","task":task,"receipt":receipt,"blob":PINS[path]}
     require(set(checks)==set(CASES[:21]),"fixed cumulative denominator")
-    pre=dict(schema="learn-kg-v017-pre-adoption-r1",candidate_sha256=c["candidate_sha256"],head=git(a.repo,"rev-parse","HEAD").decode().strip(),tree=git(a.repo,"rev-parse","HEAD^{tree}").decode().strip(),checks=checks,source_pins=PINS,base_blobs=nbase,tested_blobs=nhead)
+    pre=dict(schema="learn-kg-v017-pre-adoption-r1",candidate_sha256=c["candidate_sha256"],head=tested_head,tree=git(a.repo,"rev-parse",tested_head+"^{tree}").decode().strip(),checks=checks,source_pins=PINS,base_blobs=nbase,tested_blobs=nhead)
     return pre,pins
 def adoption(a,ctx,c,pre):
     # Recompute, rather than trusting a caller-supplied PASS object.
-    expected,_=cumulative_pre(a,ctx,c)
+    expected,_=cumulative_pre(a,ctx,c,pre.get("head"))
     require(pre==expected,"validation receipt mismatch")
     return dict(schema="learn-kg-v017-adoption-r1",parent=PARENT,candidate_sha256=c["candidate_sha256"],validation_sha256=digest(pre),tested_head=pre["head"],tested_tree=pre["tree"],scope="INTERNAL_RESEARCH_ENGINEERING_ONLY",status="ADOPTED_SCOPED",learner_effect="NOT_TESTED")
 def resolve(a,ctx,c,pre,state):
