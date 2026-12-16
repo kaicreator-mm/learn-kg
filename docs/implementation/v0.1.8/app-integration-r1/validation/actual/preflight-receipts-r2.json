@@ -1,0 +1,94 @@
+{
+  "schema": "learn-kg-v018-ap04-candidate-preflight-receipts-1",
+  "scope": "INTERNAL_RESEARCH_ENGINEERING_ONLY",
+  "formal_activation": false,
+  "formal_acceptance_credit": 0,
+  "ap02_candidate_head": "9849435f1255606041738a2c3913704bec222e88",
+  "ap02_candidate_tree": "ba5d1fa76b70638a219520325c027b6bbe63e548",
+  "predecessor": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
+  "external_test_head": "0b9f31f1ce0388c2068e4244902d7e3ec33fa8db",
+  "compatibility_test_head": "203155255c4dad0aa870ef59cc85742ba5f10eaf",
+  "results": {
+    "A11": "PASS_EXTERNAL_PYTHON",
+    "A12": "PASS_EXTERNAL_NODE",
+    "A13": "PASS_HOLD_AND_STOP",
+    "A14": "PASS_CLIENT_RECREATION_AND_ACTUAL_SEPARATE_PROCESS_RESTART_WITH_ZERO_PENDING_EXPOSURE",
+    "A15": "PASS_STALE_REFUSAL_ZERO_MUTATION",
+    "A16": "PASS_ROLLBACK_HOLD_AND_RESUME",
+    "A17": "PASS_EXACT_PUBLIC_RECEIPT_COMPARISON",
+    "A18": "PASS_FRESH_RESTORE_CATALOG_REBUILD_REPRODUCIBLE_WHEEL"
+  },
+  "reproducible_wheel": {
+    "source_date_epoch": 1704067200,
+    "sha256": "9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890",
+    "bytes": 16321
+  },
+  "receipts": [
+    {
+      "id": "job_01M9Z9VE3500Q49S31WEKFGWPY",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "WORK=/tmp/lk-ap04-candidate-eKKdC7\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda  contract/consumer_contract.py\nde81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37  contract/response_contract.py\n034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972  contract/version_selector.py\n056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a  sdk/learn_kg_consumer.py\nc1619152703a92dd326544c6c5bda825f964999659a591eabd7bebd6fdf384a9  sdk/prior_adapter.py\n2557e17f86f3b180da4c2836502d407f5d9169f94d109e327b9c1e7e387e165f  sdk/session.py\n8d2ed073b2392507d18f8afbd78a800f156a229cc023b20f504a07b5f8a6addd  sdk/stage_package.py\n4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107  sdk/pyproject.toml\n4882c6b09735c6327a4ac50adbae0a9e6b5de02c4f9e5ccd389c5406fea7b347  bridge/command_client.mjs\n928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930  bridge/loopback_http.py\n41f568f5f19258516943b85e10d1bc03cf88615db8bb3a61f75f6a16bf920f1d  examples/reference_consumer.mjs\n17f776ec9a24a900179b358be1c43099c92c1825c64c4cb2a4db57c0ad3204ba  examples/reference_consumer.py\n2bac8fbd731954f6c633361ce0782f652c767e3d22e35ea7bc4726ab741a6b7c  validation/actual/external_node.mjs\n268018f3ad9d1d8b3cf7ee862100bd416feb9b18852f9ee3ccd609055bcc116f  validation/actual/external_python.py\n339ffc5584f21872962e95deb9c5eceb9988f4573928974d3540a9b95f75b5d2  intake/source/catalog-r2.json\n{\"bridge/loopback_http.py\": \"928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930\", \"contract/consumer_contract.py\": \"9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda\", \"contract/response_contract.py\": \"de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37\", \"contract/version_selector.py\": \"034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972\", \"sdk/learn_kg_consumer.py\": \"056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a\", \"sdk/prior_adapter.py\": \"c1619152703a92dd326544c6c5bda825f964999659a591eabd7bebd6fdf384a9\", \"sdk/pyproject.toml\": \"4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107\", \"sdk/session.py\": \"2557e17f86f3b180da4c2836502d407f5d9169f94d109e327b9c1e7e387e165f\"}\nProcessing /tmp/lk-ap04-candidate-eKKdC7-staged\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16321 sha256=771487a29329ef4c98f81c47a534b0799611ccd66b7b1d178649afef876cee8c\n  Stored in directory: /home/cc/.cache/pip/wheels/c7/7c/b5/ea8b4ea9a790c7e1c72a50a5cdfdcd34f7bee3e919e7821f58\nSuccessfully built learn-kg-consumer\nInstalling collected packages: learn-kg-consumer\nSuccessfully installed learn-kg-consumer-0.1.8\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "/tmp/lk-ap04-candidate-eKKdC7-installed/learn_kg_consumer.py 0.1.8\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"closure\": {\"canonical_mutations\": 0, \"connections_closed\": 19, \"persistent_sqlite\": false}, \"durable_fields\": [\"record_id\", \"request_id\", \"session\", \"status\"], \"independent_credit\": false, \"interrupted_pending\": \"PASS\", \"learner_effect\": \"NOT_TESTED\", \"results\": {\"reading\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"observation_sha256\": \"516bca343d934854511a046fb7098ae7ca219b1f7d30e6c0ac18650bb75f3551\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"scope\": \"EXACT_PRIOR_ENGINEERING_SUPPORT\"}, \"writing\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"observation_sha256\": \"66ca323c08901d995282c09308d64d27a2ab597bd4106471cbea8adb11c7c3a5\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"scope\": \"EXACT_PRIOR_ENGINEERING_SUPPORT\"}}, \"stale_ack_observation\": \"REJECTED\", \"status\": \"AP04_EXTERNAL_PYTHON_PASS\"}\n{\"status\":\"AP04_EXTERNAL_NODE_PASS\",\"reading\":{\"scope\":\"EXACT_PRIOR_ENGINEERING_SUPPORT\",\"outcome\":\"UNKNOWN\",\"projection\":\"PROJECTED\",\"decision\":\"CLARIFY\"},\"audio_scope\":\"ENGINEERING_ONLY\",\"audio_bytes\":177120,\"unsupported\":\"HOLD\",\"rollback_audio\":\"HOLD\",\"stale_ack\":\"REJECTED\",\"prior_observed\":\"PRESERVED_IN_RECEIPT\",\"post_rollback_reading\":\"PROJECTED\",\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false},\"learner_effect\":\"NOT_TESTED\"}\nPYTHON_EXIT=0 NODE_EXIT=0\nEXACT_PRIOR_CHECKOUT_CLEAN\n17e34a49902e7eac31614a5eeaabf2372d1e74e0012151bd56b45c643e314509  /tmp/lk-ap04-candidate-eKKdC7/python.log\na7ea62b800e8e10e5d0406b49f65419c83efdba9c278243a765a1785d35f958a  /tmp/lk-ap04-candidate-eKKdC7/node.log\n"
+        }
+      ]
+    },
+    {
+      "id": "job_01M9Z9ZQHE000KAXV4TJNCR4GN",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "{\"archive_sha256\": \"2b259e4fdf1bd79e77ad2009d945060b3423759c689858cd77fdd33e2a63cd0d\", \"external_pins\": 28, \"media_pins\": {\"LKGA-0001\": \"2300339150c3b86ee24c989ba5353ac29e6b8b2f83f70cb54b5b611398d777ff\", \"LKGA-0002\": \"2ce76aa3d0da5c695eee3e012c9e6817aac886ce654269661bfe5ed695d2078d\", \"LKGA-0011\": \"2214d88619f39387d0790a75f993a82efbb37421449b6ac3aef40b992d7be36f\"}, \"output\": \"/tmp/lk-ap04-candidate-eKKdC7/restored\", \"package_pins\": 65, \"runtime_comparison\": \"NOT_RUN\", \"status\": \"INPUT_RESTORE_PASS\", \"total_external_pins\": 48, \"transitive_history_pins\": 20}\n{\"catalog_sha256\": \"339ffc5584f21872962e95deb9c5eceb9988f4573928974d3540a9b95f75b5d2\", \"counts\": {\"by_level\": {\"1\": 6, \"2\": 6, \"3\": 6, \"4\": 4, \"5\": 5, \"6\": 5}, \"case_reference_status\": {\"EXACT_PRESENT\": 23, \"NOT_AUTHORED_IN_SOURCE\": 9}, \"formal_learner\": 0, \"knowledge\": 32, \"media_hold\": 21, \"media_scoped\": 3, \"media_total\": 24, \"original_tasks\": 19, \"runtime_routes\": {\"EXACT_PRIOR_ENGINEERING_SUPPORT\": 2, \"HOLD\": 29, \"SCOPED_ADOPTED_RESEARCH_TRANSPORT\": 1}}, \"restored\": {\"archive\": 1, \"external\": 48, \"media\": 3, \"package\": 65}, \"runtime\": \"NOT_RUN\", \"status\": \"PASS_AP00_EXACT_CATALOG\"}\n339ffc5584f21872962e95deb9c5eceb9988f4573928974d3540a9b95f75b5d2  /tmp/lk-ap04-candidate-eKKdC7/rebuilt/catalog-r2.json\n978f89208cb30e50581db903a88c7ae767733bd3d1b93a798f4f6ac5fe626244  /tmp/lk-ap04-candidate-eKKdC7/rebuilt/source-pins-r2.json\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"closure\": {\"canonical_mutations\": 0, \"connections_closed\": 19, \"persistent_sqlite\": false}, \"exact_public_fields\": [\"scope\", \"evaluation\", \"outcome\", \"projection\", \"decision\", \"observation_sha256\"], \"routes\": {\"reading\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"observation_sha256\": \"516bca343d934854511a046fb7098ae7ca219b1f7d30e6c0ac18650bb75f3551\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"scope\": \"EXACT_PRIOR_ENGINEERING_SUPPORT\"}, \"writing\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"observation_sha256\": \"66ca323c08901d995282c09308d64d27a2ab597bd4106471cbea8adb11c7c3a5\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"scope\": \"EXACT_PRIOR_ENGINEERING_SUPPORT\"}}, \"status\": \"AP04_PRIOR_COMPATIBILITY_PASS\"}\n{\"bridge/loopback_http.py\": \"928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930\", \"contract/consumer_contract.py\": \"9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda\", \"contract/response_contract.py\": \"de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37\", \"contract/version_selector.py\": \"034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972\", \"sdk/learn_kg_consumer.py\": \"056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a\", \"sdk/prior_adapter.py\": \"c1619152703a92dd326544c6c5bda825f964999659a591eabd7bebd6fdf384a9\", \"sdk/pyproject.toml\": \"4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107\", \"sdk/session.py\": \"2557e17f86f3b180da4c2836502d407f5d9169f94d109e327b9c1e7e387e165f\"}\nProcessing ./lk-ap04-candidate-eKKdC7-repro-1\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16321 sha256=9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890\n  Stored in directory: /home/cc/.cache/pip/wheels/fd/9b/a5/2bff8a96088b632cc3d785254d377df249718acd2381d572f0\nSuccessfully built learn-kg-consumer\n{\"bridge/loopback_http.py\": \"928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930\", \"contract/consumer_contract.py\": \"9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda\", \"contract/response_contract.py\": \"de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37\", \"contract/version_selector.py\": \"034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972\", \"sdk/learn_kg_consumer.py\": \"056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a\", \"sdk/prior_adapter.py\": \"c1619152703a92dd326544c6c5bda825f964999659a591eabd7bebd6fdf384a9\", \"sdk/pyproject.toml\": \"4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107\", \"sdk/session.py\": \"2557e17f86f3b180da4c2836502d407f5d9169f94d109e327b9c1e7e387e165f\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "Processing ./lk-ap04-candidate-eKKdC7-repro-2\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16321 sha256=9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890\n  Stored in directory: /home/cc/.cache/pip/wheels/31/a2/6c/1560fa701221eab3019a7bf8b5944fd71b6dd85c734178d14c\nSuccessfully built learn-kg-consumer\n9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890  /tmp/lk-ap04-candidate-eKKdC7-wheel-1/learn_kg_consumer-0.1.8-py3-none-any.whl\n9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890  /tmp/lk-ap04-candidate-eKKdC7-wheel-2/learn_kg_consumer-0.1.8-py3-none-any.whl\nAP04_FRESH_RESTORE_COMPATIBILITY_REPRODUCIBLE_WHEEL_PASS\n"
+        }
+      ]
+    },
+    {
+      "id": "job_01M9ZA28FW00H63FN00XG3K48C",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "5c933dd97040bb59556989a80c0710df3a8e75f9d71a165ba91f7b98485e422d  /tmp/lk-ap04-candidate-eKKdC7/validation/actual/restart_node.mjs\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_PENDING_CLIENT_EXIT\",\"pid\":493484,\"record_id\":\"MM02.LISTENING.L1\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_NEW_PROCESS_RECOVERY_PASS\",\"pid\":493658,\"prior_pending_exposures\":0,\"stale_poll\":\"REJECTED\",\"new_session\":true,\"durable_fields\":[\"record_id\",\"request_id\",\"session\",\"status\"],\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false}}\n"
+        }
+      ]
+    }
+  ],
+  "restart_test_head": "018d8c1b1d518196c8b174099a4c1bece21f7111",
+  "historical_overlay": "#183/7769079674"
+}
