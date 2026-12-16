@@ -36,6 +36,33 @@ def put(dst, raw, expected):
         f.write(raw)
 def git(src,*args):
     return subprocess.check_output(["git","-C",str(src),*args])
+def runtime_external_pins(manifest, prior):
+    """Derive the transitive history pins from the frozen selected-evidence contract."""
+    original = manifest["external_inputs"]
+    require(len(original)==28,"original external denominator")
+    pins = {}
+    def add(root, commit, path, digest):
+        safe_rel(path)
+        require(root in ("aux","history") and len(commit)==40 and all(q in "0123456789abcdef" for q in commit),"invalid source commit")
+        require(len(digest)==64 and all(q in "0123456789abcdef" for q in digest),"invalid digest")
+        k = (root,commit,path)
+        require(k not in pins or pins[k]==digest,"conflicting external pin: "+path)
+        pins[k] = digest
+    for x in original:
+        add(x["root"],x["commit"],x["path"],x["sha256"])
+    require(len(pins)==28,"duplicate original external identity")
+    selected = "intake/selected-evidence.json"
+    ev = json.loads(exact_file(prior/selected,manifest["package_files_sha256"][selected]))
+    require(len(ev["anchors"])==18,"selected historical anchor denominator")
+    history = set()
+    for anchor in ev["anchors"]:
+        for q in [anchor["locator"],*[x["locator"] for x in anchor["direct_dependencies"]],*anchor["authoring_provenance"]]:
+            digest = q.get("file_sha256",q.get("sha256"))
+            add("history",q["commit"],q["path"],digest)
+            history.add(("history",q["commit"],q["path"]))
+    require(len(history)==24 and len(pins)==48,"transitive external denominator")
+    return [dict(root=k[0],commit=k[1],path=k[2],sha256=v) for k,v in sorted(pins.items())]
+
 def restore(a):
     m = json.loads(exact_file(MANIFEST,MANIFEST_SHA))
     require(len(m["package_files_sha256"])==65 and len(m["external_inputs"])==28,"manifest denominator")
@@ -46,8 +73,9 @@ def restore(a):
     require(a.output.resolve()!=REPO.resolve() and REPO.resolve() not in a.output.resolve().parents,"output must be outside checkout")
     archive=a.output/"archive.zip"
     put(archive,exact_file(a.archive,m["archive_sha256"]),m["archive_sha256"])
+    external = runtime_external_pins(m,prior)
     fetched=set()
-    for x in m["external_inputs"]:
+    for x in external:
         rel=safe_rel(x["path"]); c=x["commit"]
         require(x["root"] in ("aux","history") and len(c)==40 and all(q in "0123456789abcdef" for q in c),"invalid pin")
         dst=a.output/"inputs"/x["root"]/c/rel
@@ -86,9 +114,9 @@ def restore(a):
             finally:
                 tmp.unlink(missing_ok=True)
     require({p.name for p in md.glob("*.wav")}=={h+".wav" for h in audio.values()},"unexpected audio file")
-    for x in m["external_inputs"]:
+    for x in external:
         exact_file(a.output/"inputs"/x["root"]/x["commit"]/safe_rel(x["path"]),x["sha256"])
-    print(json.dumps({"status":"INPUT_RESTORE_PASS","package_pins":65,"external_pins":28,"archive_sha256":m["archive_sha256"],"media_pins":audio,"runtime_comparison":"NOT_RUN","output":str(a.output.resolve())},sort_keys=True))
+    print(json.dumps({"status":"INPUT_RESTORE_PASS","package_pins":65,"external_pins":28,"transitive_history_pins":20,"total_external_pins":48,"archive_sha256":m["archive_sha256"],"media_pins":audio,"runtime_comparison":"NOT_RUN","output":str(a.output.resolve())},sort_keys=True))
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--archive",type=P,required=True)

@@ -137,13 +137,14 @@ def compare(args):
             need(all(x is not None for x in (args.archive,args.inputs,args.media)),"runtime inputs required")
             manifest = read(REPO/"docs/implementation/v0.1.5/decision-r1/release/candidate-manifest.json")
             prior = REPO/"docs/implementation/v0.1.5/decision-r1"
-            external = {args.inputs/x["root"]/x["commit"]/x["path"]:x["sha256"] for x in manifest["external_inputs"]}
+            from restore_joint_inputs import runtime_external_pins
+            external = {args.inputs/x["root"]/x["commit"]/x["path"]:x["sha256"] for x in runtime_external_pins(manifest,prior)}
             package = {prior/p:h for p,h in manifest["package_files_sha256"].items()}
             expected = {**package,**external,args.archive:manifest["archive_sha256"]}
             expected.update({REPO/p:h for p,h in pins.items()})
             media_pins = {args.media/(x["media"]["identity"]["sha256"]+".wav"):x["media"]["identity"]["sha256"] for x in assets.values() if x["admission_receipt"]}
             expected.update(media_pins)
-            need(len(package)==65 and len(external)==28 and len(media_pins)==3,"restore denominator")
+            need(len(package)==65 and len(external)==48 and len(media_pins)==3,"restore denominator")
             need(all(sha(p)==h for p,h in expected.items()),"restore/media before hashes")
             deliveries = []
             mode = "OK"
@@ -298,7 +299,7 @@ def compare(args):
                 need(rt.closed_receipt=={"connections_closed":19,"canonical_mutations":0,"persistent_sqlite":False},"actual closure")
                 need(all(sha(p)==h for p,h in expected.items()),"after hashes")
                 need(head==git("rev-parse","HEAD") and not git("status","--porcelain"),"clean exact replay")
-                return {"package_pins":65,"external_pins":28,"media_pins":3,"closure":rt.closed_receipt,"pinned_mutations":0,"media_mutations":0,"fresh_process":True}
+                return {"package_pins":65,"external_pins":28,"transitive_history_pins":20,"total_external_pins":48,"media_pins":3,"closure":rt.closed_receipt,"pinned_mutations":0,"media_mutations":0,"fresh_process":True}
             check("C-RESTORE",restore)
             check("C-SCOPE",scope)
         except Exception as exc:
