@@ -63,8 +63,16 @@ def main(a):
         ("0.1.7","v0.1.7/evolution-r1/release/README.md")]:
         path=root/rel;packages.append({"version":version,"path":str(path.relative_to(repo)),"blob":git(repo,"hash-object",str(path))})
     result={"schema":"learn-kg-v018-ap00-catalog-r2","predecessor":PARENT,"tree":TREE,"source_scope":"INTERNAL_RESEARCH_ENGINEERING_ONLY","source_package_pins":40,"prior_cumulative_pass":24,"restored":{"package":65,"external":48,"archive":1,"media":3},"consumer_sources":packages,"records":rows,"counts":{"knowledge":32,"original_tasks":19,"media_total":24,"media_scoped":3,"media_hold":21,"formal_learner":0,"runtime_routes":dict(Counter(x["runtime_route"]["status"] for x in rows)),"by_level":dict(sorted(Counter(str(x["level"]) for x in rows).items())),"case_reference_status":dict(Counter(x["case_reference_status"] for x in rows))},"coverage_note":"32 MM02 design records only; not complete HSK knowledge inventory. Prior source goals and methods retain exact typed identities. Third admitted media is not an adopted listening route. No executable scope inferred from design availability.","learner_effect":"NOT_TESTED","runtime":"NOT_RUN"}
+    # Record all actual cross-version source pins, not only the MM02 catalog.
+    inventory={"schema":"learn-kg-v018-ap00-source-pins-r2","predecessor":PARENT,"tree":TREE,
+      "release_package_git_blobs":m["package_files_git_blob"],
+      "decision_package_sha256":prior["package_files_sha256"],
+      "external_inputs":ext,"archive_sha256":prior["archive_sha256"],
+      "media_sha256":{p.name:p.stem for p in sorted((a.restored/"media").glob("*.wav"))},
+      "scope":"PINNED_RUNTIME_INPUTS_NOT_FULL_KNOWLEDGE_COVERAGE"}
     out.mkdir(parents=True)
     (out/"catalog-r2.json").write_bytes(f.canonical(result)+b"\n")
+    (out/"source-pins-r2.json").write_bytes(f.canonical(inventory)+b"\n")
     require(all(sha(path.read_bytes())==h for path,h in pins.items()) and not git(repo,"status","--porcelain"),"source changed")
     print(json.dumps({"status":"PASS_AP00_EXACT_CATALOG","catalog_sha256":sha((out/"catalog-r2.json").read_bytes()),"counts":result["counts"],"restored":result["restored"],"runtime":"NOT_RUN"},sort_keys=True))
 if __name__=="__main__":
