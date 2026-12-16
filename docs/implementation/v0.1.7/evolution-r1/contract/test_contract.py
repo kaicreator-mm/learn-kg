@@ -86,5 +86,16 @@ class ContractTests(unittest.TestCase):
     def test_rollback(self):
         with self.assertRaises(ContractError): self.check_proposal({**proposal(),"rollback":"DELETE_HISTORY"})
 
+    def test_overflow_json(self):
+        with self.assertRaises(ContractError): strict_json('{"x":1e999}')
+    def test_wrong_type_status(self):
+        with self.assertRaises(ContractError): validate_event({**event(),"evidence_class":[]})
+    def test_proposal_conflict(self):
+        e=event()
+        with self.assertRaises(ContractError): self.check_proposal(proposal(),events=[e,{**e,"observed_fact":"conflict"}])
+    def test_experience_conflict(self):
+        e=event(); x=dict(experience_id="fixture",event_ids=[e["event_id"]],lesson="test",action="test",applicability="test",limitation="fixture",status="CANDIDATE")
+        with self.assertRaises(ContractError): validate_experience(x,[e,{**e,"observed_fact":"conflict"}])
+
 if __name__=="__main__":
     unittest.main(verbosity=2)
