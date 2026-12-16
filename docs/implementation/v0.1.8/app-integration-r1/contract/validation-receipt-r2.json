@@ -1,0 +1,54 @@
+{
+  "schema": "learn-kg-v018-ap01-validation-r2",
+  "task": 233,
+  "base": "66ccedae533f661fe94ef37612cf258f8a0a9df7",
+  "tested_head": "603ec2335e9136b492dfe54d0663f7a02bebaed3",
+  "tested_tree": "ce62f304cd3f27f8e203773a5e2edae689ddd096",
+  "predecessor": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
+  "catalog_sha256": "339ffc5584f21872962e95deb9c5eceb9988f4573928974d3540a9b95f75b5d2",
+  "source_sha256": {
+    "consumer_contract.py": "9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda",
+    "response_contract.py": "de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37",
+    "test_contract.py": "3a5ef7dbe774a4377c2667f65124cfaa6a1d4e46b203bead861ddf3c3416ea12",
+    "version_selector.py": "034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972"
+  },
+  "attempts": [
+    {
+      "job": "job_01M9Z53D7Q00NAWAMR1ZEJ4ABC",
+      "exit": 0,
+      "scope": "exact initial script transfer and source cache readback"
+    },
+    {
+      "job": "job_01M9Z53ZDV00XFEVB9QRRBT0YN",
+      "exit": 0,
+      "tests": 32,
+      "scope": "actual version selection and request contract"
+    },
+    {
+      "job": "job_01M9Z58ECH00EGFRBA4DYA6QZ0",
+      "exit": 0,
+      "tests": 36,
+      "scope": "final request/response contract and actual frozen resolver; clean source"
+    },
+    {
+      "job": "job_01M9Z597G300BN878BZ41E96D5",
+      "exit": 0,
+      "scope": "three actual receipt/log bytes publication/readback"
+    }
+  ],
+  "files": {
+    "actual-receipt-r2.json": "b859ce706532757cf4d6b00979dce7d546d55a3d473e4089943221807a65b43f",
+    "final-receipt-r2.json": "1a31f7d4329856214eb4848eb3e776050c4b85d2f66d0389467c2fd9eb0f221b",
+    "final-test.log": "2896cfa3d6941018a82840aa7b2db0e57a77eb9994899daae1f7ece964725fc0"
+  },
+  "checks": {
+    "A02": "PASS_ACTUAL_CONTRACT_TESTS",
+    "A03": "PASS_ACTUAL_FROZEN_RESOLVER"
+  },
+  "tests": 36,
+  "actual_sdk_runtime": "NOT_RUN",
+  "actual_transport": "NOT_RUN_AP01",
+  "human_hearing": "NOT_TESTED",
+  "learner_effect": "NOT_TESTED",
+  "production": false
+}
