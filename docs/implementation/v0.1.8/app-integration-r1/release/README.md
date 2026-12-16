@@ -1,6 +1,6 @@
-# Learn-KG 0.1.8 R2 — candidate SDK delivery
+# Learn-KG 0.1.8 R2 — scoped internal SDK delivery
 
-**Candidate only:** AP04/AP05 prior conditional scope accepted; AP02 P1 focused delta and formal ordered closure pending. Corrected wheel SHA256 `2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6` (16950 bytes) supersedes the earlier wheel; actual corrected installation, Quickstart and separate-process recovery are recorded in `sdk/p1-lifecycle-receipt.json`. This is the local, platform-neutral SDK, not a native app or public service. HSK 1 listening (two distinct engineering roles in ADOPTED only), HSK 3 reading and HSK 2 keyboard SUPPORT; 32 catalog rows, 3 executable records in ADOPTED, 29 HOLD. No general HSK coverage, real learner assessment, speech scoring, human hearing or production qualification.
+**Scoped internal delivery:** AP02 P1 accepted and AP02/AP04 merged exactly; AP05 conditional acceptance is consumed only after the exact final gate and merged tree readback recorded in #237 and #230. Corrected wheel SHA256 `2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6` (16950 bytes) supersedes the earlier wheel; actual corrected installation, Quickstart and separate-process recovery are recorded in `sdk/p1-lifecycle-receipt.json`. This is the local, platform-neutral SDK, not a native app or public service. HSK 1 listening (two distinct engineering roles in ADOPTED only), HSK 3 reading and HSK 2 keyboard SUPPORT; 32 catalog rows, 3 executable records in ADOPTED, 29 HOLD. No general HSK coverage, real learner assessment, speech scoring, human hearing or production qualification.
 
 ## Restore and install
 
@@ -28,4 +28,4 @@ Skill: `skills/learn-kg-consumer/SKILL.md` plus this current import/transport ha
 
 ## Delivery boundaries and evidence
 
-The cumulative candidate ledger distinguishes accepted evidence, actual candidate evidence, and outstanding acceptance. The source manifest pins exact candidate files and known deterministic wheel; it is not a release authorization. Formal AP02/AP04/AP05 closure and exact merge/invariance checks remain required by frozen R2, no extra account or permission requirement. No CI PASS is asserted. Existing three WAV reused; Gemini only if an actual gap is found.
+The historical candidate ledger is retained; `release/cumulative-final.json` binds A01–18 formal acceptances, A19 conditional acceptance and the A20 deterministic final gate. Final AP05 disposition is the immutable merged-tree receipt on #237 and #230; the in-tree ledger intentionally does not assert its own post-merge success. The manifest pins every version-root blob except itself and the corrected deterministic wheel. Internal delivery only, not public release authorization. No extra account or permission requirement. No CI PASS is asserted. Existing three WAV reused; Gemini only if an actual gap is found.
