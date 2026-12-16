@@ -73,6 +73,13 @@ def build():
         require(m["scope_decision"]=="ADMITTED_INTERNAL_RESEARCH_TRANSPORT_ONLY" and m["media"]["admission"]=="ADMITTED_SCOPED" and receipt["decision"]=="ADMITTED_SCOPED" and receipt["identity"]==m["media"]["identity"] and receipt["role"]==role and receipt["goal"]==b["goal"] and receipt["target"]==b["target"] and receipt["purpose"]==b["purpose"] and receipt["media_sha256"]==digest(m["media"]),"actual admission receipt mismatch")
         return dict(asset_id=a,sha256=m["media"]["identity"]["sha256"],role=role,receipt_sha256=digest(receipt))
     roles={"SUPPORT":exact_role("LKGA-0001","SUPPORT"),"INDEPENDENT":exact_role("LKGA-0002","INDEPENDENT")}
+    witnesses={}
+    for role,row in roles.items():
+        asset=row["asset_id"]
+        case=report["cases"]["A-"+asset]; ev=case["evidence"]
+        require(case["kind"]=="actual_audio" and case["status"]=="PASS" and ev["actual_status"]=="PRESENTABLE" and ev["role"]==role and ev["source_sha256"]==row["sha256"] and ev["human_hearing"]=="NOT_TESTED","actual transport witness mismatch")
+        require(type(ev["payload_bytes"]) is int and ev["payload_bytes"]>0 and len(ev["payload_sha256"])==64,"missing transport evidence")
+        witnesses[asset]=ev
     rejected=[]
     for asset,role in [("LKGA-0003","SUPPORT"),("LKGA-0011","SUPPORT")]:
         try: exact_role(asset,role)
@@ -87,7 +94,7 @@ def build():
     except ContractError as err: rejected.append(dict(asset_id=None,status="REJECTED",reason=str(err),operation="PROMOTE_LEARNER_CREDIT"))
     else: raise ContractError("credit promotion accepted")
     require(len(events)==7 and len(experiences)==6 and len(rejected)==3,"fixed EV02 source inventory")
-    return dict(schema="learn-kg-v017-ev02-knowledge-r1",parent=PARENT,events=events,experiences=experiences,proposal=proposal,rejected_alternatives=rejected,actual_prior_report_sha256=sha(recovered[0]),old_record_sha256=digest(old),current_candidate_status="PROPOSED_NOT_ADOPTED",runtime="NOT_RUN",learner_effect="NOT_TESTED")
+    return dict(schema="learn-kg-v017-ev02-knowledge-r1",parent=PARENT,events=events,experiences=experiences,proposal=proposal,rejected_alternatives=rejected,actual_prior_report_sha256=sha(recovered[0]),actual_transport_witnesses=witnesses,old_record_sha256=digest(old),current_candidate_status="PROPOSED_NOT_ADOPTED",runtime="NOT_RUN",learner_effect="NOT_TESTED")
 if __name__=="__main__":
     import argparse
     p=argparse.ArgumentParser(); p.add_argument("--output",type=Path,required=True); a=p.parse_args()
