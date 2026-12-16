@@ -1,0 +1,207 @@
+{
+  "schema": "learn-kg-v017-task-dag-draft-1",
+  "status": "DRAFT_NOT_ACTIVATED",
+  "parent_issue": 216,
+  "product_freeze_comment": 7760134575,
+  "product_head": "aa56841628356b5b2713fd7ea38fd1a47ad861a9",
+  "standard_revision": "4.19.0@933c4fd3e0e1b9f1a73ed6a9b552077baaf5376c",
+  "task_count": 6,
+  "edge_count": 6,
+  "required_final_cases": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+  ],
+  "tasks": [
+    {
+      "id": "EV00",
+      "title": "前版恢复与经验资产接入",
+      "depends_on": [],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/intake/",
+        ".agent/execution/EV00/"
+      ],
+      "review_policy": "recommended",
+      "risk": "medium",
+      "acceptance": "E01; exact inherited manifest, 65+48+archive+3 audio; current history ledger read; actual source inventory",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    },
+    {
+      "id": "EV01",
+      "title": "经验与知识修订合同",
+      "depends_on": [],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/contract/",
+        ".agent/execution/EV01/"
+      ],
+      "review_policy": "required",
+      "risk": "high",
+      "acceptance": "E03–05, E13 semantic contract; strict event/proposal/delta/evidence validation; no runtime effects",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    },
+    {
+      "id": "EV02",
+      "title": "真实反馈与修订知识包",
+      "depends_on": [
+        "EV00",
+        "EV01"
+      ],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/knowledge/",
+        ".agent/execution/EV02/"
+      ],
+      "review_policy": "recommended",
+      "risk": "medium",
+      "acceptance": "E02, E06–10; six actual historic feedback events plus source-bound route proposal and rejected alternatives; preserve original scope",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    },
+    {
+      "id": "EV03",
+      "title": "影响分析、候选差量与迁移工具",
+      "depends_on": [
+        "EV00",
+        "EV01"
+      ],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/evolution/",
+        ".agent/execution/EV03/"
+      ],
+      "review_policy": "required",
+      "risk": "high",
+      "acceptance": "E11–15; actual typed graph, impact, exact parent/old value, deterministic overlay candidate and rollback mechanism",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    },
+    {
+      "id": "EV04",
+      "title": "实际使用驱动进化闭环",
+      "depends_on": [
+        "EV02",
+        "EV03"
+      ],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/consumer/",
+        ".agent/execution/EV04/"
+      ],
+      "review_policy": "required",
+      "risk": "high",
+      "acceptance": "E16–21; real existing MM04 transport and representative legacy API, old/candidate behavior and negative checks",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    },
+    {
+      "id": "EV05",
+      "title": "累计验证、采用、回退及交付",
+      "depends_on": [
+        "EV04"
+      ],
+      "owned_write_set": [
+        "docs/implementation/v0.1.7/evolution-r1/release/",
+        "docs/implementation/v0.1.7/evolution-r1/experience/",
+        "docs/implementation/v0.1.7/evolution-r1/manifest.json",
+        ".agent/execution/EV05/"
+      ],
+      "review_policy": "required",
+      "risk": "high",
+      "acceptance": "E01–24 fixed cumulative denominator, actual candidate adoption/rejection/rollback, exact clean restore and delivery; prior evidence only inherited",
+      "status": "PROPOSED_NOT_ACTIVATED",
+      "merge_target": "version/v0.1.7-evolution-r1",
+      "required_gates": [
+        "JIT exact input/base and native dependency admission",
+        "actual task-owned validation and applicable CI",
+        "frozen review policy condition",
+        "exact merge/readback and experience"
+      ],
+      "forbidden_scope": [
+        "frozen L1/L2/DAG or predecessor",
+        "other task write set",
+        "public/main/production/model training or learner qualification",
+        "unverified source promotion or automatic score/media admission changes"
+      ]
+    }
+  ]
+}
