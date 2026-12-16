@@ -1,0 +1,6 @@
+# MM05 author attempts
+- Historical G1 role-conflict receipt #209/7745098116 preserved; G1 superseded #209/7754613183 after Owner removed independent identity gate.
+- G2 dispatch, Owner and task contract read; branch ref GET 404 (not created/visible), repeated exact base read successful, no newer claim visible. Claim #209/7754653282. Prior target exposure disclosed; no target results opened in this authoring attempt.
+- Exact frozen tree metadata: 1092 blobs; source manifests, 32 knowledge records in six groups, original19 and additive5 resource dispositions, three scoped audio receipts, trace, source-bound scoring and earlier task/binding/rubric contracts read. No new audio gap requiring generation at author stage.
+- Actual isolated exact-base checkout, deterministic reference generation, source-bound 14 scoring variants and deterministic readback; result printed by job. Scope: author only; no comparator/replay/human hearing or learner qualification.
+- Lesson: preserve original dispositions separately from effective research scope; use exact input pins and finite case IDs; missing required witness must HOLD. Known target exposure is not blind evidence. Validation here checks reference construction and source rubric, not target correctness.
