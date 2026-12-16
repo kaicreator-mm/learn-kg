@@ -1,0 +1,228 @@
+{
+  "schema": "learn-kg-v018-consumer-sdk-task-dag-r2",
+  "status": "L2_DELTA_DRAFT_NOT_ACTIVATED",
+  "version": "0.1.8",
+  "revision": "R2",
+  "parent_issue": 230,
+  "ads": "4.19.0",
+  "owner_scope": "#230/7766025342",
+  "product_subject": "1221941766cf286fcb3ffcfd8f66cef36ef39e1b",
+  "superseded_r1": "362b1e0a24b93e7853526d95ca78cf0239bfe4b3",
+  "learn_kg_predecessor": "7f0ca97937d6d1a3b25131bd6af47a5a13772715",
+  "nodes": [
+    {
+      "id": "AP00",
+      "name": "Cross-version actual asset intake and capability gap inventory",
+      "depends_on": [],
+      "owner": "Learn-KG",
+      "write_set": [
+        "intake/source/"
+      ],
+      "review": "recommended",
+      "acceptance": [
+        "AC01"
+      ],
+      "checks": [
+        "A01"
+      ],
+      "outputs": [
+        "exact prior source restore and source/capability/coverage catalog",
+        "explicit source gaps and reuse receipt"
+      ]
+    },
+    {
+      "id": "AP01",
+      "name": "Unified consumer contract and validated version selection",
+      "depends_on": [],
+      "owner": "Learn-KG",
+      "write_set": [
+        "contract/",
+        "tests/contract/"
+      ],
+      "review": "required",
+      "acceptance": [
+        "AC02",
+        "AC06"
+      ],
+      "checks": [
+        "A02",
+        "A03"
+      ],
+      "outputs": [
+        "strict public source/task/operation/session/wire DTO",
+        "actual terminal adoption/rollback verifier and refusal vectors"
+      ]
+    },
+    {
+      "id": "AP02",
+      "name": "Actual teaching Workflow and consumer SDK",
+      "depends_on": [
+        "AP00",
+        "AP01"
+      ],
+      "owner": "Learn-KG",
+      "write_set": [
+        "sdk/",
+        "bridge/",
+        "tests/sdk/",
+        "tests/bridge/"
+      ],
+      "review": "required",
+      "acceptance": [
+        "AC02",
+        "AC03",
+        "AC04",
+        "AC05",
+        "AC06",
+        "AC07"
+      ],
+      "checks": [
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "outputs": [
+        "importable/installable Python SDK over actual prior consumers",
+        "source query and workflow, actual local transport and ACK/STOP/rollback",
+        "actual positive/negative tests"
+      ]
+    },
+    {
+      "id": "AP03",
+      "name": "Common reference consumers, examples and Skill",
+      "depends_on": [
+        "AP01"
+      ],
+      "owner": "Learn-KG",
+      "write_set": [
+        "examples/",
+        "skills/",
+        "docs/consumer/",
+        "tests/examples/"
+      ],
+      "review": "recommended",
+      "acceptance": [
+        "AC03",
+        "AC04",
+        "AC05",
+        "AC07",
+        "AC08"
+      ],
+      "checks": [
+        "A11/A12/A13/A14 developer preparation; actual AP04",
+        "A19 handoff preparation"
+      ],
+      "outputs": [
+        "external Python and Node reference consumer",
+        "source-bound example workflows and durable progress",
+        "SDK usage Skill and downstream integration notes"
+      ],
+      "notes": "Use frozen contract only; actual SDK runtime final AP04; no xlearn product code."
+    },
+    {
+      "id": "AP04",
+      "name": "Actual platform-neutral teaching closure with synthetic learners",
+      "depends_on": [
+        "AP02",
+        "AP03"
+      ],
+      "owner": "Learn-KG",
+      "write_set": [
+        "validation/actual/"
+      ],
+      "review": "required",
+      "acceptance": [
+        "AC03",
+        "AC04",
+        "AC05",
+        "AC06",
+        "AC07"
+      ],
+      "checks": [
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "outputs": [
+        "actual independent Python and Node process workflows using real SDK",
+        "actual feedback, rollback, stop, restart, compatibility and zero mutation receipts"
+      ],
+      "notes": "No native App or human evaluation claim; mocks cannot replace actual runtime."
+    },
+    {
+      "id": "AP05",
+      "name": "SDK delivery, experience and cumulative closeout",
+      "depends_on": [
+        "AP04"
+      ],
+      "owner": "Learn-KG",
+      "write_set": [
+        "release/",
+        "experience/",
+        "manifest.json"
+      ],
+      "review": "required",
+      "acceptance": [
+        "AC01",
+        "AC02",
+        "AC03",
+        "AC04",
+        "AC05",
+        "AC06",
+        "AC07",
+        "AC08"
+      ],
+      "checks": [
+        "A19",
+        "A20",
+        "A01–A18 cumulative"
+      ],
+      "outputs": [
+        "exact SDK package manifest/installation handoff",
+        "fixed 20 evidence ledger, source and version pins",
+        "M10 experience and 0.1.9 handoff"
+      ]
+    }
+  ],
+  "native_dependencies": [
+    [
+      "AP00",
+      "AP02"
+    ],
+    [
+      "AP01",
+      "AP02"
+    ],
+    [
+      "AP01",
+      "AP03"
+    ],
+    [
+      "AP02",
+      "AP04"
+    ],
+    [
+      "AP03",
+      "AP04"
+    ],
+    [
+      "AP04",
+      "AP05"
+    ]
+  ],
+  "checks_total": 20,
+  "product_runtime": "NOT_RUN",
+  "spike": "PASS_ACTUAL_CROSS_PROCESS_ACK_ONLY",
+  "android": "OUT_OF_SCOPE",
+  "xlearn_product_integration": "DOWNSTREAM_OWNERSHIP_NOT_REQUIRED",
+  "history_independent": true
+}
