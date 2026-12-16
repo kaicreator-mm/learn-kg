@@ -2,6 +2,7 @@
 import copy
 import hashlib
 import json
+import math
 import re
 
 SCOPE = "INTERNAL_RESEARCH_ENGINEERING_ONLY"
@@ -39,7 +40,11 @@ def strict_json(raw):
     def invalid(_):
         raise ContractError("non-finite JSON")
     try:
-        return json.loads(raw, object_pairs_hook=unique_pairs, parse_constant=invalid)
+        def finite_float(value):
+            result = float(value)
+            require(math.isfinite(result), "non-finite JSON")
+            return result
+        return json.loads(raw, object_pairs_hook=unique_pairs, parse_constant=invalid, parse_float=finite_float)
     except (ValueError, UnicodeError, TypeError) as exc:
         raise ContractError(str(exc)) from exc
 
@@ -82,9 +87,9 @@ def validate_event(v):
     source(v["source"]); text(v["source_event"])
     require(v["event_id"] == event_identity(v["source"],v["source_event"]), "event identity mismatch")
     hexid(v["evidence_sha256"])
-    require(v["evidence_class"] in CLASSES and v["raw_status"] in {"AVAILABLE","NOT_FOUND","NOT_CHECKED","NOT_APPLICABLE"}, "evidence status")
+    require(type(v["evidence_class"]) is str and type(v["raw_status"]) is str and v["evidence_class"] in CLASSES and v["raw_status"] in {"AVAILABLE","NOT_FOUND","NOT_CHECKED","NOT_APPLICABLE"}, "evidence status")
     for k in ("observed_fact","expected","cause"): text(v[k])
-    require(v["outcome"] in OUTCOMES and v["scope"] == SCOPE and v["learner_effect"] == "NOT_TESTED", "scope/outcome")
+    require(type(v["outcome"]) is str and v["outcome"] in OUTCOMES and v["scope"] == SCOPE and v["learner_effect"] == "NOT_TESTED", "scope/outcome")
     if v["raw_status"] in {"NOT_FOUND","NOT_CHECKED"}:
         require(v["outcome"] == "UNKNOWN", "unavailable raw cannot prove outcome")
     if v["evidence_class"] in {"SECONDARY_REPORT","SOURCE_ASSERTION","REAL_LEARNER"}:
@@ -93,24 +98,29 @@ def validate_event(v):
         require(v["outcome"] == "UNKNOWN", "real learner outside scope")
     return copy.deepcopy(v)
 
-def append_event(events, event):
-    """Pure idempotent append; reject conflicting duplicates, including pre-existing ones."""
-    result=[]; seen={}
-    for raw in [*events,event]:
+def event_index(events):
+    require(type(events) is list, "event collection")
+    result={}
+    for raw in events:
         row=validate_event(raw)
         key=row["event_id"]
-        if key in seen:
-            require(seen[key] == digest(row), "conflicting event identity")
+        if key in result:
+            require(digest(result[key]) == digest(row), "conflicting event identity")
             continue
-        seen[key]=digest(row); result.append(row)
+        result[key]=row
     return result
+
+def append_event(events, event):
+    """Pure idempotent append; reject conflicting duplicates, including pre-existing ones."""
+    require(type(events) is list, "event collection")
+    return list(event_index([*events,event]).values())
 
 def validate_experience(v, events):
     fields(v,"experience_id event_ids lesson action applicability limitation status")
     for k in ("experience_id","lesson","action","applicability","limitation"): text(v[k])
-    require(v["status"] in {"CANDIDATE","OBSERVED_REUSE","HOLD"}, "experience status")
+    require(type(v["status"]) is str and v["status"] in {"CANDIDATE","OBSERVED_REUSE","HOLD"}, "experience status")
     require(type(v["event_ids"]) is list and len(v["event_ids"])>0 and all(type(x) is str for x in v["event_ids"]) and len(set(v["event_ids"]))==len(v["event_ids"]), "event references")
-    known={validate_event(x)["event_id"] for x in events}
+    known=set(event_index(events))
     require(set(v["event_ids"])<=known,"unresolved experience evidence")
     return copy.deepcopy(v)
 
@@ -143,7 +153,7 @@ def validate_proposal(v, *, parent, old_record, events):
     require(cap["goal"]==old_record.get("goal") and cap["case"]==old_record.get("positive_case_ref"),"goal/case mismatch")
     ids=v["evidence_event_ids"]
     require(type(ids) is list and len(ids)>0 and all(type(x) is str for x in ids) and len(set(ids))==len(ids),"evidence event references")
-    known={e["event_id"]:e for e in (validate_event(x) for x in events)}
+    known=event_index(events)
     require(set(ids)<=set(known),"unresolved proposal evidence")
     require(any(known[i]["evidence_class"]=="ENGINEERING_OBSERVED" and known[i]["raw_status"]=="AVAILABLE" and known[i]["outcome"]=="PASS" for i in ids),"actual observed success required")
     require(type(v["invariants"]) is list and tuple(v["invariants"])==INVARIANTS,"invariants")
