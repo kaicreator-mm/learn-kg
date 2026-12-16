@@ -103,12 +103,20 @@ def graph(ctx):
         mn=node("disposition:"+assetkey(ident),"disposition",dict(asset=ident,decision=m["scope_decision"],record_sha256=digest(m)))
         an=node(assetkey(ident),"asset",ident)
         edge(ref(b["goal"]),tn,"goal",{"blob":PINS["tasks/audio-task-candidates.json"],"asset":aid})
-        edge(ref(b["target"]["source_ref"]),tn,"target_case",{"blob":PINS["tasks/audio-task-candidates.json"],"asset":aid})
+        target=b["target"]
+        if set(target)=={"source_ref"}:
+            edge(ref(target["source_ref"]),tn,"target_case",{"blob":PINS["tasks/audio-task-candidates.json"],"asset":aid})
+        elif set(target)=={"sidecar"}:
+            s=target["sidecar"];fields(s,"commit path row_id sha256")
+            hexid(s["commit"],40);hexid(s["sha256"])
+            sn=node("sidecar:"+digest(s),"sidecar_reference",s)
+            edge(sn,tn,"target_sidecar_reference",{"blob":PINS["tasks/audio-task-candidates.json"],"asset":aid,"resolution":"REFERENCE_ONLY_OUTSIDE_INDEX"})
+        else: raise ContractError("unknown target identity kind")
         edge(an,tn,"stimulus",{"blob":PINS["tasks/audio-task-candidates.json"],"asset":aid})
         edge(an,mn,"media_identity",{"blob":PINS["resources/g05-resource-delta.json"],"asset":aid})
         edge(tn,mn,"exact_binding_join",{"task_blob":PINS["tasks/audio-task-candidates.json"],"disposition_blob":PINS["resources/g05-resource-delta.json"],"asset":aid})
         for kid,k in sorted(ctx["knowledge"].items()):
-            if k.get("goal")==b["goal"] and k.get("positive_case_ref")==b["target"]["source_ref"] and k.get("construct")==b["construct"]:
+            if k.get("goal")==b["goal"] and k.get("positive_case_ref")==b["target"].get("source_ref") and "source_ref" in b["target"] and k.get("construct")==b["construct"]:
                 edge("knowledge:"+kid,tn,"exact_goal_case_construct_join",{"knowledge_blob":PINS["knowledge/skill-knowledge.json"],"task_blob":PINS["tasks/audio-task-candidates.json"],"record":kid,"asset":aid})
         for fn in ("present","observe"):
             cn=node("consumer:"+fn+":"+assetkey(ident),"consumer",dict(method=fn,asset=ident,source_blob=PINS["consumer/multimodal_runtime.py"]))
@@ -116,7 +124,7 @@ def graph(ctx):
             edge(tn,cn,"actual_task_lookup",{"blob":PINS["consumer/multimodal_runtime.py"],"method":fn,"attribute":"_tasks"})
     # Index scope deliberately excludes new G05 held candidates without original
     # task records, legacy decision internals and unknown external consumers.
-    return dict(nodes=sorted(nodes.values(),key=lambda x:x["id"]),edges=sorted(edges.values(),key=lambda x:(x["dependency"],x["consumer"],x["relation"],digest(x))),coverage={"knowledge":32,"original_tasks":19,"original_dispositions":19,"new_held_resources":5,"outside_index":"UNKNOWN","runtime_behavior":"NOT_RUN"})
+    return dict(nodes=sorted(nodes.values(),key=lambda x:x["id"]),edges=sorted(edges.values(),key=lambda x:(x["dependency"],x["consumer"],x["relation"],digest(x))),coverage={"knowledge":32,"original_tasks":19,"original_dispositions":19,"new_held_resources":5,"outside_index":"UNKNOWN","sidecar_targets":"REFERENCE_ONLY","runtime_behavior":"NOT_RUN"})
 def impact(g,start):
     ids={n["id"] for n in g["nodes"]}
     require(start in ids,"unknown impact root")
@@ -148,7 +156,7 @@ def attest(ctx,proposal,parent):
         aid=row["asset_id"];t=ctx["tasks"].get(aid);m=ctx["media"].get(aid)
         require(t is not None and m is not None,"unresolved actual asset")
         b=t["binding"];receipt=m["admission_receipt"];ident=m["media"]["identity"]
-        require(b==m["binding"] and b["stimulus"]==ident and b["goal"]==cap["goal"] and b["target"]["source_ref"]==cap["case"] and b["construct"]==cap["construct"] and b["role"]==role and b["purpose"]=="INTERNAL_RESEARCH","actual task identity/role mismatch")
+        require(b==m["binding"] and b["stimulus"]==ident and b["goal"]==cap["goal"] and b["target"].get("source_ref")==cap["case"] and b["construct"]==cap["construct"] and b["role"]==role and b["purpose"]=="INTERNAL_RESEARCH","actual task identity/role mismatch")
         require(m["scope_decision"]=="ADMITTED_INTERNAL_RESEARCH_TRANSPORT_ONLY" and m["media"]["admission"]=="ADMITTED_SCOPED" and receipt is not None and receipt["decision"]=="ADMITTED_SCOPED","held asset")
         require(ident==dict(asset_id=aid,sha256=row["sha256"]) and receipt["identity"]==ident and receipt["role"]==role and receipt["goal"]==b["goal"] and receipt["target"]==b["target"] and receipt["purpose"]==b["purpose"] and receipt["media_sha256"]==digest(m["media"]) and row["receipt_sha256"]==digest(receipt),"actual receipt mismatch")
         case=ctx["report"]["cases"].get("A-"+aid)
