@@ -1,0 +1,208 @@
+{
+  "schema": "learn-kg-v019-r1-cumulative-candidate-1",
+  "status": "FC03_CANDIDATE_NOT_ACTIVATED_NOT_RELEASED",
+  "scope": "INTERNAL_RESEARCH_ENGINEERING_ONLY",
+  "predecessor": {
+    "head": "3630207601451be3a6618290144e73a38daabb3d",
+    "tree": "23600a9e142c90813ffe5b15f88f1974e0017541",
+    "terminal": "#237/7773240474"
+  },
+  "candidate_inputs": {
+    "head": "844e0946531c1299fbeada350c7ced07e6830d4c",
+    "additive_owned_files": [
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/experience/cross-version-handoff.json",
+        "blob": "1383067615f7d3950198ec9d7aeeb53fda28bd4b"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/experience/history-checkpoint-r1.json",
+        "blob": "b93d63aff1ad3525a7dfec4dec353c053afefa1a"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/experience/history-terminal-r1.json",
+        "blob": "81cd11092714249682f16a578d6e1ac2fee58fee"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/intake/cross-version-index.json",
+        "blob": "3b1dcf8111b558f371620d43140c1eaa604f31c8"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/intake/durable-recovery.md",
+        "blob": "38a0ae40c712563030cf25ef34dad2c3e1e3a533"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/intake/durable-source-preflight.json",
+        "blob": "95514f9f0b920b6919e4af627f053c83fa8de05d"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/intake/remote-origin-recovery.json",
+        "blob": "72767c35a4263444dd435ea22f3b7e6df48b56e1"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/intake/verified-input-cache-alternative.md",
+        "blob": "2a610710025fb7f3cd8d4ea3b53a1450258d960f"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/stability/consumer-delivery.md",
+        "blob": "00811a85c3b3a5da78eb31de17ed4f3b313db167"
+      },
+      {
+        "path": "docs/implementation/v0.1.9/final-consolidation-r1/stability/installed-sdk-witness.json",
+        "blob": "3fd13ddcfd7faab855934441033a9c73eae42b12"
+      }
+    ],
+    "design": {
+      "head": "e587011d14664d345a42f679610aa26df398fdb7",
+      "tree": "b76293b44a409ab5a9aa88a0ecd3fbfb2d163c53",
+      "pr": 245,
+      "status": "PROPOSED_PENDING_DISPOSITION",
+      "files": [
+        {
+          "path": "docs/implementation/v0.1.9/final-consolidation-r1/design-preflight.json",
+          "blob": "987b125d1838236f6f1d95b28607179e5996a4df"
+        },
+        {
+          "path": "docs/implementation/v0.1.9/final-consolidation-r1/design.md",
+          "blob": "37900f36b0adbdfb5a001fcd541d034988ac8da9"
+        },
+        {
+          "path": "docs/implementation/v0.1.9/final-consolidation-r1/experience/design-intake.md",
+          "blob": "b65521ae24be0b5a8fce233239cea7570ee3c914"
+        },
+        {
+          "path": "docs/implementation/v0.1.9/final-consolidation-r1/task-dag.json",
+          "blob": "2bef1ed246f8f2aca08f4a07e6d7bd8a91ee3327"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "F01",
+      "node": "FC00",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Exact predecessor terminal 6/6,20/20; no predecessor changes",
+      "evidence": [
+        "intake/cross-version-index.json",
+        "#230/7773242481",
+        "#237/7773240474"
+      ]
+    },
+    {
+      "id": "F02",
+      "node": "FC00",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Eight-version exact asset/residual index; inherited identities and original residuals retained",
+      "evidence": [
+        "intake/cross-version-index.json"
+      ]
+    },
+    {
+      "id": "F03",
+      "node": "FC01",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Fresh remote-origin restore exact65/48/3+archive and 13 Git pins; catalog/pins match; verified offline wheel install; corrected deterministic two-build evidence inherited from 0.1.8",
+      "evidence": [
+        "intake/remote-origin-recovery.json",
+        "intake/durable-source-preflight.json",
+        "stability/installed-sdk-witness.json",
+        "#237/7773240474"
+      ]
+    },
+    {
+      "id": "F04",
+      "node": "FC01",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Actual installed SDK reading and listening transport, scoped feedback; no learner effect",
+      "evidence": [
+        "stability/installed-sdk-witness.json",
+        "#244/7775283542",
+        "#244/7775590678"
+      ]
+    },
+    {
+      "id": "F05",
+      "node": "FC01",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Actual rollback and separate-process restart, stale ACK/POLL rejected, zero prior pending exposure, 19 connections closed, zero mutation/no persistent SQLite",
+      "evidence": [
+        "stability/installed-sdk-witness.json"
+      ]
+    },
+    {
+      "id": "F06",
+      "node": "FC01",
+      "state": "ACTUAL_CANDIDATE_SCOPED",
+      "summary": "Observed missing example dependency corrected and retry passed; remote-origin recovery verified; no new core audio gap; nonreturning cleanup and unsupported routes retain HOLD",
+      "evidence": [
+        "stability/installed-sdk-witness.json",
+        "intake/remote-origin-recovery.json",
+        "stability/consumer-delivery.md"
+      ]
+    },
+    {
+      "id": "F07",
+      "node": "FC02",
+      "state": "ACTUAL_ACCOUNTING_COMPLETE",
+      "summary": "920/920 classified; 215 direct,705 unavailable,0 unchecked; duplicate transitions reconciled; no inferred PASS",
+      "evidence": [
+        "experience/history-terminal-r1.json",
+        "#183/7779015836"
+      ]
+    },
+    {
+      "id": "F08",
+      "node": "FC02",
+      "state": "ACTUAL_CANDIDATE",
+      "summary": "Cross-version handoff, 57 supplementary IDs/75 report pointers checked; exact M10 entry/playbook/closure/registry bound and six patterns mapped to actual evidence; no new raw recovery or qualification",
+      "evidence": [
+        "experience/cross-version-handoff.json",
+        "intake/cross-version-index.json",
+        "stability/consumer-delivery.md",
+        "docs/methodology/README.md",
+        "docs/methodology/M10-consolidated-playbook.md",
+        "docs/methodology/M10-closure.md",
+        "docs/methodology/patterns/registry.json"
+      ]
+    },
+    {
+      "id": "F09",
+      "node": "FC03",
+      "state": "CANDIDATE_MANIFEST_PENDING_FORMAL_REBIND",
+      "summary": "Ten-check ledger and exact owned-file inventory; design remains separate until accepted; manifest excludes itself",
+      "evidence": [
+        "manifest.json"
+      ]
+    },
+    {
+      "id": "F10",
+      "node": "FC03",
+      "state": "PENDING",
+      "summary": "Combined design disposition and final scoped independent disposition, exact postmerge readback not yet performed",
+      "evidence": [
+        "#244/7774043474",
+        "PR245"
+      ]
+    }
+  ],
+  "counts": {
+    "fixed_checks": 10,
+    "actual_candidate_checks": 8,
+    "manifest_candidate": 1,
+    "terminal_pending": 1,
+    "formal_accepted": 0
+  },
+  "limitations": [
+    "No formal R1 activation, release or independent acceptance claimed.",
+    "Existing SDK version 0.1.8 unchanged; no actual separate-host runtime or combined single-command guide run claimed.",
+    "Catalog32/READY3/HOLD29 and media24/3 scoped/21 HOLD; not full HSK coverage, actual learner effect, production or public release.",
+    "No new audio gap; preserve original source, qualification and raw evidence gaps."
+  ],
+  "experience": [
+    "Compared candidate to exact predecessor: ten additive owned paths only; fetched and recorded all ten blobs and four exact design blobs.",
+    "Read existing source, installed-runtime and history evidence rather than repeating unchanged experiments.",
+    "F08 supplemental pointer check and terminal historical reconciliation preserved. Manifest excludes itself, final external receipt must bind exact postmerge tree.",
+    "No new permission or identity gate; combined L1/L2 and one cumulative scope disposition already defined, not newly imposed.",
+    "Exact predecessor tree listing job_01M9ZXJKZA00JBP1G131TK74NA EXIT0 resolved prior M10 locator omission; four authoritative blobs directly read, six registered patterns mapped to actual existing evidence. No method duplication or historical changes. Candidate manifest handoff blob rebound."
+  ]
+}
