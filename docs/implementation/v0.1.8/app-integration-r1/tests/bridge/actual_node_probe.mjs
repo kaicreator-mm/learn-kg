@@ -1,10 +1,11 @@
 // Independent Node process using actual AP03 reference consumer and installed AP02 SDK.
 import {readFileSync} from 'node:fs';
-import {Consumer,Progress,httpCommand} from '../../examples/reference_consumer.mjs';
+import {Consumer,Progress} from '../../examples/reference_consumer.mjs';
+import {commandClient} from '../../bridge/command_client.mjs';
 import assert from 'node:assert/strict';
 const ready=JSON.parse(readFileSync(process.argv[2],'utf8'));
 const progress=new Progress(process.argv[3]);
-const c=new Consumer(httpCommand(ready.endpoint,ready.headers),progress);
+const c=new Consumer(commandClient(ready.endpoint,ready.headers),progress);
 try{
  await c.open();
  const row=(await c.query({record_id:'MM02.LISTENING.L1'}))[0];
