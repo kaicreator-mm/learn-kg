@@ -1,0 +1,2 @@
+# MM05 G2 reference author execution pack
+Exact pre-MM04 base/tree; owned reference/ plus this pack only. G2 claim #209/7754653282. Generate deterministic source-derived expectations; run pure source rubric verification; seal reference bytes and input pins; verify exact write set and frozen source tree. No comparator or release files, no target replay, no MM04 output access in this attempt. Classify known prior exposure as nonblind regression. Controller integrates only after seal.
