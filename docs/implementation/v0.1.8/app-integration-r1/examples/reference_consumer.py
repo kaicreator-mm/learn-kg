@@ -50,6 +50,7 @@ class Consumer:
         require(res["request_id"]==(data["target_request_id"] if op=="POLL" else rid),"response correlation")
         return res
     def open(self,view="ADOPTED"):
+        require(self.session is None,"close existing session first")
         r=self.call("OPEN",view=view)
         require(r["status"]=="OPENED","open failed")
         s=r["data"]["session"]
