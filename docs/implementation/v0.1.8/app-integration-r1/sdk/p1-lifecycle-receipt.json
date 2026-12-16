@@ -1,0 +1,75 @@
+{
+  "schema": "learn-kg-v018-ap02-p1-lifecycle-correction-1",
+  "finding": "AP02-P1-01",
+  "review": "#230/7769988047",
+  "previous_head": "9849435f1255606041738a2c3913704bec222e88",
+  "tested_head": "a0b639fc06610d14a9640a7184cba02bba8b9714",
+  "scope": "only lifecycle ownership and affected installed-wheel witnesses",
+  "reproduction": "first job EXIT0 demonstrates orphan threads using injected refusal, not acceptance or actual connection leak",
+  "fixture": "11/11 tests including five new failure paths",
+  "actual": "corrected installed wheel A19 quickstart and two independent Node invocations interrupted/recovered; 19 connections closed, zero mutation, zero prior pending exposure",
+  "wheel": {
+    "sha256": "2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6",
+    "bytes": 16950,
+    "source_date_epoch": 1704067200
+  },
+  "historical_overlay": "#183/7770238493",
+  "formal_acceptance": "PENDING_FOCUSED_DELTA",
+  "receipts": [
+    {
+      "id": "job_01M9ZBNXY4005BND54SHDWD90S",
+      "status": "succeeded",
+      "exit_code": null,
+      "truncated": false,
+      "output": []
+    },
+    {
+      "id": "job_01M9ZC93G600817SHFMM6EQTXW",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "02a82e73fd0a0ccc9d8d75cb78894cf1e5d1e511c4ddc1b9d832fa7c0beb7f29  sdk/prior_adapter.py\na683ddd79f4eabd0203a8bdc0f1cf0d54721df421b209d69f774e09106bca7c5  sdk/session.py\ncbef5f196456c102df2b57f4b2e76db9a982bf63bfbfe99c930099771fd08c25  tests/sdk/test_session.py\n"
+        },
+        {
+          "stream": "stderr",
+          "text": "test_factory_acquisition_failure (__main__.LifecycleTests.test_factory_acquisition_failure) ... ok\ntest_failed_switch_old_session_closed_and_reopen (__main__.LifecycleTests.test_failed_switch_old_session_closed_and_reopen) ... ok\ntest_partial_enter_failure_closes_on_owner (__main__.LifecycleTests.test_partial_enter_failure_closes_on_owner) ... ok\ntest_selection_refusal_no_orphans (__main__.LifecycleTests.test_selection_refusal_no_orphans) ... ok\ntest_timeout_retains_owner_and_drains_late_success (__main__.LifecycleTests.test_timeout_retains_owner_and_drains_late_success) ... ok\ntest_ack_observe (__main__.Tests.test_ack_observe) ... ok\ntest_actual_catalog (__main__.Tests.test_actual_catalog) ... ok\ntest_concurrent_reservation (__main__.Tests.test_concurrent_reservation) ... ok\ntest_stop_cancels (__main__.Tests.test_stop_cancels) ... ok\ntest_switch_cancels_and_refuses_old_session (__main__.Tests.test_switch_cancels_and_refuses_old_session) ... ok\ntest_timeout_no_exposure (__main__.Tests.test_timeout_no_exposure) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.515s\n\nOK\n"
+        }
+      ]
+    },
+    {
+      "id": "job_01M9ZCA0Y600GNGA0QK5PWSA9D",
+      "status": "succeeded",
+      "exit_code": 0,
+      "truncated": false,
+      "output": [
+        {
+          "stream": "stdout",
+          "text": "WORK=/tmp/lk-ap02-p1-actual-R0Pb08\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "a683ddd79f4eabd0203a8bdc0f1cf0d54721df421b209d69f774e09106bca7c5  /tmp/lk-ap02-p1-actual-R0Pb08/sdk/session.py\n02a82e73fd0a0ccc9d8d75cb78894cf1e5d1e511c4ddc1b9d832fa7c0beb7f29  /tmp/lk-ap02-p1-actual-R0Pb08/sdk/prior_adapter.py\n61377f2ba0a69794074fa6d9aac74e7b21cba4dc9c481aa12a520a7b50dd94b3  /tmp/lk-ap02-p1-actual-R0Pb08/release/quickstart.py\n5c933dd97040bb59556989a80c0710df3a8e75f9d71a165ba91f7b98485e422d  /tmp/lk-ap02-p1-actual-R0Pb08/validation/actual/restart_node.mjs\n{\"bridge/loopback_http.py\": \"928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930\", \"contract/consumer_contract.py\": \"9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda\", \"contract/response_contract.py\": \"de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37\", \"contract/version_selector.py\": \"034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972\", \"sdk/learn_kg_consumer.py\": \"056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a\", \"sdk/prior_adapter.py\": \"02a82e73fd0a0ccc9d8d75cb78894cf1e5d1e511c4ddc1b9d832fa7c0beb7f29\", \"sdk/pyproject.toml\": \"4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107\", \"sdk/session.py\": \"a683ddd79f4eabd0203a8bdc0f1cf0d54721df421b209d69f774e09106bca7c5\"}\nProcessing ./lk-ap02-p1-actual-R0Pb08-stage-1\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16950 sha256=2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6\n  Stored in directory: /home/cc/.cache/pip/wheels/41/d2/d2/715e9cb7381d57fa9783bc08dde0cac50677ea5e7f90ea7578\nSuccessfully built learn-kg-consumer\n{\"bridge/loopback_http.py\": \"928fd0b98db8785510bc477c35633c2f618cece3baef9f78be73a1cc8e65d930\", \"contract/consumer_contract.py\": \"9e078dfc060275723ad1d50cbb553bb87b4abc217767b35366f8fb6cd09abbda\", \"contract/response_contract.py\": \"de81240084f33a4a0fb91c4deed6131cc4668749b83e34d8466fe406b833dc37\", \"contract/version_selector.py\": \"034de2c44af3fd62d4930d25c82b99211ae8e087058db3cb9c3a89fa88a84972\", \"sdk/learn_kg_consumer.py\": \"056a9f97c8c483e6d6d9325548209c18dce46d97810d5d80f288fa5245de1e6a\", \"sdk/prior_adapter.py\": \"02a82e73fd0a0ccc9d8d75cb78894cf1e5d1e511c4ddc1b9d832fa7c0beb7f29\", \"sdk/pyproject.toml\": \"4c7b260a3510498ed47b28485e1f02e6336aaeeefdf5ac46864b96606738a107\", \"sdk/session.py\": \"a683ddd79f4eabd0203a8bdc0f1cf0d54721df421b209d69f774e09106bca7c5\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "Processing ./lk-ap02-p1-actual-R0Pb08-stage-2\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: learn-kg-consumer\n  Building wheel for learn-kg-consumer (pyproject.toml): started\n  Building wheel for learn-kg-consumer (pyproject.toml): finished with status 'done'\n  Created wheel for learn-kg-consumer: filename=learn_kg_consumer-0.1.8-py3-none-any.whl size=16950 sha256=2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6\n  Stored in directory: /home/cc/.cache/pip/wheels/0a/f3/f9/ea67bbe1bfed98318502c32e5080919cdd43210e45e8eebf0e\nSuccessfully built learn-kg-consumer\n2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6  /tmp/lk-ap02-p1-actual-R0Pb08-wheel-1/learn_kg_consumer-0.1.8-py3-none-any.whl\n2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6  /tmp/lk-ap02-p1-actual-R0Pb08-wheel-2/learn_kg_consumer-0.1.8-py3-none-any.whl\nProcessing ./lk-ap02-p1-actual-R0Pb08-wheel-1/learn_kg_consumer-0.1.8-py3-none-any.whl\nInstalling collected packages: learn-kg-consumer\nSuccessfully installed learn-kg-consumer-0.1.8\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "/tmp/lk-ap02-p1-actual-R0Pb08-installed/learn_kg_consumer.py 0.1.8\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_PENDING_CLIENT_EXIT\",\"pid\":511877,\"record_id\":\"MM02.LISTENING.L1\"}\n"
+        },
+        {
+          "stream": "stdout",
+          "text": "{\"status\":\"ACTUAL_NEW_PROCESS_RECOVERY_PASS\",\"pid\":512568,\"prior_pending_exposures\":0,\"stale_poll\":\"REJECTED\",\"new_session\":true,\"durable_fields\":[\"record_id\",\"request_id\",\"session\",\"status\"],\"closure\":{\"connections_closed\":19,\"canonical_mutations\":0,\"persistent_sqlite\":false}}\n{\"catalog\": 32, \"closure\": {\"canonical_mutations\": 0, \"connections_closed\": 19, \"persistent_sqlite\": false}, \"executable\": 3, \"feedback\": {\"decision\": \"CLARIFY\", \"evaluation\": \"HOLD\", \"outcome\": \"UNKNOWN\", \"projection\": \"PROJECTED\", \"reason\": \"LATEST_UNKNOWN\"}, \"learner_effect\": \"NOT_TESTED\", \"progress_fields\": [\"record_id\", \"request_id\", \"session\", \"status\"], \"scope\": \"INTERNAL_RESEARCH_ENGINEERING_ONLY\", \"status\": \"A19_QUICKSTART_PASS\"}\nCORRECTED_INSTALLED_LIFECYCLE_PASS\n"
+        }
+      ]
+    }
+  ]
+}
