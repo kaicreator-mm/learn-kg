@@ -1,0 +1,113 @@
+{
+  "schema": "learn-kg-v019-final-consolidation-r1-dag",
+  "status": "L1_L2_PROPOSED_NOT_ACTIVATED",
+  "parent_issue": 244,
+  "version": "0.1.9",
+  "ads": "4.19.0",
+  "standard_revision": "933c4fd3e0e1b9f1a73ed6a9b552077baaf5376c",
+  "predecessor": {
+    "head": "3630207601451be3a6618290144e73a38daabb3d",
+    "tree": "23600a9e142c90813ffe5b15f88f1974e0017541",
+    "terminal": "#230/7773242481",
+    "nodes": "6/6",
+    "checks": "20/20"
+  },
+  "nodes": [
+    {
+      "id": "FC00",
+      "name": "Exact cross-version intake and residual/core gap inventory",
+      "depends_on": [],
+      "write_set": [
+        "intake/"
+      ],
+      "checks": [
+        "F01",
+        "F02"
+      ],
+      "review": "recommended"
+    },
+    {
+      "id": "FC01",
+      "name": "Reproducible stable SDK/source restoration and actual core use",
+      "depends_on": [
+        "FC00"
+      ],
+      "write_set": [
+        "stability/"
+      ],
+      "checks": [
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "review": "material_delta_only"
+    },
+    {
+      "id": "FC02",
+      "name": "Historical experience and residual reconciliation",
+      "depends_on": [
+        "FC00"
+      ],
+      "write_set": [
+        "experience/",
+        "residual/"
+      ],
+      "checks": [
+        "F07",
+        "F08"
+      ],
+      "review": "recommended"
+    },
+    {
+      "id": "FC03",
+      "name": "Final scoped delivery and terminal cumulative closure",
+      "depends_on": [
+        "FC01",
+        "FC02"
+      ],
+      "write_set": [
+        "release/",
+        "manifest.json"
+      ],
+      "checks": [
+        "F09",
+        "F10"
+      ],
+      "review": "required"
+    }
+  ],
+  "edges": [
+    [
+      "FC00",
+      "FC01"
+    ],
+    [
+      "FC00",
+      "FC02"
+    ],
+    [
+      "FC01",
+      "FC03"
+    ],
+    [
+      "FC02",
+      "FC03"
+    ]
+  ],
+  "checks_total": 10,
+  "scope": "INTERNAL_RESEARCH_ENGINEERING_ONLY",
+  "native": "OUT_OF_SCOPE",
+  "learner": "NOT_TESTED",
+  "public_release": false,
+  "history": {
+    "fixed_index": 920,
+    "direct": 215,
+    "unavailable": 396,
+    "unchecked": 309,
+    "overlay": "#183/7773933930",
+    "completion": "zero unchecked; preserve unavailable, do not fabricate raw receipts"
+  },
+  "design_review": "combined L1/L2",
+  "policy": "existing evidence first, core use and reproducibility, no new authorization gates"
+}
