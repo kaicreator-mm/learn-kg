@@ -34,7 +34,7 @@ def main(a):
     require(counts=={"ACCEPTED":3,"ACTUAL_CANDIDATE_EVIDENCE":16,"PENDING_FORMAL_CLOSURE":1},"unexpected formal credit")
     require(all(x["evidence"] in current for x in checks),"missing evidence paths")
     require(all(x.get("acceptance") for x in checks[:3]) and all(x.get("review_pending") for x in checks[3:]),"acceptance separation")
-    require(m["sdk"]["sha256"]=="9305361356ceb4aeb6b15945c5b57640ca100bd39ac9bb282768e98f99a19890","wheel pin")
+    require(m["sdk"]["sha256"]=="2623c68beec3a81ac3fed33d331fa912037f7ea07e054504631a535ff10d7bf6","wheel pin")
     print(json.dumps(dict(status="CANDIDATE_LEDGER_AND_MANIFEST_PASS",files=len(pins),counts=counts,total=20,formal_release=False),sort_keys=True))
 if __name__=="__main__":
     p=argparse.ArgumentParser()
