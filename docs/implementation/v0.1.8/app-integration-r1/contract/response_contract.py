@@ -23,17 +23,19 @@ def public_catalog_row(x):
     for r in x["roles"]:enum(r,("SUPPORT","INDEPENDENT"))
     require((x["route_status"]=="READY")==bool(x["roles"]),"route status")
     return copy.deepcopy(x)
+def display_text(x):
+    require(type(x) is str and 0<len(x)<=8192 and not any((ord(v)<32 and v not in "\n\r\t") or 0xd800<=ord(v)<=0xdfff for v in x),"invalid display text")
 def offer(x):
     fields(x,("ticket","display","payload_b64"))
     t=ticket(x["ticket"])
     d=x["display"]
     if t["encoding"]=="UTF8_TEXT":
         fields(d,("prompt","response_slots","modality"))
-        text(d["prompt"],8192);enum(d["modality"],("TEXT","KEYBOARD"))
+        display_text(d["prompt"]);enum(d["modality"],("TEXT","KEYBOARD"))
         require(type(d["response_slots"]) is list and 1<=len(d["response_slots"])<=32,"slots")
         for k in d["response_slots"]:text(k,128)
     else:
-        fields(d,("question",));text(d["question"],8192)
+        fields(d,("question",));display_text(d["question"])
     encoded=x["payload_b64"]
     require(type(encoded) is str and 0<len(encoded)<=4*((MAX_PAYLOAD+2)//3),"payload b64 size")
     try:raw=base64.b64decode(encoded,validate=True)
