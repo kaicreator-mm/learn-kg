@@ -5,7 +5,7 @@ import hashlib
 import queue
 import threading
 import uuid
-from concurrent.futures import Future
+from concurrent.futures import Future, TimeoutError as FutureTimeout
 from consumer_contract import (command, ContractError, require, match_session, match_route,
                                match_ticket, match_presentation)
 from response_contract import envelope, offer, closure
@@ -14,15 +14,18 @@ from prior_adapter import Catalog, PriorFactory
 def uid(): return uuid.uuid4().hex
 
 class Session:
-    def __init__(self, factory, view, generation, timeout):
+    def __init__(self, factory, timeout):
         self.factory=factory; self.timeout=timeout; self.cv=threading.Condition()
         self.queue=queue.Queue(); self.active=None; self.pending=None
         self.presented=None; self.results={}; self.used=set()
         self.stopped=False; self.closing=False; self.exposures=0
         self.binding=None; self.backend=None; self.receipt=None
         self.thread=threading.Thread(target=self._worker,daemon=True)
+        self.open_future=None;self.abort_future=None
+    def begin_open(self,view,generation):
         self.thread.start()
-        self._submit(self._open,view,generation).result(timeout=120)
+        self.open_future=self._submit(self._open,view,generation)
+        return self.open_future
     def _worker(self):
         while True:
             item=self.queue.get()
@@ -36,7 +39,27 @@ class Session:
         binding,enabled=self.factory.selection(view)
         self.binding=dict(session_id=uid(),generation=generation,version_binding=binding)
         self.backend=self.factory.open(enabled,self.binding["session_id"],self._sink)
+        # Own the handle before entering the potentially failing backend.
         self.backend.binding=binding
+        self.backend.start()
+    def abort_open(self):
+        # Queue cleanup behind initialization, on the same owner thread. Even
+        # a late successful initialization is closed, never published.
+        if self.abort_future is None:
+            with self.cv:
+                self.closing=True;self._cancel()
+            self.abort_future=self._submit(self._abort_backend)
+            self.queue.put(None)
+    def _abort_backend(self):
+        if self.backend is not None:
+            receipt=self.backend.close()
+            # A failed enter may have acquired no prior connections at all.
+            if receipt is not None:closure(receipt)
+            self.backend=None
+    def drained(self):
+        if self.thread.is_alive() or self.abort_future is None:return False
+        self.thread.join(0)
+        return self.abort_future.done() and self.abort_future.exception() is None
     def _sink(self,target,display,raw,encoding,fmt):
         with self.cv:
             if self.stopped or self.closing or self.active is None or self.pending is not None:return False
@@ -136,18 +159,40 @@ class Session:
         return receipt
 
 class SDK:
-    def __init__(self,catalog,factory,*,delivery_timeout=12):
+    def __init__(self,catalog,factory,*,delivery_timeout=12,open_timeout=120):
         require(0<delivery_timeout<=60,"invalid timeout")
-        self.catalog=catalog;self.factory=factory;self.timeout=delivery_timeout
-        self.session=None;self.generation=0;self.lifecycle=threading.Lock()
+        require(0<open_timeout<=120,"invalid open timeout")
+        self.catalog=catalog;self.factory=factory;self.timeout=delivery_timeout;self.open_timeout=open_timeout
+        self.session=None;self._initializing=None;self.generation=0;self.lifecycle=threading.Lock()
         self.lifecycle_ids=set()
     @classmethod
     def configured(cls,repo,restored,catalog_path,**kwargs):
         return cls(Catalog(catalog_path),PriorFactory(repo,restored),**kwargs)
-    def _open(self,view):
+    def _open(self,view,rid,previous_closure=None):
+        # Called under lifecycle lock. A timed-out initialization retains its
+        # owning Session until cleanup succeeds; no competing OPEN is allowed.
+        if self._initializing is not None:
+            if not self._initializing.drained():
+                return envelope(rid,"HOLD","INITIALIZATION_DRAINING")
+            self._initializing=None
         self.generation+=1
-        self.session=Session(self.factory,view,self.generation,self.timeout)
-        return copy.deepcopy(self.session.binding)
+        s=Session(self.factory,self.timeout)
+        self._initializing=s
+        future=s.begin_open(view,self.generation)
+        try:
+            future.result(timeout=self.open_timeout)
+        except Exception as exc:
+            s.abort_open()
+            s.thread.join(min(5,self.open_timeout))
+            if not s.drained():
+                return envelope(rid,"HOLD","INITIALIZATION_DRAINING")
+            self._initializing=None
+            return envelope(rid,"HOLD" if isinstance(exc,FutureTimeout) else "REJECTED",
+                            "INITIALIZATION_TIMEOUT" if isinstance(exc,FutureTimeout) else "INITIALIZATION_FAILED")
+        self.session=s;self._initializing=None
+        data=dict(session=copy.deepcopy(s.binding))
+        if previous_closure is not None:data["previous_closure"]=previous_closure
+        return envelope(rid,"OPENED","VALIDATED_SWITCH" if previous_closure is not None else "VALIDATED_VIEW",data)
     def command(self,raw):
         rid="invalid-request"
         try:
@@ -158,12 +203,12 @@ class SDK:
                     self.lifecycle_ids.add(req["request_id"])
                     if op=="OPEN":
                         require(self.session is None,"session already open")
-                        return envelope(rid,"OPENED","VALIDATED_VIEW",dict(session=self._open(req["view"])))
+                        return self._open(req["view"],rid)
                     s=self.session;require(s is not None,"no session")
                     match_session(req["session"],s.binding)
                     c=s.close();self.session=None
                     if op=="CLOSE":return envelope(rid,"CLOSED","ACTUAL_RESOURCE_CLOSURE",dict(closure=c,exposure_count=s.exposures))
-                    return envelope(rid,"OPENED","VALIDATED_SWITCH",dict(session=self._open(req["view"]),previous_closure=c))
+                    return self._open(req["view"],rid,c)
             s=self.session
             if op=="QUERY":
                 b=None if s is None or s.closing or s.stopped else s.binding["version_binding"]
